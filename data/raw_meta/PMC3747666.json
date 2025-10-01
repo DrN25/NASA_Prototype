@@ -1,0 +1,153 @@
+{
+  "id": "23976804",
+  "source": "MED",
+  "pmid": "23976804",
+  "pmcid": "PMC3747666",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3747666"
+    ]
+  },
+  "doi": "10.1016/j.actaastro.2012.04.003",
+  "title": "Increasing the Number of Unloading/Reambulation Cycles does not Adversely Impact Body Composition and Lumbar Bone Mineral Density but Reduces Tissue Sensitivity.",
+  "authorString": "Gupta S, Manske SL, Judex S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gupta S",
+        "firstName": "Shikha",
+        "lastName": "Gupta",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Integrative Skeletal Adaptation & Genetics Laboratory, Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Manske SL",
+        "firstName": "Sarah L",
+        "lastName": "Manske",
+        "initials": "SL"
+      },
+      {
+        "fullName": "Judex S",
+        "firstName": "Stefan",
+        "lastName": "Judex",
+        "initials": "S"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "92",
+    "journalIssueId": 2069408,
+    "dateOfPublication": "2013 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-11-01",
+    "journal": {
+      "title": "Acta astronautica",
+      "medlineAbbreviation": "Acta Astronaut",
+      "issn": "0094-5765",
+      "essn": "1879-2030",
+      "isoabbreviation": "Acta Astronaut",
+      "nlmid": "9890631"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "89-96",
+  "abstractText": "A single exposure to hindlimb unloading leads to changes in body mass, body composition and bone, but the consequences of multiple exposures are not yet understood. Within a 18wk period, adult C57BL/6 male mice were exposed to one (1x-HLU), two (2x-HLU) or three (3x-HLU) cycles of 2 wk of hindlimb unloading (HLU) followed by 4 wk of reambulation (RA), or served as ambulatory age-matched controls. <i>In vivo</i> µCT longitudinally tracked changes in abdominal adipose and lean tissues, lumbar vertebral apparent volumetric bone mineral density (vBMD) and upper hindlimb muscle cross-sectional area before and after the final HLU and RA cycle. Significant decreases in total adipose tissue and vertebral vBMD were observed such that all unloaded animals reached similar values after the final unloading cycle. However, the magnitude of these losses diminished in mice undergoing their 2<sup>nd</sup> or 3<sup>rd</sup> HLU cycle. Irrespective of the number of HLU/RA cycles, total adipose tissue and vertebral vBMD recovered and were no different from age-matched controls after the final RA period. In contrast, upper hindlimb muscle cross-sectional area was significantly lower than controls in all unloaded groups after the final RA period. These results suggest that tissues in the abdominal region are more resilient to multiple bouts of unloading and more amenable to recovery during reambulation than the peripheral musculoskeletal system.",
+  "affiliation": "Integrative Skeletal Adaptation & Genetics Laboratory, Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR052778",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 EB014351",
+        "agency": "NIBIB NIH HHS",
+        "acronym": "EB",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Muscle",
+      "Bone",
+      "Adipose tissue",
+      "Hindlimb Unloading",
+      "Reambulation"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.actaastro.2012.04.003"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3747666"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3747666?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.actaastro.2012.04.003"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 1,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS370029",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2013-08-27",
+  "firstIndexDate": "2013-08-29",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2025-05-29",
+  "firstPublicationDate": "2013-11-01"
+}

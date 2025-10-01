@@ -1,0 +1,603 @@
+{
+  "id": "25593287",
+  "source": "MED",
+  "pmid": "25593287",
+  "pmcid": "PMC4385880",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4385880"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.00976.2014",
+  "title": "Spaceflight on the Bion-M1 biosatellite alters cerebral artery vasomotor and mechanical properties in mice.",
+  "authorString": "Sofronova SI, Tarasova OS, Gaynullina D, Borzykh AA, Behnke BJ, Stabley JN, McCullough DJ, Maraj JJ, Hanna M, Muller-Delp JM, Vinogradova OL, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sofronova SI",
+        "firstName": "Svetlana I",
+        "lastName": "Sofronova",
+        "initials": "SI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow; Faculty of Biology, M.V. Lomonosov Moscow State University;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tarasova OS",
+        "firstName": "Olga S",
+        "lastName": "Tarasova",
+        "initials": "OS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4230-3849"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow; Faculty of Biology, M.V. Lomonosov Moscow State University;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gaynullina D",
+        "firstName": "Dina",
+        "lastName": "Gaynullina",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5104-2399"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow; Faculty of Biology, M.V. Lomonosov Moscow State University; Department of Physiology, Russian National Research Medical University, Moscow, Russia;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Borzykh AA",
+        "firstName": "Anna A",
+        "lastName": "Borzykh",
+        "initials": "AA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3763-5953"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, Florida;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, Florida;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McCullough DJ",
+        "firstName": "Danielle J",
+        "lastName": "McCullough",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, Florida;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Maraj JJ",
+        "firstName": "Joshua J",
+        "lastName": "Maraj",
+        "initials": "JJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, Florida;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hanna M",
+        "firstName": "Mina",
+        "lastName": "Hanna",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Materials Science and Engineering, Stanford University, Stanford, California;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muller-Delp JM",
+        "firstName": "Judy M",
+        "lastName": "Muller-Delp",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5322-0611"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University, Tallahassee, Florida; and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vinogradova OL",
+        "firstName": "Olga L",
+        "lastName": "Vinogradova",
+        "initials": "OL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, Florida; Department of Nutrition, Food and Exercise Sciences, Florida State University, Tallahassee, Florida mdelp@fsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5104-2399"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5322-0611"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3763-5953"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4230-3849"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "118",
+    "journalIssueId": 2269626,
+    "dateOfPublication": "2015 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-04-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536",
+      "essn": "1522-1601",
+      "issn": "8750-7587"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "830-838",
+  "abstractText": "Conditions during spaceflight, such as the loss of the head-to-foot gravity vector, are thought to potentially alter cerebral blood flow and vascular resistance. The purpose of the present study was to determine the effects of long-term spaceflight on the functional, mechanical, and structural properties of cerebral arteries. Male C57BL/6N mice were flown 30 days in a Bion-M1 biosatellite. Basilar arteries isolated from spaceflight (SF) (n = 6), habitat control (HC) (n = 6), and vivarium control (VC) (n = 16) mice were used for in vitro functional and mechanical testing and histological structural analysis. The results demonstrate that vasoconstriction elicited through a voltage-gated Ca(2+) mechanism (30-80 mM KCl) and thromboxane A2 receptors (10(-8) - 3 × 10(-5) M U46619) are lower in cerebral arteries from SF mice. Inhibition of Rho-kinase activity (1 μM Y27632) abolished group differences in U46619-evoked contractions. Endothelium-dependent vasodilation elicited by acetylcholine (10 μM, 2 μM U46619 preconstriction) was virtually absent in cerebral arteries from SF mice. The pressure-diameter relation was lower in arteries from SF mice relative to that in HC mice, which was not related to differences in the extracellular matrix protein elastin or collagen content or the elastin/collagen ratio in the basilar arteries. Diameter, medial wall thickness, and medial cross-sectional area of unpressurized basilar arteries were not different among groups. These results suggest that the microgravity-induced attenuation of both vasoconstrictor and vasodilator properties may limit the range of vascular control of cerebral perfusion or impair the distribution of brain blood flow during periods of stress.",
+  "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow; Faculty of Biology, M.V. Lomonosov Moscow State University;",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AG-31317",
+        "agency": "HHS | NIH | National Institute on Aging (U.S. National Institute on Aging)",
+        "orderIn": 0
+      },
+      {
+        "agency": "M.V. Lomonosov Moscow State University",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNNX08AQ62G",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AP06G",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cerebral Arteries",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endothelium, Vascular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasomotor System",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Potassium Channels, Voltage-Gated",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Thromboxane A2, Prostaglandin H2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Flow Velocity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cerebrovascular Circulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasoconstriction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasodilation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Elastic Modulus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vascular Stiffness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Vasoconstriction",
+      "Microgravity",
+      "Endothelium-dependent Vasodilation",
+      "Brain Blood Flow"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Potassium Channels, Voltage-Gated",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Thromboxane A2, Prostaglandin H2",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00976.2014"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4385880"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00976.2014"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "26574494",
+        "source": "MED",
+        "reference": "J Appl Physiol (1985). 2015 Nov 15;119(10):1243. doi: 10.1152/japplphysiol.00711.2015",
+        "type": "Comment in",
+        "orderIn": 1
+      },
+      {
+        "id": "26574495",
+        "source": "MED",
+        "reference": "J Appl Physiol (1985). 2015 Nov 15;119(10):1244. doi: 10.1152/japplphysiol.00743.2015",
+        "type": "Comment in",
+        "orderIn": 2
+      },
+      {
+        "id": "27182059",
+        "source": "MED",
+        "reference": "J Appl Physiol (1985). 2016 May 15;120(10):1267. doi: 10.1152/japplphysiol.zdg-1838.corr.2016",
+        "type": "Erratum in",
+        "orderIn": 3
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 30,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2015-12-16",
+  "dateOfCreation": "2015-01-17",
+  "firstIndexDate": "2015-01-17",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2024-03-27",
+  "electronicPublicationDate": "2015-01-15",
+  "firstPublicationDate": "2015-01-15"
+}

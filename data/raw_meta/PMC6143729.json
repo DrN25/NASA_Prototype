@@ -1,0 +1,310 @@
+{
+  "id": "30246146",
+  "source": "MED",
+  "pmid": "30246146",
+  "pmcid": "PMC6143729",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6143729"
+    ]
+  },
+  "doi": "10.1128/msystems.00112-18",
+  "title": "Characterization of Aspergillus niger Isolated from the International Space Station.",
+  "authorString": "Romsdahl J, Blachowicz A, Chiang AJ, Singh N, Stajich JE, Kalkum M, Venkateswaran K, Wang CCC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Romsdahl J",
+        "firstName": "Jillian",
+        "lastName": "Romsdahl",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blachowicz A",
+        "firstName": "Adriana",
+        "lastName": "Blachowicz",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            },
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chiang AJ",
+        "firstName": "Abby J",
+        "lastName": "Chiang",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Immunology, Beckman Research Institute of City of Hope, Duarte, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh N",
+        "firstName": "Nitin",
+        "lastName": "Singh",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stajich JE",
+        "firstName": "Jason E",
+        "lastName": "Stajich",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7591-0020"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Pathology and Institute of Integrative Genome Biology, University of California-Riverside, Riverside, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalkum M",
+        "firstName": "Markus",
+        "lastName": "Kalkum",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9506-671X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Immunology, Beckman Research Institute of City of Hope, Duarte, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang CCC",
+        "firstName": "Clay C C",
+        "lastName": "Wang",
+        "initials": "CCC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            },
+            {
+              "affiliation": "Department of Chemistry, Dornsife College of Letters, Arts, and Sciences, University of Southern California, Los Angeles, California, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7591-0020"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9506-671X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "3",
+    "journalIssueId": 2728806,
+    "dateOfPublication": "2018 Sep-Oct",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-09-01",
+    "journal": {
+      "title": "mSystems",
+      "medlineAbbreviation": "mSystems",
+      "issn": "2379-5077",
+      "essn": "2379-5077",
+      "isoabbreviation": "mSystems",
+      "nlmid": "101680636"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e00112-18",
+  "abstractText": "The initial characterization of the Aspergillus niger isolate JSC-093350089, collected from U.S. segment surfaces of the International Space Station (ISS), is reported, along with a comparison to the extensively studied strain ATCC 1015. Whole-genome sequencing of the ISS isolate enabled its phylogenetic placement within the A. niger/<i>welwitschiae</i>/<i>lacticoffeatus</i> clade and revealed that the genome of JSC-093350089 is within the observed genetic variance of other sequenced A. niger strains. The ISS isolate exhibited an increased rate of growth and pigment distribution compared to a terrestrial strain. Analysis of the isolate's proteome revealed significant differences in the molecular phenotype of JSC-093350089, including increased abundance of proteins involved in the A. niger starvation response, oxidative stress resistance, cell wall modulation, and nutrient acquisition. Together, these data reveal the existence of a distinct strain of A. niger on board the ISS and provide insight into the characteristics of melanized fungal species inhabiting spacecraft environments. <b>IMPORTANCE</b> A thorough understanding of how fungi respond and adapt to the various stimuli encountered during spaceflight presents many economic benefits and is imperative for the health of crew. As A. niger is a predominant ISS isolate frequently detected in built environments, studies of A. niger strains inhabiting closed systems may reveal information fundamental to the success of long-duration space missions. This investigation provides valuable insights into the adaptive mechanisms of fungi in extreme environments as well as countermeasures to eradicate unfavorable microbes. Further, it enhances understanding of host-microbe interactions in closed systems, which can help NASA's Human Research Program maintain a habitat healthy for crew during long-term manned space missions.",
+  "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 CA033572",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA33572",
+        "agency": "HHS | NIH | National Cancer Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 OD016290",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Aspergillus niger",
+      "Phylogenetic analysis",
+      "Proteomics",
+      "International Space Station"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/3gg4d7b8"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/mSystems.00112-18"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6143729"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6143729?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 29,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PRIDE"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "pxd"
+    ]
+  },
+  "dateOfCreation": "2018-09-25",
+  "firstIndexDate": "2018-09-24",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2018-09-18",
+  "firstPublicationDate": "2018-09-18"
+}

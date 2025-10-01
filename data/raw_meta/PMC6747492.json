@@ -1,0 +1,471 @@
+{
+  "id": "31443374",
+  "source": "MED",
+  "pmid": "31443374",
+  "pmcid": "PMC6747492",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6747492"
+    ]
+  },
+  "doi": "10.3390/ijms20174094",
+  "title": "Mice Exposed to Combined Chronic Low-Dose Irradiation and Modeled Microgravity Develop Long-Term Neurological Sequelae.",
+  "authorString": "Overbey EG, Paul AM, da Silveira WA, Tahimic CGT, Reinsch SS, Szewczyk N, Stanbouly S, Wang C, Galazka JM, Mao XW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Overbey EG",
+        "firstName": "Eliah G",
+        "lastName": "Overbey",
+        "initials": "EG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1657-3618"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD 21046, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian A",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6370-2884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Global Food Security (IGF), School of Biological Sciences, Queen's University, Belfast, Northern Ireland BT7 1NN, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "KBR, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch SS",
+        "firstName": "Sigrid S",
+        "lastName": "Reinsch",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk N",
+        "firstName": "Nathaniel",
+        "lastName": "Szewczyk",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC/ARUK Centre for Musculoskeletal Ageing Research & National Institute for Health Research Nottingham Biomedical Research Centre, Royal Derby Hospital, University of Nottingham, Derby DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stanbouly S",
+        "firstName": "Seta",
+        "lastName": "Stanbouly",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang C",
+        "firstName": "Charles",
+        "lastName": "Wang",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Genomics, School of Medicine, Loma Linda University, Loma Linda, CA 92354, USA."
+            },
+            {
+              "affiliation": "Department of Basic Sciences, School of Medicine, Loma Linda University, Loma Linda, CA 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4153-0249"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA. jonathan.m.galazka@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA 92354, USA. xmao@llu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6370-2884"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1657-3618"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4153-0249"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "20",
+    "journalIssueId": 2850777,
+    "dateOfPublication": "2019 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-08-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "E4094",
+  "abstractText": "Spaceflight poses many challenges for humans. Ground-based analogs typically focus on single parameters of spaceflight and their associated acute effects. This study assesses the long-term transcriptional effects following single and combination spaceflight analog conditions using the mouse model: simulated microgravity via hindlimb unloading (HLU) and/or low-dose γ-ray irradiation (LDR) for 21 days, followed by 4 months of readaptation. Changes in gene expression and epigenetic modifications in brain samples during readaptation were analyzed by whole transcriptome shotgun sequencing (RNA-seq) and reduced representation bisulfite sequencing (RRBS). The results showed minimal gene expression and cytosine methylation alterations at 4 months readaptation within single treatment conditions of HLU or LDR. In contrast, following combined HLU+LDR, gene expression and promoter methylation analyses showed multiple altered pathways involved in neurogenesis and neuroplasticity, the regulation of neuropeptides, and cellular signaling. In brief, neurological readaptation following combined chronic LDR and HLU is a dynamic process that involves pathways that regulate neuronal function and structure and may lead to late onset neurological sequelae.",
+  "affiliation": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nervous System Diseases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Disease Susceptibility"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation Dosage"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environmental Exposure",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA Methylation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation, Ionizing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gamma Rays"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Promoter Regions, Genetic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brain",
+      "Transcriptome",
+      "Hindlimb Unloading",
+      "Chronic Low-dose Irradiation"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms20174094"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6747492"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6747492?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "reactome"
+    ]
+  },
+  "dateOfCompletion": "2020-01-22",
+  "dateOfCreation": "2019-08-25",
+  "firstIndexDate": "2019-08-24",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-03-09",
+  "electronicPublicationDate": "2019-08-22",
+  "firstPublicationDate": "2019-08-22"
+}

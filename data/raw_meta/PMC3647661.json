@@ -1,0 +1,438 @@
+{
+  "id": "23622517",
+  "source": "MED",
+  "pmid": "23622517",
+  "pmcid": "PMC3647661",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3647661"
+    ]
+  },
+  "doi": "10.3201/eid1903.121029",
+  "title": "Lack of norovirus replication and histo-blood group antigen expression in 3-dimensional intestinal epithelial cells.",
+  "authorString": "Herbst-Kralovetz MM, Radtke AL, Lay MK, Hjelm BE, Bolick AN, Sarker SS, Atmar RL, Kingsley DH, Arntzen CJ, Estes MK, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Herbst-Kralovetz MM",
+        "firstName": "Melissa M",
+        "lastName": "Herbst-Kralovetz",
+        "initials": "MM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8540-5917"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Medical Sciences, University of Arizona, Phoenix, AZ 85004-3902, USA. mherbst1@email.arizona.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Radtke AL",
+        "firstName": "Andrea L",
+        "lastName": "Radtke",
+        "initials": "AL"
+      },
+      {
+        "fullName": "Lay MK",
+        "firstName": "Margarita K",
+        "lastName": "Lay",
+        "initials": "MK"
+      },
+      {
+        "fullName": "Hjelm BE",
+        "firstName": "Brooke E",
+        "lastName": "Hjelm",
+        "initials": "BE"
+      },
+      {
+        "fullName": "Bolick AN",
+        "firstName": "Alice N",
+        "lastName": "Bolick",
+        "initials": "AN"
+      },
+      {
+        "fullName": "Sarker SS",
+        "firstName": "Shameema S",
+        "lastName": "Sarker",
+        "initials": "SS"
+      },
+      {
+        "fullName": "Atmar RL",
+        "firstName": "Robert L",
+        "lastName": "Atmar",
+        "initials": "RL"
+      },
+      {
+        "fullName": "Kingsley DH",
+        "firstName": "David H",
+        "lastName": "Kingsley",
+        "initials": "DH"
+      },
+      {
+        "fullName": "Arntzen CJ",
+        "firstName": "Charles J",
+        "lastName": "Arntzen",
+        "initials": "CJ"
+      },
+      {
+        "fullName": "Estes MK",
+        "firstName": "Mary K",
+        "lastName": "Estes",
+        "initials": "MK"
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8540-5917"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "19",
+    "journalIssueId": 2033283,
+    "dateOfPublication": "2013 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-03-01",
+    "journal": {
+      "title": "Emerging infectious diseases",
+      "medlineAbbreviation": "Emerg Infect Dis",
+      "issn": "1080-6040",
+      "essn": "1080-6059",
+      "isoabbreviation": "Emerg Infect Dis",
+      "nlmid": "9508155"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "431-438",
+  "abstractText": "Noroviruses (NoVs) are a leading cause of gastroenteritis worldwide. An in vitro model for NoV replication remains elusive, making study of the virus difficult. A previous study, which used a 3-dimensional (3-D) intestinal model derived from INT-407 cells reported NoV replication and extensive cytopathic effects (CPE). Using the same 3-D model, but with highly purified Norwalk virus (NV), we attempted to replicate this study. Our results showed no evidence of NV replication by real-time PCR of viral RNA or by immunocytochemical detection of viral structural and nonstructural proteins. Immunocytochemical analysis of the 3-D cultures also showed no detectable presence of histo-blood group antigens that participate in NV binding and host tropism. To determine the potential cause of CPE observed in the previous study, we exposed 3-D cultures to lipopolysaccharide concentrations consistent with contaminated stool samples and observed morphologic features similar to CPE. We conclude that the 3-D INT-407 model does not support NV replication.",
+  "affiliation": "Department of Basic Medical Sciences, University of Arizona, Phoenix, AZ 85004-3902, USA. mherbst1@email.arizona.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "IU19 A1062150-01",
+        "agency": "PHS HHS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 AI057788",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 DK056338",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intestinal Mucosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Epithelial Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Norovirus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gastroenteritis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lipopolysaccharides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viral Nonstructural Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viral Structural Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Viral",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Group Antigens",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Culture Techniques"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Virus Replication"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Aggregation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viral Tropism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Real-Time Polymerase Chain Reaction"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Viruses",
+      "Lewis Blood-group System",
+      "Norwalk Virus",
+      "3-D Intestinal Epithelial Cell Culture",
+      "Int-407",
+      "Blood Group H Type Antigens",
+      "Human Intestinal Epithelial Cells",
+      "Norovirus Replication",
+      "Rotating Wall Vessel Bioreactor"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Blood Group Antigens",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Lipopolysaccharides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Viral",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Viral Structural Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Viral Nonstructural Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://wwwnc.cdc.gov/eid/article/19/3/pdfs/12-1029.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3201/eid1903.121029"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3647661"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3647661?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 60,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-10-21",
+  "dateOfCreation": "2013-04-30",
+  "firstIndexDate": "2013-04-30",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2024-01-09",
+  "firstPublicationDate": "2013-03-01"
+}

@@ -1,0 +1,671 @@
+{
+  "id": "39567640",
+  "source": "MED",
+  "pmid": "39567640",
+  "pmcid": "PMC11579474",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11579474"
+    ]
+  },
+  "doi": "10.1038/s41598-024-79315-0",
+  "title": "Impact of microgravity and lunar gravity on murine skeletal and immune systems during space travel.",
+  "authorString": "Okamura Y, Gochi K, Ishikawa T, Hayashi T, Fuseya S, Suzuki R, Kanai M, Inoue Y, Murakami Y, Sadaki S, Jeon H, Hayama M, Ishii H, Tsunakawa Y, Ochi H, Sato S, Hamada M, Abe C, Morita H, Okada R, Shiba D, Muratani M, Shinohara M, Akiyama T, Kudo T, Takahashi S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Okamura Y",
+        "firstName": "Yui",
+        "lastName": "Okamura",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "College of Medicine, School of Medicine and Health Sciences, University of Tsukuba, Tsukuba, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gochi K",
+        "firstName": "Kei",
+        "lastName": "Gochi",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-0898-6445"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cellular Physiological Chemistry, Graduate School of Medical and Dental Sciences, Institute of Science Tokyo, Tokyo, 113-8549, Japan."
+            },
+            {
+              "affiliation": "Department of Rehabilitation for Movement Functions, Research Institute, National Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ishikawa T",
+        "firstName": "Tatsuya",
+        "lastName": "Ishikawa",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, Yokohama, 230-0045, Japan."
+            },
+            {
+              "affiliation": "Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City University, Yokohama, 230-0045, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hayashi T",
+        "firstName": "Takuto",
+        "lastName": "Hayashi",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0007-6313-4347"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuseya S",
+        "firstName": "Sayaka",
+        "lastName": "Fuseya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Cellular and Molecular Biotechnology Research Institute, National Institute of Advanced Industrial Science and Technology, Tsukuba, Ibaraki, 305-8565, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Suzuki R",
+        "firstName": "Riku",
+        "lastName": "Suzuki",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kanai M",
+        "firstName": "Maho",
+        "lastName": "Kanai",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Inoue Y",
+        "firstName": "Yuri",
+        "lastName": "Inoue",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Murakami Y",
+        "firstName": "Yuka",
+        "lastName": "Murakami",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Ph.D. Program in Human Biology, School of Integrative and Global Majors, University of Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sadaki S",
+        "firstName": "Shunya",
+        "lastName": "Sadaki",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Ph.D. Program in Humanics, School of Integrative and Global Majors, University of Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jeon H",
+        "firstName": "Hyojung",
+        "lastName": "Jeon",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hayama M",
+        "firstName": "Mio",
+        "lastName": "Hayama",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, Yokohama, 230-0045, Japan."
+            },
+            {
+              "affiliation": "Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City University, Yokohama, 230-0045, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ishii H",
+        "firstName": "Hiroto",
+        "lastName": "Ishii",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, Yokohama, 230-0045, Japan."
+            },
+            {
+              "affiliation": "Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City University, Yokohama, 230-0045, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tsunakawa Y",
+        "firstName": "Yuki",
+        "lastName": "Tsunakawa",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Rehabilitation for Movement Functions, Research Institute, National Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ochi H",
+        "firstName": "Hiroki",
+        "lastName": "Ochi",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Rehabilitation for Movement Functions, Research Institute, National Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sato S",
+        "firstName": "Shingo",
+        "lastName": "Sato",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Innovative Cancer Treatment, Institute of Science Tokyo, Tokyo, 113-8510, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hamada M",
+        "firstName": "Michito",
+        "lastName": "Hamada",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Abe C",
+        "firstName": "Chikara",
+        "lastName": "Abe",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Gifu University Graduate School of Medicine, Gifu, 501-1194, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morita H",
+        "firstName": "Hironobu",
+        "lastName": "Morita",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            },
+            {
+              "affiliation": "Department of Nutrition Management, Tokai Gakuin University, Gifu, 504-8511, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Okada R",
+        "firstName": "Risa",
+        "lastName": "Okada",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Environment Utilization Center, Human Spaceflight Technology Directorate, JAXA, Tsukuba, Ibaraki, 305-8505, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shiba D",
+        "firstName": "Dai",
+        "lastName": "Shiba",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            },
+            {
+              "affiliation": "Space Environment Utilization Center, Human Spaceflight Technology Directorate, JAXA, Tsukuba, Ibaraki, 305-8505, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            },
+            {
+              "affiliation": "Department of Genome Biology, Transborder Medical Research Center, Institute of Medicine, University of Tsukuba, Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shinohara M",
+        "firstName": "Masahiro",
+        "lastName": "Shinohara",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5532-1042"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Rehabilitation for Movement Functions, Research Institute, National Rehabilitation Center for Persons with Disabilities, Saitama, 359-8555, Japan."
+            },
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Akiyama T",
+        "firstName": "Taishin",
+        "lastName": "Akiyama",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory for Immune Homeostasis, RIKEN Center for Integrative Medical Sciences, Yokohama, 230-0045, Japan."
+            },
+            {
+              "affiliation": "Immunobiology Laboratory, Graduate School of Medical Life Science, Yokohama City University, Yokohama, 230-0045, Japan."
+            },
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kudo T",
+        "firstName": "Takashi",
+        "lastName": "Kudo",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan. t-kudo@md.tsukuba.ac.jp."
+            },
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan. t-kudo@md.tsukuba.ac.jp."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Takahashi S",
+        "firstName": "Satoru",
+        "lastName": "Takahashi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan. satoruta@md.tsukuba.ac.jp."
+            },
+            {
+              "affiliation": "Mouse Epigenetics Project, ISS/Kibo Experiment, Japan Aerospace Exploration, Tsukuba, Japan. satoruta@md.tsukuba.ac.jp."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5532-1042"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0007-6313-4347"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0009-0898-6445"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "14",
+    "journalIssueId": 3844460,
+    "dateOfPublication": "2024 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-11-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "28774",
+  "abstractText": "Long-duration spaceflight creates a variety of stresses due to the unique environment, which can lead to compromised functioning of the skeletal and immune systems. However, the mechanisms by which organisms respond to this stress remain unclear. The present study aimed to investigate the impact of three different gravitational loadings (microgravity, 1/6 g [lunar gravity], and 1 g) on the behavior, bone, thymus, and spleen of mice housed for 25-35 days in the International Space Station. The bone density reduction under microgravity was mostly recovered by 1 g but only partially recovered by 1/6 g. Both 1 g and 1/6 g suppressed microgravity-induced changes in some osteoblast and osteoclast marker gene expression. Thymus atrophy induced by microgravity was half recovered by both 1 g and 1/6 g, but gene expression changes were not fully recovered by 1/6 g. While no histological changes were observed due to low gravity, alterations in gene expression were noted in the spleen. We found that in bone and thymus, lunar gravity reduced microgravity-induced histological alterations and partially reversed gene expression changes. This study highlighted organ-specific variations in responsiveness to gravity, serving as an animal test for establishing a molecular-level gravity threshold for maintaining a healthy state during future spaceflight.",
+  "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, and Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, 1-1-1 Tennodai, Tsukuba, Ibaraki, 305-8575, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "14YPTK-005512",
+        "agency": "Japan Aerospace Exploration Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "20YT000259",
+        "agency": "Japan Aerospace Exploration Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JPMJPF2017",
+        "agency": "the Japan Science and Technology Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "19YT000341",
+        "agency": "Japan Aerospace Exploration Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "18H04965",
+        "agency": "Scientific Research on Innovative Area from MEXT",
+        "orderIn": 0
+      },
+      {
+        "grantId": "21YT000128",
+        "agency": "Japan Aerospace Exploration Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spleen",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Thymus Gland",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immune System"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Moon"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Spleen",
+      "Thymus",
+      "Microgravity",
+      "Bone",
+      "Gene Expression",
+      "Spaceflight"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-024-79315-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11579474"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11579474?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-11-20",
+  "dateOfCreation": "2024-11-20",
+  "firstIndexDate": "2024-11-21",
+  "fullTextReceivedDate": "2024-11-25",
+  "dateOfRevision": "2024-11-25",
+  "electronicPublicationDate": "2024-11-20",
+  "firstPublicationDate": "2024-11-20"
+}

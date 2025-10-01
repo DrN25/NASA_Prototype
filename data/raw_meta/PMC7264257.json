@@ -1,0 +1,197 @@
+{
+  "id": "32528506",
+  "source": "MED",
+  "pmid": "32528506",
+  "pmcid": "PMC7264257",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7264257"
+    ]
+  },
+  "doi": "10.3389/fpls.2020.00656",
+  "title": "Biomass Production of the EDEN ISS Space Greenhouse in Antarctica During the 2018 Experiment Phase.",
+  "authorString": "Zabel P, Zeidler C, Vrakking V, Dorn M, Schubert D.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zabel P",
+        "firstName": "Paul",
+        "lastName": "Zabel",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7907-9230"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zeidler C",
+        "firstName": "Conrad",
+        "lastName": "Zeidler",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vrakking V",
+        "firstName": "Vincent",
+        "lastName": "Vrakking",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dorn M",
+        "firstName": "Markus",
+        "lastName": "Dorn",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schubert D",
+        "firstName": "Daniel",
+        "lastName": "Schubert",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7907-9230"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2914986,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "656",
+  "abstractText": "The EDEN ISS greenhouse is a space-analog test facility near the German Neumayer III station in Antarctica. The facility is part of the project of the same name and was designed and built starting from March 2015 and eventually deployed in Antarctica in January 2018. The nominal operation of the greenhouse started on February 7th and continued until the 20th of November. The purpose of the facility is to enable multidisciplinary research on topics related to future plant cultivation on human space exploration missions. Research on food quality and safety, plant health monitoring, microbiology, system validation, human factors and horticultural sciences was conducted. Part of the latter is the determination of the biomass production of the different crops. The data on this topic is presented in this paper. During the first season 26 different crops were grown on the 12.5 m<sup>2</sup> cultivation area of the greenhouse. A large number of crops were grown continuously throughout the 9 months of operation, but there were also crops that were only grown a few times for test purposes. The focus of this season was on growing lettuce, leafy greens and fresh vegetables. In total more than 268 kg of edible biomass was produced by the EDEN ISS greenhouse facility in 2018. Most of the harvest was cucumbers (67 kg), lettuces (56 kg), leafy greens (49 kg), and tomatoes (50 kg) complemented with smaller amounts of herbs (12 kg), radish (8 kg), and kohlrabi (19 kg). The environmental set points for the crops were 330-600 μmol/(m<sup>2*</sup>s) LED light, 21°C, ∼65% relative humidity, 1000 ppm and the photoperiod was 17 h per day. The overall yearly productivity of the EDEN ISS greenhouse in 2018 was 27.4 kg/m<sup>2</sup>, which is equal to 0.075 kg/(m<sup>2*</sup>d). This paper shows in detail the data on edible and inedible biomass production of each crop grown in the EDEN ISS greenhouse in Antarctica during the 2018 season.",
+  "affiliation": "EDEN Research Group, German Aerospace Center (DLR), Institute of Space Systems, Bremen, Germany.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Horizon 2020 Framework Programme",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Controlled Environment Agriculture (Cea)",
+      "Bio-regenerative Life Support System (Blss)",
+      "Plant Cultivation Chamber",
+      "Space Plant Growth Facility",
+      "Space Food And Nutrition",
+      "Space Analog Studies"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2020.00656"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7264257"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7264257?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-06-13",
+  "firstIndexDate": "2020-06-13",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-05-26",
+  "firstPublicationDate": "2020-05-26"
+}

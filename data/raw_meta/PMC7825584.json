@@ -1,0 +1,151 @@
+{
+  "id": "33430182",
+  "source": "MED",
+  "pmid": "33430182",
+  "pmcid": "PMC7825584",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7825584"
+    ]
+  },
+  "doi": "10.3390/life11010033",
+  "title": "Mechanotransduction in Prokaryotes: A Possible Mechanism of Spaceflight Adaptation.",
+  "authorString": "Fajardo-Cavazos P, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Fajardo-Cavazos P",
+        "firstName": "Patricia",
+        "lastName": "Fajardo-Cavazos",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Sciences Laboratory, Department of Microbiology and Cell Science, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Sciences Laboratory, Department of Microbiology and Cell Science, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "11",
+    "journalIssueId": 3085021,
+    "dateOfPublication": "2021 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "33",
+  "abstractText": "Our understanding of the mechanisms of microgravity perception and response in prokaryotes (Bacteria and Archaea) lag behind those which have been elucidated in eukaryotic organisms. In this hypothesis paper, we: (i) review how eukaryotic cells sense and respond to microgravity using various pathways responsive to unloading of mechanical stress; (ii) we observe that prokaryotic cells possess many structures analogous to mechanosensitive structures in eukaryotes; (iii) we review current evidence indicating that prokaryotes also possess active mechanosensing and mechanotransduction mechanisms; and (iv) we propose a complete mechanotransduction model including mechanisms by which mechanical signals may be transduced to the gene expression apparatus through alterations in bacterial nucleoid architecture, DNA supercoiling, and epigenetic pathways.",
+  "affiliation": "Space Life Sciences Laboratory, Department of Microbiology and Cell Science, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "other",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "not yet assigned",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "not yet assigned",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bacteria",
+      "Gravity",
+      "Mechanosensing",
+      "Mechanotransduction"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11010033"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7825584"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7825584?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-01-12",
+  "firstIndexDate": "2021-01-13",
+  "fullTextReceivedDate": "2021-01-25",
+  "dateOfRevision": "2024-03-30",
+  "electronicPublicationDate": "2021-01-07",
+  "firstPublicationDate": "2021-01-07"
+}

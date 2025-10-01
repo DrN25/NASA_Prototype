@@ -1,0 +1,320 @@
+{
+  "id": "33325797",
+  "source": "MED",
+  "pmid": "33325797",
+  "pmcid": "PMC7987364",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7987364"
+    ]
+  },
+  "doi": "10.1089/ast.2020.2313",
+  "title": "Relevance of the Unfolded Protein Response to Spaceflight-Induced Transcriptional Reprogramming in <i>Arabidopsis</i>.",
+  "authorString": "Angelos E, Ko DK, Zemelis-Durfee S, Brandizzi F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Angelos E",
+        "firstName": "Evan",
+        "lastName": "Angelos",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1335-5463"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, Michigan, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ko DK",
+        "firstName": "Dae Kwan",
+        "lastName": "Ko",
+        "initials": "DK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9720-5138"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, Michigan, USA."
+            },
+            {
+              "affiliation": "Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, Michigan, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zemelis-Durfee S",
+        "firstName": "Starla",
+        "lastName": "Zemelis-Durfee",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, Michigan, USA."
+            },
+            {
+              "affiliation": "Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, Michigan, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, Michigan, USA."
+            },
+            {
+              "affiliation": "Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, Michigan, USA."
+            },
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, Michigan, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1335-5463"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9720-5138"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "21",
+    "journalIssueId": 3131212,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "Astrobiology",
+      "medlineAbbreviation": "Astrobiology",
+      "issn": "1531-1074",
+      "essn": "1557-8070",
+      "isoabbreviation": "Astrobiology",
+      "nlmid": "101088083"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "367-380",
+  "abstractText": "Plants are primary producers of food and oxygen on Earth and will likewise be indispensable to the establishment of large-scale sustainable ecosystems and human survival in space. To contribute to the understanding of how plants respond to spaceflight stress, we examined the significance of the unfolded protein response (UPR), a conserved signaling cascade that responds to a number of unfavorable environmental stresses, in the model plant <i>Arabidopsis thaliana</i>. To do so, we performed a large-scale comparative transcriptome profiling in wild type and various UPR-defective mutants during the SpaceX-CRS12 mission to the International Space Station. We established that orbital culture substantially alters the expression of hundreds of stress-related genes compared with ground control conditions. Although expression of those genes varied in the UPR mutants on the ground, it was largely similar across the genotypes in the spaceflight condition. Our results have yielded new information on how plants respond to growth in orbit and support the hypothesis that spaceflight induces the activation of signaling pathways that compensate for the loss of UPR regulators in the control of downstream transcriptional regulatory networks.",
+  "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, Michigan, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R35 GM136637",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ecosystem"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Unfolded Protein Response",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Unfolded protein response",
+      "Spaceflight",
+      "Microgravity."
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/7987364"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2020.2313"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7987364"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7987364?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2020.2313"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2021-10-15",
+  "dateOfCreation": "2020-12-16",
+  "firstIndexDate": "2020-12-24",
+  "fullTextReceivedDate": "2022-03-02",
+  "dateOfRevision": "2022-03-04",
+  "electronicPublicationDate": "2020-12-15",
+  "firstPublicationDate": "2020-12-15",
+  "embargoDate": "2022-03-01"
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Space Biology Knowledge Graph (Prototype)</title>
+    <style>
+      body { margin: 0; font-family: Arial, Helvetica, sans-serif; }
+      #3d-graph { width: 100vw; height: 100vh; }
+      #panel { position: absolute; right: 10px; top: 10px; width: 320px; max-height: 80vh; overflow: auto; background: rgba(255,255,255,0.9); padding: 10px; border-radius: 6px; }
+    </style>
+  </head>
+  <body>
+    <div id="3d-graph"></div>
+    <div id="panel"><h3>Node details</h3><div id="info">Click a node</div></div>
+
+    <script src="https://unpkg.com/3d-force-graph"></script>
+    <script>
+      async function init(){
+        const res = await fetch('/graph');
+        const graph = await res.json();
+
+        const G = ForceGraph3D()(document.getElementById('3d-graph'))
+          .graphData(graph)
+          .nodeLabel(n => n.id + '\n' + (n.keywords||[]).slice(0,5).join(', '))
+          .nodeAutoColorBy('id')
+          .onNodeClick(n => {
+            document.getElementById('info').innerText = n.summary + '\n\nKeywords: ' + (n.keywords||[]).join(', ');
+          })
+          .linkWidth(l => Math.max(0.1, l.weight*3))
+          .linkDirectionalParticles(1)
+        ;
+      }
+      init();
+    </script>
+  </body>
+</html>

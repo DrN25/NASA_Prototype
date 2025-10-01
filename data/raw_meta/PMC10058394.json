@@ -1,0 +1,204 @@
+{
+  "id": "36983782",
+  "source": "MED",
+  "pmid": "36983782",
+  "pmcid": "PMC10058394",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10058394"
+    ]
+  },
+  "doi": "10.3390/life13030626",
+  "title": "<i>Brachypodium distachyon</i> Seedlings Display Accession-Specific Morphological and Transcriptomic Responses to the Microgravity Environment of the International Space Station.",
+  "authorString": "Su SH, Levine HG, Masson PH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Su SH",
+        "firstName": "Shih-Heng",
+        "lastName": "Su",
+        "initials": "SH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5006-5951"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 G Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Levine HG",
+        "firstName": "Howard G",
+        "lastName": "Levine",
+        "initials": "HG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Masson PH",
+        "firstName": "Patrick H",
+        "lastName": "Masson",
+        "initials": "PH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5029-8296"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 G Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5006-5951"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5029-8296"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "13",
+    "journalIssueId": 3531918,
+    "dateOfPublication": "2023 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-02-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "626",
+  "abstractText": "Plants have been recognized as key components of bioregenerative life support systems for space exploration, and many experiments have been carried out to evaluate their adaptability to spaceflight. Unfortunately, few of these experiments have involved monocot plants, which constitute most of the crops used on Earth as sources of food, feed, and fiber. To better understand the ability of monocot plants to adapt to spaceflight, we germinated and grew <i>Brachypodium distachyon</i> seedlings of the Bd21, Bd21-3, and Gaz8 accessions in a customized growth unit on the International Space Station, along with 1-g ground controls. At the end of a 4-day growth period, seedling organ's growth and morphologies were quantified, and root and shoot transcriptomic profiles were investigated using RNA-seq. The roots of all three accessions grew more slowly and displayed longer root hairs under microgravity conditions relative to ground control. On the other hand, the shoots of Bd21-3 and Gaz-8 grew at similar rates between conditions, whereas those of Bd21 grew more slowly under microgravity. The three Brachypodium accessions displayed dramatically different transcriptomic responses to microgravity relative to ground controls, with the largest numbers of differentially expressed genes (DEGs) found in Gaz8 (4527), followed by Bd21 (1353) and Bd21-3 (570). Only 47 and six DEGs were shared between accessions for shoots and roots, respectively, including DEGs encoding wall-associated proteins and photosynthesis-related DEGs. Furthermore, DEGs associated with the \"Oxidative Stress Response\" GO group were up-regulated in the shoots and down-regulated in the roots of Bd21 and Gaz8, indicating that Brachypodium roots and shoots deploy distinct biological strategies to adapt to the microgravity environment. A comparative analysis of the Brachypodium oxidative-stress response DEGs with the Arabidopsis ROS wheel suggests a connection between retrograde signaling, light response, and decreased expression of photosynthesis-related genes in microgravity-exposed shoots. In Gaz8, DEGs were also found to preferentially associate with the \"Plant Hormonal Signaling\" and \"MAP Kinase Signaling\" KEGG pathways. Overall, these data indicate that <i>Brachypodium distachyon</i> seedlings exposed to the microgravity environment of ISS display accession- and organ-specific responses that involve oxidative stress response, wall remodeling, photosynthesis inhibition, expression regulation, ribosome biogenesis, and post-translational modifications. The general characteristics of these responses are similar to those displayed by microgravity-exposed <i>Arabidopsis thaliana</i> seedlings. However, organ- and accession-specific components of the response dramatically differ both within and between species. These results suggest a need to directly evaluate candidate-crop responses to microgravity to better understand their specific adaptability to this novel environment and develop cultivation strategies allowing them to strive during spaceflight.",
+  "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 G Henry Mall, Madison, WI 53706, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "1951182-IOS",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AT23G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Adaptation",
+      "Seedling growth",
+      "Microgravity",
+      "Transcriptomics",
+      "Brachypodium Distachyon",
+      "International Space Station",
+      "Bd21",
+      "Veggie",
+      "Bd21-3",
+      "Apex Growth Unit",
+      "Gaz8"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/13/3/626/pdf?version=1677565126"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life13030626"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10058394"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10058394?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go"
+    ]
+  },
+  "dateOfCreation": "2023-03-29",
+  "firstIndexDate": "2023-04-04",
+  "fullTextReceivedDate": "2023-03-31",
+  "dateOfRevision": "2023-03-31",
+  "electronicPublicationDate": "2023-02-23",
+  "firstPublicationDate": "2023-02-23"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "39464868",
+  "source": "MED",
+  "pmid": "39464868",
+  "pmcid": "PMC11500582",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11500582"
+    ]
+  },
+  "doi": "10.5511/plantbiotechnology.23.1214a",
+  "title": "Identification of a novel Golgi-localized putative glycosyltransferase protein in <i>Arabidopsis thaliana</i>.",
+  "authorString": "Rzepecka N, Ito Y, Yura K, Ito E, Uemura T.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rzepecka N",
+        "firstName": "Natalia",
+        "lastName": "Rzepecka",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Graduate School of Humanities and Sciences, Ochanomizu University, Tokyo 112-8610, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ito Y",
+        "firstName": "Yoko",
+        "lastName": "Ito",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Human Life Science, Ochanomizu University, Tokyo 112-8610, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yura K",
+        "firstName": "Kei",
+        "lastName": "Yura",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Graduate School of Humanities and Sciences, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Institute for Human Life Science, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Natural Science Division, Faculty of Core Research, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Graduate School of Advanced Science and Engineering, Waseda University, Tokyo 169-8555, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ito E",
+        "firstName": "Emi",
+        "lastName": "Ito",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Human Life Science, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Institute for Women's Education in Science, Technology, Engineering, Arts and Mathematics, Ochanomizu University, Tokyo 112-8610, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Uemura T",
+        "firstName": "Tomohiro",
+        "lastName": "Uemura",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Graduate School of Humanities and Sciences, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Institute for Human Life Science, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Natural Science Division, Faculty of Core Research, Ochanomizu University, Tokyo 112-8610, Japan."
+            },
+            {
+              "affiliation": "Institute for Women's Education in Science, Technology, Engineering, Arts and Mathematics, Ochanomizu University, Tokyo 112-8610, Japan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9877-1596"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "41",
+    "journalIssueId": 3843222,
+    "dateOfPublication": "2024 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-03-01",
+    "journal": {
+      "title": "Plant biotechnology (Tokyo, Japan)",
+      "medlineAbbreviation": "Plant Biotechnol (Tokyo)",
+      "issn": "1342-4580",
+      "essn": "1347-6114",
+      "isoabbreviation": "Plant Biotechnol (Tokyo)",
+      "nlmid": "101233156"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "35-44",
+  "abstractText": "SNAREs play an important role in the process of membrane trafficking. In the present research, we investigated subcellular localization of an uncharacterized <i>Arabidopsis thaliana</i> protein reported to interact with a <i>trans</i>-Golgi network-localized Qa-SNARE, SYNTAXIN OF PLANTS 43. Based on the similarity of its amino acid sequence to metazoan fucosyltransferases, we have named this novel protein AtGTLP (<i>Arabidopsis thaliana</i> <b>G</b>lycosyl<b>T</b>ransferase-<b>L</b>ike <b>P</b>rotein) and predicted that it should be a member of yet uncharacterized family of Arabidopsis fucosyltransferases, as it shows no significant sequence similarity to fucosyltransferases previously identified in Arabidopsis. AtGTLP is a membrane-anchored protein, which exhibits a type II-like topology, with a single transmembrane helix and a globular domain in the C-terminal part of its amino acid sequence. Colocalization data we collected suggest that AtGTLP should localize mainly to Golgi apparatus, especially to certain zones of <i>trans</i>-Golgi. As single <i>atgtlp-/-</i> mutants showed no obvious difference in phenotype (primary root length and fresh mass), AtGTLP and proteins related to AtGTLP with high similarity in amino acid sequences may have redundant functions.",
+  "affiliation": "Graduate School of Humanities and Sciences, Ochanomizu University, Tokyo 112-8610, Japan.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Golgi apparatus",
+      "Glycosylation",
+      "membrane trafficking",
+      "Trans-golgi Network"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.5511/plantbiotechnology.23.1214a"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.5511/plantbiotechnology.23.1214a"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11500582"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11500582?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pdb"
+    ]
+  },
+  "dateOfCreation": "2024-10-28",
+  "firstIndexDate": "2024-10-28",
+  "fullTextReceivedDate": "2024-11-01",
+  "dateOfRevision": "2024-10-29",
+  "firstPublicationDate": "2024-03-01"
+}

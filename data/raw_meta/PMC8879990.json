@@ -1,0 +1,311 @@
+{
+  "id": "35207432",
+  "source": "MED",
+  "pmid": "35207432",
+  "pmcid": "PMC8879990",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8879990"
+    ]
+  },
+  "doi": "10.3390/life12020144",
+  "title": "Response of <i>Arabidopsis thaliana</i> and Mizuna Mustard Seeds to Simulated Space Radiation Exposures.",
+  "authorString": "Zhang Y, Richards JT, Feiveson AH, Richards SE, Neelam S, Dreschel TW, Plante I, Hada M, Wu H, Massa GD, Douglas GL, Levine HG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Ye",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4883-8097"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richards JT",
+        "firstName": "Jeffrey T",
+        "lastName": "Richards",
+        "initials": "JT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Amentum Services, Inc., LASSO Contract, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Feiveson AH",
+        "firstName": "Alan H",
+        "lastName": "Feiveson",
+        "initials": "AH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richards SE",
+        "firstName": "Stephanie E",
+        "lastName": "Richards",
+        "initials": "SE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1597-1059"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bionetics Corp., LASSO Contract, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Neelam S",
+        "firstName": "Srujana",
+        "lastName": "Neelam",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dreschel TW",
+        "firstName": "Thomas W",
+        "lastName": "Dreschel",
+        "initials": "TW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Amentum Services, Inc., LASSO Contract, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Plante I",
+        "firstName": "Ianik",
+        "lastName": "Plante",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hada M",
+        "firstName": "Megumi",
+        "lastName": "Hada",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8523-9111"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation Institute for Science & Engineering, Prairie View A&M University, Prairie View, TX 77446, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu H",
+        "firstName": "Honglu",
+        "lastName": "Wu",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Massa GD",
+        "firstName": "Gioia D",
+        "lastName": "Massa",
+        "initials": "GD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Douglas GL",
+        "firstName": "Grace L",
+        "lastName": "Douglas",
+        "initials": "GL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Lyndon B. Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Levine HG",
+        "firstName": "Howard G",
+        "lastName": "Levine",
+        "initials": "HG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1597-1059"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8523-9111"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4883-8097"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "12",
+    "journalIssueId": 3318559,
+    "dateOfPublication": "2022 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-01-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "144",
+  "abstractText": "One of the major concerns for long-term exploration missions beyond the Earth's magnetosphere is consequences from exposures to solar particle event (SPE) protons and galactic cosmic rays (GCR). For long-term crewed Lunar and Mars explorations, the production of fresh food in space will provide both nutritional supplements and psychological benefits to the astronauts. However, the effects of space radiation on plants and plant propagules have not been sufficiently investigated and characterized. In this study, we evaluated the effect of two different compositions of charged particles-simulated GCR, and simulated SPE protons on dry and hydrated seeds of the model plant <i>Arabidopsis thaliana</i> and the crop plant Mizuna mustard [<i>Brassica rapa var. japonica</i>]. Exposures to charged particles, simulated GCRs (up to 80 cGy) or SPEs (up to 200 cGy), were performed either acutely or at a low dose rate using the NASA Space Radiation Laboratory (NSRL) facility at Brookhaven National Lab (BNL). Control and irradiated seeds were planted in a solid phytogel and grown in a controlled environment. Five to seven days after planting, morphological parameters were measured to evaluate radiation-induced damage in the seedlings. After exposure to single types of charged particles, as well as to simulated GCR, the hydrated <i>Arabidopsis</i> seeds showed dose- and quality-dependent responses, with heavier ions causing more severe defects. Seeds exposed to simulated GCR (dry seeds) and SPE (hydrated seeds) had significant, although much less damage than seeds exposed to heavier and higher linear energy transfer (LET) particles. In general, the extent of damage depends on the seed type.",
+  "affiliation": "NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NA",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NA",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Seeds",
+      "Arabidopsis",
+      "Space radiation",
+      "Solar Particle Event",
+      "Galactic Cosmic Rays",
+      "Mizuna Mustard"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12020144"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8879990"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8879990?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-02-25",
+  "firstIndexDate": "2022-02-25",
+  "fullTextReceivedDate": "2022-02-28",
+  "dateOfRevision": "2022-03-01",
+  "electronicPublicationDate": "2022-01-19",
+  "firstPublicationDate": "2022-01-19"
+}

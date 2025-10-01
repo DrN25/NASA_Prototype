@@ -1,0 +1,324 @@
+{
+  "id": "33692763",
+  "source": "MED",
+  "pmid": "33692763",
+  "pmcid": "PMC7937622",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7937622"
+    ]
+  },
+  "doi": "10.3389/fmicb.2021.601713",
+  "title": "MARSBOx: Fungal and Bacterial Endurance From a Balloon-Flown Analog Mission in the Stratosphere.",
+  "authorString": "Cortesão M, Siems K, Koch S, Beblo-Vranesevic K, Rabbow E, Berger T, Lane M, James L, Johnson P, Waters SM, Verma SD, Smith DJ, Moeller R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cortesão M",
+        "firstName": "Marta",
+        "lastName": "Cortesão",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6603-1211"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Aerospace Microbiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Siems K",
+        "firstName": "Katharina",
+        "lastName": "Siems",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Aerospace Microbiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koch S",
+        "firstName": "Stella",
+        "lastName": "Koch",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Aerospace Microbiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beblo-Vranesevic K",
+        "firstName": "Kristina",
+        "lastName": "Beblo-Vranesevic",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Astrobiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rabbow E",
+        "firstName": "Elke",
+        "lastName": "Rabbow",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Astrobiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Berger T",
+        "firstName": "Thomas",
+        "lastName": "Berger",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3319-5740"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biophysics Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lane M",
+        "firstName": "Michael",
+        "lastName": "Lane",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "James L",
+        "firstName": "Leandro",
+        "lastName": "James",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Johnson P",
+        "firstName": "Prital",
+        "lastName": "Johnson",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Engineering Directorate, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Waters SM",
+        "firstName": "Samantha M",
+        "lastName": "Waters",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0059-8260"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Verma SD",
+        "firstName": "Sonali D",
+        "lastName": "Verma",
+        "initials": "SD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith DJ",
+        "firstName": "David J",
+        "lastName": "Smith",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moeller R",
+        "firstName": "Ralf",
+        "lastName": "Moeller",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Aerospace Microbiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6603-1211"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0059-8260"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3319-5740"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "12",
+    "journalIssueId": 3109445,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "issn": "1664-302X",
+      "essn": "1664-302X",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "601713",
+  "abstractText": "Whether terrestrial life can withstand the martian environment is of paramount interest for planetary protection measures and space exploration. To understand microbial survival potential in Mars-like conditions, several fungal and bacterial samples were launched in September 2019 on a large NASA scientific balloon flight to the middle stratosphere (∼38 km altitude) where radiation levels resembled values at the equatorial Mars surface. Fungal spores of <i>Aspergillus niger</i> and bacterial cells of <i>Salinisphaera shabanensis</i>, <i>Staphylococcus capitis</i> subsp. <i>capitis</i>, and <i>Buttiauxella</i> sp. MASE-IM-9 were launched inside the MARSBOx (Microbes in Atmosphere for Radiation, Survival, and Biological Outcomes Experiment) payload filled with an artificial martian atmosphere and pressure throughout the mission profile. The dried microorganisms were either exposed to full UV-VIS radiation (UV dose = 1148 kJ m<sup>-2</sup>) or were shielded from radiation. After the 5-h stratospheric exposure, samples were assayed for survival and metabolic changes. Spores from the fungus <i>A. niger</i> and cells from the Gram-(-) bacterium <i>S. shabanensis</i> were the most resistant with a 2- and 4-log reduction, respectively. Exposed <i>Buttiauxella</i> sp. MASE-IM-9 was completely inactivated (both with and without UV exposure) and <i>S. capitis</i> subsp. <i>capitis</i> only survived the UV shielded experimental condition (3-log reduction). Our results underscore a wide variation in survival phenotypes of spacecraft associated microorganisms and support the hypothesis that pigmented fungi may be resistant to the martian surface if inadvertently delivered by spacecraft missions.",
+  "affiliation": "Aerospace Microbiology Research Group, Department of Radiation Biology, Institute of Aerospace Medicine, German Aerospace Center, Cologne, Germany.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Space",
+      "UV",
+      "stress resistance",
+      "Fungal Spores",
+      "Spore Survival",
+      "Mars Simulation",
+      "Balloon Flight"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2021.601713/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2021.601713"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7937622"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7937622?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-03-11",
+  "firstIndexDate": "2021-03-12",
+  "fullTextReceivedDate": "2021-03-10",
+  "dateOfRevision": "2024-08-07",
+  "electronicPublicationDate": "2021-02-22",
+  "firstPublicationDate": "2021-02-22"
+}

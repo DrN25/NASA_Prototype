@@ -1,0 +1,342 @@
+{
+  "id": "21479267",
+  "source": "MED",
+  "pmid": "21479267",
+  "pmcid": "PMC3066201",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3066201"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0017710",
+  "title": "Functional changes in the snail statocyst system elicited by microgravity.",
+  "authorString": "Balaban PM, Malyshev AY, Ierusalimsky VN, Aseyev N, Korshunova TA, Bravarenko NI, Lemak MS, Roshchin M, Zakharov IS, Popova Y, Boyle R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Balaban PM",
+        "firstName": "Pavel M",
+        "lastName": "Balaban",
+        "initials": "PM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9248-8207"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Higher Nervous Activity and Neurophysiology, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Malyshev AY",
+        "firstName": "Aleksey Y",
+        "lastName": "Malyshev",
+        "initials": "AY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4633-7691"
+        }
+      },
+      {
+        "fullName": "Ierusalimsky VN",
+        "firstName": "Victor N",
+        "lastName": "Ierusalimsky",
+        "initials": "VN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9254-6099"
+        }
+      },
+      {
+        "fullName": "Aseyev N",
+        "firstName": "Nikolay",
+        "lastName": "Aseyev",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7165-3514"
+        }
+      },
+      {
+        "fullName": "Korshunova TA",
+        "firstName": "Tania A",
+        "lastName": "Korshunova",
+        "initials": "TA"
+      },
+      {
+        "fullName": "Bravarenko NI",
+        "firstName": "Natasha I",
+        "lastName": "Bravarenko",
+        "initials": "NI"
+      },
+      {
+        "fullName": "Lemak MS",
+        "firstName": "M S",
+        "lastName": "Lemak",
+        "initials": "MS"
+      },
+      {
+        "fullName": "Roshchin M",
+        "firstName": "Matvey",
+        "lastName": "Roshchin",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9707-7746"
+        }
+      },
+      {
+        "fullName": "Zakharov IS",
+        "firstName": "Igor S",
+        "lastName": "Zakharov",
+        "initials": "IS"
+      },
+      {
+        "fullName": "Popova Y",
+        "firstName": "Yekaterina",
+        "lastName": "Popova",
+        "initials": "Y"
+      },
+      {
+        "fullName": "Boyle R",
+        "firstName": "Richard",
+        "lastName": "Boyle",
+        "initials": "R"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9248-8207"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4633-7691"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7165-3514"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9254-6099"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9707-7746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "6",
+    "journalIssueId": 2469445,
+    "dateOfPublication": "2011 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-03-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "issn": "1932-6203",
+      "essn": "1932-6203",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "e17710",
+  "abstractText": "<h4>Background</h4>The mollusk statocyst is a mechanosensing organ detecting the animal's orientation with respect to gravity. This system has clear similarities to its vertebrate counterparts: a weight-lending mass, an epithelial layer containing small supporting cells and the large sensory hair cells, and an output eliciting compensatory body reflexes to perturbations.<h4>Methodology/principal findings</h4>In terrestrial gastropod snail we studied the impact of 16- (Foton M-2) and 12-day (Foton M-3) exposure to microgravity in unmanned orbital missions on: (i) the whole animal behavior (Helix lucorum L.), (ii) the statoreceptor responses to tilt in an isolated neural preparation (Helix lucorum L.), and (iii) the differential expression of the Helix pedal peptide (HPep) and the tetrapeptide FMRFamide genes in neural structures (Helix aspersa L.). Experiments were performed 13-42 hours after return to Earth. Latency of body re-orientation to sudden 90° head-down pitch was significantly reduced in postflight snails indicating an enhanced negative gravitaxis response. Statoreceptor responses to tilt in postflight snails were independent of motion direction, in contrast to a directional preference observed in control animals. Positive relation between tilt velocity and firing rate was observed in both control and postflight snails, but the response magnitude was significantly larger in postflight snails indicating an enhanced sensitivity to acceleration. A significant increase in mRNA expression of the gene encoding HPep, a peptide linked to ciliary beating, in statoreceptors was observed in postflight snails; no differential expression of the gene encoding FMRFamide, a possible neurotransmission modulator, was observed.<h4>Conclusions/significance</h4>Upregulation of statocyst function in snails following microgravity exposure parallels that observed in vertebrates suggesting fundamental principles underlie gravi-sensing and the organism's ability to adapt to gravity changes. This simple animal model offers the possibility to describe general subcellular mechanisms of nervous system's response to conditions on Earth and in space.",
+  "affiliation": "Institute of Higher Nervous Activity and Neurophysiology, Russian Academy of Sciences, Moscow, Russia.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Central Nervous System",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neurons",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animal Structures",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Snails",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Behavior, Animal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Electrophysiological Phenomena"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0017710&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0017710"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3066201"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3066201?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2011-07-26",
+  "dateOfCreation": "2011-04-12",
+  "firstIndexDate": "2011-04-12",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2024-03-13",
+  "electronicPublicationDate": "2011-03-29",
+  "firstPublicationDate": "2011-03-29"
+}

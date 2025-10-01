@@ -1,0 +1,259 @@
+{
+  "id": "28725743",
+  "source": "MED",
+  "pmid": "28725743",
+  "pmcid": "PMC5515531",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5515531"
+    ]
+  },
+  "doi": "10.1038/npjmgrav.2016.38",
+  "title": "Exposure of <i>Mycobacterium marinum</i> to low-shear modeled microgravity: effect on growth, the transcriptome and survival under stress.",
+  "authorString": "Abshire CF, Prasai K, Soto I, Shi R, Concha M, Baddoo M, Flemington EK, Ennis DG, Scott RS, Harrison L.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Abshire CF",
+        "firstName": "Camille F",
+        "lastName": "Abshire",
+        "initials": "CF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Physiology, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Prasai K",
+        "firstName": "Kanchanjunga",
+        "lastName": "Prasai",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Physiology, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Soto I",
+        "firstName": "Israel",
+        "lastName": "Soto",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Physiology, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shi R",
+        "firstName": "Runhua",
+        "lastName": "Shi",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine and Feist-Weiller Cancer Center, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Concha M",
+        "firstName": "Monica",
+        "lastName": "Concha",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Tulane Cancer Center, Tulane University Health Sciences Center, New Orleans, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Baddoo M",
+        "firstName": "Melody",
+        "lastName": "Baddoo",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Tulane Cancer Center, Tulane University Health Sciences Center, New Orleans, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Flemington EK",
+        "firstName": "Erik K",
+        "lastName": "Flemington",
+        "initials": "EK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Tulane Cancer Center, Tulane University Health Sciences Center, New Orleans, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ennis DG",
+        "firstName": "Don G",
+        "lastName": "Ennis",
+        "initials": "DG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Louisiana, Lafayette, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RS",
+        "firstName": "Rona S",
+        "lastName": "Scott",
+        "initials": "RS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Feist-Weiller Cancer Center, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Harrison L",
+        "firstName": "Lynn",
+        "lastName": "Harrison",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Physiology, Louisiana State University Health Sciences Center, Shreveport, LA, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "2",
+    "journalIssueId": 2570797,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "16038",
+  "abstractText": "Waterborne pathogenic mycobacteria can form biofilms, and certain species can cause hard-to-treat human lung infections. Astronaut health could therefore be compromised if the spacecraft environment or water becomes contaminated with pathogenic mycobacteria. This work uses <i>Mycobacterium marinum</i> to determine the physiological changes in a pathogenic mycobacteria grown under low-shear modeled microgravity (LSMMG). <i>M. marinum</i> were grown in high aspect ratio vessels (HARVs) using a rotary cell culture system subjected to LSMMG or the control orientation (normal gravity, NG) and the cultures used to determine bacterial growth, bacterium size, transcriptome changes, and resistance to stress. Two exposure times to LSMMG and NG were examined: bacteria were grown for ~40 h (short), or 4 days followed by re-dilution and growth for ~35 h (long). <i>M. marinum</i> exposed to LSMMG transitioned from exponential phase earlier than the NG culture. They were more sensitive to hydrogen peroxide but showed no change in resistance to gamma radiation or pH 3.5. RNA-Seq detected significantly altered transcript levels for 562 and 328 genes under LSMMG after short and long exposure times, respectively. Results suggest that LSMMG induced a reduction in translation, a downregulation of metabolism, an increase in lipid degradation, and increased chaperone and mycobactin expression. Sigma factor H (<i>sigH</i>) was the only sigma factor transcript induced by LSMMG after both short and long exposure times. In summary, transcriptome studies suggest that LSMMG may simulate a nutrient-deprived environment similar to that found within macrophage during infection. SigH is also implicated in the <i>M. marinum</i> LSMMG transcriptome response.",
+  "affiliation": "Department of Molecular and Cellular Physiology, Louisiana State University Health Sciences Center, Shreveport, LA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 GM110703",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI106676",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI101046",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/npjmgrav.2016.38"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515531"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515531?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2017-07-21",
+  "firstIndexDate": "2017-07-20",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-09-22",
+  "electronicPublicationDate": "2016-12-01",
+  "firstPublicationDate": "2016-12-01"
+}

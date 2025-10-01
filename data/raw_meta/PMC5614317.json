@@ -1,0 +1,454 @@
+{
+  "id": "28829425",
+  "source": "MED",
+  "pmid": "28829425",
+  "pmcid": "PMC5614317",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5614317"
+    ]
+  },
+  "doi": "10.3791/56142",
+  "title": "Real-time In Vivo Recording of Arabidopsis Calcium Signals During Insect Feeding Using a Fluorescent Biosensor.",
+  "authorString": "Vincent TR, Canham J, Toyota M, Avramova M, Mugford ST, Gilroy S, Miller AJ, Hogenhout S, Sanders D.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vincent TR",
+        "firstName": "Thomas R",
+        "lastName": "Vincent",
+        "initials": "TR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Canham J",
+        "firstName": "James",
+        "lastName": "Canham",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0008-7050-9239"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toyota M",
+        "firstName": "Masatsugu",
+        "lastName": "Toyota",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison; Department of Biochemistry and Molecular Biology, Saitama University; Precursory Research for Embryonic Science and Technology (PRESTO), Japan Science and Technology Agency (JST)."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Avramova M",
+        "firstName": "Marieta",
+        "lastName": "Avramova",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mugford ST",
+        "firstName": "Sam T",
+        "lastName": "Mugford",
+        "initials": "ST",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell and Developmental Biology, John Innes Centre, Norwich Research Park."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller AJ",
+        "firstName": "Anthony J",
+        "lastName": "Miller",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0572-7607"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hogenhout S",
+        "firstName": "Saskia",
+        "lastName": "Hogenhout",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1371-5606"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell and Developmental Biology, John Innes Centre, Norwich Research Park; saskia.hogenhout@jic.ac.uk."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanders D",
+        "firstName": "Dale",
+        "lastName": "Sanders",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park; dale.sanders@jic.ac.uk."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0572-7607"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1371-5606"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0008-7050-9239"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "126",
+    "journalIssueId": 2587567,
+    "dateOfPublication": "2017 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-08-01",
+    "journal": {
+      "title": "Journal of visualized experiments : JoVE",
+      "medlineAbbreviation": "J Vis Exp",
+      "isoabbreviation": "J Vis Exp",
+      "nlmid": "101313252",
+      "essn": "1940-087X",
+      "issn": "1940-087X"
+    }
+  },
+  "pubYear": "2017",
+  "abstractText": "Calcium ions are predicted to be key signaling entities during biotic interactions, with calcium signaling forming an established part of the plant defense response to microbial elicitors and to wounding caused by chewing insects, eliciting systemic calcium signals in plants. However, the role of calcium in vivo during biotic stress is still unclear. This protocol describes the use of a genetically-encoded calcium sensor to detect calcium signals in plants during feeding by a hemipteran pest. Hemipterans such as aphids pierce a small number of cells with specialized, elongated sucking mouthparts, making them the ideal tool to study calcium dynamics when a plant is faced with a biotic stress, which is distinct from a wounding response. In addition, fluorescent biosensors are revolutionizing the measurement of signaling molecules in vivo in both animals and plants. Expressing a GFP-based calcium biosensor, GCaMP3, in the model plant Arabidopsis thaliana allows for the real-time imaging of plant calcium dynamics during insect feeding, with a high spatial and temporal resolution. A repeatable and robust assay has been developed using the fluorescence microscopy of detached GCaMP3 leaves, allowing for the continuous measurement of cytosolic calcium dynamics before, during, and after insect feeding. This reveals a highly-localized rapid calcium elevation around the aphid feeding site that occurs within a few minutes. The protocol can be adapted to other biotic stresses, such as additional insect species, while the use of Arabidopsis thaliana allows for the rapid generation of mutants to facilitate the molecular analysis of the phenomenon.",
+  "affiliation": "Department of Metabolic Biology, John Innes Centre, Norwich Research Park.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BBS/E/J/000PR9796",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BBS/E/J/000C0623",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BBS/E/J/000PR9797",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BBS/E/J/000PR9795",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": " B/JJ004561/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytosol",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aphids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants, Genetically Modified"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Leaves",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Green Fluorescent Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Fluorescence",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biosensing Techniques",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Calcium Signaling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Video Recording",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Green Fluorescent Proteins",
+        "registryNumber": "147336-22-9"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3791/56142"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5614317"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5614317?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-02-05",
+  "dateOfCreation": "2017-08-23",
+  "firstIndexDate": "2017-08-23",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2017-08-15",
+  "firstPublicationDate": "2017-08-15"
+}

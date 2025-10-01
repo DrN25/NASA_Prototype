@@ -1,0 +1,181 @@
+{
+  "id": "33049988",
+  "source": "MED",
+  "pmid": "33049988",
+  "pmcid": "PMC7599661",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7599661"
+    ]
+  },
+  "doi": "10.3390/life10100235",
+  "title": "Approaching Gravity as a Continuum Using the Rat Partial Weight-Bearing Model.",
+  "authorString": "Mortreux M, Rosa-Caldwell ME.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA 02115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosa-Caldwell ME",
+        "firstName": "Megan E",
+        "lastName": "Rosa-Caldwell",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3829-1021"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA 02115, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3829-1021"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "10",
+    "journalIssueId": 3035431,
+    "dateOfPublication": "2020 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-10-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E235",
+  "abstractText": "For decades, scientists have relied on animals to understand the risks and consequences of space travel. Animals remain key to study the physiological alterations during spaceflight and provide crucial information about microgravity-induced changes. While spaceflights may appear common, they remain costly and, coupled with limited cargo areas, do not allow for large sample sizes onboard. In 1979, a model of hindlimb unloading (HU) was successfully created to mimic microgravity and has been used extensively since its creation. Four decades later, the first model of mouse partial weight-bearing (PWB) was developed, aiming at mimicking partial gravity environments. Return to the Lunar surface for astronauts is now imminent and prompted the need for an animal model closer to human physiology; hence in 2018, our laboratory created a new model of PWB for adult rats. In this review, we will focus on the rat model of PWB, from its conception to the current state of knowledge. Additionally, we will address how this new model, used in conjunction with HU, will help implement new paradigms allowing scientists to anticipate the physiological alterations and needs of astronauts. Finally, we will discuss the outstanding questions and future perspectives in space research and propose potential solutions using the rat PWB model.",
+  "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA 02115, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1598",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1598",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Rodent",
+      "Analog",
+      "Spaceflight",
+      "Gravity",
+      "Partial Weight-bearing",
+      "Ground-Based"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/10/10/235/pdf?version=1602150360"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life10100235"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7599661"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7599661?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 9,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-10-14",
+  "firstIndexDate": "2020-10-16",
+  "fullTextReceivedDate": "2020-11-02",
+  "dateOfRevision": "2020-11-03",
+  "electronicPublicationDate": "2020-10-08",
+  "firstPublicationDate": "2020-10-08"
+}

@@ -1,0 +1,182 @@
+{
+  "id": "23420085",
+  "source": "MED",
+  "pmid": "23420085",
+  "pmcid": "PMC3570223",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3570223"
+    ]
+  },
+  "doi": "10.1016/j.asr.2012.02.021",
+  "title": "Evaluation of in vitro macrophage differentiation during space flight.",
+  "authorString": "Ortega MT, Lu N, Chapes SK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ortega MT",
+        "firstName": "M Teresa",
+        "lastName": "Ortega",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, KS 66506, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lu N",
+        "firstName": "Nanyan",
+        "lastName": "Lu",
+        "initials": "N"
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "49",
+    "journalIssueId": 2012104,
+    "dateOfPublication": "2012 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-05-01",
+    "journal": {
+      "title": "Advances in space research : the official journal of the Committee on Space Research (COSPAR)",
+      "medlineAbbreviation": "Adv Space Res",
+      "isoabbreviation": "Adv Space Res",
+      "nlmid": "9878935",
+      "essn": "1879-1948",
+      "issn": "0273-1177"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "1441-1455",
+  "abstractText": "We differentiated mouse bone marrow cells in the presence of recombinant macrophage colony stimulating (rM-CSF) factor for 14 days during the flight of space shuttle Space Transportation System (STS)-126. We tested the hypothesis that the receptor expression for M-CSF, c-Fms was reduced. We used flow cytometry to assess molecules on cells that were preserved during flight to define the differentiation state of the developing bone marrow macrophages; including CD11b, CD31, CD44, Ly6C, Ly6G, F4/80, Mac2, c-Fos as well as c-Fms. In addition, RNA was preserved during the flight and was used to perform a gene microarray. We found that there were significant differences in the number of macrophages that developed in space compared to controls maintained on Earth. We found that there were significant changes in the distribution of cells that expressed CD11b, CD31, F4/80, Mac2, Ly6C and c-Fos. However, there were no changes in c-Fms expression and no consistent pattern of advanced or retarded differentiation during space flight. We also found a pattern of transcript levels that would be consistent with a relatively normal differentiation outcome but increased proliferation by the bone marrow macrophages that were assayed after 14 days of space flight. There also was a surprising pattern of space flight influence on genes of the coagulation pathway. These data confirm that a space flight can have an impact on the in vitro development of macrophages from mouse bone marrow cells.",
+  "affiliation": "Division of Biology, Kansas State University, Manhattan, KS 66506, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 HD002528",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR016475",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI088070",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR017686",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI052206",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI055052",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Differentiation",
+      "Gene Expression",
+      "Macrophage Colony Stimulating Factors",
+      "Sts-126"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.asr.2012.02.021"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3570223"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3570223?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.asr.2012.02.021"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS361876",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2013-02-20",
+  "firstIndexDate": "2013-02-21",
+  "fullTextReceivedDate": "2020-10-20",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2012-02-27",
+  "firstPublicationDate": "2012-02-27"
+}

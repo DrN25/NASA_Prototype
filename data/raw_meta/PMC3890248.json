@@ -1,0 +1,156 @@
+{
+  "id": "24432200",
+  "source": "MED",
+  "pmid": "24432200",
+  "pmcid": "PMC3890248",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3890248"
+    ]
+  },
+  "doi": "10.2174/18776116112029990011",
+  "title": "Understanding macrophage differentiation during space flight: The importance of ground-based experiments before space flight.",
+  "authorString": "Chapes SK, Ortega MT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK"
+      },
+      {
+        "fullName": "Ortega MT",
+        "firstName": "M Teresa",
+        "lastName": "Ortega",
+        "initials": "MT"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "3",
+    "journalIssueId": 2115531,
+    "dateOfPublication": "2013 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-06-01",
+    "journal": {
+      "title": "Recent patents on space technology",
+      "medlineAbbreviation": "Recent Pat Space Technol",
+      "issn": "2210-6871",
+      "essn": "1877-6116",
+      "isoabbreviation": "Recent Pat Space Technol",
+      "nlmid": "101616212"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "40-47",
+  "abstractText": "In preparation for a space flight on STS-126, two <i>in vitro</i> culture systems were used to investigate macrophage colony stimulating factor-dependent macrophage differentiation from mouse primary bone marrow cells. The patented Techshot Cell Cult Bioreactor and the BioServe Fluid Processing Apparatus (FPA) were operated in different orientations to determine their impact on macrophage growth and differentiation. Bone marrow cell parameters were determined after cells were grown in FPAs incubated at 37°C in vertical or horizontal orientations, and macrophage cell recovery was significantly higher from FPAs that were incubated in the horizontal orientation compared to \"vertical\" FPAs. Similarly, when bone marrow cells were grown in the Techshot bioreactor, there were significant differences in the numbers of macrophages recovered after 7 days, depending on movement and orientation of the bioreactor. Macrophage recovery was highest when the patented bioreactor was rotated in the horizontal, x-axis plane (merry-go-round fashion) compared to static and vertically, y-axis plane rotated (Ferris wheel fashion) bioreactors. In addition, the expression of F4/80 and other differentiation markers varied depending on whether macrophages differentiated in FPAs or in bioreactors. After 7 days, significant differences in size, granularity and molecule expression were seen even when the same primary bone marrow cells were used to seed the cultures. These data show that culture outcomes are highly dependent on the culture device and device orientation. Moreover, the impact of the culture system needs to be understood in order to interpret space flight data.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AI055052",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR016475",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI088070",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR017686",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI052206",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Cell differentiation",
+      "Macrophage",
+      "Fluid Processing Apparatus",
+      "Space Flight Hardware"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "http://www.eurekaselect.com/article/53949"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.2174/18776116112029990011"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3890248"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3890248?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS507980",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2014-01-17",
+  "firstIndexDate": "2014-01-17",
+  "fullTextReceivedDate": "2020-10-28",
+  "dateOfRevision": "2021-10-21",
+  "firstPublicationDate": "2013-06-01"
+}

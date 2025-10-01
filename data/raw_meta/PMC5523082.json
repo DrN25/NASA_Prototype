@@ -1,0 +1,266 @@
+{
+  "id": "28791090",
+  "source": "MED",
+  "pmid": "28791090",
+  "pmcid": "PMC5523082",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5523082"
+    ]
+  },
+  "doi": "10.1039/c5sc01058f",
+  "title": "Spatial regulation of a common precursor from two distinct genes generates metabolite diversity.",
+  "authorString": "Guo CJ, Sun WW, Bruno KS, Oakley BR, Keller NP, Wang CCC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Guo CJ",
+        "firstName": "Chun-Jun",
+        "lastName": "Guo",
+        "initials": "CJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun WW",
+        "firstName": "Wei-Wen",
+        "lastName": "Sun",
+        "initials": "WW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8999-3103"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bruno KS",
+        "firstName": "Kenneth S",
+        "lastName": "Bruno",
+        "initials": "KS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6940-6696"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Chemical and Biological Process Development Group , Energy and Environment Directorate , Pacific Northwest National Laboratory , Richland , WA 99352 , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Oakley BR",
+        "firstName": "Berl R",
+        "lastName": "Oakley",
+        "initials": "BR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3046-8240"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences , University of Kansas , Lawrence , KS 66045 , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keller NP",
+        "firstName": "Nancy P",
+        "lastName": "Keller",
+        "initials": "NP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology , University of Wisconsin-Madison , Madison , WI 53706 , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang CCC",
+        "firstName": "Clay C C",
+        "lastName": "Wang",
+        "initials": "CCC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu."
+            },
+            {
+              "affiliation": "Department of Chemistry , College of Letters, Arts, and Sciences , University of Southern California , Los Angeles , CA 90089 , USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3046-8240"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6940-6696"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8999-3103"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "6",
+    "journalIssueId": 2327846,
+    "dateOfPublication": "2015 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-10-01",
+    "journal": {
+      "title": "Chemical science",
+      "medlineAbbreviation": "Chem Sci",
+      "isoabbreviation": "Chem Sci",
+      "nlmid": "101545951",
+      "essn": "2041-6539",
+      "issn": "2041-6520"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "5913-5921",
+  "abstractText": "In secondary metabolite biosynthesis, core synthetic genes such as polyketide synthase genes usually encode proteins that generate various backbone precursors. These precursors are modified by other tailoring enzymes to yield a large variety of different secondary metabolites. The number of core synthesis genes in a given species correlates, therefore, with the number of types of secondary metabolites the organism can produce. In our study, heterologous expression of all the <i>A. terreus</i> NRPS-like genes showed that two NRPS-like proteins, encoded by <i>atmelA</i> and <i>apvA</i>, release the same natural product, aspulvinone E. In hyphae this compound is converted to aspulvinones whereas in conidia it is converted to melanin. The genes are expressed in different tissues and this spatial control is probably regulated by their own specific promoters. Comparative genomics indicates that <i>atmelA</i> and <i>apvA</i> might share a same ancestral gene and the gene <i>apvA</i> is located in a highly conserved region in <i>Aspergillus</i> species that contains genes coding for life-essential proteins. Our data reveal the first case in secondary metabolite biosynthesis in which the tissue specific production of a single compound directs it into two separate pathways, producing distinct compounds with different functions. Our data also reveal that a single <i>trans</i>-prenyltransferase, AbpB, prenylates two substrates, aspulvinones and butyrolactones, revealing that genes outside of contiguous secondary metabolism gene clusters can modify more than one compound thereby expanding metabolite diversity. Our study raises the possibility of incorporation of spatial, cell-type specificity in expression of secondary metabolites of biological interest and provides new insight into designing and reconstituting their biosynthetic pathways.",
+  "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P01 GM084077",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM084077",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "WP-2339",
+        "agency": "U.S. Department of Defense",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1136903",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB49G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://pubs.rsc.org/en/content/articlepdf/2015/sc/c5sc01058f"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/c5sc01058f"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5523082"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5523082?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 22,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "UNIPROT"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-08-10",
+  "firstIndexDate": "2017-08-10",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2023-08-06",
+  "electronicPublicationDate": "2015-07-13",
+  "firstPublicationDate": "2015-07-13"
+}

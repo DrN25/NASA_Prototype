@@ -1,0 +1,449 @@
+{
+  "id": "40026331",
+  "source": "MED",
+  "pmid": "40026331",
+  "pmcid": "PMC11869762",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11869762"
+    ]
+  },
+  "doi": "10.2147/dddt.s486371",
+  "title": "Ginsenoside Reshapes Intestinal Microecology to Alleviate Microgravity Stress.",
+  "authorString": "Wang Y, Chen T, Shi Z, Dong L, Li M, Peng B, Li Q, Pan R, Xiao S, Yang Q, Jiang N, Liu X, Hu Q, Chen Y.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang Y",
+        "firstName": "Yanli",
+        "lastName": "Wang",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen T",
+        "firstName": "Tian",
+        "lastName": "Chen",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Chemistry and Life Science, Beijing University of Technology, Beijing, 100124, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shi Z",
+        "firstName": "Zhe",
+        "lastName": "Shi",
+        "initials": "Z",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Stem Cell Regulation and Application, Key Laboratory for Quality Evaluation of Bulk Herbs of Hunan Province, Hunan University of Chinese Medicine, Changsha, 410208, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dong L",
+        "firstName": "Lijinchuan",
+        "lastName": "Dong",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li M",
+        "firstName": "Mengting",
+        "lastName": "Li",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Peng B",
+        "firstName": "Bo",
+        "lastName": "Peng",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2515-7472"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li Q",
+        "firstName": "Qi",
+        "lastName": "Li",
+        "initials": "Q",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pan R",
+        "firstName": "Ruile",
+        "lastName": "Pan",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medicinal Plant Development, Peking Union Medical College & Chinese Academy of Medical Sciences, Beijing, 100094, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Xiao S",
+        "firstName": "Shuiming",
+        "lastName": "Xiao",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang Q",
+        "firstName": "Qing",
+        "lastName": "Yang",
+        "initials": "Q",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jiang N",
+        "firstName": "Ning",
+        "lastName": "Jiang",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medicinal Plant Development, Peking Union Medical College & Chinese Academy of Medical Sciences, Beijing, 100094, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu X",
+        "firstName": "Xinmin",
+        "lastName": "Liu",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medicinal Plant Development, Peking Union Medical College & Chinese Academy of Medical Sciences, Beijing, 100094, People's Republic of China."
+            },
+            {
+              "affiliation": "Institute of Drug Discovery Technology, Ningbo University, Ningbo, 315000, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hu Q",
+        "firstName": "Qin",
+        "lastName": "Hu",
+        "initials": "Q",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Chemistry and Life Science, Beijing University of Technology, Beijing, 100124, People's Republic of China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen Y",
+        "firstName": "Ying",
+        "lastName": "Chen",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6452-4645"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2515-7472"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "19",
+    "journalIssueId": 3884251,
+    "dateOfPublication": "2025 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-01-01",
+    "journal": {
+      "title": "Drug design, development and therapy",
+      "medlineAbbreviation": "Drug Des Devel Ther",
+      "issn": "1177-8881",
+      "essn": "1177-8881",
+      "isoabbreviation": "Drug Des Devel Ther",
+      "nlmid": "101475745"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "1289-1303",
+  "abstractText": "<h4>Background</h4>During medium- to long-duration spaceflights, real-time microgravity can increase the health risks of astronauts. In particular, the disruption of intestinal homeostasis is closely related to other health problems, and it is necessary to monitor related treatment strategies. Ginseng is a well-known Chinese herbal medicine often used to maintain health. Ginseng total saponins (GTSs), which are the bioactive components of ginseng, have been reported to regulate immune homeostasis, anti-inflammation, and anti-oxidation. This study focused on the regulation of GTSs in intestinal homeostasis imbalance caused by microgravity.<h4>Methods</h4>A hindlimb suspension (HLS) rat model was established to evaluate the intestinal protective effects of GTSs. Differentially expressed genes (DEGs) were screened using RNA-Seq. RT-PCR was performed to further focus and verify these results. The gut microbiome composition was examined based on 16S rRNA gene amplicon sequencing, and the short-chain fatty acids produced were further analyzed.<h4>Results</h4>We found that GTSs intervention effectively improved the intestinal injury caused by simulated weightlessness, including reducing the pathological damage, increasing the expression of tight junction proteins and reducing the levels of inflammatory factors. Moreover, GTSs treatment significantly restored the levels of intestinal immunity-related genes and remodeled the gut microbiota. In particular, GTSs significantly increased the abundance of short-chain fatty acid metabolism-related bacteria, thereby increasing the level of propionic acid, butyric acid, isobutyric acid.<h4>Conclusion</h4>Our results revealed that GTSs improved intestinal microecological disorders and impaired immune function caused by the weightlessness simulation. The underlying mechanism may be related to the \"intestinal immune -microbiota-metabolic\" pathway. These findings provide a theoretical basis for the precise design and development of GTSs for space-health products.",
+  "affiliation": "Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences, Beijing, 100700, People's Republic of China.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Intestines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Panax",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Ginsenosides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gastrointestinal Microbiome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Immunity",
+      "Weightlessness simulation",
+      "Short-chain Fatty Acids",
+      "Ginseng Total Saponins",
+      "Gastrointestinal Microbiome"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Ginsenosides",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.2147/dddt.s486371"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.2147/DDDT.S486371"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11869762"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11869762?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2025-05-10",
+  "dateOfCreation": "2025-03-03",
+  "firstIndexDate": "2025-03-03",
+  "fullTextReceivedDate": "2025-03-07",
+  "dateOfRevision": "2025-05-10",
+  "electronicPublicationDate": "2025-02-24",
+  "firstPublicationDate": "2025-02-24"
+}

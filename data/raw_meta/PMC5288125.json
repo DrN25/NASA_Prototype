@@ -1,0 +1,344 @@
+{
+  "id": "28057869",
+  "source": "MED",
+  "pmid": "28057869",
+  "pmcid": "PMC5288125",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5288125"
+    ]
+  },
+  "doi": "10.1530/joe-16-0484",
+  "title": "Leptin stimulates bone formation in ob/ob mice at doses having minimal impact on energy metabolism.",
+  "authorString": "Philbrick KA, Wong CP, Branscum AJ, Turner RT, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "Kenneth A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics ProgramSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA urszula.iwaniec@oregonstate.edu."
+            },
+            {
+              "affiliation": "Center for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "232",
+    "journalIssueId": 2515362,
+    "dateOfPublication": "2017 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-03-01",
+    "journal": {
+      "title": "The Journal of endocrinology",
+      "medlineAbbreviation": "J Endocrinol",
+      "isoabbreviation": "J Endocrinol",
+      "nlmid": "0375363",
+      "essn": "1479-6805",
+      "issn": "0022-0795"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "461-474",
+  "abstractText": "Leptin, the protein product of the ob gene, is essential for normal bone growth, maturation and turnover. Peripheral actions of leptin occur at lower serum levels of the hormone than central actions because entry of leptin into the central nervous system (CNS) is limited due to its saturable transport across the blood-brain barrier (BBB). We performed a study in mice to model the impact of leptin production associated with different levels of adiposity on bone formation and compared the response with well-established centrally mediated actions of the hormone on energy metabolism. Leptin was infused (0, 4, 12, 40, 140 or 400 ng/h) for 12 days into 6-week-old female ob/ob mice (n = 8/group) using sc-implanted osmotic pumps. Treatment resulted in a dose-associated increase in serum leptin. Bone formation parameters were increased at EC<sub>50</sub> infusion rates of 7-17 ng/h, whereas higher levels (EC<sub>50</sub>, 40-80 ng/h) were required to similarly influence indices of energy metabolism. We then analyzed gene expression in tibia and hypothalamus at dose rates of 0, 12 and 140 ng/h; the latter dose resulted in serum leptin levels similar to WT mice. Infusion with 12 ng/h leptin increased the expression of genes associated with Jak/Stat signaling and bone formation in tibia with minimal effect on Jak/Stat signaling and neurotransmitters in hypothalamus. The results suggest that leptin acts peripherally to couple bone acquisition to energy availability and that limited transport across the BBB insures that the growth-promoting actions of peripheral leptin are not curtailed by the hormone's CNS-mediated anorexigenic actions.",
+  "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tibia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hypothalamus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Energy Metabolism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Drug"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Neuroendocrine",
+      "Animal model",
+      "Osteoblasts",
+      "Bone formation",
+      "Bone histomorphometry"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/JOE-16-0484"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5288125"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5288125?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/joe-16-0484"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 60,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS843552",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-06-20",
+  "dateOfCreation": "2017-01-07",
+  "firstIndexDate": "2017-01-13",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2022-03-11",
+  "electronicPublicationDate": "2017-01-05",
+  "firstPublicationDate": "2017-01-05"
+}

@@ -1,0 +1,337 @@
+{
+  "id": "29475521",
+  "source": "MED",
+  "pmid": "29475521",
+  "pmcid": "PMC5826609",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5826609"
+    ]
+  },
+  "doi": "10.1016/j.lssr.2017.11.003",
+  "title": "Effects of spaceflight on the immunoglobulin repertoire of unimmunized C57BL/6 mice.",
+  "authorString": "Ward C, Rettig TA, Hlavacek S, Bye BA, Pecaut MJ, Chapes SK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ward C",
+        "firstName": "Claire",
+        "lastName": "Ward",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1486-4403"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rettig TA",
+        "firstName": "Trisha A",
+        "lastName": "Rettig",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hlavacek S",
+        "firstName": "Savannah",
+        "lastName": "Hlavacek",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bye BA",
+        "firstName": "Bailey A",
+        "lastName": "Bye",
+        "initials": "BA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University, 11021 Campus St. Rm 101, Loma Linda, CA 92350, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States. Electronic address: skcbiol@ksu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1486-4403"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "16",
+    "journalIssueId": 2654318,
+    "dateOfPublication": "2018 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-02-01",
+    "journal": {
+      "title": "Life sciences in space research",
+      "medlineAbbreviation": "Life Sci Space Res (Amst)",
+      "issn": "2214-5524",
+      "essn": "2214-5532",
+      "isoabbreviation": "Life Sci Space Res (Amst)",
+      "nlmid": "101632373"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "63-75",
+  "abstractText": "Spaceflight has been shown to suppress the adaptive immune response, altering the distribution and function of lymphocyte populations. B lymphocytes express highly specific and highly diversified receptors, known as immunoglobulins (Ig), that directly bind and neutralize pathogens. Ig diversity is achieved through the enzymatic splicing of gene segments within the genomic DNA of each B cell in a host. The collection of Ig specificities within a host, or Ig repertoire, has been increasingly characterized in both basic research and clinical settings using high-throughput sequencing technology (HTS). We utilized HTS to test the hypothesis that spaceflight affects the B-cell repertoire. To test this hypothesis, we characterized the impact of spaceflight on the unimmunized Ig repertoire of C57BL/6 mice that were flown aboard the International Space Station (ISS) during the Rodent Research One validation flight in comparison to ground controls. Individual gene segment usage was similar between ground control and flight animals, however, gene segment combinations and the junctions in which gene segments combine was varied among animals within and between treatment groups. We also found that spontaneous somatic mutations in the IgH and Igκ gene loci were not increased. These data suggest that space flight did not affect the B cell repertoire of mice flown and housed on the ISS over a short period of time.",
+  "affiliation": "Division of Biology, Kansas State University, 1717 Claflin Rd, 116 Ackert Hall, Manhattan, KS 66502, United States.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB45G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM103418",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AN34G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "B-Lymphocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antibody Specificity"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Genes, Immunoglobulin"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "High-Throughput Nucleotide Sequencing",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bioinformatics",
+      "Next Generation Sequencing",
+      "Immunoglobulin Gene Use"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.lssr.2017.11.003"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5826609"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5826609?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.lssr.2017.11.003"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 17,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS928411",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "refseq"
+    ]
+  },
+  "dateOfCompletion": "2018-07-02",
+  "dateOfCreation": "2018-02-25",
+  "firstIndexDate": "2018-02-25",
+  "fullTextReceivedDate": "2020-10-26",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2017-12-02",
+  "firstPublicationDate": "2017-12-02",
+  "embargoDate": "2019-02-01"
+}

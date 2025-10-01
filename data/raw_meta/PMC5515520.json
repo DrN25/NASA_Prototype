@@ -1,0 +1,158 @@
+{
+  "id": "28725721",
+  "source": "MED",
+  "pmid": "28725721",
+  "pmcid": "PMC5515520",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5515520"
+    ]
+  },
+  "doi": "10.1038/npjmgrav.2015.23",
+  "title": "The effect of spaceflight on the gravity-sensing auxin gradient of roots: GFP reporter gene microscopy on orbit.",
+  "authorString": "Ferl RJ, Paul AL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology and Research, University of Florida, Gainesville, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "2",
+    "journalIssueId": 2570797,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "15023",
+  "abstractText": "Our primary aim was to determine whether gravity has a direct role in establishing the auxin-mediated gravity-sensing system in primary roots. Major plant architectures have long been thought to be guided by gravity, including the directional growth of the primary root via auxin gradients that are then disturbed when roots deviate from the vertical as a gravity sensor. However, experiments on the International Space Station (ISS) now allow physical clarity with regard to any assumptions regarding the role of gravity in establishing fundamental root auxin distributions. We examined the spaceflight green fluorescent protein (GFP)-reporter gene expression in roots of transgenic lines of <i>Arabidopsis thaliana</i>: pDR5r::GFP, pTAA1::TAA1-GFP, pSCR::SCR-GFP to monitor auxin and pARR5::GFP to monitor cytokinin. Plants on the ISS were imaged live with the Light Microscopy Module (LMM), and compared with control plants imaged on the ground. Preserved spaceflight and ground control plants were examined post flight with confocal microscopy. Plants on orbit, growing in the absence of any physical reference to the terrestrial gravity vector, displayed typically \"vertical\" distribution of auxin in the primary root. This confirms that the establishment of the auxin-gradient system, the primary guide for gravity signaling in the root, is gravity independent. The cytokinin distribution in the root tip differs between spaceflight and the ground controls, suggesting spaceflight-induced features of root growth may be cytokinin related. The distribution of auxin in the gravity-sensing portion of the root is not dependent on gravity. Spaceflight appears benign to auxin and its role in the development of the primary root tip, whereas spaceflight may influence cytokinin-associated processes.",
+  "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/npjmgrav201523.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/npjmgrav.2015.23"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515520"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515520?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 35,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-07-21",
+  "firstIndexDate": "2017-07-20",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2022-03-30",
+  "electronicPublicationDate": "2016-01-21",
+  "firstPublicationDate": "2016-01-21"
+}

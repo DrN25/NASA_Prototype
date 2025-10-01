@@ -1,0 +1,409 @@
+{
+  "id": "21306641",
+  "source": "MED",
+  "pmid": "21306641",
+  "pmcid": "PMC3044105",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3044105"
+    ]
+  },
+  "doi": "10.1186/1749-799x-6-8",
+  "title": "The role of FGF-2 and BMP-2 in regulation of gene induction, cell proliferation and mineralization.",
+  "authorString": "Hughes-Fulford M, Li CF.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Research, Veterans Affairs Medical Center, 4150 Clement Street, San Francisco, CA 94121, USA. millie.hughes-fulford@ucsf.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li CF",
+        "firstName": "Chai-Fei",
+        "lastName": "Li",
+        "initials": "CF"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "6",
+    "journalIssueId": 2494613,
+    "dateOfPublication": "2011 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-02-01",
+    "journal": {
+      "title": "Journal of orthopaedic surgery and research",
+      "medlineAbbreviation": "J Orthop Surg Res",
+      "issn": "1749-799X",
+      "essn": "1749-799X",
+      "isoabbreviation": "J Orthop Surg Res",
+      "nlmid": "101265112"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "8",
+  "abstractText": "<h4>Introduction</h4>The difficulty in re-growing and mineralizing new bone after severe fracture can result in loss of ambulation or limb. Here we describe the sequential roles of FGF-2 in inducing gene expression, cell growth and BMP-2 in gene expression and mineralization of bone.<h4>Materials and methods</h4>The regulation of gene expression was determined using real-time RTPCR (qRTPCR) and cell proliferation was measured by thymidine incorporation or fluorescent analysis of DNA content in MC3T3E1 osteoblast-like cells. Photomicroscopy was used to identify newly mineralized tissue and fluorescence was used to quantify mineralization.<h4>Results</h4>Fibroblast growth factor-2 (FGF-2) had the greatest ability to induce proliferation after 24 hours of treatment when compared to transforming growth factor beta (TGFβ, insulin-like growth factor-1 (IGF-1), bone morphogenic protein (BMP-2), platelet derived growth factor (PDGF) or prostaglandin E₂ (PGE₂). We found that FGF-2 caused the most significant induction of expression of early growth response-1 (egr-1), fgf-2, cyclo-oxygenase-2 (cox-2), tgfβ and matrix metalloproteinase-3 (mmp-3) associated with proliferation and expression of angiogenic genes like vascular endothelial growth factor A (vegfA) and its receptor vegfr1. We found that FGF-2 significantly reduced gene expression associated with mineralization, e.g. collagen type-1 (col1a1), fibronectin (fn), osteocalcin (oc), IGF-1, noggin, bone morphogenic protein (bmp-2) and alkaline phosphatase (alp). In contrast, BMP-2 significantly stimulated expression of the mineralization associated genes but had little or no effect on gene expression associated with growth.<h4>Conclusions</h4>The ability of FGF-2 to re-program a mineralizing gene expression profile to one of proliferation suggests that FGF-2 plays a critical role of osteoblast growth in early fracture repair while BMP-2 is instrumental in stimulating mineralization.",
+  "affiliation": "Department of Research, Veterans Affairs Medical Center, 4150 Clement Street, San Francisco, CA 94121, USA. millie.hughes-fulford@ucsf.edu",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoblasts",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dinoprostone",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fibroblast Growth Factor 2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Platelet-Derived Growth Factor",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transforming Growth Factor beta",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Insulin-Like Growth Factor I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cell Proliferation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcification, Physiologic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Morphogenetic Protein 2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "In Vitro Techniques"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "bone morphogenetic protein 2",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Insulin-Like Growth Factor I",
+        "registryNumber": "67763-96-6"
+      },
+      {
+        "name": "Platelet-Derived Growth Factor",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Transforming Growth Factor beta",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Fibroblast Growth Factor 2",
+        "registryNumber": "103107-01-3"
+      },
+      {
+        "name": "Bmp2 protein, mouse",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Dinoprostone",
+        "registryNumber": "K7Q1JQR04M"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://josr-online.biomedcentral.com/counter/pdf/10.1186/1749-799X-6-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "BioMedCentral",
+        "url": "http://www.josr-online.com/content/6/1/8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "abs",
+        "site": "BioMedCentral",
+        "url": "http://www.josr-online.com/content/6/1/8/abstract"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "BioMedCentral",
+        "url": "http://www.josr-online.com/content/pdf/1749-799X-6-8.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/1749-799X-6-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3044105"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3044105?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 63,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2012-03-01",
+  "dateOfCreation": "2011-02-11",
+  "firstIndexDate": "2011-02-11",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2011-02-09",
+  "firstPublicationDate": "2011-02-09"
+}

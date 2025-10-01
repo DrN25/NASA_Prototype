@@ -1,0 +1,342 @@
+{
+  "id": "33902391",
+  "source": "MED",
+  "pmid": "33902391",
+  "pmcid": "PMC8274610",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8274610"
+    ]
+  },
+  "doi": "10.1080/26896583.2021.1885283",
+  "title": "The individual and combined effects of spaceflight radiation and microgravity on biologic systems and functional outcomes.",
+  "authorString": "Willey JS, Britten RA, Blaber E, Tahimic CGT, Chancellor J, Mortreux M, Sanford LD, Kubik AJ, Delp MD, Mao XW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9927-4586"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, North Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Britten RA",
+        "firstName": "Richard A",
+        "lastName": "Britten",
+        "initials": "RA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Eastern Virginia Medical School, Norfolk, Virginia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blaber E",
+        "firstName": "Elizabeth",
+        "lastName": "Blaber",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, New York."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chancellor J",
+        "firstName": "Jeffrey",
+        "lastName": "Chancellor",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physics & Astronomy, Louisiana State University, Baton Rouge, Louisiana."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School, Beth Israel Deaconess Medical Center, Boston, Massachusetts."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanford LD",
+        "firstName": "Larry D",
+        "lastName": "Sanford",
+        "initials": "LD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Eastern Virginia Medical School, Norfolk, Virginia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kubik AJ",
+        "firstName": "Angela J",
+        "lastName": "Kubik",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, New York."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutrition, Food and Exercise Sciences, Florida State University, Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, California."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9927-4586"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "39",
+    "journalIssueId": 3156134,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Journal of environmental science and health. Part C, Toxicology and carcinogenesis",
+      "medlineAbbreviation": "J Environ Sci Health C Toxicol Carcinog",
+      "issn": "2689-6583",
+      "essn": "2689-6591",
+      "isoabbreviation": "J Environ Sci Health C Toxicol Carcinog",
+      "nlmid": "101766761"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "129-179",
+  "abstractText": "Both microgravity and radiation exposure in the spaceflight environment have been identified as hazards to astronaut health and performance. Substantial study has been focused on understanding the biology and risks associated with prolonged exposure to microgravity, and the hazards presented by radiation from galactic cosmic rays (GCR) and solar particle events (SPEs) outside of low earth orbit (LEO). To date, the majority of the ground-based analogues (e.g., rodent or cell culture studies) that investigate the biology of and risks associated with spaceflight hazards will focus on an individual hazard in isolation. However, astronauts will face these challenges simultaneously Combined hazard studies are necessary for understanding the risks astronauts face as they travel outside of LEO, and are also critical for countermeasure development. The focus of this review is to describe biologic and functional outcomes from ground-based analogue models for microgravity and radiation, specifically highlighting the combined effects of radiation and reduced weight-bearing from rodent ground-based tail suspension via hind limb unloading (HLU) and partial weight-bearing (PWB) models, although in vitro and spaceflight results are discussed as appropriate. The review focuses on the skeletal, ocular, central nervous system (CNS), cardiovascular, and stem cells responses.",
+  "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, North Carolina.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 AR072806",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cosmic Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Solar Activity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation Exposure"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Stem cell",
+      "Cognition",
+      "Bone",
+      "Tail suspension",
+      "Spaceflight",
+      "cardiovascular",
+      "Sans",
+      "Hind Limb Unloading"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1080/26896583.2021.1885283"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8274610"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8274610?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1080/26896583.2021.1885283"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1718152",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-09-22",
+  "dateOfCreation": "2021-04-27",
+  "firstIndexDate": "2021-04-28",
+  "fullTextReceivedDate": "2022-01-03",
+  "dateOfRevision": "2022-01-02",
+  "firstPublicationDate": "2021-01-01",
+  "embargoDate": "2022-01-01"
+}

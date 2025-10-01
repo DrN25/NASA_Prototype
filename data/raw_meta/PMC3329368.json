@@ -1,0 +1,324 @@
+{
+  "id": "22057319",
+  "source": "MED",
+  "pmid": "22057319",
+  "pmcid": "PMC3329368",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3329368"
+    ]
+  },
+  "doi": "10.4161/psb.6.11.17014",
+  "title": "Release of extracellular purines from plant roots and effect on ion fluxes.",
+  "authorString": "Dark A, Demidchik V, Richards SL, Shabala S, Davies JM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dark A",
+        "firstName": "Adeeba",
+        "lastName": "Dark",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Sciences, University of Cambridge, Cambridge, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Demidchik V",
+        "firstName": "Vadim",
+        "lastName": "Demidchik",
+        "initials": "V",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3765-8386"
+        }
+      },
+      {
+        "fullName": "Richards SL",
+        "firstName": "Siân L",
+        "lastName": "Richards",
+        "initials": "SL"
+      },
+      {
+        "fullName": "Shabala S",
+        "firstName": "Sergey",
+        "lastName": "Shabala",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2345-8981"
+        }
+      },
+      {
+        "fullName": "Davies JM",
+        "firstName": "Julia M",
+        "lastName": "Davies",
+        "initials": "JM"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2345-8981"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3765-8386"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "6",
+    "journalIssueId": 1876436,
+    "dateOfPublication": "2011 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-11-01",
+    "journal": {
+      "title": "Plant signaling & behavior",
+      "medlineAbbreviation": "Plant Signal Behav",
+      "isoabbreviation": "Plant Signal Behav",
+      "nlmid": "101291431",
+      "essn": "1559-2324",
+      "issn": "1559-2316"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "1855-1857",
+  "abstractText": "Extracellular purine nucleotides appear capable of regulating plant development, defence and stress responses by acting in part as agonists of plasma membrane calcium channels. Factors stimulating ATP release include wounding, osmotic stress and elicitors. Here we show that exogenous abscisic acid and L-glutamate can also cause ATP accumulation around Arabidopsis thaliana roots. Release of ADP from root epidermis would trigger ionotropic receptor-like activity in the plasma membrane, resulting in transient elevation of cytosolic free calcium. Root epidermal protoplasts (expressing aequorin as a cytosolic free calcium reporter) can support an extracellular ADP-induced cytosolic calcium elevation in the presence of an extracellular reductant. This confirms that ADP could elicit calcium-based responses distinct to those of ATP, which have been shown previously to involve production of extracellular reactive oxygen species.",
+  "affiliation": "Department of Plant Sciences, University of Cambridge, Cambridge, UK.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "article-commentary",
+      "Research Support, Non-U.S. Gov't",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Abscisic Acid",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glutamic Acid",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adenosine Diphosphate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adenosine Triphosphate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Signaling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Calcium Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Glutamic Acid",
+        "registryNumber": "3KX376GY7L"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      },
+      {
+        "name": "Adenosine Triphosphate",
+        "registryNumber": "8L70Q75FXE"
+      },
+      {
+        "name": "Adenosine Diphosphate",
+        "registryNumber": "61D2G4IYVH"
+      },
+      {
+        "name": "Abscisic Acid",
+        "registryNumber": "72S9A8J5GW"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.4161/psb.6.11.17014"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3329368"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3329368?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.4161/psb.6.11.17014"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 36,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2012-05-14",
+  "dateOfCreation": "2011-11-08",
+  "firstIndexDate": "2011-11-08",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2011-11-01",
+  "firstPublicationDate": "2011-11-01"
+}

@@ -1,0 +1,460 @@
+{
+  "id": "35788318",
+  "source": "MED",
+  "pmid": "35788318",
+  "pmcid": "PMC9487896",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9487896"
+    ]
+  },
+  "doi": "10.1093/glycob/cwac042",
+  "title": "Inhibition of SARS-CoV-2 wild-type (Wuhan-Hu-1) and Delta (B.1.617.2) strains by marine sulfated glycans.",
+  "authorString": "Dwivedi R, Sharma P, Farrag M, Kim SB, Fassero LA, Tandon R, Pomin VH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dwivedi R",
+        "firstName": "Rohini",
+        "lastName": "Dwivedi",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sharma P",
+        "firstName": "Poonam",
+        "lastName": "Sharma",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Farrag M",
+        "firstName": "Marwa",
+        "lastName": "Farrag",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7104-3815"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA."
+            },
+            {
+              "affiliation": "Department of Pharmacognosy, Faculty of Pharmacy, Assiut University, Assiut 71515, Egypt."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim SB",
+        "firstName": "Seon Beom",
+        "lastName": "Kim",
+        "initials": "SB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8015-1404"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fassero LA",
+        "firstName": "Lauren A",
+        "lastName": "Fassero",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA."
+            },
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            },
+            {
+              "affiliation": "Department of Medicine, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pomin VH",
+        "firstName": "Vitor H",
+        "lastName": "Pomin",
+        "initials": "VH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5015-8880"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA."
+            },
+            {
+              "affiliation": "Research Institute of Pharmaceutical Sciences, School of Pharmacy, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7104-3815"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8015-1404"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5015-8880"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "32",
+    "journalIssueId": 3427870,
+    "dateOfPublication": "2022 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-09-01",
+    "journal": {
+      "title": "Glycobiology",
+      "medlineAbbreviation": "Glycobiology",
+      "issn": "0959-6658",
+      "essn": "1460-2423",
+      "isoabbreviation": "Glycobiology",
+      "nlmid": "9104124"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "849-854",
+  "abstractText": "The Coronavirus disease pandemic has steered the global therapeutic research efforts toward the discovery of potential anti-severe acute respiratory syndrome coronavirus (SARS-CoV-2) molecules. The role of the viral spike glycoprotein (S-protein) has been clearly established in SARS-CoV-2 infection through its capacity to bind to the host cell surface heparan sulfate proteoglycan (HSPG) and angiotensin-converting enzyme-2. The antiviral strategies targeting these 2 virus receptors are currently under intense investigation. However, the rapid evolution of the SARS-CoV-2 genome has resulted in numerous mutations in the S-protein posing a significant challenge for the design of S-protein-targeted inhibitors. As an example, the 2 key mutations in the S-protein receptor-binding domain (RBD), L452R, and T478K in the SARS-CoV-2 Delta variant (B.1.617.2) confer tighter binding to the host epithelial cells. Marine sulfated glycans (MSGs) demonstrate excellent inhibitory activity against SARS-CoV-2 via competitive disruption of the S-protein RBD-HSPG interactions and thus have the potential to be developed into effective prophylactic and therapeutic molecules. In this study, 7 different MSGs were evaluated for their anti-SARS-CoV-2 activity in a virus entry assay utilizing a SARS-CoV-2 pseudovirus coated with S-protein of the wild-type (Wuhan-Hu-1) or the Delta (B.1.617.2) strain. Although all tested MSGs showed strong inhibitory activity against both strains, no correlations between MSG structural features and virus inhibition could be drawn. Nevertheless, the current study provides evidence for the maintenance of inhibitory activity of MSGs against evolving SARS-CoV-2 strains.",
+  "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, MS 38677, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Research Support, Non-U.S. Gov't",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "GM 1110",
+        "agency": "Ministry of Higher Education of the Arab Republic of Egypt",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM130460",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1R03NS110996-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DE031928",
+        "agency": "NIDCR NIH HHS",
+        "acronym": "DE",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R03 NS110996",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Mississippi",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1P20GM130460-01A1-7936",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1R01DE031928-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#80NSSC19K1603",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sulfates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Polysaccharides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Virus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Antiviral Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heparan Sulfate Proteoglycans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Virus Internalization",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spike Glycoprotein, Coronavirus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AI",
+              "qualifierName": "antagonists & inhibitors",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "SARS-CoV-2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Nuclear magnetic resonance",
+      "Sulfated Fucan",
+      "Fucosylated Chondroitin Sulfate",
+      "Viral Inhibition",
+      "Sars-cov-2"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Polysaccharides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sulfates",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antiviral Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Virus",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Heparan Sulfate Proteoglycans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Spike Glycoprotein, Coronavirus",
+        "registryNumber": "0"
+      },
+      {
+        "name": "spike protein, SARS-CoV-2",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://academic.oup.com/glycob/article-pdf/32/10/849/45940487/cwac042.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/glycob/cwac042"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9487896"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9487896?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 11,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-09-23",
+  "dateOfCreation": "2022-07-05",
+  "firstIndexDate": "2022-07-07",
+  "fullTextReceivedDate": "2022-09-23",
+  "dateOfRevision": "2023-01-27",
+  "firstPublicationDate": "2022-09-01"
+}

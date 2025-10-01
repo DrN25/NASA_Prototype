@@ -1,0 +1,238 @@
+{
+  "id": "32194611",
+  "source": "MED",
+  "pmid": "32194611",
+  "pmcid": "PMC7064724",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7064724"
+    ]
+  },
+  "doi": "10.3389/fpls.2020.00239",
+  "title": "Root Skewing-Associated Genes Impact the Spaceflight Response of <i>Arabidopsis thaliana</i>.",
+  "authorString": "Califar B, Sng NJ, Zupanska A, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Califar B",
+        "firstName": "Brandon",
+        "lastName": "Califar",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "The Genetics Institute, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Program in Genetics and Genomics, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sng NJ",
+        "firstName": "Natasha J",
+        "lastName": "Sng",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zupanska A",
+        "firstName": "Agata",
+        "lastName": "Zupanska",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "The Genetics Institute, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Program in Genetics and Genomics, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology and Research, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "The Genetics Institute, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Program in Genetics and Genomics, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2914986,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "239",
+  "abstractText": "The observation that plant roots skew in microgravity recently refuted the long-held conviction that skewing was a gravity-dependent phenomenon. Further, spaceflight root skewing suggests that specific root morphologies and cell wall remodeling systems may be important aspects of spaceflight physiological adaptation. However, connections between skewing, cell wall modification and spaceflight physiology are currently based on inferences rather than direct tests. Therefore, the Advanced Plant Experiments-03-2 (APEX-03-2) spaceflight study was designed to elucidate the contribution of two skewing- and cell wall-associated genes in Arabidopsis to root behavior and gene expression patterns in spaceflight, to assess whether interruptions of different skewing pathways affect the overall spaceflight-associated process. SPIRAL1 is a skewing-related protein implicated in directional cell expansion, and functions by regulating cortical microtubule dynamics. SKU5 is skewing-related glycosylphosphatidylinositol-anchored protein of the plasma membrane and cell wall implicated in stress response signaling. These two genes function in different cellular pathways that affect skewing on the Earth, and enable a test of the relevance of skewing pathways to spaceflight physiological adaptation. In this study, both <i>sku5</i> and <i>spr1</i> mutants showed different skewing behavior and markedly different patterns of gene expression in the spaceflight environment. The <i>spr1</i> mutant showed fewer differentially expressed genes than its Col-0 wild-type, whereas <i>sku5</i> showed considerably more than its WS wild-type. Developmental age played a substantial role in spaceflight acclimation in all genotypes, but particularly in <i>sku5</i> plants, where spaceflight 4d seedlings had almost 10-times as many highly differentially expressed genes as the 8d seedlings. These differences demonstrated that the two skewing pathways represented by <i>SKU5</i> and <i>SPR1</i> have unique and opposite contributions to physiological adaptation to spaceflight. The <i>spr1</i> response is less intense than wild type, suggesting that the loss of SPR1 positively impacts spaceflight adaptation. Conversely, the intensity of the <i>sku5</i> responses suggests that the loss of SKU5 initiates a much more complex, deeper and more stress related response to spaceflight. This suggests that proper SKU5 function is important to spaceflight adaptation.",
+  "affiliation": "Horticultural Sciences, University of Florida, Gainesville, FL, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Root",
+      "Abiotic stress",
+      "Acclimation",
+      "Spaceflight",
+      "Transcriptomics",
+      "Skewing",
+      "Physiological Adaptation"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2020.00239"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7064724"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7064724?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 26,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCreation": "2020-03-21",
+  "firstIndexDate": "2020-03-21",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2023-01-06",
+  "electronicPublicationDate": "2020-03-04",
+  "firstPublicationDate": "2020-03-04"
+}

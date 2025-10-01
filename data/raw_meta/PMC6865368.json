@@ -1,0 +1,269 @@
+{
+  "id": "31590144",
+  "source": "MED",
+  "pmid": "31590144",
+  "pmcid": "PMC6865368",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6865368"
+    ]
+  },
+  "doi": "10.1530/ec-19-0359",
+  "title": "Thermoneutral housing attenuates premature cancellous bone loss in male C57BL/6J mice.",
+  "authorString": "Martin SA, Philbrick KA, Wong CP, Olson DA, Branscum AJ, Jump DB, Marik CK, DenHerder JM, Sargent JL, Turner RT, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Martin SA",
+        "firstName": "Stephen A",
+        "lastName": "Martin",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "Kenneth A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jump DB",
+        "firstName": "Donald B",
+        "lastName": "Jump",
+        "initials": "DB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Nutrition and Diabetes Research Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Marik CK",
+        "firstName": "Charles K",
+        "lastName": "Marik",
+        "initials": "CK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "DenHerder JM",
+        "firstName": "Jonathan M",
+        "lastName": "DenHerder",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Carlson College of Veterinary Medicine, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sargent JL",
+        "firstName": "Jennifer L",
+        "lastName": "Sargent",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Carlson College of Veterinary Medicine, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "8",
+    "journalIssueId": 2877815,
+    "dateOfPublication": "2019 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-11-01",
+    "journal": {
+      "title": "Endocrine connections",
+      "medlineAbbreviation": "Endocr Connect",
+      "isoabbreviation": "Endocr Connect",
+      "nlmid": "101598413",
+      "essn": "2049-3614",
+      "issn": "2049-3614"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "1455-1467",
+  "abstractText": "Mice are a commonly used model to investigate aging-related bone loss but, in contrast to humans, mice exhibit cancellous bone loss prior to skeletal maturity. The mechanisms mediating premature bone loss are not well established. However, our previous work in female mice suggests housing temperature is a critical factor. Premature cancellous bone loss was prevented in female C57BL/6J mice by housing the animals at thermoneutral temperature (where basal rate of energy production is at equilibrium with heat loss). In the present study, we determined if the protective effects of thermoneutral housing extend to males. Male C57BL/6J mice were housed at standard room temperature (22°C) or thermoneutral (32°C) conditions from 5 (rapidly growing) to 16 (slowly growing) weeks of age. Mice housed at room temperature exhibited reductions in cancellous bone volume fraction in distal femur metaphysis and fifth lumbar vertebra; these effects were abolished at thermoneutral conditions. Mice housed at thermoneutral temperature had higher levels of bone formation in distal femur (based on histomorphometry) and globally (serum osteocalcin), and lower global levels of bone resorption (serum C-terminal telopeptide of type I collagen) compared to mice housed at room temperature. Thermoneutral housing had no impact on bone marrow adiposity but resulted in higher abdominal white adipose tissue and serum leptin. The overall magnitude of room temperature housing-induced cancellous bone loss did not differ between male (current study) and female (published data) mice. These findings highlight housing temperature as a critical experimental variable in studies using mice of either sex to investigate aging-related changes in bone metabolism.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 DK112360",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Metabolism",
+      "Thermogenesis",
+      "Animal Models",
+      "Bone Formation And Resorption",
+      "Sympathetic Signaling"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/EC-19-0359"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6865368"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6865368?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 25,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-10-08",
+  "firstIndexDate": "2019-10-08",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-28",
+  "firstPublicationDate": "2019-11-01"
+}

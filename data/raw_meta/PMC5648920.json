@@ -1,0 +1,178 @@
+{
+  "id": "28821547",
+  "source": "MED",
+  "pmid": "28821547",
+  "pmcid": "PMC5648920",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5648920"
+    ]
+  },
+  "doi": "10.1128/aem.01584-17",
+  "title": "Cultivation in Space Flight Produces Minimal Alterations in the Susceptibility of Bacillus subtilis Cells to 72 Different Antibiotics and Growth-Inhibiting Compounds.",
+  "authorString": "Morrison MD, Fajardo-Cavazos P, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Morrison MD",
+        "firstName": "Michael D",
+        "lastName": "Morrison",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1603-4574"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fajardo-Cavazos P",
+        "firstName": "Patricia",
+        "lastName": "Fajardo-Cavazos",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, Florida, USA WLN@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1603-4574"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "21",
+    "volume": "83",
+    "journalIssueId": 2609071,
+    "dateOfPublication": "2017 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-11-01",
+    "journal": {
+      "title": "Applied and environmental microbiology",
+      "medlineAbbreviation": "Appl Environ Microbiol",
+      "isoabbreviation": "Appl Environ Microbiol",
+      "nlmid": "7605801",
+      "essn": "1098-5336",
+      "issn": "0099-2240"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e01584-17",
+  "abstractText": "Past results have suggested that bacterial antibiotic susceptibility is altered during space flight. To test this notion, <i>Bacillus subtilis</i> cells were cultivated in matched hardware, medium, and environmental conditions either in space flight microgravity on the International Space Station, termed flight (FL) samples, or at Earth-normal gravity, termed ground control (GC) samples. The susceptibility of FL and GC samples was compared to 72 antibiotics and growth-inhibitory compounds using the Omnilog phenotype microarray (PM) system. Only 9 compounds were identified by PM screening as exhibiting significant differences (<i>P</i> < 0.05, Student's <i>t</i> test) in FL versus GC samples: 6-mercaptopurine, cesium chloride, enoxacin, lomefloxacin, manganese(II) chloride, nalidixic acid, penimepicycline, rolitetracycline, and trifluoperazine. Testing of the same compounds by standard broth dilution assay did not reveal statistically significant differences in the 50% inhibitory concentrations (IC<sub>50</sub>s) between FL and GC samples. The results indicate that the susceptibility of <i>B. subtilis</i> cells to a wide range of antibiotics and growth inhibitors is not dramatically altered by space flight.<b>IMPORTANCE</b> This study addresses a major concern of mission planners for human space flight, that bacteria accompanying astronauts on long-duration missions might develop a higher level of resistance to antibiotics due to exposure to the space flight environment. The results of this study do not support that notion.",
+  "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, Florida, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX14AT38G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bacillus subtilis",
+      "Space flight",
+      "Phenotype",
+      "International Space Station",
+      "Antibiotic Profiling"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AEM.01584-17"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5648920"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5648920?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aem.01584-17"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 11,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-08-20",
+  "firstIndexDate": "2017-08-21",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2019-11-20",
+  "electronicPublicationDate": "2017-10-17",
+  "firstPublicationDate": "2017-10-17",
+  "embargoDate": "2018-04-17"
+}

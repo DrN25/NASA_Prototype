@@ -1,0 +1,254 @@
+{
+  "id": "38314043",
+  "source": "MED",
+  "pmid": "38314043",
+  "pmcid": "PMC10831389",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10831389"
+    ]
+  },
+  "doi": "10.1016/j.smhs.2023.09.002",
+  "title": "Sex differences in muscle health in simulated micro- and partial-gravity environments in rats.",
+  "authorString": "Rosa-Caldwell ME, Mortreux M, Wadhwa A, Kaiser UB, Sung DM, Bouxsein ML, Rutkove SB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rosa-Caldwell ME",
+        "firstName": "Megan E",
+        "lastName": "Rosa-Caldwell",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA."
+            },
+            {
+              "affiliation": "Department of Nutrition and Food Sciences, University of Rhode Island, Kingston, RI, 02881, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wadhwa A",
+        "firstName": "Anna",
+        "lastName": "Wadhwa",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5776-4333"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kaiser UB",
+        "firstName": "Ursula B",
+        "lastName": "Kaiser",
+        "initials": "UB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Endocrinology, Diabetes and Hypertension, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sung DM",
+        "firstName": "Dong-Min",
+        "lastName": "Sung",
+        "initials": "DM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center and Harvard Medical School, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove SB",
+        "firstName": "Seward B",
+        "lastName": "Rutkove",
+        "initials": "SB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5776-4333"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "5",
+    "journalIssueId": 3708538,
+    "dateOfPublication": "2023 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-12-01",
+    "journal": {
+      "title": "Sports medicine and health science",
+      "medlineAbbreviation": "Sports Med Health Sci",
+      "issn": "2666-3376",
+      "essn": "2666-3376",
+      "isoabbreviation": "Sports Med Health Sci",
+      "nlmid": "101777807"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "319-328",
+  "abstractText": "Skeletal muscle size and strength are important for overall health for astronauts. However, how male and female muscle may respond differently to micro- and partial-gravity environments is not fully understood. The purpose of this study was to determine how biological sex and sex steroid hormones influence the progression of muscle atrophy after long term exposure to micro and partial gravity environments in male and female rats. Male and female Fisher rats (<i>n</i> ​= ​120) underwent either castration/ovariectomy or sham surgeries. After two weeks recovery, animals were divided into microgravity (0g), partial-gravity (40% of weight bearing, 0.4g), or full weight bearing (1g) interventions for 28 days. Measurements of muscle size and strength were evaluated prior to and after interventions. At 0g, females lost more dorsiflexion strength, plantar flexion strength, and other metrics of muscle size compared to males; castration/ovariectomy did not influence these differences. Additionally, at 0.4g, females lost more dorsiflexion strength, plantar flexion strength, and other metrics of muscle strength compared to males; castration/ovariectomy did not influence these differences. Females have greater musculoskeletal aberrations during exposure to both microgravity and partial-gravity environments; these differences are not dependent on the presence of sex steroid hormones. Correspondingly, additional interventions may be necessary to mitigate musculoskeletal loss in female astronauts to protect occupational and overall health.",
+  "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center and Harvard Medical School, 330 Brookline Avenue, Boston, MA, 02215, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R37 HD019938",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM007753",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM144273",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Sex differences",
+      "atrophy",
+      "Muscle Strength",
+      "Dorsiflexion",
+      "Plantar Flexion"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.smhs.2023.09.002"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.smhs.2023.09.002"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10831389"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10831389?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-02-05",
+  "firstIndexDate": "2024-02-05",
+  "fullTextReceivedDate": "2024-02-03",
+  "dateOfRevision": "2024-04-26",
+  "electronicPublicationDate": "2023-09-12",
+  "firstPublicationDate": "2023-09-12"
+}

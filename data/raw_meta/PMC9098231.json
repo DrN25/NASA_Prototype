@@ -1,0 +1,532 @@
+{
+  "id": "30539259",
+  "source": "MED",
+  "pmid": "30539259",
+  "pmcid": "PMC9098231",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9098231"
+    ]
+  },
+  "doi": "10.1007/s00253-018-9525-0",
+  "title": "International Space Station conditions alter genomics, proteomics, and metabolomics in Aspergillus nidulans.",
+  "authorString": "Romsdahl J, Blachowicz A, Chiang AJ, Chiang YM, Masonjones S, Yaegashi J, Countryman S, Karouia F, Kalkum M, Stajich JE, Venkateswaran K, Wang CCC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Romsdahl J",
+        "firstName": "Jillian",
+        "lastName": "Romsdahl",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blachowicz A",
+        "firstName": "Adriana",
+        "lastName": "Blachowicz",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA."
+            },
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA, 91101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chiang AJ",
+        "firstName": "Abby J",
+        "lastName": "Chiang",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Imaging and Therapy, Beckman Research Institute of City of Hope, 1500 East Duarte Road, Duarte, CA, 91010, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chiang YM",
+        "firstName": "Yi-Ming",
+        "lastName": "Chiang",
+        "initials": "YM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Masonjones S",
+        "firstName": "Sawyer",
+        "lastName": "Masonjones",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Plant Pathology and Institute of Integrative Genome Biology, University of California-Riverside, 900 University Avenue, Riverside, CA, 92521, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yaegashi J",
+        "firstName": "Junko",
+        "lastName": "Yaegashi",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Countryman S",
+        "firstName": "Stefanie",
+        "lastName": "Countryman",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, University of Colorado, 429 UCB, Boulder, CO, 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, MS-239-4, Moffett Field, Mountain View, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, School of Pharmacy, University of California San Francisco, 600 16th Street, San Francisco, CA, 94143, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalkum M",
+        "firstName": "Markus",
+        "lastName": "Kalkum",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9506-671X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Imaging and Therapy, Beckman Research Institute of City of Hope, 1500 East Duarte Road, Duarte, CA, 91010, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stajich JE",
+        "firstName": "Jason E",
+        "lastName": "Stajich",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7591-0020"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Plant Pathology and Institute of Integrative Genome Biology, University of California-Riverside, 900 University Avenue, Riverside, CA, 92521, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA, 91101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang CCC",
+        "firstName": "Clay C C",
+        "lastName": "Wang",
+        "initials": "CCC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA. clayw@usc.edu."
+            },
+            {
+              "affiliation": "Department of Chemistry, College of Letters, Arts, and Sciences, University of Southern California, 3551 Trousdale Pkwy, Los Angeles, CA, 90089, USA. clayw@usc.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7591-0020"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9506-671X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "103",
+    "journalIssueId": 2784199,
+    "dateOfPublication": "2019 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-02-01",
+    "journal": {
+      "title": "Applied microbiology and biotechnology",
+      "medlineAbbreviation": "Appl Microbiol Biotechnol",
+      "issn": "0175-7598",
+      "essn": "1432-0614",
+      "isoabbreviation": "Appl Microbiol Biotechnol",
+      "nlmid": "8406612"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "1363-1377",
+  "abstractText": "The first global genomic, proteomic, and secondary metabolomic characterization of the filamentous fungus Aspergillus nidulans following growth onboard the International Space Station (ISS) is reported. The investigation included the A. nidulans wild-type and three mutant strains, two of which were genetically engineered to enhance secondary metabolite production. Whole genome sequencing revealed that ISS conditions altered the A. nidulans genome in specific regions. In strain CW12001, which features overexpression of the secondary metabolite global regulator laeA, ISS conditions induced the loss of the laeA stop codon. Differential expression of proteins involved in stress response, carbohydrate metabolic processes, and secondary metabolite biosynthesis was also observed. ISS conditions significantly decreased prenyl xanthone production in the wild-type strain and increased asperthecin production in LO1362 and CW12001, which are deficient in a major DNA repair mechanism. These data provide valuable insights into the adaptation mechanism of A. nidulans to spacecraft environments.",
+  "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, 1985 Zonal Avenue, Rm 406A, Los Angeles, CA, 90089-9121, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2012 Space Biology NNH12ZTT001N grant nos. 19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 OD016290",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA033572",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2012 Space Biology NNH12ZTT001N grant nos. 19-12829-26",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aspergillus nidulans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anthraquinones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Xanthones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environment"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Fungal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genes, Fungal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbohydrate Metabolism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metabolomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Secondary Metabolism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Proteomics",
+      "Genomics",
+      "Metabolomics",
+      "Aspergillus nidulans",
+      "International Space Station"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anthraquinones",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Xanthones",
+        "registryNumber": "0"
+      },
+      {
+        "name": "xanthone",
+        "registryNumber": "9749WEV0CA"
+      },
+      {
+        "name": "asperthecin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00253-018-9525-0"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9098231"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9098231?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00253-018-9525-0"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PRIDE"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1065202",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "gca",
+      "pxd"
+    ]
+  },
+  "dateOfCompletion": "2019-05-30",
+  "dateOfCreation": "2018-12-13",
+  "firstIndexDate": "2018-12-13",
+  "fullTextReceivedDate": "2022-05-14",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2018-12-12",
+  "firstPublicationDate": "2018-12-12"
+}

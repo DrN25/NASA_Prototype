@@ -1,0 +1,194 @@
+{
+  "id": "28649627",
+  "source": "MED",
+  "pmid": "28649627",
+  "pmcid": "PMC5460236",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5460236"
+    ]
+  },
+  "doi": "10.1038/s41526-016-0002-8",
+  "title": "From the bench to exploration medicine: NASA life sciences translational research for human exploration and habitation missions.",
+  "authorString": "Alwood JS, Ronca AE, Mains RC, Shelhamer MJ, Smith JD, Goodwin TJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca AE",
+        "firstName": "April E",
+        "lastName": "Ronca",
+        "initials": "AE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA USA."
+            },
+            {
+              "affiliation": "Wake Forest School of Medicine, Winston-Salem, NC USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mains RC",
+        "firstName": "Richard C",
+        "lastName": "Mains",
+        "initials": "RC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mains Associates, Berkeley, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shelhamer MJ",
+        "firstName": "Mark J",
+        "lastName": "Shelhamer",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Human Research Program, NASA Johnson Space Center, Houston, TX USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith JD",
+        "firstName": "Jeffrey D",
+        "lastName": "Smith",
+        "initials": "JD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goodwin TJ",
+        "firstName": "Thomas J",
+        "lastName": "Goodwin",
+        "initials": "TJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "3",
+    "journalIssueId": 2570793,
+    "dateOfPublication": "2017 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "5",
+  "abstractText": "NASA's Space Biology and Human Research Program entities have recently spearheaded communications both internally and externally to coordinate the agency's translational research efforts. In this paper, we strongly advocate for translational research at NASA, provide recent examples of NASA sponsored early-stage translational research, and discuss options for a path forward. Our overall objective is to help in stimulating a collaborative research across multiple disciplines and entities that, working together, will more effectively and more rapidly achieve NASA's goals for human spaceflight.",
+  "affiliation": "Space BioSciences Division, NASA Ames Research Center, Moffett Field, CA USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-016-0002-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5460236"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5460236?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-06-27",
+  "firstIndexDate": "2017-06-26",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2017-01-12",
+  "firstPublicationDate": "2017-01-12"
+}

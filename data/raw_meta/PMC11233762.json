@@ -1,0 +1,213 @@
+{
+  "id": "38989048",
+  "source": "MED",
+  "pmid": "38989048",
+  "pmcid": "PMC11233762",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11233762"
+    ]
+  },
+  "doi": "10.3389/fphys.2024.1417719",
+  "title": "Upregulation of <i>Amy1</i> in the salivary glands of mice exposed to a lunar gravity environment using the multiple artificial gravity research system.",
+  "authorString": "Ouchi T, Kono K, Satou R, Kurashima R, Yamaguchi K, Kimura M, Shibukawa Y.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ouchi T",
+        "firstName": "Takehito",
+        "lastName": "Ouchi",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kono K",
+        "firstName": "Kyosuke",
+        "lastName": "Kono",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Satou R",
+        "firstName": "Ryouichi",
+        "lastName": "Satou",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3609-3881"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Epidemiology and Public Health, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kurashima R",
+        "firstName": "Ryuya",
+        "lastName": "Kurashima",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yamaguchi K",
+        "firstName": "Koji",
+        "lastName": "Yamaguchi",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NeSTRA (Next-Generation Space System Technology Research Association), Yokohama, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kimura M",
+        "firstName": "Maki",
+        "lastName": "Kimura",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shibukawa Y",
+        "firstName": "Yoshiyuki",
+        "lastName": "Shibukawa",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3609-3881"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "15",
+    "journalIssueId": 3703727,
+    "dateOfPublication": "2024 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Frontiers in physiology",
+      "medlineAbbreviation": "Front Physiol",
+      "isoabbreviation": "Front Physiol",
+      "nlmid": "101549006",
+      "essn": "1664-042X",
+      "issn": "1664-042X"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1417719",
+  "abstractText": "<b>Introduction:</b> Space is a unique environment characterized by isolation from community life and exposure to circadian misalignment, microgravity, and space radiation. These multiple differences from those experienced on the earth may cause systemic and local tissue stress. Autonomic nerves, including sympathetic and parasympathetic nerves, regulate functions in multiple organs. Saliva is secreted from the salivary gland, which is regulated by autonomic nerves, and plays several important roles in the oral cavity and digestive processes. The balance of the autonomic nervous system in the seromucous glands, such as the submandibular glands, precisely controls serous and mucous saliva. Psychological stress, radiation damage, and other triggers can cause an imbalance in salivary secretion systems. A previous study reported that amylase is a stress marker in behavioral medicine and space flight crews; however, the detailed mechanisms underlying amylase regulation in the space environment are still unknown. <b>Methods:</b> In this study, we aimed to elucidate how lunar gravity (1/6 <i>g</i>) changes mRNA expression patterns in the salivary gland. Using a multiple artificial gravity research system during space flight in the International Space Station, we studied the effects of two different gravitational levels, lunar and Earth gravity, on the submandibular glands of mice. All mice survived, returned to Earth from space, and their submandibular glands were collected 2 days after landing. <b>Results:</b> We found that lunar gravity induced the expression of the salivary amylase gene <i>Amy1</i>; however, no increase in <i>Aqp5</i> and <i>Ano1</i>, which regulate water secretion, was observed. In addition, genes involved in the exocrine system, such as vesicle-associated membrane protein 8 (<i>Vamp8</i>) and small G proteins, including <i>Rap1</i> and <i>Rab</i> families, were upregulated under lunar gravity. <b>Conclusion:</b> These results imply that lunar gravity upregulates salivary amylase secretion via <i>Rap</i>/<i>Rab</i> signaling and exocytosis via <i>Vamp8</i>. Our study highlights <i>Amy1</i> as a potential candidate marker for stress regulation in salivary glands in the lunar gravity environment.",
+  "affiliation": "Department of Physiology, Tokyo Dental College, Tokyo, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microarray",
+      "Salivary gland",
+      "Lunar Gravity",
+      "Small G Protein",
+      "Amy1"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fphys.2024.1417719"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11233762"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11233762?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-07-11",
+  "firstIndexDate": "2024-07-11",
+  "fullTextReceivedDate": "2024-07-12",
+  "dateOfRevision": "2024-07-12",
+  "electronicPublicationDate": "2024-06-26",
+  "firstPublicationDate": "2024-06-26"
+}

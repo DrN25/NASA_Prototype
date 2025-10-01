@@ -1,0 +1,885 @@
+{
+  "id": "33947809",
+  "source": "MED",
+  "pmid": "33947809",
+  "pmcid": "PMC8269219",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8269219"
+    ]
+  },
+  "doi": "10.1128/msystems.00273-21",
+  "title": "Correction for Vangay et al., \"Microbiome Metadata Standards: Report of the National Microbiome Data Collaborative's Workshop and Follow-On Activities\".",
+  "authorString": "Vangay P, Burgin J, Johnston A, Beck KL, Berrios DC, Blumberg K, Canon S, Chain P, Chandonia JM, Christianson D, Costes SV, Damerow J, Duncan WD, Dundore-Arias JP, Fagnan K, Galazka JM, Gibbons SM, Hays D, Hervey J, Hu B, Hurwitz BL, Jaiswal P, Joachimiak MP, Kinkel L, Ladau J, Martin SL, McCue LA, Miller K, Mouncey N, Mungall C, Pafilis E, Reddy TBK, Richardson L, Roux S, Schriml LM, Shaffer JP, Sundaramurthi JC, Thompson LR, Timme RE, Zheng J, Wood-Charlson EM, Eloe-Fadrosh EA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vangay P",
+        "firstName": "Pajau",
+        "lastName": "Vangay",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9231-0692"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Burgin J",
+        "firstName": "Josephine",
+        "lastName": "Burgin",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9818-1094"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Johnston A",
+        "firstName": "Anjanette",
+        "lastName": "Johnston",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Center for Biotechnology Information, National Library of Medicine, National Institutes of Health, Bethesda, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beck KL",
+        "firstName": "Kristen L",
+        "lastName": "Beck",
+        "initials": "KL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4603-0235"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "IBM Almaden Research Center, San Jose, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Berrios DC",
+        "firstName": "Daniel C",
+        "lastName": "Berrios",
+        "initials": "DC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4312-9552"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blumberg K",
+        "firstName": "Kai",
+        "lastName": "Blumberg",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3410-4655"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biosystems Engineering Department, University of Arizona, Tucson, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Canon S",
+        "firstName": "Shane",
+        "lastName": "Canon",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chain P",
+        "firstName": "Patrick",
+        "lastName": "Chain",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3949-3634"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Los Alamos National Laboratory, Los Alamos, New Mexico, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chandonia JM",
+        "firstName": "John-Marc",
+        "lastName": "Chandonia",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5153-9079"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Christianson D",
+        "firstName": "Danielle",
+        "lastName": "Christianson",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Damerow J",
+        "firstName": "Joan",
+        "lastName": "Damerow",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Duncan WD",
+        "firstName": "William D",
+        "lastName": "Duncan",
+        "initials": "WD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dundore-Arias JP",
+        "firstName": "Jose Pablo",
+        "lastName": "Dundore-Arias",
+        "initials": "JP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4944-0125"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "California State University, Monterey Bay, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fagnan K",
+        "firstName": "Kjiersten",
+        "lastName": "Fagnan",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4153-0249"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gibbons SM",
+        "firstName": "Sean M",
+        "lastName": "Gibbons",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8724-7916"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Systems Biology, Seattle, Washington, USA."
+            },
+            {
+              "affiliation": "Department of Bioengineering, University of Washington, Seattle, Washington, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hays D",
+        "firstName": "David",
+        "lastName": "Hays",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hervey J",
+        "firstName": "Judson",
+        "lastName": "Hervey",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3285-6754"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Bio/Molecular Science & Engineering, Naval Research Laboratory, Washington, DC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hu B",
+        "firstName": "Bin",
+        "lastName": "Hu",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0278-8466"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Los Alamos National Laboratory, Los Alamos, New Mexico, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hurwitz BL",
+        "firstName": "Bonnie L",
+        "lastName": "Hurwitz",
+        "initials": "BL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8699-957X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biosystems Engineering Department, University of Arizona, Tucson, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaiswal P",
+        "firstName": "Pankaj",
+        "lastName": "Jaiswal",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1005-8383"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Oregon State University, Corvallis, Oregon, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Joachimiak MP",
+        "firstName": "Marcin P",
+        "lastName": "Joachimiak",
+        "initials": "MP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kinkel L",
+        "firstName": "Linda",
+        "lastName": "Kinkel",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Pathology, University of Minnesota, St. Paul, Minnesota, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ladau J",
+        "firstName": "Joshua",
+        "lastName": "Ladau",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Martin SL",
+        "firstName": "Stanton L",
+        "lastName": "Martin",
+        "initials": "SL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Oak Ridge National Laboratory, Oak Ridge, Tennessee, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McCue LA",
+        "firstName": "Lee Ann",
+        "lastName": "McCue",
+        "initials": "LA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4456-517X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pacific Northwest National Laboratory, Richland, Washington, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller K",
+        "firstName": "Kayd",
+        "lastName": "Miller",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0798-6605"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mouncey N",
+        "firstName": "Nigel",
+        "lastName": "Mouncey",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mungall C",
+        "firstName": "Chris",
+        "lastName": "Mungall",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pafilis E",
+        "firstName": "Evangelos",
+        "lastName": "Pafilis",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5079-0125"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Marine Biology Biotechnology and Aquaculture, Hellenic Centre for Marine Research, Heraklion, Crete, Greece."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reddy TBK",
+        "firstName": "T B K",
+        "lastName": "Reddy",
+        "initials": "TBK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0871-5567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richardson L",
+        "firstName": "Lorna",
+        "lastName": "Richardson",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3655-5660"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "European Molecular Biology Laboratory, European Bioinformatics Institute, Wellcome Genome Campus, Hinxton, Cambridge, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roux S",
+        "firstName": "Simon",
+        "lastName": "Roux",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5831-5895"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Energy Joint Genome Institute, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schriml LM",
+        "firstName": "Lynn M",
+        "lastName": "Schriml",
+        "initials": "LM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Maryland School of Medicine, Institute for Genome Sciences, Baltimore, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shaffer JP",
+        "firstName": "Justin P",
+        "lastName": "Shaffer",
+        "initials": "JP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9371-6336"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, School of Medicine, University of California, San Diego, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sundaramurthi JC",
+        "firstName": "Jagadish Chandrabose",
+        "lastName": "Sundaramurthi",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6670-9157"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thompson LR",
+        "firstName": "Luke R",
+        "lastName": "Thompson",
+        "initials": "LR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3911-1280"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Northern Gulf Institute, Mississippi State University, Mississippi State, Mississippi, USA."
+            },
+            {
+              "affiliation": "Ocean Chemistry and Ecosystems Division, Atlantic Oceanographic and Meteorological Laboratory, National Oceanic and Atmospheric Administration, Miami, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Timme RE",
+        "firstName": "Ruth E",
+        "lastName": "Timme",
+        "initials": "RE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9705-5897"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "US Food and Drug Administration, Center for Food Safety and Applied Nutrition, College Park, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zheng J",
+        "firstName": "Jie",
+        "lastName": "Zheng",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2999-0103"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, Pennsylvania, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood-Charlson EM",
+        "firstName": "Elisha M",
+        "lastName": "Wood-Charlson",
+        "initials": "EM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9557-7715"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Eloe-Fadrosh EA",
+        "firstName": "Emiley A",
+        "lastName": "Eloe-Fadrosh",
+        "initials": "EA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8162-1276"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA eaeloefadrosh@lbl.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5079-0125"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8699-957X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9557-7715"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0278-8466"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0798-6605"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0871-5567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1005-8383"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2999-0103"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3410-4655"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3655-5660"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3911-1280"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4153-0249"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4603-0235"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4944-0125"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5153-9079"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5831-5895"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6670-9157"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8162-1276"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8724-7916"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9231-0692"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9371-6336"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9705-5897"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9818-1094"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3285-6754"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3949-3634"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4312-9552"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4456-517X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "6",
+    "journalIssueId": 3165131,
+    "dateOfPublication": "2021 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-05-01",
+    "journal": {
+      "title": "mSystems",
+      "medlineAbbreviation": "mSystems",
+      "issn": "2379-5077",
+      "essn": "2379-5077",
+      "isoabbreviation": "mSystems",
+      "nlmid": "101680636"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "e00273-21",
+  "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/mSystems.00273-21"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8269219"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8269219?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "33622857",
+        "source": "MED",
+        "reference": "mSystems. 2021 Feb 23;6(1):e01194-20. doi: 10.1128/mSystems.01194-20",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "N",
+  "hasTextMinedTerms": "N",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-05-05",
+  "firstIndexDate": "2021-05-06",
+  "fullTextReceivedDate": "2021-08-04",
+  "dateOfRevision": "2021-08-03",
+  "electronicPublicationDate": "2021-05-04",
+  "firstPublicationDate": "2021-05-04"
+}

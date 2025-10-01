@@ -1,0 +1,418 @@
+{
+  "id": "35999570",
+  "source": "MED",
+  "pmid": "35999570",
+  "pmcid": "PMC9400218",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9400218"
+    ]
+  },
+  "doi": "10.1186/s40168-022-01332-w",
+  "title": "Machine learning algorithm to characterize antimicrobial resistance associated with the International Space Station surface microbiome.",
+  "authorString": "Madrigal P, Singh NK, Wood JM, Gaudioso E, Hernández-Del-Olmo F, Mason CE, Venkateswaran K, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Madrigal P",
+        "firstName": "Pedro",
+        "lastName": "Madrigal",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1959-8199"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jeffrey Cheah Biomedical Centre, Wellcome-MRC Cambridge Stem Cell Institute, University of Cambridge, Cambridge Biomedical Campus, Puddicombe Way, Cambridge, CB2 0AW, UK. pmadrigal@ebi.ac.uk."
+            },
+            {
+              "affiliation": "Present Address: European Molecular Biology Laboratory, European Bioinformatics Institute, EMBL-EBI, Hinxton, CB10 1SD, UK. pmadrigal@ebi.ac.uk."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gaudioso E",
+        "firstName": "Elena",
+        "lastName": "Gaudioso",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Artificial Intelligence, Computer Science School, Universidad Nacional de Educación a Distancia (UNED), 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hernández-Del-Olmo F",
+        "firstName": "Félix",
+        "lastName": "Hernández-Del-Olmo",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Artificial Intelligence, Computer Science School, Universidad Nacional de Educación a Distancia (UNED), 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, 02142, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1959-8199"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3400716,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "134",
+  "abstractText": "<h4>Background</h4>Antimicrobial resistance (AMR) has a detrimental impact on human health on Earth and it is equally concerning in other environments such as space habitat due to microgravity, radiation and confinement, especially for long-distance space travel. The International Space Station (ISS) is ideal for investigating microbial diversity and virulence associated with spaceflight. The shotgun metagenomics data of the ISS generated during the Microbial Tracking-1 (MT-1) project and resulting metagenome-assembled genomes (MAGs) across three flights in eight different locations during 12 months were used in this study. The objective of this study was to identify the AMR genes associated with whole genomes of 226 cultivable strains, 21 shotgun metagenome sequences, and 24 MAGs retrieved from the ISS environmental samples that were treated with propidium monoazide (PMA; viable microbes).<h4>Results</h4>We have analyzed the data using a deep learning model, allowing us to go beyond traditional cut-offs based only on high DNA sequence similarity and extending the catalog of AMR genes. Our results in PMA treated samples revealed AMR dominance in the last flight for Kalamiella piersonii, a bacteria related to urinary tract infection in humans. The analysis of 226 pure strains isolated from the MT-1 project revealed hundreds of antibiotic resistance genes from many isolates, including two top-ranking species that corresponded to strains of Enterobacter bugandensis and Bacillus cereus. Computational predictions were experimentally validated by antibiotic resistance profiles in these two species, showing a high degree of concordance. Specifically, disc assay data confirmed the high resistance of these two pathogens to various beta-lactam antibiotics.<h4>Conclusion</h4>Overall, our computational predictions and validation analyses demonstrate the advantages of machine learning to uncover concealed AMR determinants in metagenomics datasets, expanding the understanding of the ISS environmental microbiomes and their pathogenic potential in humans. Video Abstract.",
+  "affiliation": "Jeffrey Cheah Biomedical Centre, Wellcome-MRC Cambridge Stem Cell Institute, University of Cambridge, Cambridge Biomedical Campus, Puddicombe Way, Cambridge, CB2 0AW, UK. pmadrigal@ebi.ac.uk.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0883",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX16AO69A (T-0404)",
+        "agency": "The Translational Research Institute for Space Health through NASA Cooperative Agreement",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AH50G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX17AB26G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Space Biology NNH12ZTT001N grant no. 19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI151059",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 DA053941",
+        "agency": "NIDA NIH HHS",
+        "acronym": "DA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000131202/20/NL/PG/pt",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Bacterial Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drug Resistance, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Algorithms"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Machine Learning"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "ISS",
+      "Antibiotic Resistance",
+      "Machine Learning",
+      "Metagenomics",
+      "Microbiome",
+      "Ngs",
+      "Built-environment",
+      "Microbial Tracking-1",
+      "Space Omics"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Bacterial Agents",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-022-01332-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9400218"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9400218?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR452195",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 22,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2022-08-25",
+  "dateOfCreation": "2022-08-23",
+  "firstIndexDate": "2022-08-24",
+  "fullTextReceivedDate": "2022-08-27",
+  "dateOfRevision": "2024-09-03",
+  "electronicPublicationDate": "2022-08-24",
+  "firstPublicationDate": "2022-08-24"
+}

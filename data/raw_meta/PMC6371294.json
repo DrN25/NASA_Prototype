@@ -1,0 +1,218 @@
+{
+  "id": "30815061",
+  "source": "MED",
+  "pmid": "30815061",
+  "pmcid": "PMC6371294",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6371294"
+    ]
+  },
+  "title": "FAIRness and Usability for Open-access Omics Data Systems.",
+  "authorString": "Berrios DC, Beheshti A, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Berrios DC",
+        "firstName": "Daniel C",
+        "lastName": "Berrios",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "2018",
+    "journalIssueId": 2786801,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+      "medlineAbbreviation": "AMIA Annu Symp Proc",
+      "isoabbreviation": "AMIA Annu Symp Proc",
+      "nlmid": "101209213",
+      "essn": "1942-597X"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "232-241",
+  "abstractText": "Omics data sharing is crucial to the biological research community, and the last decade or two has seen a huge rise in collaborative analysis systems, databases, and knowledge bases for omics and other systems biology data. We assessed the \"FAIRness\" of NASA's GeneLab Data Systems (GLDS) along with four similar kinds of systems in the research omics data domain, using 14 FAIRness metrics. The range of overall FAIRness scores was 6-12 (out of 14), average 10.1, and standard deviation 2.4. The range of Pass ratings for the metrics was 29-79%, Partial Pass 0-21%, and Fail 7-50%. The systems we evaluated performed the best in the areas of data findability and accessibility, and worst in the area of data interoperability. Reusability of metadata, in particular, was frequently not well supported. We relate our experiences implementing semantic integration of omics data from some of the assessed systems for federated querying and retrieval functions, given their shortcomings in data interoperability. Finally, we propose two new principles that Big Data system developers, in particular, should consider for maximizing data accessibility.",
+  "affiliation": "Universities Space Research Association.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Information Dissemination"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Computational Biology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Access to Information"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Semantics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Information Storage and Retrieval"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Databases, Factual",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Health Information Interoperability",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Big Data"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Data Systems"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6371294"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6371294?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 15,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-09-27",
+  "dateOfCreation": "2019-03-01",
+  "firstIndexDate": "2019-03-01",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-03-09",
+  "electronicPublicationDate": "2018-12-05",
+  "firstPublicationDate": "2018-12-05"
+}

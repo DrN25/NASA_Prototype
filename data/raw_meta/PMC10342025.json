@@ -1,0 +1,429 @@
+{
+  "id": "37446313",
+  "source": "MED",
+  "pmid": "37446313",
+  "pmcid": "PMC10342025",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10342025"
+    ]
+  },
+  "doi": "10.3390/ijms241311135",
+  "title": "The Impact of SRT2104 on Skeletal Muscle Mitochondrial Function, Redox Biology, and Loss of Muscle Mass in Hindlimb Unloaded Rats.",
+  "authorString": "Wesolowski LT, Simons JL, Semanchik PL, Othman MA, Kim JH, Lawler JM, Kamal KY, White-Springer SH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wesolowski LT",
+        "firstName": "Lauren T",
+        "lastName": "Wesolowski",
+        "initials": "LT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3877-9297"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Animal Science, College of Agriculture and Life Science, Texas A&M University and Texas A&M AgriLife Research, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simons JL",
+        "firstName": "Jessica L",
+        "lastName": "Simons",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Animal Science, College of Agriculture and Life Science, Texas A&M University and Texas A&M AgriLife Research, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Semanchik PL",
+        "firstName": "Pier L",
+        "lastName": "Semanchik",
+        "initials": "PL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Animal Science, College of Agriculture and Life Science, Texas A&M University and Texas A&M AgriLife Research, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Othman MA",
+        "firstName": "Mariam A",
+        "lastName": "Othman",
+        "initials": "MA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3927-9892"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology & Sport Management, School of Education and Human Development, Texas A&M University, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim JH",
+        "firstName": "Joo-Hyun",
+        "lastName": "Kim",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology & Sport Management, School of Education and Human Development, Texas A&M University, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lawler JM",
+        "firstName": "John M",
+        "lastName": "Lawler",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology & Sport Management, School of Education and Human Development, Texas A&M University, College Station, TX 77843, USA."
+            },
+            {
+              "affiliation": "Department of Nutrition, Texas A&M University, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kamal KY",
+        "firstName": "Khaled Y",
+        "lastName": "Kamal",
+        "initials": "KY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6909-8056"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology & Sport Management, School of Education and Human Development, Texas A&M University, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "White-Springer SH",
+        "firstName": "Sarah H",
+        "lastName": "White-Springer",
+        "initials": "SH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1449-8837"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Animal Science, College of Agriculture and Life Science, Texas A&M University and Texas A&M AgriLife Research, College Station, TX 77843, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1449-8837"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3877-9297"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3927-9892"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6909-8056"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "13",
+    "volume": "24",
+    "journalIssueId": 3603660,
+    "dateOfPublication": "2023 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-07-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "11135",
+  "abstractText": "Mechanical unloading during microgravity causes skeletal muscle atrophy and impairs mitochondrial energetics. The elevated production of reactive oxygen species (ROS) by mitochondria and Nox2, coupled with impairment of stress protection (e.g., SIRT1, antioxidant enzymes), contribute to atrophy. We tested the hypothesis that the SIRT1 activator, SRT2104 would rescue unloading-induced mitochondrial dysfunction. Mitochondrial function in rat gastrocnemius and soleus muscles were evaluated under three conditions (10 days): ambulatory control (CON), hindlimb unloaded (HU), and hindlimb-unloaded-treated with SRT2104 (SIRT). Oxidative phosphorylation, electron transfer capacities, H<sub>2</sub>O<sub>2</sub> production, and oxidative and antioxidant enzymes were quantified using high-resolution respirometry and colorimetry. In the gastrocnemius, (1) integrative (per mg tissue) proton LEAK was lesser in SIRT than in HU or CON; (2) intrinsic (relative to citrate synthase) maximal noncoupled electron transfer capacity (E<sub>CI+II</sub>) was lesser, while complex I-supported oxidative phosphorylation to E<sub>CI+II</sub> was greater in HU than CON; (3) the contribution of LEAK to E<sub>CI+II</sub> was greatest, but cytochrome <i>c</i> oxidase activity was lowest in HU. In both muscles, H<sub>2</sub>O<sub>2</sub> production and concentration was greatest in SIRT, as was gastrocnemius superoxide dismutase activity. In the soleus, H<sub>2</sub>O<sub>2</sub> concentration was greater in HU compared to CON. These results indicate that SRT2104 preserves mitochondrial function in unloaded skeletal muscle, suggesting its potential to support healthy muscle cells in microgravity by promoting necessary energy production in mitochondria.",
+  "affiliation": "Department of Animal Science, College of Agriculture and Life Science, Texas A&M University and Texas A&M AgriLife Research, College Station, TX 77843, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0432",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "agency": "Huffines Institute at Texas A&amp;M University",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AE45G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscular Atrophy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hydrogen Peroxide",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biology"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidation-Reduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sirtuin 1",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mitochondria",
+      "Antioxidants",
+      "Respiration",
+      "Oxidative stress",
+      "Skeletal muscle",
+      "Spaceflight",
+      "Hindlimb Unloading",
+      "Srt2104",
+      "Electron Transfer System"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sirtuin 1",
+        "registryNumber": "EC 3.5.1.-"
+      },
+      {
+        "name": "Hydrogen Peroxide",
+        "registryNumber": "BBX060AN9V"
+      },
+      {
+        "name": "SRT2104",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/24/13/11135/pdf?version=1688613890"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms241311135"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10342025"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10342025?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-07-17",
+  "dateOfCreation": "2023-07-14",
+  "firstIndexDate": "2023-07-14",
+  "fullTextReceivedDate": "2023-08-05",
+  "dateOfRevision": "2023-07-18",
+  "electronicPublicationDate": "2023-07-06",
+  "firstPublicationDate": "2023-07-06"
+}

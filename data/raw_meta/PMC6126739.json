@@ -1,0 +1,435 @@
+{
+  "id": "30104351",
+  "source": "MED",
+  "pmid": "30104351",
+  "pmcid": "PMC6126739",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6126739"
+    ]
+  },
+  "doi": "10.1073/pnas.1807763115",
+  "title": "Phosphoinositides control the localization of HOPS subunit VPS41, which together with VPS33 mediates vacuole fusion in plants.",
+  "authorString": "Brillada C, Zheng J, Krüger F, Rovira-Diaz E, Askani JC, Schumacher K, Rojas-Pierce M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Brillada C",
+        "firstName": "Carla",
+        "lastName": "Brillada",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27695."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zheng J",
+        "firstName": "Jiameng",
+        "lastName": "Zheng",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27695."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Krüger F",
+        "firstName": "Falco",
+        "lastName": "Krüger",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre for Organismal Studies, Plant Developmental Biology, Heidelberg University, 69120 Heidelberg, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rovira-Diaz E",
+        "firstName": "Eliezer",
+        "lastName": "Rovira-Diaz",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27695."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Askani JC",
+        "firstName": "Jana Christin",
+        "lastName": "Askani",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1390-7344"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre for Organismal Studies, Plant Developmental Biology, Heidelberg University, 69120 Heidelberg, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schumacher K",
+        "firstName": "Karin",
+        "lastName": "Schumacher",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre for Organismal Studies, Plant Developmental Biology, Heidelberg University, 69120 Heidelberg, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rojas-Pierce M",
+        "firstName": "Marcela",
+        "lastName": "Rojas-Pierce",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1051-1827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27695; mrojasp@ncsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1390-7344"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1051-1827"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "35",
+    "volume": "115",
+    "journalIssueId": 2720301,
+    "dateOfPublication": "2018 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-08-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "E8305-E8314",
+  "abstractText": "The vacuole is an essential organelle in plant cells, and its dynamic nature is important for plant growth and development. Homotypic membrane fusion is required for vacuole biogenesis, pollen germination, stomata opening, and gravity perception. Known components of the vacuole fusion machinery in eukaryotes include SNARE proteins, Rab GTPases, phosphoinositides, and the homotypic fusion and vacuolar protein sorting (HOPS) tethering complex. HOPS function is not well characterized in plants, but roles in embryogenesis and pollen tube elongation have been reported. Here, we show that <i>Arabidopsis</i> HOPS subunits VPS33 and VPS41 accumulate in late endosomes and that VPS41, but not VPS33, accumulates in the tonoplast via a wortmannin-sensitive process. VPS41 and VPS33 proteins bind to liposomes, but this binding is inhibited by phosphatidylinosiltol-3-phosphate [PtdIns(3)P] and PtdIns(3,5)P<sub>2</sub>, which implicates a nonconserved mechanism for HOPS recruitment in plants. Inducible knockdown of VPS41 resulted in dramatic vacuole fragmentation phenotypes and demonstrated a critical role for HOPS in vacuole fusion. Furthermore, we provide evidence for genetic interactions between VPS41 and VTI11 SNARE that regulate vacuole fusion, and the requirement of a functional SNARE complex for normal VPS41 and VPS33 localization. Finally, we provide evidence to support VPS33 and SYP22 at the initial stage for HOPS-SNARE interactions, which is similar to other eukaryotes. These results highlight both conserved and specific mechanisms for HOPS recruitment and function during vacuole fusion in plants.",
+  "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27695.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DBI-1624613",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB-1244354",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM49G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vacuoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphatidylinositol Phosphates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vesicular Transport Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Fusion",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Phosphoinositides",
+      "SNARE",
+      "Hops",
+      "Vacuole Fusion"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "phosphatidylinositol 3,5-diphosphate",
+        "registryNumber": "0"
+      },
+      {
+        "name": "VPS33 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Membrane Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Phosphatidylinositol Phosphates",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Vesicular Transport Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "phosphatidylinositol-3-methylenephosphate",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.pnas.org/content/pnas/115/35/E8305.full.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1807763115"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6126739"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6126739?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1807763115"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "30185978",
+        "source": "MED",
+        "reference": "Nat Plants. 2018 Sep;4(9):630. doi: 10.1038/s41477-018-0258-y",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 31,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-10-05",
+  "dateOfCreation": "2018-08-15",
+  "firstIndexDate": "2018-08-15",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2019-02-28",
+  "electronicPublicationDate": "2018-08-13",
+  "firstPublicationDate": "2018-08-13",
+  "embargoDate": "2019-02-28"
+}

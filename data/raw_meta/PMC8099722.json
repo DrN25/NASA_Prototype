@@ -1,0 +1,193 @@
+{
+  "id": "33995915",
+  "source": "MED",
+  "pmid": "33995915",
+  "pmcid": "PMC8099722",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8099722"
+    ]
+  },
+  "doi": "10.1016/j.csbj.2021.03.040",
+  "title": "Reanalysis of the Mars500 experiment reveals common gut microbiome alterations in astronauts induced by long-duration confinement.",
+  "authorString": "Brereton NJB, Pitre FE, Gonzalez E.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Brereton NJB",
+        "firstName": "N J B",
+        "lastName": "Brereton",
+        "initials": "NJB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2434-3249"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institut de Recherche en Biologie Végétale, University of Montreal, Montreal, QC H1X 2B2, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pitre FE",
+        "firstName": "F E",
+        "lastName": "Pitre",
+        "initials": "FE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2104-6940"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institut de Recherche en Biologie Végétale, University of Montreal, Montreal, QC H1X 2B2, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gonzalez E",
+        "firstName": "E",
+        "lastName": "Gonzalez",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Canadian Centre for Computational Genomics (C3G), Department of Human Genetics, McGill University, 740 Dr. Penfield Avenue, Montréal, QC H3A 0G1, Canada."
+            },
+            {
+              "affiliation": "Microbiome Research Platform, McGill Interdisciplinary Initiative in Infection and Immunity (MI4), Genome Centre, McGill University, Montréal, QC, Canada."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2434-3249"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2104-6940"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "19",
+    "journalIssueId": 3076505,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Computational and structural biotechnology journal",
+      "medlineAbbreviation": "Comput Struct Biotechnol J",
+      "issn": "2001-0370",
+      "essn": "2001-0370",
+      "isoabbreviation": "Comput Struct Biotechnol J",
+      "nlmid": "101585369"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "2223-2235",
+  "abstractText": "Maintaining astronaut health throughout long-duration spaceflight is essential to the feasibility of a manned mission to Mars. The ground-based Mars500 experiment investigated long-duration health by isolating six astronauts for 520 days, the longest controlled human confinement study conducted to date. After 520 days, astronauts had uniform strength and lean body mass losses, and increased fasting plasma glucose, calprotectin, and neutrophil levels characteristic of intestinal inflammation but previous analyses revealed no common significant changes in gut microbiota. This study reanalysed data from early (days 7-45) and late (days 420-520) faecal samples and identified 408 exact sequence variants (ESVs), including 213 shared by all astronauts. Thirty-two ESVs were significantly differentially abundant over time, including depletion of keystone resistant starch degrading, anti-inflammatory and insulin sensitivity-associated species, such as <i>Faecalibacterium prausnitzii</i>, <i>Ruminococcus bromii</i>, <i>Blautia luti</i>, <i>Anaerostipes hadrus</i>, <i>Roseburia faecis</i>, and <i>Lactobacillus rogosae</i>, and enrichment of yet-to-be-cultured bacteria. Additionally, the extraordinary experimental confinement allowed observation of microbiota potentially shared between astronauts and their habitat. Forty-nine species were shared, representing 49% and 12% of the human and environmental microbiome diversity, respectively. These findings reveal the microbiota which significantly altered in relative abundance throughout confinement, including species known to influence inflammation and host glucose homeostasis consistent with astronaut symptoms. Identification of microbiome alterations after 520 days of isolation represents a missing piece connecting Mars500 astronaut physiological studies. Knowledge of the impact of long-term confinement upon the human microbiome helps to improve our understanding of how humans interact with their habitats and is a valuable step forward towards enabling long-duration spaceflight.",
+  "affiliation": "Institut de Recherche en Biologie Végétale, University of Montreal, Montreal, QC H1X 2B2, Canada.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "FEP RGPIN-2017-05452",
+        "agency": "Natural Sciences and Engineering Research Council of Canada",
+        "orderIn": 0
+      },
+      {
+        "agency": "Canadian Space Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "16S rRNA gene",
+      "Microbiome",
+      "Mars",
+      "Astronaut Health",
+      "Space Science"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.csbj.2021.03.040"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8099722"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8099722?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 12,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "gca"
+    ]
+  },
+  "dateOfCreation": "2021-05-17",
+  "firstIndexDate": "2021-05-18",
+  "fullTextReceivedDate": "2021-05-17",
+  "dateOfRevision": "2021-05-18",
+  "electronicPublicationDate": "2021-04-23",
+  "firstPublicationDate": "2021-04-23"
+}

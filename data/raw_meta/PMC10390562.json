@@ -1,0 +1,257 @@
+{
+  "id": "37524737",
+  "source": "MED",
+  "pmid": "37524737",
+  "pmcid": "PMC10390562",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10390562"
+    ]
+  },
+  "doi": "10.1038/s41526-023-00295-y",
+  "title": "Paving the way to better understand the effects of prolonged spaceflight on operational performance and its neural bases.",
+  "authorString": "Stahn AC, Bucher D, Zu Eulenburg P, Denise P, Smith N, Pagnini F, White O.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stahn AC",
+        "firstName": "A C",
+        "lastName": "Stahn",
+        "initials": "AC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4030-4944"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit of Experimental Psychiatry, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, PA, USA. astahn@pennmedicine.upenn.edu."
+            },
+            {
+              "affiliation": "Charité-Universitätsmedizin Berlin, corporate member of Freie Universität Berlin and Humboldt-Universität zu Berlin, Institute of Physiology, Berlin, Germany. astahn@pennmedicine.upenn.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bucher D",
+        "firstName": "D",
+        "lastName": "Bucher",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "IZN-Neurobiology, University of Heidelberg, Heidelberg, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zu Eulenburg P",
+        "firstName": "P",
+        "lastName": "Zu Eulenburg",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3729-4570"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Neuroradiology & German Center for Vertigo and Balance Disorders, Ludwig-Maximilians-University Munich, Munich, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Denise P",
+        "firstName": "P",
+        "lastName": "Denise",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9049-7692"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Normandie Univ. UNICAEN, INSERM, COMETE, CYCERON, Caen, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith N",
+        "firstName": "N",
+        "lastName": "Smith",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7400-8978"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Protective Security and Resilience Centre, Coventry University, Coventry, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pagnini F",
+        "firstName": "F",
+        "lastName": "Pagnini",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1612-4211"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychology, Università Cattolica del Sacro Cuore, Milan, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "White O",
+        "firstName": "O",
+        "lastName": "White",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9119-1329"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Université de Bourgogne INSERM-U1093 Cognition, Action, and Sensorimotor Plasticity, Dijon, France. olivier.white@u-bourgogne.fr."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7400-8978"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3729-4570"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4030-4944"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9049-7692"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9119-1329"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1612-4211"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 3602319,
+    "dateOfPublication": "2023 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-07-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "59",
+  "abstractText": "Space exploration objectives will soon move from low Earth orbit to distant destinations like Moon and Mars. The present work provides an up-to-date roadmap that identifies critical research gaps related to human behavior and performance in altered gravity and space. The roadmap summarizes (1) key neurobehavioral challenges associated with spaceflight, (2) the need to consider sex as a biological variable, (3) the use of integrative omics technologies to elucidate mechanisms underlying changes in the brain and behavior, and (4) the importance of understanding the neural representation of gravity throughout the brain and its multisensory processing. We then highlight the need for a variety of target-specific countermeasures, and a personalized administration schedule as two critical strategies for mitigating potentially adverse effects of spaceflight on the central nervous system and performance. We conclude with a summary of key priorities for the roadmaps of current and future space programs and stress the importance of new collaborative strategies across agencies and researchers for fostering an integrative cross- and transdisciplinary approach from cells, molecules to neural circuits and cognitive performance. Finally, we highlight that space research in neurocognitive science goes beyond monitoring and mitigating risks in astronauts but could also have significant benefits for the population on Earth.",
+  "affiliation": "Unit of Experimental Psychiatry, Perelman School of Medicine at the University of Pennsylvania, Philadelphia, PA, USA. astahn@pennmedicine.upenn.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "European Space Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-023-00295-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10390562"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10390562?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 10,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-07-31",
+  "firstIndexDate": "2023-08-02",
+  "fullTextReceivedDate": "2023-08-20",
+  "dateOfRevision": "2023-08-03",
+  "electronicPublicationDate": "2023-07-31",
+  "firstPublicationDate": "2023-07-31"
+}

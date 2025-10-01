@@ -1,0 +1,271 @@
+{
+  "id": "32523594",
+  "source": "MED",
+  "pmid": "32523594",
+  "pmcid": "PMC7261848",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7261848"
+    ]
+  },
+  "doi": "10.3389/fpls.2020.00631",
+  "title": "Competitive Growth Assay of Mutagenized <i>Chlamydomonas reinhardtii</i> Compatible With the International Space Station Veggie Plant Growth Chamber.",
+  "authorString": "Zhang J, Müller BSF, Tyre KN, Hersh HL, Bai F, Hu Y, Resende MFR, Rathinasabapathi B, Settles AM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zhang J",
+        "firstName": "Junya",
+        "lastName": "Zhang",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Müller BSF",
+        "firstName": "Bárbara S F",
+        "lastName": "Müller",
+        "initials": "BSF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3494-139X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tyre KN",
+        "firstName": "Kevin N",
+        "lastName": "Tyre",
+        "initials": "KN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for the Advancement of Science in Space, Melbourne, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hersh HL",
+        "firstName": "Hope L",
+        "lastName": "Hersh",
+        "initials": "HL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bai F",
+        "firstName": "Fang",
+        "lastName": "Bai",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hu Y",
+        "firstName": "Ying",
+        "lastName": "Hu",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Resende MFR Jr",
+        "firstName": "Marcio F R",
+        "lastName": "Resende",
+        "initials": "MFR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rathinasabapathi B",
+        "firstName": "Bala",
+        "lastName": "Rathinasabapathi",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Settles AM",
+        "firstName": "A Mark",
+        "lastName": "Settles",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2367-0766"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3494-139X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2914986,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "631",
+  "abstractText": "A biological life support system for spaceflight would capture carbon dioxide waste produced by living and working in space to generate useful organic compounds. Photosynthesis is the primary mechanism to fix carbon into organic molecules. Microalgae are highly efficient at converting light, water, and carbon dioxide into biomass, particularly under limiting, artificial light conditions that are a necessity in space photosynthetic production. Although there is great promise in developing algae for chemical or food production in space, most spaceflight algae growth studies have been conducted on solid agar-media to avoid handling liquids in microgravity. Here we report that breathable plastic tissue culture bags can support robust growth of <i>Chlamydomonas reinhardtii</i> in the Veggie plant growth chamber, which is used on the International Space Station (ISS) to grow terrestrial plants. Live cultures can be stored for at least 1 month in the bags at room temperature. The gene set required for growth in these photobioreactors was tested using a competitive growth assay with mutations induced by short-wave ultraviolet light (UVC) mutagenesis in either wild-type (CC-5082) or <i>cw15</i> mutant (CC-1883) strains at the start of the assay. Genome sequencing identified UVC-induced mutations, which were enriched for transversions and non-synonymous mutations relative to natural variants among laboratory strains. Genes with mutations indicating positive selection were enriched for information processing genes related to DNA repair, RNA processing, translation, cytoskeletal motors, kinases, and ABC transporters. These data suggest that modification of DNA repair, signal transduction, and metabolite transport may be needed to improve growth rates in this spaceflight production system.",
+  "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Institute of Food and Agriculture",
+        "orderIn": 0
+      },
+      {
+        "agency": "Center for the Advancement of Science in Space",
+        "orderIn": 0
+      },
+      {
+        "agency": "Florida Space Grant Consortium",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Population genetics",
+      "Algae",
+      "Chlamydomonas reinhardtii",
+      "space environment",
+      "Genetic Fitness"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2020.00631"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7261848"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7261848?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR108781",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-06-12",
+  "firstIndexDate": "2020-06-12",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-05-25",
+  "firstPublicationDate": "2020-05-25"
+}

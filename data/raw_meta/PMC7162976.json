@@ -1,0 +1,419 @@
+{
+  "id": "32300161",
+  "source": "MED",
+  "pmid": "32300161",
+  "pmcid": "PMC7162976",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7162976"
+    ]
+  },
+  "doi": "10.1038/s41598-020-63404-x",
+  "title": "Dietary countermeasure mitigates simulated spaceflight-induced osteopenia in mice.",
+  "authorString": "Steczina S, Tahimic CGT, Pendleton M, M'Saad O, Lowe M, Alwood JS, Halloran BP, Globus RK, Schreurs AS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Steczina S",
+        "firstName": "Sonette",
+        "lastName": "Steczina",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5415-828X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "KBR, Moffett Field, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pendleton M",
+        "firstName": "Megan",
+        "lastName": "Pendleton",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, Berkeley, CA, 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "M'Saad O",
+        "firstName": "Ons",
+        "lastName": "M'Saad",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2001-9596"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Sciences Training Program, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lowe M",
+        "firstName": "Moniece",
+        "lastName": "Lowe",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Halloran BP",
+        "firstName": "Bernard P",
+        "lastName": "Halloran",
+        "initials": "BP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of California, San Francisco, San Francisco, CA, 94143, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA. ann-sofie.schreurs@nasa.gov."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Moffett Field, CA, USA. ann-sofie.schreurs@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5415-828X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2001-9596"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 2931281,
+    "dateOfPublication": "2020 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-04-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "6484",
+  "abstractText": "Spaceflight is a unique environment that includes at least two factors which can negatively impact skeletal health: microgravity and ionizing radiation. We have previously shown that a diet supplemented with dried plum powder (DP) prevented radiation-induced bone loss in mice. In this study, we investigated the capacity of the DP diet to prevent bone loss in mice following exposure to simulated spaceflight, combining microgravity (by hindlimb unloading) and radiation exposure. The DP diet was effective at preventing most decrements in bone micro-architectural and mechanical properties due to hindlimb unloading alone and simulated spaceflight. Furthermore, we show that the DP diet can protect osteoprogenitors from impairments resulting from simulated microgravity. Based on our findings, a dietary supplementation with DP could be an effective countermeasure against the skeletal deficits observed in astronauts during spaceflight.",
+  "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "15-15Omni2-0039",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Skeleton",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Diseases, Metabolic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DI",
+              "qualifierName": "diagnosis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PC",
+              "qualifierName": "prevention & control",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cosmic Radiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Food, Preserved"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Prunus domestica"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-020-63404-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7162976"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7162976?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-12-07",
+  "dateOfCreation": "2020-04-18",
+  "firstIndexDate": "2020-04-18",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2021-04-16",
+  "electronicPublicationDate": "2020-04-16",
+  "firstPublicationDate": "2020-04-16"
+}

@@ -1,0 +1,189 @@
+{
+  "id": "30514368",
+  "source": "MED",
+  "pmid": "30514368",
+  "pmcid": "PMC6280456",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6280456"
+    ]
+  },
+  "doi": "10.1186/s40168-018-0609-y",
+  "title": "Correction to: Succession and persistence of microbial communities and antimicrobial resistance genes associated with International Space Station environmental surfaces.",
+  "authorString": "Singh NK, Wood JM, Karouia F, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin Kumar",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Bioscience Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "6",
+    "journalIssueId": 2756962,
+    "dateOfPublication": "2018 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-12-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "214",
+  "abstractText": "Following publication of the original article [1], the authors reported a typographic error in scientific notation in the number of reads, the text should read as.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-018-0609-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6280456"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6280456?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "30424821",
+        "source": "MED",
+        "reference": "Microbiome. 2018 Nov 13;6(1):204. doi: 10.1186/s40168-018-0585-2",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 15,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-12-06",
+  "firstIndexDate": "2018-12-06",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-05-11",
+  "electronicPublicationDate": "2018-12-04",
+  "firstPublicationDate": "2018-12-04"
+}

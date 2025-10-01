@@ -1,0 +1,272 @@
+{
+  "id": "33163940",
+  "source": "MED",
+  "pmid": "33163940",
+  "pmcid": "PMC7607443",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7607443"
+    ]
+  },
+  "doi": "10.1016/j.isci.2020.101686",
+  "title": "The Importance of Earth Reference Controls in Spaceflight -Omics Research: Characterization of Nucleolin Mutants from the Seedling Growth Experiments.",
+  "authorString": "Manzano A, Villacampa A, Sáez-Vásquez J, Kiss JZ, Medina FJ, Herranz R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Manzano A",
+        "firstName": "Aránzazu",
+        "lastName": "Manzano",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0150-0803"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Villacampa A",
+        "firstName": "Alicia",
+        "lastName": "Villacampa",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7398-8545"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sáez-Vásquez J",
+        "firstName": "Julio",
+        "lastName": "Sáez-Vásquez",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2717-7995"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "CNRS, Laboratoire Génome et Développement des Plantes (LGDP), UMR 5096, 66860 Perpignan, France."
+            },
+            {
+              "affiliation": "Univ. Perpignan Via Domitia, LGDP, UMR 5096, 66860 Perpignan, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina-Greensboro, Greensboro, NC 27402, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Medina FJ",
+        "firstName": "F Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0866-7710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 28040, Madrid, Spain."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0150-0803"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0866-7710"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2717-7995"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7398-8545"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "23",
+    "journalIssueId": 3041665,
+    "dateOfPublication": "2020 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-11-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "issn": "2589-0042",
+      "essn": "2589-0042",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "101686",
+  "abstractText": "Understanding plant adaptive responses to the space environment is a requisite for enabling space farming. Spaceflight produces deleterious effects on plant cells, particularly affecting ribosome biogenesis, a complex stress-sensitive process coordinated with cell division and differentiation, known to be activated by red light. Here, in a series of ground studies, we have used mutants from the two <i>Arabidopsis</i> nucleolin genes (<i>NUC1</i> and <i>NUC2,</i> nucleolar regulators of ribosome biogenesis) to better understand their role in adaptive response mechanisms to stress on Earth. Thus, we show that nucleolin stress-related gene <i>NUC2</i> can compensate for the environmental stress provided by darkness in <i>nuc1</i> plants, whereas <i>nuc2</i> plants are not able to provide a complete response to red light. These ground control findings, as part of the ESA/NASA Seedling Growth spaceflight experiments, will determine the basis for the identification of genetic backgrounds enabling an adaptive advantage for plants in future space experiments.",
+  "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), Ramiro de Maeztu 9, 28040, Madrid, Spain.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Ministerio de Economía y Competitividad",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0546",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      },
+      {
+        "agency": "Agencia Estatal de Investigación",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Nucleolus",
+      "Stress response",
+      "Plant Biology",
+      "Spaceflight",
+      "Rna-seq",
+      "Omics",
+      "Ground Controls",
+      "Space Sciences"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2020.101686"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7607443"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7607443?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2020-11-09",
+  "firstIndexDate": "2020-11-10",
+  "fullTextReceivedDate": "2020-11-08",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2020-10-15",
+  "firstPublicationDate": "2020-10-15"
+}

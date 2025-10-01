@@ -1,0 +1,221 @@
+{
+  "id": "31453318",
+  "source": "MED",
+  "pmid": "31453318",
+  "pmcid": "PMC6706399",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6706399"
+    ]
+  },
+  "doi": "10.1038/s41526-019-0080-5",
+  "title": "Longitudinal time course of muscle impairments during partial weight-bearing in rats.",
+  "authorString": "Mortreux M, Ko FC, Riveros D, Bouxsein ML, Rutkove SB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ko FC",
+        "firstName": "Frank C",
+        "lastName": "Ko",
+        "initials": "FC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Orthopedics, Center for Advanced Orthopaedic Studies, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Riveros D",
+        "firstName": "Daniela",
+        "lastName": "Riveros",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8937-2761"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Orthopedics, Center for Advanced Orthopaedic Studies, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove SB",
+        "firstName": "Seward B",
+        "lastName": "Rutkove",
+        "initials": "SB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6375-3312"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7305-7946"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6375-3312"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8937-2761"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2769211,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "20",
+  "abstractText": "In the near future, space agencies plan to send the first crews for extended stays on the Moon and Mars, where gravity is significantly reduced compared to Earth (0.16×<i>g</i> and 0.38×<i>g</i>, respectively). However, the long-term effects of partial gravity have not yet been elucidated, and ensuring astronauts' health and performance is crucial to the success of these missions. Using a quadrupedal partial weight-bearing (PWB) model in rats that we designed, we investigated the longitudinal time course of muscle function at three different PWB levels. We demonstrated that both muscle mass and muscle function are significantly impaired in reduced weight-bearing environments as early as after 7 days of suspension. Moreover, we showed that muscular alterations are correlated to the PWB level and do not reach a plateau during a 1-month exposure to reduced weight-bearing, emphasizing the need for mitigating countermeasures for safe and successful extraterrestrial exploration.",
+  "affiliation": "1Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, MA USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX16AL36G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Physiology",
+      "Experimental Models Of Disease"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-019-0080-5.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-019-0080-5"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6706399"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6706399?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-08-28",
+  "firstIndexDate": "2019-08-28",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-29",
+  "electronicPublicationDate": "2019-08-22",
+  "firstPublicationDate": "2019-08-22"
+}

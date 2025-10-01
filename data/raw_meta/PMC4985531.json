@@ -1,0 +1,216 @@
+{
+  "id": "27579023",
+  "source": "MED",
+  "pmid": "27579023",
+  "pmcid": "PMC4985531",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4985531"
+    ]
+  },
+  "doi": "10.3389/fendo.2016.00110",
+  "title": "Hypothalamic Leptin Gene Therapy Reduces Bone Marrow Adiposity in ob/ob Mice Fed Regular and High-Fat Diets.",
+  "authorString": "Lindenmaier LB, Philbrick KA, Branscum AJ, Kalra SP, Turner RT, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lindenmaier LB",
+        "firstName": "Laurence B",
+        "lastName": "Lindenmaier",
+        "initials": "LB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University , Corvallis, OR , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "Kenneth A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University , Corvallis, OR , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University , Corvallis, OR , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalra SP",
+        "firstName": "Satya P",
+        "lastName": "Kalra",
+        "initials": "SP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neuroscience, McKnight Brain Institute, University of Florida , Gainesville, FL , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, USA; Center for Healthy Aging Research, Oregon State University, Corvallis, OR, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, USA; Center for Healthy Aging Research, Oregon State University, Corvallis, OR, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "7",
+    "journalIssueId": 2378236,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "Frontiers in endocrinology",
+      "medlineAbbreviation": "Front Endocrinol (Lausanne)",
+      "issn": "1664-2392",
+      "essn": "1664-2392",
+      "isoabbreviation": "Front Endocrinol (Lausanne)",
+      "nlmid": "101555782"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "110",
+  "abstractText": "Low bone mass is often associated with elevated bone marrow adiposity. Since osteoblasts and adipocytes are derived from the same mesenchymal stem cell (MSC) progenitor, adipocyte formation may increase at the expense of osteoblast formation. Leptin is an adipocyte-derived hormone known to regulate energy and bone metabolism. Leptin deficiency and high-fat diet-induced obesity are associated with increased marrow adipose tissue (MAT) and reduced bone formation. Short-duration studies suggest that leptin treatment reduces MAT and increases bone formation in leptin-deficient ob/ob mice fed a regular diet. Here, we determined the long-duration impact of increased hypothalamic leptin on marrow adipocytes and osteoblasts in ob/ob mice following recombinant adeno-associated virus (rAAV) gene therapy. Eight- to 10-week-old male ob/ob mice were randomized into four groups: (1) untreated, (2) rAAV-Lep, (3) rAAV-green fluorescent protein (rAAV-GFP), or (4) pair-fed to rAAV-Lep. For vector administration, mice were injected intracerebroventricularly with either rAAV-leptin gene therapy (rAAV-Lep) or rAAV-GFP (9 × 10(7) particles) and maintained for 30 weeks. In a second study, the impact of increased hypothalamic leptin levels on MAT was determined in mice fed high-fat diets; ob/ob mice were randomized into two groups and treated with either rAAV-Lep or rAAV-GFP. At 7 weeks post-vector administration, half the mice in each group were switched to a high-fat diet for 8 weeks. Wild-type (WT) controls included age-matched mice fed regular or high-fat diet. High-fat diet resulted in a threefold increase in MAT in WT mice, whereas MAT was increased by leptin deficiency up to 50-fold. Hypothalamic leptin gene therapy increased osteoblast perimeter and osteoclast perimeter with minor change in cancellous bone architecture. The gene therapy decreased MAT levels in ob/ob mice fed regular or high-fat diet to values similar to WT mice fed regular diet. These findings suggest that leptin plays an important role in regulating the differentiation of MSCs to adipocytes and osteoblasts, a process that may be dysregulated by high-fat diet. However, the results also illustrate that reducing MAT by increasing leptin levels does not necessarily result in increased bone mass.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University , Corvallis, OR , USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AL24",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "38420-17804",
+        "agency": "U.S. Department of Agriculture",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR060913",
+        "agency": "Foundation for the National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Stem cell",
+      "Osteoporosis",
+      "Osteoblast",
+      "Osteoclast",
+      "Adipocyte",
+      "Histomorphometry",
+      "Raav"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fendo.2016.00110"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4985531"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4985531?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 32,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-08-31",
+  "dateOfCreation": "2016-09-01",
+  "firstIndexDate": "2016-09-03",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-12-27",
+  "electronicPublicationDate": "2016-08-16",
+  "firstPublicationDate": "2016-08-16"
+}

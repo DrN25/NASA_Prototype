@@ -1,0 +1,331 @@
+{
+  "id": "25817711",
+  "source": "MED",
+  "pmid": "25817711",
+  "pmcid": "PMC4379453",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4379453"
+    ]
+  },
+  "doi": "10.1530/joe-14-0514",
+  "title": "Type 2 diabetes alters bone and marrow blood flow and vascular control mechanisms in the ZDF rat.",
+  "authorString": "Stabley JN, Prisby RD, Behnke BJ, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Prisby RD",
+        "firstName": "Rhonda D",
+        "lastName": "Prisby",
+        "initials": "RD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA mdelp@fsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "225",
+    "journalIssueId": 2260996,
+    "dateOfPublication": "2015 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-04-01",
+    "journal": {
+      "title": "The Journal of endocrinology",
+      "medlineAbbreviation": "J Endocrinol",
+      "issn": "0022-0795",
+      "essn": "1479-6805",
+      "isoabbreviation": "J Endocrinol",
+      "nlmid": "0375363"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "47-58",
+  "abstractText": "Bone health and cardiovascular function are compromised in individuals with type 2 diabetes mellitus (T2DM). The purpose of this study was to determine whether skeletal vascular control mechanisms are altered during the progression of T2DM in Zucker diabetic fatty (ZDF) rats. Responses of the principal nutrient artery (PNA) of the femur from obese ZDF rats with prediabetes, short-term diabetes, and long-term diabetes to endothelium-dependent (acetylcholine) and -independent (sodium nitroprusside) vasodilation and potassium chloride, norepinephrine (NE), and a myogenic vasoconstrictor were determined in vitro. Few changes in the PNA vasomotor responses occurred for the prediabetic and short-term diabetic conditions. Endothelium-dependent and -independent vasodilation were reduced, and NE and myogenic vasoconstriction were increased in obese ZDF rats with long-term diabetes relative to lean age-matched controls. Differences in endothelium-dependent vasodilation of the femoral PNA between ZDF rats and controls were abolished by the nitric oxide synthase inhibitor N(G)-nitro-l-arginine methyl ester. The passive pressure-diameter response of the femoral PNA was also lower across a range of intraluminal pressures with long-term T2DM. Regional bone and marrow perfusion and vascular conductance, measured in vivo using radiolabeled microspheres, were lower in obese ZDF rats with long-term diabetes. These findings indicate that the profound impairment of the bone circulation may contribute to the osteopenia found to occur in long bones during chronic T2DM.",
+  "affiliation": "Department of Applied Physiology and KinesiologyUniversity of Florida, Gainesville, Florida 32611, USADepartment of Kinesiology and Applied PhysiologyUniversity of Delaware, Newark, Delaware 19713, USADepartment of KinesiologyKansas State University, Manhattan, Kansas 66506, USADepartment of NutritionFood and Exercise Science, College of Human Sciences, Florida State University, 242 Sandels Building, 120 Convocation Way, Tallahassee, Florida 32306, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AG-31317",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K01 AG031327",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Zucker"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Diabetes Mellitus, Type 2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Glucose"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Flow Velocity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasodilation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Endothelium",
+      "Diabetes",
+      "Zucker Diabetic Fatty Rat",
+      "Vascular Conductance",
+      "Bone Blood Flow"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Blood Glucose",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/JOE-14-0514"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4379453"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4379453?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/joe-14-0514"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 42,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS665518",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-05-26",
+  "dateOfCreation": "2015-03-31",
+  "firstIndexDate": "2015-03-31",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2024-03-22",
+  "firstPublicationDate": "2015-04-01"
+}

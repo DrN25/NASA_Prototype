@@ -1,0 +1,300 @@
+{
+  "id": "25635000",
+  "source": "MED",
+  "pmid": "25635000",
+  "pmcid": "PMC4398884",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4398884"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.00576.2014",
+  "title": "Effects of skeletal unloading on the vasomotor properties of the rat femur principal nutrient artery.",
+  "authorString": "Prisby RD, Behnke BJ, Allen MR, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Prisby RD",
+        "firstName": "Rhonda D",
+        "lastName": "Prisby",
+        "initials": "RD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology and Applied Physiology, University of Delaware, Newark, Delaware;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, and the Center for Exercise Science, University of Florida, Gainesville, Florida; Department of Kinesiology, Kansas State University, Manhattan, Kansas;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen MR",
+        "firstName": "Matthew R",
+        "lastName": "Allen",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, Indiana University School of Medicine, Indianapolis, Indiana; and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, and the Center for Exercise Science, University of Florida, Gainesville, Florida; Department of Nutrition, Food and Exercise Science, Florida State University, Tallahassee, Florida mdelp@fsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "118",
+    "journalIssueId": 2274974,
+    "dateOfPublication": "2015 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-04-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "issn": "8750-7587",
+      "essn": "1522-1601",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "980-988",
+  "abstractText": "Spaceflight and prolonged bed rest induce deconditioning of the cardiovascular system and bone loss. Previous research has shown declines in femoral bone and marrow perfusion during unloading and with subsequent reloading in hindlimb-unloaded (HU) rats, an animal model of chronic disuse. We hypothesized that the attenuated bone and marrow perfusion may result from altered vasomotor properties of the bone resistance vasculature. Therefore, the purpose of this study was to determine the effects of unloading on the vasoconstrictor and vasodilator properties of the femoral principal nutrient artery (PNA), the main conduit for blood flow to the femur, in 2 wk HU and control (CON) rats. Vasoconstriction of the femoral PNA was assessed in vitro using norepinephrine, phenylephrine, clonidine, KCl, endothelin-1, arginine vasopressin, and myogenic responsiveness. Vasodilation through endothelium-dependent [acetylcholine, bradykinin, and flow-mediated dilation (FMD)] and endothelium-independent mechanisms [sodium nitroprusside (SNP) and adenosine] were also determined. Vasoconstrictor responsiveness of the PNA from HU rats was not enhanced through any of the mechanisms tested. Endothelium-dependent vasodilation to acetylcholine (CON, 86 ± 3%; HU, 48 ± 7% vasodilation) and FMD (CON, 61 ± 9%; HU, 11 ± 11% vasodilation) were attenuated in PNAs from HU rats, while responses to bradykinin were not different between groups. Endothelium-independent vasodilation to SNP and adenosine were not different between groups. These data indicate that unloading-induced decrements in bone and marrow perfusion and increases in vascular resistance are not the result of enhanced vasoconstrictor responsiveness of the bone resistance arteries but are associated with reductions in endothelium-dependent vasodilation.",
+  "affiliation": "Department of Kinesiology and Applied Physiology, University of Delaware, Newark, Delaware;",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "MA02501",
+        "agency": "National Space Biomedical Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AG-31317",
+        "agency": "National Institute of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AL41G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femur",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arteries",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Messenger",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Random Allocation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Vasoconstriction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Vasodilation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microcirculation",
+      "Hindlimb Unloading",
+      "Bone Blood Flow"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "RNA, Messenger",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc4398884"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00576.2014"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4398884"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00576.2014"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-01-25",
+  "dateOfCreation": "2015-01-31",
+  "firstIndexDate": "2015-01-31",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-01-29",
+  "firstPublicationDate": "2015-01-29"
+}

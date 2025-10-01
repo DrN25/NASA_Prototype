@@ -1,0 +1,374 @@
+{
+  "id": "30717456",
+  "source": "MED",
+  "pmid": "30717456",
+  "pmcid": "PMC6387434",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6387434"
+    ]
+  },
+  "doi": "10.3390/ijms20030661",
+  "title": "GeneLab Database Analyses Suggest Long-Term Impact of Space Radiation on the Cardiovascular System by the Activation of <i>FYN</i> Through Reactive Oxygen Species.",
+  "authorString": "Beheshti A, McDonald JT, Miller J, Grabham P, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "WYLE Labs, NASA Ames Research Center, Moffett Field CA 94035, USA. afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDonald JT",
+        "firstName": "J Tyson",
+        "lastName": "McDonald",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4300-6827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physics, Hampton University, Hampton, VA 23668 USA. john.mcdonald@hamptonu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller J",
+        "firstName": "Jack",
+        "lastName": "Miller",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA. j_miller@lbl.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grabham P",
+        "firstName": "Peter",
+        "lastName": "Grabham",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Radiological Research, Columbia University, New York, NY 10032, USA. pwg2@cumc.columbia.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA. sylvain.v.costes@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4300-6827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "20",
+    "journalIssueId": 2778446,
+    "dateOfPublication": "2019 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-02-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "E661",
+  "abstractText": "Space radiation has recently been considered a risk factor for astronauts' cardiac health. As an example, for the case of how to query and identify datasets within NASA's GeneLab database and demonstrate the database utility, we used an unbiased systems biology method for identifying key genes/drivers for the contribution of space radiation on the cardiovascular system. This knowledge can contribute to designing appropriate experiments targeting these specific pathways. Microarray data from cardiomyocytes of male C57BL/6 mice followed-up for 28 days after exposure to 900 mGy of 1 GeV proton or 150 mGy of 1 GeV/n <sup>56</sup>Fe were compared to human endothelial cells (HUVECs) cultured for 7 days on the International Space Station (ISS). We observed common molecular pathways between simulated space radiation and HUVECs flown on the ISS. The analysis suggests <i>FYN</i> is the central driver/hub for the cardiovascular response to space radiation: the known oxidative stress induced immediately following radiation would only be transient and would upregulate <i>FYN</i>, which in turn would reduce reactive oxygen species (ROS) levels, protecting the cardiovascular system. The transcriptomic signature of exposure to protons was also much closer to the spaceflight signature than <sup>56</sup>Fe's signature. To our knowledge, this is the first time GeneLab datasets were utilized to provide potential biological indications that the majority of ions on the ISS are protons, clearly illustrating the power of omics analysis. More generally, this work also demonstrates how to combine animal radiation studies done on the ground and spaceflight studies to evaluate human risk in space.",
+  "affiliation": "WYLE Labs, NASA Ames Research Center, Moffett Field CA 94035, USA. afshin.beheshti@nasa.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "Solicitation #: NNH16ZTT001N-FG",
+        "agency": "NASA Space Biology program grant Appendix G: Solicitation of Proposals for Flight and Ground Space Biology Research",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cardiovascular System",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocytes, Cardiac",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protons"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reactive Oxygen Species",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cosmic Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation, Ionizing"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proto-Oncogene Proteins c-fyn",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Iron",
+      "Reactive oxygen species",
+      "Cardiomyocytes",
+      "ROS",
+      "Space radiation",
+      "HUVECs",
+      "Protons",
+      "Fyn",
+      "cardiovascular",
+      "Genelab",
+      "Hze Irradiation"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Protons",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Reactive Oxygen Species",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Proto-Oncogene Proteins c-fyn",
+        "registryNumber": "EC 2.7.10.2"
+      },
+      {
+        "name": "Fyn protein, mouse",
+        "registryNumber": "EC 2.7.10.2"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/20/3/661/pdf?version=1549174638"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms20030661"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6387434"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6387434?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-06-24",
+  "dateOfCreation": "2019-02-06",
+  "firstIndexDate": "2019-02-08",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-02-25",
+  "electronicPublicationDate": "2019-02-03",
+  "firstPublicationDate": "2019-02-03"
+}

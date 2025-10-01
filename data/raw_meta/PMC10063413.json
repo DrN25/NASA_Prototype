@@ -1,0 +1,233 @@
+{
+  "id": "37007217",
+  "source": "MED",
+  "pmid": "37007217",
+  "pmcid": "PMC10063413",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10063413"
+    ]
+  },
+  "doi": "10.1016/j.bonr.2023.101675",
+  "title": "Small changes in thermoregulation influence cancellous bone turnover balance in distal femur metaphysis in growing female mice.",
+  "authorString": "Sattgast LH, Wong CP, Branscum AJ, Olson DA, Aguirre-Burk AM, Iwaniec UT, Turner RT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sattgast LH",
+        "firstName": "Lara H",
+        "lastName": "Sattgast",
+        "initials": "LH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8724-753X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aguirre-Burk AM",
+        "firstName": "Allan M",
+        "lastName": "Aguirre-Burk",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8724-753X"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "18",
+    "journalIssueId": 3476380,
+    "dateOfPublication": "2023 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-06-01",
+    "journal": {
+      "title": "Bone reports",
+      "medlineAbbreviation": "Bone Rep",
+      "isoabbreviation": "Bone Rep",
+      "nlmid": "101646176",
+      "essn": "2352-1872",
+      "issn": "2352-1872"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "101675",
+  "abstractText": "Mice are typically housed at temperatures well below their thermoneutral zone. When individually housed at room temperature (~22 °C) mice experience cold stress which results in cancellous bone loss and has the potential to alter the skeletal response to treatment. It is not clear if there is a threshold temperature for cold stress-induced bone loss. It is also not clear if alternative strategies for attenuating cold stress, such as group housing, influence bone accrual and turnover. This study aimed to determine how small differences in temperature (4 °C) or heat loss (individual versus group housing with nestlets) influence bone in growing female C57BL/6 J mice. Five-week-old mice were randomized by weight to 1 of 4 treatment groups (N = 10/group): 1) baseline, 2) single housed at 22 °C, 3) single housed at 26 °C, or 4) group housed (n = 5/cage) with nestlets at 22 °C. Mice in the baseline group were sacrificed 1 week later, at 6 weeks of age. The other 3 groups of mice were maintained at their respective temperatures and housing conditions for 13 weeks until 18 weeks of age. Compared to baseline, mice single housed at room temperature had increased body weight and femur size, but dramatically decreased cancellous bone volume fraction in distal femur metaphysis. The cancellous bone loss was attenuated but not prevented in mice individually housed at 26 °C or group housed at 22 °C. In conclusion, by impacting thermogenesis or heat loss, modest differences in housing conditions could influence experimental results.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0430",
+        "agency": "NASA Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Cold stress",
+      "Ucp1 Expression",
+      "Premature Bone Loss"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bonr.2023.101675"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10063413"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10063413?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bonr.2023.101675"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-04-03",
+  "firstIndexDate": "2023-04-05",
+  "fullTextReceivedDate": "2023-04-03",
+  "dateOfRevision": "2023-04-04",
+  "electronicPublicationDate": "2023-03-21",
+  "firstPublicationDate": "2023-03-21"
+}

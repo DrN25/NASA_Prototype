@@ -1,0 +1,156 @@
+{
+  "id": "28725712",
+  "source": "MED",
+  "pmid": "28725712",
+  "pmcid": "PMC5515506",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5515506"
+    ]
+  },
+  "doi": "10.1038/npjmgrav.2015.7",
+  "title": "Effects of angular frequency during clinorotation on mesenchymal stem cell morphology and migration.",
+  "authorString": "Luna C, Yew AG, Hsieh AH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Luna C",
+        "firstName": "Carlos",
+        "lastName": "Luna",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Fischell Department of Bioengineering, University of Maryland, College Park, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yew AG",
+        "firstName": "Alvin G",
+        "lastName": "Yew",
+        "initials": "AG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Goddard Space Flight Center, Greenbelt, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hsieh AH",
+        "firstName": "Adam H",
+        "lastName": "Hsieh",
+        "initials": "AH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3162-1152"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Fischell Department of Bioengineering, University of Maryland, College Park, MD, USA."
+            },
+            {
+              "affiliation": "Department of Orthopaedics, University of Maryland, Baltimore, MD, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3162-1152"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "1",
+    "journalIssueId": 2579250,
+    "dateOfPublication": "2015 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "15007",
+  "abstractText": "<h4>Aims</h4>To determine the short-term effects of simulated microgravity on mesenchymal stem cell behaviors-as a function of clinorotation speed-using time-lapse microscopy.<h4>Background</h4>Ground-based microgravity simulation can reproduce the apparent effects of weightlessness in spaceflight using clinostats that continuously reorient the gravity vector on a specimen, creating a time-averaged nullification of gravity. In this work, we investigated the effects of clinorotation speed on the morphology, cytoarchitecture, and migration behavior of human mesenchymal stem cells (hMSCs).<h4>Methods</h4>We compared cell responses at clinorotation speeds of 0, 30, 60, and 75 rpm over 8 h in a recently developed lab-on-chip-based clinostat system. Time-lapse light microscopy was used to visualize changes in cell morphology during and after cessation of clinorotation. Cytoarchitecture was assessed by actin and vinculin staining, and chemotaxis was examined using time-lapse light microscopy of cells in NGF (100 ng/ml) gradients.<h4>Results</h4>Among clinorotated groups, cell area distributions indicated a greater inhibition of cell spreading with higher angular frequency (<i>P</i><0.005), though average cell area at 30 rpm after 8 h became statistically similar to control (<i>P</i>=0.794). Cells at 75 rpm clinorotation remained viable and were able to re-spread after clinorotation. In chemotaxis chambers, clinorotation did not alter migration patterns in elongated cells, but most clinorotated cells exhibited cell retraction, which strongly compromised motility.<h4>Conclusions</h4>These results indicate that hMSCs respond to clinorotation by adopting more rounded, less-spread morphologies. The angular frequency-dependence suggests that a cell's ability to sense the changing gravity vector is governed by the rate of perturbation. For migration studies, cells cultured in clinorotated chemotaxis chambers were generally less motile and exhibited retraction instead of migration.",
+  "affiliation": "Fischell Department of Bioengineering, University of Maryland, College Park, MD, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/npjmgrav.2015.7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515506"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5515506?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-07-21",
+  "firstIndexDate": "2017-07-20",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2015-07-30",
+  "firstPublicationDate": "2015-07-30"
+}

@@ -1,0 +1,309 @@
+{
+  "id": "23954507",
+  "source": "MED",
+  "pmid": "23954507",
+  "pmcid": "PMC4042434",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4042434"
+    ]
+  },
+  "doi": "10.1016/j.bone.2013.08.002",
+  "title": "Acute exposure to high dose γ-radiation results in transient activation of bone lining cells.",
+  "authorString": "Turner RT, Iwaniec UT, Wong CP, Lindenmaier LB, Wagner LA, Branscum AJ, Menn SA, Taylor J, Zhang Y, Wu H, Sibonga JD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, USA; Center for Healthy Aging Research, Oregon State University, Corvallis, OR, USA. Electronic address: Russell.Turner@oregonstate.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT"
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP"
+      },
+      {
+        "fullName": "Lindenmaier LB",
+        "firstName": "Laurence B",
+        "lastName": "Lindenmaier",
+        "initials": "LB"
+      },
+      {
+        "fullName": "Wagner LA",
+        "firstName": "Lindsay A",
+        "lastName": "Wagner",
+        "initials": "LA"
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ"
+      },
+      {
+        "fullName": "Menn SA",
+        "firstName": "Scott A",
+        "lastName": "Menn",
+        "initials": "SA"
+      },
+      {
+        "fullName": "Taylor J",
+        "firstName": "James",
+        "lastName": "Taylor",
+        "initials": "J"
+      },
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Ye",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4883-8097"
+        }
+      },
+      {
+        "fullName": "Wu H",
+        "firstName": "Honglu",
+        "lastName": "Wu",
+        "initials": "H"
+      },
+      {
+        "fullName": "Sibonga JD",
+        "firstName": "Jean D",
+        "lastName": "Sibonga",
+        "initials": "JD"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4883-8097"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "57",
+    "journalIssueId": 2077947,
+    "dateOfPublication": "2013 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-11-01",
+    "journal": {
+      "title": "Bone",
+      "medlineAbbreviation": "Bone",
+      "issn": "8756-3282",
+      "essn": "1873-2763",
+      "isoabbreviation": "Bone",
+      "nlmid": "8504048"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "164-173",
+  "abstractText": "The present studies investigated the cellular mechanisms for the detrimental effects of high dose whole body γ-irradiation on bone. In addition, radioadaptation and bone marrow transplantation were assessed as interventions to mitigate the skeletal complications of irradiation. Increased trabecular thickness and separation and reduced cancellous bone volume fraction, connectivity density, and trabecular number were detected in proximal tibia and lumbar vertebra 14days following γ-irradiation with 6Gy. To establish the cellular mechanism for the architectural changes, vertebrae were analyzed by histomorphometry 1, 3, and 14days following irradiation. Marrow cell density decreased within 1day (67% reduction, p<0.0001), reached a minimum value after 3days (86% reduction, p<0.0001), and partially rebounded by 14days (30% reduction, p=0.0025) following irradiation. In contrast, osteoblast-lined bone perimeter was increased by 290% (1day, p=0.04), 1230% (3days, p<0.0001), and 530% (14days, p=0.003), respectively. There was a strong association between radiation-induced marrow cell death and activation of bone lining cells to express the osteoblast phenotype (Pearson correlation -0.85, p<0.0001). An increase (p=0.004) in osteoclast-lined bone perimeter was also detected with irradiation. A priming dose of γ-radiation (0.5mGy), previously shown to reduce mortality, had minimal effect on the cellular responses to radiation and did not prevent detrimental changes in bone architecture. Bone marrow transplantation normalized marrow cell density, bone turnover, and most indices of bone architecture following irradiation. In summary, radiation-induced death of marrow cells is associated with 1) a transient increase in bone formation due, at least in part, to activation of bone lining cells, and 2) an increase in bone resorption due to increased osteoclast perimeter. Bone marrow transplantation is effective in mitigating the detrimental effects of acute exposure to high dose whole body γ-radiation on bone turnover.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, USA; Center for Healthy Aging Research, Oregon State University, Corvallis, OR, USA. Electronic address: Russell.Turner@oregonstate.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR 060913",
+        "agency": "National Institute of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR 060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AL24G",
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoblasts",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow Transplantation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gamma Rays"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bone marrow",
+      "Osteoblasts",
+      "Murine",
+      "Osteoporosis",
+      "Osteoclasts",
+      "Bone histomorphometry"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2013.08.002"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4042434"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4042434?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2013.08.002"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 26,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS521003",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-04-17",
+  "dateOfCreation": "2013-08-20",
+  "firstIndexDate": "2013-08-20",
+  "fullTextReceivedDate": "2020-10-22",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-08-14",
+  "firstPublicationDate": "2013-08-14"
+}

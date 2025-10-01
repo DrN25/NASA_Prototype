@@ -1,0 +1,503 @@
+{
+  "id": "22238616",
+  "source": "MED",
+  "pmid": "22238616",
+  "pmcid": "PMC3251573",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3251573"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0029481",
+  "title": "New insights into the bacterial fitness-associated mechanisms revealed by the characterization of large plasmids of an avian pathogenic E. coli.",
+  "authorString": "Mellata M, Maddux JT, Nam T, Thomson N, Hauser H, Stevens MP, Mukhopadhyay S, Sarker S, Crabbé A, Nickerson CA, Santander J, Curtiss R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mellata M",
+        "firstName": "Melha",
+        "lastName": "Mellata",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4967-7173"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Arizona State University, Tempe, Arizona, United States of America. melha.mellata@asu.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Maddux JT",
+        "firstName": "Jacob T",
+        "lastName": "Maddux",
+        "initials": "JT"
+      },
+      {
+        "fullName": "Nam T",
+        "firstName": "Timothy",
+        "lastName": "Nam",
+        "initials": "T"
+      },
+      {
+        "fullName": "Thomson N",
+        "firstName": "Nicholas",
+        "lastName": "Thomson",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4432-8505"
+        }
+      },
+      {
+        "fullName": "Hauser H",
+        "firstName": "Heidi",
+        "lastName": "Hauser",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4418-9859"
+        }
+      },
+      {
+        "fullName": "Stevens MP",
+        "firstName": "Mark P",
+        "lastName": "Stevens",
+        "initials": "MP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2174-5039"
+        }
+      },
+      {
+        "fullName": "Mukhopadhyay S",
+        "firstName": "Suman",
+        "lastName": "Mukhopadhyay",
+        "initials": "S"
+      },
+      {
+        "fullName": "Sarker S",
+        "firstName": "Shameema",
+        "lastName": "Sarker",
+        "initials": "S"
+      },
+      {
+        "fullName": "Crabbé A",
+        "firstName": "Aurélie",
+        "lastName": "Crabbé",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3084-4418"
+        }
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      },
+      {
+        "fullName": "Santander J",
+        "firstName": "Javier",
+        "lastName": "Santander",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7701-3147"
+        }
+      },
+      {
+        "fullName": "Curtiss R 3rd",
+        "firstName": "Roy",
+        "lastName": "Curtiss",
+        "initials": "R"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0851-2233"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4418-9859"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4432-8505"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4967-7173"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7701-3147"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2174-5039"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3084-4418"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 1895122,
+    "dateOfPublication": "2012 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "e29481",
+  "abstractText": "Extra-intestinal pathogenic E. coli (ExPEC), including avian pathogenic E. coli (APEC), pose a considerable threat to both human and animal health, with illness causing substantial economic loss. APEC strain χ7122 (O78∶K80∶H9), containing three large plasmids [pChi7122-1 (IncFIB/FIIA-FIC), pChi7122-2 (IncFII), and pChi7122-3 (IncI(2))]; and a small plasmid pChi7122-4 (ColE2-like), has been used for many years as a model strain to study the molecular mechanisms of ExPEC pathogenicity and zoonotic potential. We previously sequenced and characterized the plasmid pChi7122-1 and determined its importance in systemic APEC infection; however the roles of the other pChi7122 plasmids were still ambiguous. Herein we present the sequence of the remaining pChi7122 plasmids, confirming that pChi7122-2 and pChi7122-3 encode an ABC iron transport system (eitABCD) and a putative type IV fimbriae respectively, whereas pChi7122-4 is a cryptic plasmid. New features were also identified, including a gene cluster on pChi7122-2 that is not present in other E. coli strains but is found in Salmonella serovars and is predicted to encode the sugars catabolic pathways. In vitro evaluation of the APEC χ7122 derivative strains with the three large plasmids, either individually or in combinations, provided new insights into the role of plasmids in biofilm formation, bile and acid tolerance, and the interaction of E. coli strains with 3-D cultures of intestinal epithelial cells. In this study, we show that the nature and combinations of plasmids, as well as the background of the host strains, have an effect on these phenomena. Our data reveal new insights into the role of extra-chromosomal sequences in fitness and diversity of ExPEC in their phenotypes.",
+  "affiliation": "The Biodesign Institute, Arizona State University, Tempe, Arizona, United States of America. melha.mellata@asu.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BBS/E/D/20320000",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/E001661/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI090416",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BBS/E/D/20231761",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Birds",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chickens",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PY",
+              "qualifierName": "pathogenicity",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli Infections",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VE",
+              "qualifierName": "veterinary",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Poultry Diseases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virulence Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antigenic Variation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Base Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plasmids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Biological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Molecular"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Sequence Data"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Fitness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immune Evasion",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Bacterial",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Virulence Factors",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0029481&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0029481"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3251573"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3251573?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 17,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2012-05-14",
+  "dateOfCreation": "2012-01-13",
+  "firstIndexDate": "2012-01-13",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2012-01-04",
+  "firstPublicationDate": "2012-01-04"
+}

@@ -1,0 +1,428 @@
+{
+  "id": "29569488",
+  "source": "MED",
+  "pmid": "29569488",
+  "pmcid": "PMC6141014",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6141014"
+    ]
+  },
+  "doi": "10.1080/21678421.2018.1452946",
+  "title": "Structural and functional properties of bone are compromised in amyotrophic lateral sclerosis mice.",
+  "authorString": "Ko FC, Li J, Brooks DJ, Rutkove SB, Bouxsein ML.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ko FC",
+        "firstName": "Frank C",
+        "lastName": "Ko",
+        "initials": "FC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center , Boston , MA , USA."
+            },
+            {
+              "affiliation": "b Endocrine Unit , Massachusetts General Hospital , Boston , MA , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li J",
+        "firstName": "Jia",
+        "lastName": "Li",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "c Department of Neurology , Harvard Medical School , Boston , MA , USA."
+            },
+            {
+              "affiliation": "d Department of Neurology , Beth Israel Deaconess Medical Center , Boston , MA , USA , and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brooks DJ",
+        "firstName": "Daniel J",
+        "lastName": "Brooks",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center , Boston , MA , USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove SB",
+        "firstName": "Seward B",
+        "lastName": "Rutkove",
+        "initials": "SB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6375-3312"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "c Department of Neurology , Harvard Medical School , Boston , MA , USA."
+            },
+            {
+              "affiliation": "d Department of Neurology , Beth Israel Deaconess Medical Center , Boston , MA , USA , and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center , Boston , MA , USA."
+            },
+            {
+              "affiliation": "b Endocrine Unit , Massachusetts General Hospital , Boston , MA , USA."
+            },
+            {
+              "affiliation": "e Department of Orthopedic Surgery , Harvard Medical School , Boston , MA , USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7305-7946"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6375-3312"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5-6",
+    "volume": "19",
+    "journalIssueId": 2697560,
+    "dateOfPublication": "2018 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-08-01",
+    "journal": {
+      "title": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "medlineAbbreviation": "Amyotroph Lateral Scler Frontotemporal Degener",
+      "issn": "2167-8421",
+      "essn": "2167-9223",
+      "isoabbreviation": "Amyotroph Lateral Scler Frontotemporal Degener",
+      "nlmid": "101587185"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "457-462",
+  "abstractText": "In addition to muscle weakness, amyotrophic lateral sclerosis (ALS) is associated with an increased incidence of skeletal fractures. The SOD1<sup>G93A</sup> mouse model recapitulates many features of human ALS. These mice also exhibit decreased bone mass. However, the functional, or biomechanical, behavior of the skeleton in SOD1<sup>G93A</sup> mice has not been investigated. To do so, we examined skeletal phenotypes in end-stage (16-week-old) SOD1<sup>G93A</sup> female mice and healthy littermate female controls (N = 9-10/group). Outcomes included trabecular and cortical bone microarchitecture by microcomputed tomography; stiffness and strength via three-point bending; resistance to crack growth by fracture toughness testing; and cortical bone matrix properties via cyclic reference point indentation. SOD1<sup>G93A</sup> mice had similar bone size, but significantly lower trabecular bone mass (-54%), thinner trabeculae (-41%) and decreased cortical bone thickness (-17%) and cortical area (-18%) compared to control mice (all p < 0.01). In line with these bone mass and microstructure deficits, SOD1<sup>G93A</sup> mice had significantly lower femoral bending stiffness (-27%) and failure moment (-41%), along with decreased fracture toughness (-18%) (all p < 0.001). This is the first study to demonstrate functional deficits in the skeleton of end-stage ALS mice, and imply multiple mechanisms for increased skeletal fragility and fracture risk in patients in ALS. Importantly, our results provide strong rationale for interventions to reduce fracture risk in ALS patients with advanced disease.",
+  "affiliation": "a Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center , Boston , MA , USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX16AL36G",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K24 NS060951",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 NS055099",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "99",
+        "agency": "NIH",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Transgenic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Amyotrophic Lateral Sclerosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CO",
+              "qualifierName": "complications",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Progression"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Superoxide Dismutase",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tomography Scanners, X-Ray Computed"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Mechanical"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fractures, Bone",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomechanical Phenomena",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Fracture toughness",
+      "Bone Strength",
+      "Bone Biomechanics",
+      "Microct",
+      "Als Mouse Model"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Superoxide Dismutase",
+        "registryNumber": "EC 1.15.1.1"
+      },
+      {
+        "name": "SOD1 G93A protein",
+        "registryNumber": "EC 1.15.1.1"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6141014"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1080/21678421.2018.1452946"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6141014"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6141014?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1080/21678421.2018.1452946"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1503675",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-10-21",
+  "dateOfCreation": "2018-03-24",
+  "firstIndexDate": "2018-03-24",
+  "fullTextReceivedDate": "2020-10-23",
+  "dateOfRevision": "2019-10-22",
+  "electronicPublicationDate": "2018-03-23",
+  "firstPublicationDate": "2018-03-23"
+}

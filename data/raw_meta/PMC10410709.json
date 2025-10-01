@@ -1,0 +1,596 @@
+{
+  "id": "37523525",
+  "source": "MED",
+  "pmid": "37523525",
+  "pmcid": "PMC10410709",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10410709"
+    ]
+  },
+  "doi": "10.1073/pnas.2216141120",
+  "title": "Mitochondrial sulfide promotes life span and health span through distinct mechanisms in developing versus adult treated &lt;i&gt;Caenorhabditis elegans&lt;/i&gt;.",
+  "authorString": "Vintila AR, Slade L, Cooke M, Willis CRG, Torregrossa R, Rahman M, Anupom T, Vanapalli SA, Gaffney CJ, Gharahdaghi N, Szabo C, Szewczyk NJ, Whiteman M, Etheridge T.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vintila AR",
+        "firstName": "Adriana Raluca",
+        "lastName": "Vintila",
+        "initials": "AR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7956-7904"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Public Health and Sport Sciences, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Slade L",
+        "firstName": "Luke",
+        "lastName": "Slade",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7660-7392"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Public Health and Sport Sciences, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            },
+            {
+              "affiliation": "University of Exeter Medical School, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cooke M",
+        "firstName": "Michael",
+        "lastName": "Cooke",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2081-3466"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Public Health and Sport Sciences, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            },
+            {
+              "affiliation": "Medical Research Council Versus Arthritis Centre for Musculoskeletal Ageing Research, Nottingham Biomedical Research Center, School of Medicine, Royal Derby Hospital, University of Nottingham, Derby DE22 3DT, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willis CRG",
+        "firstName": "Craig R G",
+        "lastName": "Willis",
+        "initials": "CRG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-0433-2144"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Chemistry and Biosciences, Faculty of Life Sciences, University of Bradford, Bradford BD7 1DP, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torregrossa R",
+        "firstName": "Roberta",
+        "lastName": "Torregrossa",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1809-7029"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Exeter Medical School, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rahman M",
+        "firstName": "Mizanur",
+        "lastName": "Rahman",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anupom T",
+        "firstName": "Taslim",
+        "lastName": "Anupom",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical Engineering, Texas Tech University, Lubbock, TX 74909."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6036-1949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gaffney CJ",
+        "firstName": "Christopher J",
+        "lastName": "Gaffney",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7990-2792"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lancaster University Medical School, Lancaster University, Lancaster LA1 4YW, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gharahdaghi N",
+        "firstName": "Nima",
+        "lastName": "Gharahdaghi",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4650-244X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Exeter Medical School, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szabo C",
+        "firstName": "Csaba",
+        "lastName": "Szabo",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3110-4235"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Chair of Pharmacology, Section of Medicine, University of Fribourg, Fribourg CH-1700, Switzerland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Medical Research Council Versus Arthritis Centre for Musculoskeletal Ageing Research, Nottingham Biomedical Research Center, School of Medicine, Royal Derby Hospital, University of Nottingham, Derby DE22 3DT, United Kingdom."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurologic Institute, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Whiteman M",
+        "firstName": "Matthew",
+        "lastName": "Whiteman",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6583-6779"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Exeter Medical School, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3588-8711"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Public Health and Sport Sciences, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6036-1949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7660-7392"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7956-7904"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7990-2792"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1809-7029"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3588-8711"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4650-244X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6583-6779"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2081-3466"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3110-4235"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-0433-2144"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "32",
+    "volume": "120",
+    "journalIssueId": 3606625,
+    "dateOfPublication": "2023 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-08-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "e2216141120",
+  "abstractText": "Living longer without simultaneously extending years spent in good health (\"health span\") is an increasing societal burden, demanding new therapeutic strategies. Hydrogen sulfide (H<sub>2</sub>S) can correct disease-related mitochondrial metabolic deficiencies, and supraphysiological H<sub>2</sub>S concentrations can pro health span. However, the efficacy and mechanisms of mitochondrion-targeted sulfide delivery molecules (mtH<sub>2</sub>S) administered across the adult life course are unknown. Using a <i>Caenorhabditis elegans</i> aging model, we compared untargeted H<sub>2</sub>S (NaGYY4137, 100 µM and 100 nM) and mtH<sub>2</sub>S (AP39, 100 nM) donor effects on life span, neuromuscular health span, and mitochondrial integrity. H<sub>2</sub>S donors were administered from birth or in young/middle-aged animals (day 0, 2, or 4 postadulthood). RNAi pharmacogenetic interventions and transcriptomics/network analysis explored molecular events governing mtH<sub>2</sub>S donor-mediated health span. Developmentally administered mtH<sub>2</sub>S (100 nM) improved life/health span vs. equivalent untargeted H<sub>2</sub>S doses. mtH<sub>2</sub>S preserved aging mitochondrial structure, content (citrate synthase activity) and neuromuscular strength. Knockdown of H<sub>2</sub>S metabolism enzymes and FoxO/<i>daf-16</i> prevented the positive health span effects of mtH<sub>2</sub>S, whereas DCAF11/<i>wdr-23</i> - Nrf2/<i>skn-1</i> oxidative stress protection pathways were dispensable. Health span, but not life span, increased with all adult-onset mtH<sub>2</sub>S treatments. Adult mtH<sub>2</sub>S treatment also rejuvenated aging transcriptomes by minimizing expression declines of mitochondria and cytoskeletal components, and peroxisome metabolism hub components, under mechanistic control by the <i>elt-6</i>/<i>elt-3</i> transcription factor circuit. H<sub>2</sub>S health span extension likely acts at the mitochondrial level, the mechanisms of which dissociate from life span across adult vs. developmental treatment timings. The small mtH<sub>2</sub>S doses required for health span extension, combined with efficacy in adult animals, suggest mtH<sub>2</sub>S is a potential healthy aging therapeutic.",
+  "affiliation": "Public Health and Sport Sciences, Faculty of Health and Life Sciences, University of Exeter, Exeter EX1 2LU, United Kingdom.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "MR/M022706/1",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "PI-19-0985",
+        "agency": "United Mitochondrial Disease Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/S002863/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MR/S002626/1",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "UKRI | Biotechnology and Biological Sciences Research Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "NASA Exoplanet Science Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R005737/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "W911NF-19-1-0235",
+        "agency": "DOD | USA | USACE | ERDC | International Research Office",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hydrogen Sulfide",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sulfides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Longevity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "GATA Transcription Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mitochondria",
+      "Longevity",
+      "H2s",
+      "Transcriptomics",
+      "Health Span"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "elt-3 protein, C elegans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sulfides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "GATA Transcription Factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Hydrogen Sulfide",
+        "registryNumber": "YY9FVM7NSN"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.2216141120"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10410709"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10410709?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-08-11",
+  "dateOfCreation": "2023-07-31",
+  "firstIndexDate": "2023-08-02",
+  "fullTextReceivedDate": "2023-08-20",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2023-07-31",
+  "firstPublicationDate": "2023-07-31"
+}

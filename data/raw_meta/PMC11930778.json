@@ -1,0 +1,260 @@
+{
+  "id": "39566968",
+  "source": "MED",
+  "pmid": "39566968",
+  "pmcid": "PMC11930778",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11930778"
+    ]
+  },
+  "doi": "10.1247/csf.24035",
+  "title": "Possible roles of CAHS proteins from Tardigrade in osmotic stress tolerance in mammalian cells.",
+  "authorString": "Bino T, Goto Y, Maryu G, Arakawa K, Aoki K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Bino T",
+        "firstName": "Takahiro",
+        "lastName": "Bino",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Quantitative Biology, National Institute for Basic Biology, National Institutes of Natural Sciences."
+            },
+            {
+              "affiliation": "Quantitative Biology Research Group, Exploratory Research Center on Life and Living Systems (ExCELLS), National Institutes of Natural Sciences."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goto Y",
+        "firstName": "Yuhei",
+        "lastName": "Goto",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Biology, School of Life Science, SOKENDAI (The Graduate University for Advanced Studies)."
+            },
+            {
+              "affiliation": "Laboratory of Cell Cycle Regulation, Graduate School of Biostudies, Kyoto University."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Maryu G",
+        "firstName": "Gembu",
+        "lastName": "Maryu",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Quantitative Biology, National Institute for Basic Biology, National Institutes of Natural Sciences."
+            },
+            {
+              "affiliation": "Quantitative Biology Research Group, Exploratory Research Center on Life and Living Systems (ExCELLS), National Institutes of Natural Sciences."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Arakawa K",
+        "firstName": "Kazuharu",
+        "lastName": "Arakawa",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Quantitative Biology Research Group, Exploratory Research Center on Life and Living Systems (ExCELLS), National Institutes of Natural Sciences."
+            },
+            {
+              "affiliation": "Institute for Advanced Biosciences, Keio University."
+            },
+            {
+              "affiliation": "Graduate School of Media and Governance, Keio University."
+            },
+            {
+              "affiliation": "Faculty of Environment and Information Studies, Keio University."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aoki K",
+        "firstName": "Kazuhiro",
+        "lastName": "Aoki",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Quantitative Biology, National Institute for Basic Biology, National Institutes of Natural Sciences."
+            },
+            {
+              "affiliation": "Quantitative Biology Research Group, Exploratory Research Center on Life and Living Systems (ExCELLS), National Institutes of Natural Sciences."
+            },
+            {
+              "affiliation": "Department of Basic Biology, School of Life Science, SOKENDAI (The Graduate University for Advanced Studies)."
+            },
+            {
+              "affiliation": "Laboratory of Cell Cycle Regulation, Graduate School of Biostudies, Kyoto University."
+            },
+            {
+              "affiliation": "Center for Living Systems Information Science, Graduate School of Biostudies, Kyoto University."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "49",
+    "journalIssueId": 3871809,
+    "dateOfPublication": "2024 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-12-01",
+    "journal": {
+      "title": "Cell structure and function",
+      "medlineAbbreviation": "Cell Struct Funct",
+      "isoabbreviation": "Cell Struct Funct",
+      "nlmid": "7608465",
+      "essn": "1347-3700",
+      "issn": "0386-7196"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "123-133",
+  "abstractText": "Anhydrobiosis, a phenomenon in which organisms survive extreme dehydration by entering a reversible ametabolic state, is a remarkable example of survival strategies. This study focuses on anhydrobiosis in tardigrades, which are known for their resilience to severe environmental conditions. Tardigrades utilize several protective mechanisms against desiccation, notably the constitutive expression of cytoplasmic abundant heat soluble (CAHS) proteins in Ramazzottius varieornatus. These proteins share similarities in their amphiphatic alpha helices with late embryogenesis abundant (LEA) proteins, but differ significantly in their amino acid sequences. In this study, we further explored the functionality of CAHS proteins by analyzing their role in aggregation and tolerance to hyperosmotic stress in mammalian cells. Using live cell imaging, we examined the subcellular localization of several CAHS and LEA proteins in response to hyperosmotic stress. The expression of CAHS1, CAHS3, and CAHS8 tended to enhance the resilience to the hyperosmotic conditions. These findings not only deepen our understanding of the molecular mechanisms of anhydrobiosis but also highlight the potential of CAHS proteins as cryoprotectants.Key words: anhydrobiosis, Tardigrades, live imaging, disordered proteins, desiccation tolerance.",
+  "affiliation": "Division of Quantitative Biology, National Institute for Basic Biology, National Institutes of Natural Sciences.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Amino Acid Sequence"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Osmotic Pressure"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tardigrada",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Desiccation tolerance",
+      "Anhydrobiosis",
+      "Live Imaging",
+      "Disordered proteins",
+      "Tardigrades"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1247/csf.24035"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1247/csf.24035"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11930778"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11930778?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-12-15",
+  "dateOfCreation": "2024-11-20",
+  "firstIndexDate": "2024-11-21",
+  "fullTextReceivedDate": "2025-03-29",
+  "dateOfRevision": "2025-03-26",
+  "electronicPublicationDate": "2024-12-05",
+  "firstPublicationDate": "2024-12-05"
+}

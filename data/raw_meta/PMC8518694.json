@@ -1,0 +1,576 @@
+{
+  "id": "34250670",
+  "source": "MED",
+  "pmid": "34250670",
+  "pmcid": "PMC8518694",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8518694"
+    ]
+  },
+  "doi": "10.1111/tpj.15417",
+  "title": "Cadaverine regulates biotin synthesis to modulate primary root growth in Arabidopsis.",
+  "authorString": "Gibbs NM, Su SH, Lopez-Nieves S, Mann S, Alban C, Maeda HA, Masson PH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gibbs NM",
+        "firstName": "Nicole M",
+        "lastName": "Gibbs",
+        "initials": "NM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2166-731X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Su SH",
+        "firstName": "Shih-Heng",
+        "lastName": "Su",
+        "initials": "SH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lopez-Nieves S",
+        "firstName": "Samuel",
+        "lastName": "Lopez-Nieves",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3583-0392"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mann S",
+        "firstName": "Stéphane",
+        "lastName": "Mann",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Muséum National d'Histoire Naturelle, UMR 7245, CNRS, MNHN, Molécules de Communication et Adaptation des Micro-organismes, CP 54, 57 Rue Cuvier, Paris, 75005, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alban C",
+        "firstName": "Claude",
+        "lastName": "Alban",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3587-6339"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Université Grenoble Alpes, INRAE, CEA, CNRS, IRIG, LPCV, Grenoble, 38000, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Maeda HA",
+        "firstName": "Hiroshi A",
+        "lastName": "Maeda",
+        "initials": "HA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0246-694X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Masson PH",
+        "firstName": "Patrick H",
+        "lastName": "Masson",
+        "initials": "PH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5029-8296"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5029-8296"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2166-731X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3583-0392"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0246-694X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3587-6339"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "full_text"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "107",
+    "journalIssueId": 3235648,
+    "dateOfPublication": "2021 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-09-01",
+    "journal": {
+      "title": "The Plant journal : for cell and molecular biology",
+      "medlineAbbreviation": "Plant J",
+      "isoabbreviation": "Plant J",
+      "nlmid": "9207397",
+      "essn": "1365-313X",
+      "issn": "0960-7412"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "1283-1298",
+  "abstractText": "Cadaverine, a polyamine, has been linked to modification of root growth architecture and response to environmental stresses in plants. However, the molecular mechanisms that govern the regulation of root growth by cadaverine are largely unexplored. Here we conducted a forward genetic screen and isolated a mutation, cadaverine hypersensitive 3 (cdh3), which resulted in increased root-growth sensitivity to cadaverine, but not other polyamines. This mutation affects the BIO3-BIO1 biotin biosynthesis gene. Exogenous supply of biotin and a pathway intermediate downstream of BIO1, 7,8-diaminopelargonic acid, suppressed this cadaverine sensitivity phenotype. An in vitro enzyme assay showed cadaverine inhibits the BIO3-BIO1 activity. Furthermore, cadaverine-treated seedlings displayed reduced biotinylation of Biotin Carboxyl Carrier Protein 1 of the acetyl-coenzyme A carboxylase complex involved in de novo fatty acid biosynthesis, resulting in decreased accumulation of triacylglycerides. Taken together, these results revealed an unexpected role of cadaverine in the regulation of biotin biosynthesis, which leads to modulation of primary root growth of plants.",
+  "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, Madison, WI, 53706, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1483",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#80NSSC19K1483",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10RR13790",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 RR013790",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#MSN226688",
+        "agency": "University of Wisconsin-Madison",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cadaverine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biotin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Acetyl-CoA Carboxylase",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbon-Nitrogen Ligases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transaminases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fatty Acids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biotinylation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fatty Acid Synthase, Type II",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis thaliana",
+      "Polyamines",
+      "Root architecture",
+      "biotin",
+      "Cadaverine"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "biotin carboxyl carrier protein",
+        "registryNumber": "EC 6.4.1.2"
+      },
+      {
+        "name": "Fatty Acids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Acetyl-CoA Carboxylase",
+        "registryNumber": "EC 6.4.1.2"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Transaminases",
+        "registryNumber": "EC 2.6.1.-"
+      },
+      {
+        "name": "Carbon-Nitrogen Ligases",
+        "registryNumber": "EC 6.3.-"
+      },
+      {
+        "name": "BIO3-BIO1 fusion protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Biotin",
+        "registryNumber": "6SO6U10H04"
+      },
+      {
+        "name": "Fatty Acid Synthase, Type II",
+        "registryNumber": "EC 6.-"
+      },
+      {
+        "name": "Cadaverine",
+        "registryNumber": "L90BEN6OLL"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/tpj.15417"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/tpj.15417"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8518694"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8518694?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "34535941",
+        "source": "MED",
+        "reference": "Plant J. 2021 Sep;107(5):1281-1282. doi: 10.1111/tpj.15471",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-01-26",
+  "dateOfCreation": "2021-07-12",
+  "firstIndexDate": "2021-07-13",
+  "fullTextReceivedDate": "2021-10-23",
+  "dateOfRevision": "2024-05-08",
+  "electronicPublicationDate": "2021-08-12",
+  "firstPublicationDate": "2021-08-12"
+}

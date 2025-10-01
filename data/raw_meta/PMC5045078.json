@@ -1,0 +1,416 @@
+{
+  "id": "27380804",
+  "source": "MED",
+  "pmid": "27380804",
+  "pmcid": "PMC5045078",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5045078"
+    ]
+  },
+  "doi": "10.1093/jrr/rrw051",
+  "title": "Changes in the distribution and function of leukocytes after whole-body iron ion irradiation.",
+  "authorString": "Gridley DS, Pecaut MJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gridley DS",
+        "firstName": "Daila S",
+        "lastName": "Gridley",
+        "initials": "DS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University School of Medicine, Chan Shun Pavilion, 11175 Campus Street, Loma Linda, CA 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University School of Medicine, Chan Shun Pavilion, 11175 Campus Street, Loma Linda, CA 92354, USA mpecaut@llu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "57",
+    "journalIssueId": 2456842,
+    "dateOfPublication": "2016 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-09-01",
+    "journal": {
+      "title": "Journal of radiation research",
+      "medlineAbbreviation": "J Radiat Res",
+      "issn": "0449-3060",
+      "essn": "1349-9157",
+      "isoabbreviation": "J Radiat Res",
+      "nlmid": "0376611"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "477-491",
+  "abstractText": "High-energy particle radiation could have a considerable impact on health during space missions. This study evaluated C57BL/6 mice on Day 40 after total-body <sup>56</sup>Fe<sup>26+</sup> irradiation at 0, 1, 2 and 3 gray (Gy). Radiation consistently increased thymus mass (one-way ANOVA: P < 0.005); spleen, liver and lung masses were similar among all groups. In the blood, there was no radiation effect on the white blood cell (WBC) count or major leukocyte types. However, the red blood cell count, hemoglobin, hematocrit and the CD8+ T cytotoxic (Tc) cell count and percentage all decreased, while both the CD4:CD8 (Th:Tc) cell ratio and spontaneous blastogenesis increased, in one or more irradiated groups compared with unirradiated controls (P < 0.05 vs 0 Gy). In contrast, splenic WBC, lymphocyte, B cell and T helper (Th) counts, %B cells and the CD4:CD8 ratio were all significantly elevated, while Tc percentages decreased, in one or more of the irradiated groups compared with controls (P < 0.05 vs 0 Gy). Although there were trends for minor, radiation-induced increases in %CD11b+ granulocytes in the spleen, cells double-labeled with adhesion markers (CD11b+CD54+, CD11b+CD62E+) were normal. Splenocyte spontaneous blastogenesis and that induced by mitogens (PHA, ConA, LPS) was equivalent to normal. In bone marrow, the percentage of cells expressing stem cell markers, Sca-1 and CD34/Sca-1, were low in one or more of the irradiated groups (P < 0.05 vs 0 Gy). Collectively, the data indicate that significant immunological abnormalities still exist more than a month after <sup>56</sup>Fe irradiation and that there are differences dependent upon body compartment.",
+  "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University School of Medicine, Chan Shun Pavilion, 11175 Campus Street, Loma Linda, CA 92354, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Department of Radiation Medicine of the Loma Linda University Medical Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NCC9-79",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Department of Basic Sciences at Loma Linda University",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leukocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphocyte Subsets",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ions"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Iron",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitogens",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Cell Count"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Whole-Body Irradiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphocyte Activation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Adhesion",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Hematopoiesis",
+      "Total-body irradiation",
+      "Spaceflight",
+      "Mouse Model",
+      "Particle Radiation"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Ions",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Mitogens",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Iron",
+        "registryNumber": "E1UOL152H7"
+      },
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/jrr/rrw051"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5045078"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5045078?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-04-10",
+  "dateOfCreation": "2016-07-07",
+  "firstIndexDate": "2016-07-07",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2016-07-05",
+  "firstPublicationDate": "2016-07-05"
+}

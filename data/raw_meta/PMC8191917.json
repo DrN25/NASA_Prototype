@@ -1,0 +1,400 @@
+{
+  "id": "34048506",
+  "source": "MED",
+  "pmid": "34048506",
+  "pmcid": "PMC8191917",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8191917"
+    ]
+  },
+  "doi": "10.1371/journal.ppat.1009615",
+  "title": "A parasitoid wasp of Drosophila employs preemptive and reactive strategies to deplete its host's blood cells.",
+  "authorString": "Ramroop JR, Heavner ME, Razzak ZH, Govind S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ramroop JR",
+        "firstName": "Johnny R",
+        "lastName": "Ramroop",
+        "initials": "JR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Heavner ME",
+        "firstName": "Mary Ellen",
+        "lastName": "Heavner",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4625-4228"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Razzak ZH",
+        "firstName": "Zubaidul H",
+        "lastName": "Razzak",
+        "initials": "ZH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2507-9005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center, New York, New York, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2507-9005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4625-4228"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "17",
+    "journalIssueId": 3163113,
+    "dateOfPublication": "2021 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-05-01",
+    "journal": {
+      "title": "PLoS pathogens",
+      "medlineAbbreviation": "PLoS Pathog",
+      "issn": "1553-7366",
+      "essn": "1553-7374",
+      "isoabbreviation": "PLoS Pathog",
+      "nlmid": "101238921"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "e1009615",
+  "abstractText": "The wasps Leptopilina heterotoma parasitize and ingest their Drosophila hosts. They produce extracellular vesicles (EVs) in the venom that are packed with proteins, some of which perform immune suppressive functions. EV interactions with blood cells of host larvae are linked to hematopoietic depletion, immune suppression, and parasite success. But how EVs disperse within the host, enter and kill hematopoietic cells is not well understood. Using an antibody marker for L. heterotoma EVs, we show that these parasite-derived structures are readily distributed within the hosts' hemolymphatic system. EVs converge around the tightly clustered cells of the posterior signaling center (PSC) of the larval lymph gland, a small hematopoietic organ in Drosophila. The PSC serves as a source of developmental signals in naïve animals. In wasp-infected animals, the PSC directs the differentiation of lymph gland progenitors into lamellocytes. These lamellocytes are needed to encapsulate the wasp egg and block parasite development. We found that L. heterotoma infection disassembles the PSC and PSC cells disperse into the disintegrating lymph gland lobes. Genetically manipulated PSC-less lymph glands remain non-responsive and largely intact in the face of L. heterotoma infection. We also show that the larval lymph gland progenitors use the endocytic machinery to internalize EVs. Once inside, L. heterotoma EVs damage the Rab7- and LAMP-positive late endocytic and phagolysosomal compartments. Rab5 maintains hematopoietic and immune quiescence as Rab5 knockdown results in hematopoietic over-proliferation and ectopic lamellocyte differentiation. Thus, both aspects of anti-parasite immunity, i.e., (a) phagocytosis of the wasp's immune-suppressive EVs, and (b) progenitor differentiation for wasp egg encapsulation reside in the lymph gland. These results help explain why the lymph gland is specifically and precisely targeted for destruction. The parasite's simultaneous and multipronged approach to block cellular immunity not only eliminates blood cells, but also tactically blocks the genetic programming needed for supplementary hematopoietic differentiation necessary for host success. In addition to its known functions in hematopoiesis, our results highlight a previously unrecognized phagocytic role of the lymph gland in cellular immunity. EV-mediated virulence strategies described for L. heterotoma are likely to be shared by other parasitoid wasps; their understanding can improve the design and development of novel therapeutics and biopesticides as well as help protect biodiversity.",
+  "affiliation": "Biology Department, The City College of the City University of New York, New York, New York, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "1121817",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1F31GM111052-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G12MD007603-30",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F31 GM111052",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB42G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2022235",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G12 MD007603",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "agency": "Howard and Vicki Palefsky Fellowship",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Macrophages",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wasps",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wasp Venoms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hematopoiesis"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Immunity, Cellular"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Larva"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Vesicles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Wasp Venoms",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.ppat.1009615"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8191917"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8191917?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR319709",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-10-12",
+  "dateOfCreation": "2021-05-28",
+  "firstIndexDate": "2021-05-29",
+  "fullTextReceivedDate": "2021-06-12",
+  "dateOfRevision": "2021-10-12",
+  "electronicPublicationDate": "2021-05-28",
+  "firstPublicationDate": "2021-05-28"
+}

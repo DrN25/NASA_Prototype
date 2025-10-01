@@ -1,0 +1,323 @@
+{
+  "id": "30218537",
+  "source": "MED",
+  "pmid": "30218537",
+  "pmcid": "PMC6289879",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6289879"
+    ]
+  },
+  "doi": "10.1111/tpj.14091",
+  "title": "NADPH oxidase activity is required for ER stress survival in plants.",
+  "authorString": "Angelos E, Brandizzi F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Angelos E",
+        "firstName": "Evan",
+        "lastName": "Angelos",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1335-5463"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, MI, 48824, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, MI, 48824, USA."
+            },
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI, 48824, USA."
+            },
+            {
+              "affiliation": "Great Lakes Bioenergy Research Center, Michigan State University, East Lansing, MI, 48824, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1335-5463"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "96",
+    "journalIssueId": 2758818,
+    "dateOfPublication": "2018 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-12-01",
+    "journal": {
+      "title": "The Plant journal : for cell and molecular biology",
+      "medlineAbbreviation": "Plant J",
+      "issn": "0960-7412",
+      "essn": "1365-313X",
+      "isoabbreviation": "Plant J",
+      "nlmid": "9207397"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "1106-1120",
+  "abstractText": "In all eukaryotes, the unfolded protein response (UPR) relieves endoplasmic reticulum (ER) stress, which is a potentially lethal condition caused by the accumulation of misfolded proteins in the ER. In mammalian and yeast cells, reactive oxygen species (ROS) generated during ER stress attenuate the UPR, negatively impacting cell survival. In plants, the relationship between the UPR and ROS is less clear. Although ROS develop during ER stress, the sources of ROS linked to ER stress responses and the physiological impact of ROS generation on the survival from proteotoxic stress are yet unknown. Here we show that in Arabidopsis thaliana the respiratory burst oxidase homologs, RBOHD and RBOHF, contribute to the production of ROS during ER stress. We also demonstrate that during ER stress RBOHD and RBOHF are necessary to properly mount the adaptive UPR and overcome temporary and chronic ER stress situations. These results ascribe a cytoprotective role to RBOH-generated ROS in the defense from proteotoxic stress in an essential organelle, and support a plant-specific feature of the UPR management among eukaryotes.",
+  "affiliation": "MSU-DOE Plant Research Lab and Plant Biology Department, Michigan State University, East Lansing, MI, 48824, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN71G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM110523",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01‐GM101038",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN71G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EN",
+              "qualifierName": "enzymology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hydrogen Peroxide",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Death"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Unfolded Protein Response"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Endoplasmic Reticulum Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "NADPH Oxidases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis thaliana",
+      "Reactive oxygen species",
+      "Unfolded protein response",
+      "ER stress",
+      "Rbohd",
+      "Rbohf"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Hydrogen Peroxide",
+        "registryNumber": "BBX060AN9V"
+      },
+      {
+        "name": "RbohF protein, Arabidopsis",
+        "registryNumber": "EC 1.6.3.1"
+      },
+      {
+        "name": "NADPH Oxidases",
+        "registryNumber": "EC 1.6.3.-"
+      },
+      {
+        "name": "AT5G47910 protein, Arabidopsis",
+        "registryNumber": "EC 1.6.-"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/tpj.14091"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6289879"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6289879?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/tpj.14091"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 29,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS989173",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-08-06",
+  "dateOfCreation": "2018-09-16",
+  "firstIndexDate": "2018-09-15",
+  "fullTextReceivedDate": "2020-10-26",
+  "dateOfRevision": "2025-01-03",
+  "electronicPublicationDate": "2018-10-23",
+  "firstPublicationDate": "2018-10-23",
+  "embargoDate": "2019-12-01"
+}

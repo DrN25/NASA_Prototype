@@ -1,0 +1,335 @@
+{
+  "id": "35765106",
+  "source": "MED",
+  "pmid": "35765106",
+  "pmcid": "PMC9241228",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9241228"
+    ]
+  },
+  "doi": "10.1186/s40168-022-01293-0",
+  "title": "Microbial Tracking-2, a metagenomics analysis of bacteria and fungi onboard the International Space Station.",
+  "authorString": "Urbaniak C, Morrison MD, Thissen JB, Karouia F, Smith DJ, Mehta S, Jaing C, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morrison MD",
+        "firstName": "Michael D",
+        "lastName": "Morrison",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1603-4574"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thissen JB",
+        "firstName": "James B",
+        "lastName": "Thissen",
+        "initials": "JB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, NASA Ames Research Center, Moffett Field, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, CA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith DJ",
+        "firstName": "David J",
+        "lastName": "Smith",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mehta S",
+        "firstName": "Satish",
+        "lastName": "Mehta",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JesTech, NASA-Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1603-4574"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3367591,
+    "dateOfPublication": "2022 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-06-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147",
+      "essn": "2049-2618",
+      "issn": "2049-2618"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "100",
+  "abstractText": "<h4>Background</h4>The International Space Station (ISS) is a unique and complex built environment with the ISS surface microbiome originating from crew and cargo or from life support recirculation in an almost entirely closed system. The Microbial Tracking 1 (MT-1) project was the first ISS environmental surface study to report on the metagenome profiles without using whole-genome amplification. The study surveyed the microbial communities from eight surfaces over a 14-month period. The Microbial Tracking 2 (MT-2) project aimed to continue the work of MT-1, sampling an additional four flights from the same locations, over another 14 months.<h4>Methods</h4>Eight surfaces across the ISS were sampled with sterile wipes and processed upon return to Earth. DNA extracted from the processed samples (and controls) were treated with propidium monoazide (PMA) to detect intact/viable cells or left untreated and to detect the total DNA population (free DNA/compromised cells/intact cells/viable cells). DNA extracted from PMA-treated and untreated samples were analyzed using shotgun metagenomics. Samples were cultured for bacteria and fungi to supplement the above results.<h4>Results</h4>Staphylococcus sp. and Malassezia sp. were the most represented bacterial and fungal species, respectively, on the ISS. Overall, the ISS surface microbiome was dominated by organisms associated with the human skin. Multi-dimensional scaling and differential abundance analysis showed significant temporal changes in the microbial population but no spatial differences. The ISS antimicrobial resistance gene profiles were however more stable over time, with no differences over the 5-year span of the MT-1 and MT-2 studies. Twenty-nine antimicrobial resistance genes were detected across all samples, with macrolide/lincosamide/streptogramin resistance being the most widespread. Metagenomic assembled genomes were reconstructed from the dataset, resulting in 82 MAGs. Functional assessment of the collective MAGs showed a propensity for amino acid utilization over carbohydrate metabolism. Co-occurrence analyses showed strong associations between bacterial and fungal genera. Culture analysis showed the microbial load to be on average 3.0 × 10<sup>5</sup> cfu/m<sup>2</sup> CONCLUSIONS: Utilizing various metagenomics analyses and culture methods, we provided a comprehensive analysis of the ISS surface microbiome, showing microbial burden, bacterial and fungal species prevalence, changes in the microbiome, and resistome over time and space, as well as the functional capabilities and microbial interactions of this unique built microbiome. Data from this study may help to inform policies for future space missions to ensure an ISS surface microbiome that promotes astronaut health and spacecraft integrity. Video Abstract.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNH14ZTT002N",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0113",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NASA Postdoctorsal Program Fellowship",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Malassezia"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenomics"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Metagenomics",
+      "Microbiome",
+      "Built Environment",
+      "International Space Station",
+      "Microbial Monitoring",
+      "Microbial Tracking"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01293-0"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-022-01293-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9241228"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9241228?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 27,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-06-30",
+  "dateOfCreation": "2022-06-28",
+  "firstIndexDate": "2022-06-29",
+  "fullTextReceivedDate": "2022-07-05",
+  "dateOfRevision": "2022-07-18",
+  "electronicPublicationDate": "2022-06-29",
+  "firstPublicationDate": "2022-06-29"
+}

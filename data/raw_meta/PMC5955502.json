@@ -1,0 +1,392 @@
+{
+  "id": "29768411",
+  "source": "MED",
+  "pmid": "29768411",
+  "pmcid": "PMC5955502",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5955502"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0192643",
+  "title": "Cytoskeleton structure and total methylation of mouse cardiac and lung tissue during space flight.",
+  "authorString": "Ogneva IV, Loktev SS, Sychev VN.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ogneva IV",
+        "firstName": "Irina V",
+        "lastName": "Ogneva",
+        "initials": "IV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0125-5876"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia."
+            },
+            {
+              "affiliation": "I. M. Sechenov First Moscow State Medical University, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Loktev SS",
+        "firstName": "Sergey S",
+        "lastName": "Loktev",
+        "initials": "SS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sychev VN",
+        "firstName": "Vladimir N",
+        "lastName": "Sychev",
+        "initials": "VN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0125-5876"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "13",
+    "journalIssueId": 2678126,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e0192643",
+  "abstractText": "The purpose of this work was to evaluate the protein and mRNA expression levels of multiple cytoskeletal proteins in the cardiac and lung tissue of mice that were euthanized onboard the United States Orbital Segment of the International Space Station 37 days after the start of the SpaceX-4 mission (September 2014, USA). The results showed no changes in the cytoskeletal protein content in the cardiac and lung tissue of the mice, but there were significant changes in the mRNA expression levels of the associated genes, which may be due to an increase in total genome methylation. The mRNA expression levels of DNA methylases, the cytosine demethylases Tet1 and Tet3, histone acetylase and histone deacetylase did not change, and the mRNA expression level of cytosine demethylase Tet2 was significantly decreased.",
+  "affiliation": "Cell Biophysics Lab, State Scientific Center of the Russian Federation Institute of Biomedical Problems of the Russian Academy of Sciences, Moscow, Russia.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lung",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heart",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Histone Deacetylases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dioxygenases"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA-Binding Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proto-Oncogene Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cosmic Radiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA Methylation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Histone Acetyltransferases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA-Binding Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Proto-Oncogene Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Histone Acetyltransferases",
+        "registryNumber": "EC 2.3.1.48"
+      },
+      {
+        "name": "Dioxygenases",
+        "registryNumber": "EC 1.13.11.-"
+      },
+      {
+        "name": "TET1 protein, mouse",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Histone Deacetylases",
+        "registryNumber": "EC 3.5.1.98"
+      },
+      {
+        "name": "Tet3 protein, mouse",
+        "registryNumber": "EC 1.13.11.-"
+      },
+      {
+        "name": "Tet2 protein, mouse",
+        "registryNumber": "EC 1.13.11.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0192643&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0192643"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5955502"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5955502?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCompletion": "2018-07-30",
+  "dateOfCreation": "2018-05-17",
+  "firstIndexDate": "2018-05-17",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-18",
+  "electronicPublicationDate": "2018-05-16",
+  "firstPublicationDate": "2018-05-16"
+}

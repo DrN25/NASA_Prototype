@@ -1,0 +1,274 @@
+{
+  "id": "32927618",
+  "source": "MED",
+  "pmid": "32927618",
+  "pmcid": "PMC7555395",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7555395"
+    ]
+  },
+  "doi": "10.3390/life10090187",
+  "title": "Simultaneous Exposure of Cultured Human Lymphoblastic Cells to Simulated Microgravity and Radiation Increases Chromosome Aberrations.",
+  "authorString": "Yamanouchi S, Rhone J, Mao JH, Fujiwara K, Saganti PB, Takahashi A, Hada M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Yamanouchi S",
+        "firstName": "Sakuya",
+        "lastName": "Yamanouchi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Gunma University Heavy Ion Medical Center, Maebashi, Gunma 371-8511, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rhone J",
+        "firstName": "Jordan",
+        "lastName": "Rhone",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation Institute for Science & Engineering, Prairie View A&M University, Prairie View, TX 77446, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao JH",
+        "firstName": "Jian-Hua",
+        "lastName": "Mao",
+        "initials": "JH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9320-6021"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biological Systems & Engineering Division, Lawrence Berkeley Laboratory, Berkeley, CA 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fujiwara K",
+        "firstName": "Keigi",
+        "lastName": "Fujiwara",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cardiology, University of Texas MD Anderson Cancer Center, Houston, TX 77030, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saganti PB",
+        "firstName": "Premkumar B",
+        "lastName": "Saganti",
+        "initials": "PB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2456-210X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation Institute for Science & Engineering, Prairie View A&M University, Prairie View, TX 77446, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Takahashi A",
+        "firstName": "Akihisa",
+        "lastName": "Takahashi",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9960-2153"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Gunma University Heavy Ion Medical Center, Maebashi, Gunma 371-8511, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hada M",
+        "firstName": "Megumi",
+        "lastName": "Hada",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8523-9111"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation Institute for Science & Engineering, Prairie View A&M University, Prairie View, TX 77446, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9320-6021"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2456-210X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8523-9111"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9960-2153"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "10",
+    "journalIssueId": 3008727,
+    "dateOfPublication": "2020 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-09-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E187",
+  "abstractText": "During space travel, humans are continuously exposed to two major environmental stresses, microgravity (μ<i>G</i>) and space radiation. One of the fundamental questions is whether the two stressors are interactive. For over half a century, many studies were carried out in space, as well as using devices that simulated μ<i>G</i> on the ground to investigate gravity effects on cells and organisms, and we have gained insights into how living organisms respond to μ<i>G</i>. However, our knowledge on how to assess and manage human health risks in long-term mission to the Moon or Mars is drastically limited. For example, little information is available on how cells respond to simultaneous exposure to space radiation and μ<i>G</i>. In this study, we analyzed the frequencies of chromosome aberrations (CA) in cultured human lymphoblastic TK6 cells exposed to X-ray or carbon ion under the simulated μ<i>G</i> conditions. A higher frequency of both simple and complex types of CA were observed in cells exposed to radiation and μ<i>G</i> simultaneously compared to CA frequency in cells exposed to radiation only. Our study shows that the dose response data on space radiation obtained at the 1<i>G</i> condition could lead to the underestimation of astronauts' potential risk for health deterioration, including cancer. This study also emphasizes the importance of obtaining data on the molecular and cellular responses to irradiation under μ<i>G</i> conditions.",
+  "affiliation": "Gunma University Heavy Ion Medical Center, Maebashi, Gunma 371-8511, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0133",
+        "agency": "NASA Space Biology Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JP15H05945, JP15H05935, and JP15K21745",
+        "agency": "KAKENHI on Innovative Areas \"Living in Space\"",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JPMXS0430300120",
+        "agency": "MEXT Project for promoting public utilization of advanced research infrastructure",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JP15H05945, JP15H05935, and JP15K21745",
+        "agency": "KAKENHI on Innovative Areas &amp;quot;Living in Space&amp;quot;",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0133",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Chromosome aberration",
+      "Microgravity",
+      "Space radiation",
+      "Lymphoblast"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/10/9/187/pdf?version=1601736554"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life10090187"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7555395"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7555395?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 16,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-09-15",
+  "firstIndexDate": "2020-09-15",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2024-03-29",
+  "electronicPublicationDate": "2020-09-10",
+  "firstPublicationDate": "2020-09-10"
+}

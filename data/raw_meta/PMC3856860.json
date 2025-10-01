@@ -1,0 +1,301 @@
+{
+  "id": "24056176",
+  "source": "MED",
+  "pmid": "24056176",
+  "pmcid": "PMC3856860",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3856860"
+    ]
+  },
+  "doi": "10.1016/j.bone.2013.09.003",
+  "title": "Chronic skeletal unloading of the rat femur: mechanisms and functional consequences of vascular remodeling.",
+  "authorString": "Stabley JN, Prisby RD, Behnke BJ, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, and the Center for Exercise Science, University of Florida, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Prisby RD",
+        "firstName": "Rhonda D",
+        "lastName": "Prisby",
+        "initials": "RD"
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ"
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "57",
+    "journalIssueId": 2089252,
+    "dateOfPublication": "2013 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-12-01",
+    "journal": {
+      "title": "Bone",
+      "medlineAbbreviation": "Bone",
+      "issn": "8756-3282",
+      "essn": "1873-2763",
+      "isoabbreviation": "Bone",
+      "nlmid": "8504048"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "355-360",
+  "abstractText": "Chronic skeletal unloading diminishes hindlimb bone blood flow. The purpose of the present investigation was to determine 1) whether 7 and 14days of skeletal unloading alter femoral bone and marrow blood flow and vascular resistance during reloading, and 2) whether putative changes in bone perfusion are associated with a gross structural remodeling of the principal nutrient artery (PNA) of the femur. Six-month old male Sprague-Dawley rats were assigned to 7-d or 14-d hindlimb unloading (HU) or weight-bearing control groups. Bone perfusion was measured following 10min of standing (reloading) following the unloading treatment. Histomorphometry was used to determine PNA media wall thickness and maximal diameter. Bone blood flow, arterial pressure and PNA structural characteristics were used to calculate arterial shear stress and circumferential wall stress. During reloading, femoral perfusion was lower in the distal metaphyseal region of 7-d HU rats, and in the proximal and distal metaphyses, diaphysis and diaphyseal marrow of 14-d HU animals relative to that in control rats. Vascular resistance was also higher in all regions of the femur in 14-d HU rats during reloading relative to control animals. Intraluminal diameter of PNAs from 14-d HU rats (138±5μm) was smaller than that of control PNAs (162±6μm), and medial wall thickness was thinner in PNAs from 14-d HU (14.3±0.6μm) versus that of control (18.0±0.8μm) rats. Decreases in both shear stress and circumferential stress occurred in the PNA with HU that later returned to control levels with the reductions in PNA maximal diameter and wall thickness, respectively. The results demonstrate that chronic skeletal unloading attenuates the ability to increase blood flow and nutrient delivery to bone and marrow with immediate acute reloading due, in part, to a remodeling of the bone resistance vasculature.",
+  "affiliation": "Department of Applied Physiology and Kinesiology, and the Center for Exercise Science, University of Florida, Gainesville, FL 32611, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "K01 AG031327",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AL41G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femur",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femoral Artery",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vascular Resistance"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Regional Blood Flow"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Shear Strength"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Mechanical"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hemodynamics"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Vascular resistance",
+      "Hindlimb Unloading",
+      "Bone Blood Flow"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2013.09.003"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3856860"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3856860?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2013.09.003"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 33,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS526040",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-06-11",
+  "dateOfCreation": "2013-09-24",
+  "firstIndexDate": "2013-09-26",
+  "fullTextReceivedDate": "2020-10-23",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-09-19",
+  "firstPublicationDate": "2013-09-19"
+}

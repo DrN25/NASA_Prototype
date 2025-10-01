@@ -1,0 +1,298 @@
+{
+  "id": "39143086",
+  "source": "MED",
+  "pmid": "39143086",
+  "pmcid": "PMC11324864",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11324864"
+    ]
+  },
+  "doi": "10.1038/s41526-024-00424-1",
+  "title": "Simulated microgravity impairs human NK cell cytotoxic activity against space radiation-relevant leukemic cells.",
+  "authorString": "Kuhlman BM, Diaz JH, Simon T, Reeves KD, Walker SJ, Atala A, Almeida-Porada G, Porada CD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kuhlman BM",
+        "firstName": "Bradford M",
+        "lastName": "Kuhlman",
+        "initials": "BM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Diaz JH",
+        "firstName": "Jonathan H",
+        "lastName": "Diaz",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simon T",
+        "firstName": "Trang",
+        "lastName": "Simon",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reeves KD",
+        "firstName": "Kimberly D",
+        "lastName": "Reeves",
+        "initials": "KD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Center for Precision Medicine, Winston Salem, NC, USA."
+            },
+            {
+              "affiliation": "Department of Internal Medicine, Wake Forest University School of Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Walker SJ",
+        "firstName": "Stephen J",
+        "lastName": "Walker",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Atala A",
+        "firstName": "Anthony",
+        "lastName": "Atala",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8186-2160"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Almeida-Porada G",
+        "firstName": "Graça",
+        "lastName": "Almeida-Porada",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Porada CD",
+        "firstName": "Christopher D",
+        "lastName": "Porada",
+        "initials": "CD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7321-7556"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA. cporada@wakehealth.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8186-2160"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7321-7556"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3810042,
+    "dateOfPublication": "2024 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-08-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "85",
+  "abstractText": "Natural killer (NK) cells are an important first-line of defense against malignant cells. Because of the potential for increased cancer risk from astronaut exposure to space radiation, we determined whether microgravity present during spaceflight affects the body's defenses against leukemogenesis. Human NK cells were cultured for 48 h under normal gravity and simulated microgravity (sμG), and cytotoxicity against K-562 (CML) and MOLT-4 (T-ALL) cells was measured using standard methodology or under continuous sμG. This brief exposure to sμG markedly reduced NK cytotoxicity against both leukemias, and these deleterious effects were more pronounced in continuous sμG. RNA-seq performed on NK cells from two additional healthy donors provided insight into the mechanism(s) by which sμG reduced cytotoxicity. Given our prior report of space radiation-induced human T-ALL in vivo, the reduced cytotoxicity against MOLT-4 is striking and raises the possibility that μG may increase astronaut risk of leukemogenesis during prolonged missions beyond LEO.",
+  "affiliation": "Wake Forest Institute for Regenerative Medicine, Winston Salem, NC, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX17AE49G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIBIB 2T32EB014836",
+        "agency": "U.S. Department of Health &amp; Human Services | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX17AE49G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIBIB 2T32EB014836",
+        "agency": "U.S. Department of Health & Human Services | National Institutes of Health (NIH)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 EB014836",
+        "agency": "NIBIB NIH HHS",
+        "acronym": "EB",
+        "orderIn": 0
+      },
+      {
+        "agency": "TRISH is the Translational Research Institute for Space Health, who provided research funding through cooperative agreement NNX16AO69A with NASA.",
+        "orderIn": 0
+      },
+      {
+        "agency": "U.S. Department of Health &amp; Human Services | National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1038/s41526-024-00424-1"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-024-00424-1"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11324864"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11324864?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "38746365",
+        "source": "MED",
+        "reference": "Res Sq. 2024 Apr 30:rs.3.rs-3972868. doi: 10.21203/rs.3.rs-3972868/v1",
+        "type": "Update of",
+        "orderIn": 1
+      },
+      {
+        "id": "PPR846277",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-08-14",
+  "firstIndexDate": "2024-08-15",
+  "fullTextReceivedDate": "2024-08-19",
+  "dateOfRevision": "2024-08-20",
+  "electronicPublicationDate": "2024-08-14",
+  "firstPublicationDate": "2024-08-14"
+}

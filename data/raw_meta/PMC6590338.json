@@ -1,0 +1,184 @@
+{
+  "id": "31303983",
+  "source": "MED",
+  "pmid": "31303983",
+  "pmcid": "PMC6590338",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6590338"
+    ]
+  },
+  "doi": "10.1039/c9md00054b",
+  "title": "Recent advances in the genome mining of <i>Aspergillus</i> secondary metabolites (covering 2012-2018).",
+  "authorString": "Romsdahl J, Wang CCC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Romsdahl J",
+        "firstName": "Jillian",
+        "lastName": "Romsdahl",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8060-3156"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , 1985 Zonal Avenue , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu ; Tel: (323) 442 1670."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang CCC",
+        "firstName": "Clay C C",
+        "lastName": "Wang",
+        "initials": "CCC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , 1985 Zonal Avenue , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu ; Tel: (323) 442 1670."
+            },
+            {
+              "affiliation": "Department of Chemistry , Dornsife College of Letters, Arts, and Sciences , University of Southern California , 3551 Trousdale Pkwy , Los Angeles , CA 90089 , USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8060-3156"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "10",
+    "journalIssueId": 2838882,
+    "dateOfPublication": "2019 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-06-01",
+    "journal": {
+      "title": "MedChemComm",
+      "medlineAbbreviation": "Medchemcomm",
+      "isoabbreviation": "Medchemcomm",
+      "nlmid": "101531525",
+      "essn": "2040-2511",
+      "issn": "2040-2503"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "840-866",
+  "abstractText": "Secondary metabolites (SMs) produced by filamentous fungi possess diverse bioactivities that make them excellent drug candidates. Whole genome sequencing has revealed that fungi have the capacity to produce a far greater number of SMs than have been isolated, since many of the genes involved in SM biosynthesis are either silent or expressed at very low levels in standard laboratory conditions. There has been significant effort to activate SM biosynthetic genes and link them to their downstream products, as the SMs produced by these \"cryptic\" pathways offer a promising source for new drug discovery. Further, an understanding of the genes involved in SM biosynthesis facilitates product yield optimization of first-generation molecules and genetic engineering of second-generation analogs. This review covers advances made in genome mining SMs produced by <i>Aspergillus nidulans</i>, <i>Aspergillus fumigatus</i>, <i>Aspergillus niger</i>, and <i>Aspergillus terreus</i> in the past six years (2012-2018). Genetic identification and molecular characterization of SM biosynthetic gene clusters, along with proposed biosynthetic pathways, will be discussed in depth.",
+  "affiliation": "Department of Pharmacology and Pharmaceutical Sciences , School of Pharmacy , University of Southern California , 1985 Zonal Avenue , Los Angeles , CA 90089 , USA . Email: clayw@usc.edu ; Tel: (323) 442 1670.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 AI127640",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB49G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI127640",
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "WP-2339",
+        "agency": "U.S. Department of Defense",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/c9md00054b"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6590338"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6590338?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/c9md00054b"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 52,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-07-16",
+  "firstIndexDate": "2019-07-16",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-07-17",
+  "electronicPublicationDate": "2019-04-26",
+  "firstPublicationDate": "2019-04-26",
+  "embargoDate": "2020-04-26"
+}

@@ -1,0 +1,454 @@
+{
+  "id": "27510974",
+  "source": "MED",
+  "pmid": "27510974",
+  "pmcid": "PMC5047659",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5047659"
+    ]
+  },
+  "doi": "10.1242/dev.136234",
+  "title": "Plastid osmotic stress influences cell differentiation at the plant shoot apex.",
+  "authorString": "Wilson ME, Mixdorf M, Berg RH, Haswell ES.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wilson ME",
+        "firstName": "Margaret E",
+        "lastName": "Wilson",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Mailbox 1137, One Brookings Drive, Washington University in Saint Louis, Saint Louis, MO 63130 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mixdorf M",
+        "firstName": "Matthew",
+        "lastName": "Mixdorf",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Mailbox 1137, One Brookings Drive, Washington University in Saint Louis, Saint Louis, MO 63130 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Berg RH",
+        "firstName": "R Howard",
+        "lastName": "Berg",
+        "initials": "RH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Integrated Microscopy Facility, Donald Danforth Plant Science Center, 975 North Warson Rd., Saint Louis, MO 63132 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haswell ES",
+        "firstName": "Elizabeth S",
+        "lastName": "Haswell",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4246-065X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Mailbox 1137, One Brookings Drive, Washington University in Saint Louis, Saint Louis, MO 63130 USA ehaswell@wustl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4246-065X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "143",
+    "journalIssueId": 2451389,
+    "dateOfPublication": "2016 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-09-01",
+    "journal": {
+      "title": "Development (Cambridge, England)",
+      "medlineAbbreviation": "Development",
+      "isoabbreviation": "Development",
+      "nlmid": "8701744",
+      "essn": "1477-9129",
+      "issn": "0950-1991"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "3382-3393",
+  "abstractText": "The balance between proliferation and differentiation in the plant shoot apical meristem is controlled by regulatory loops involving the phytohormone cytokinin and stem cell identity genes. Concurrently, cellular differentiation in the developing shoot is coordinated with the environmental and developmental status of plastids within those cells. Here, we employ an Arabidopsis thaliana mutant exhibiting constitutive plastid osmotic stress to investigate the molecular and genetic pathways connecting plastid osmotic stress with cell differentiation at the shoot apex. msl2 msl3 mutants exhibit dramatically enlarged and deformed plastids in the shoot apical meristem, and develop a mass of callus tissue at the shoot apex. Callus production in this mutant requires the cytokinin receptor AHK2 and is characterized by increased cytokinin levels, downregulation of cytokinin signaling inhibitors ARR7 and ARR15, and induction of the stem cell identity gene WUSCHEL Furthermore, plastid stress-induced apical callus production requires elevated plastidic reactive oxygen species, ABA biosynthesis, the retrograde signaling protein GUN1, and ABI4. These results are consistent with a model wherein the cytokinin/WUS pathway and retrograde signaling control cell differentiation at the shoot apex.",
+  "affiliation": "Department of Biology, Mailbox 1137, One Brookings Drive, Washington University in Saint Louis, Saint Louis, MO 63130 USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AM55G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB-1253103",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plastids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Shoots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Meristem",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA-Binding Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Homeodomain Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcription Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osmotic Pressure",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis thaliana",
+      "Reactive oxygen species",
+      "Cytokinin",
+      "Shoot apical meristem",
+      "plastid",
+      "Retrograde Signaling"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "WUSCHEL protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "ARR15 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "ABI4 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "DNA-Binding Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Transcription Factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Homeodomain Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "ARR7 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "GUN1 protein, arabidopsis",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1242/dev.136234"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1242/dev.136234"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5047659"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1242/dev.136234"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR30303",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-09-05",
+  "dateOfCreation": "2016-08-12",
+  "firstIndexDate": "2016-08-13",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2016-08-10",
+  "firstPublicationDate": "2016-08-10"
+}

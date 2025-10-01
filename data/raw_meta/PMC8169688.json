@@ -1,0 +1,376 @@
+{
+  "id": "34075076",
+  "source": "MED",
+  "pmid": "34075076",
+  "pmcid": "PMC8169688",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8169688"
+    ]
+  },
+  "doi": "10.1038/s41598-021-90439-5",
+  "title": "Immunological and hematological outcomes following protracted low dose/low dose rate ionizing radiation and simulated microgravity.",
+  "authorString": "Paul AM, Overbey EG, da Silveira WA, Szewczyk N, Nishiyama NC, Pecaut MJ, Anand S, Galazka JM, Mao XW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA. amber.m.paul@nasa.gov."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD, 21046, USA. amber.m.paul@nasa.gov."
+            },
+            {
+              "affiliation": "Department of Human Factors and Behavioral Neurobiology, Embry-Riddle Aeronautical University, Daytona Beach, FL, 32114, USA. amber.m.paul@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey EG",
+        "firstName": "Eliah G",
+        "lastName": "Overbey",
+        "initials": "EG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genome Sciences, University of Washington, Seattle, WA, 98195, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian A",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6370-2884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Medicine, Health and Life Sciences, School of Biological Sciences, Institute for Global Food Security (IGFS), Queen's University, Belfast, BT9 5DL, Northern Ireland, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk N",
+        "firstName": "Nathaniel",
+        "lastName": "Szewczyk",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute and Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH, 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nishiyama NC",
+        "firstName": "Nina C",
+        "lastName": "Nishiyama",
+        "initials": "NC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA, 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA, 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anand S",
+        "firstName": "Sulekha",
+        "lastName": "Anand",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, San Jose University, San Jose, CA, 95192, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA, 92354, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6370-2884"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "11",
+    "journalIssueId": 3177714,
+    "dateOfPublication": "2021 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-06-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "11452",
+  "abstractText": "Using a ground-based model to simulate spaceflight [21-days of single-housed, hindlimb unloading (HLU) combined with continuous low-dose gamma irradiation (LDR, total dose of 0.04 Gy)], an in-depth survey of the immune and hematological systems of mice at 7-days post-exposure was performed. Collected blood was profiled with a hematology analyzer and spleens were analyzed by whole transcriptome shotgun sequencing (RNA-sequencing). The results revealed negligible differences in immune differentials. However, hematological system analyses of whole blood indicated large disparities in red blood cell differentials and morphology, suggestive of anemia. Murine Reactome networks indicated majority of spleen cells displayed differentially expressed genes (DEG) involved in signal transduction, metabolism, cell cycle, chromatin organization, and DNA repair. Although immune differentials were not changed, DEG analysis of the spleen revealed expression profiles associated with inflammation and dysregulated immune function persist to 1-week post-simulated spaceflight. Additionally, specific regulation pathways associated with human blood disease gene orthologs, such as blood pressure regulation, transforming growth factor-β receptor signaling, and B cell differentiation were noted. Collectively, this study revealed differential immune and hematological outcomes 1-week post-simulated spaceflight conditions, suggesting recovery from spaceflight is an unremitting process.",
+  "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA. amber.m.paul@nasa.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Osteopathic Heritage Foundation",
+        "orderIn": 0
+      },
+      {
+        "agency": "School of Biological Sciences, Queen’s University Belfast",
+        "orderIn": 0
+      },
+      {
+        "agency": "Universities Space Research Association",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0693",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000131202/20/NL/PG/pt",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA Space Biology Program",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA Space Life and Physical Sciences Research and Applications Division",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hematopoiesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gamma Rays",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-021-90439-5"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8169688"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8169688?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-11-05",
+  "dateOfCreation": "2021-06-02",
+  "firstIndexDate": "2021-06-03",
+  "fullTextReceivedDate": "2021-06-04",
+  "dateOfRevision": "2022-08-30",
+  "electronicPublicationDate": "2021-06-01",
+  "firstPublicationDate": "2021-06-01"
+}

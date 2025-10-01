@@ -1,0 +1,323 @@
+{
+  "id": "26285046",
+  "source": "MED",
+  "pmid": "26285046",
+  "pmcid": "PMC5477841",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5477841"
+    ]
+  },
+  "doi": "10.1002/jor.23029",
+  "title": "Spaceflight-induced bone loss alters failure mode and reduces bending strength in murine spinal segments.",
+  "authorString": "Berg-Johansen B, Liebenberg EC, Li A, Macias BR, Hargens AR, Lotz JC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Berg-Johansen B",
+        "firstName": "Britta",
+        "lastName": "Berg-Johansen",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liebenberg EC",
+        "firstName": "Ellen C",
+        "lastName": "Liebenberg",
+        "initials": "EC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li A",
+        "firstName": "Alfred",
+        "lastName": "Li",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Macias BR",
+        "firstName": "Brandon R",
+        "lastName": "Macias",
+        "initials": "BR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Diego, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hargens AR",
+        "firstName": "Alan R",
+        "lastName": "Hargens",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Diego, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lotz JC",
+        "firstName": "Jeffrey C",
+        "lastName": "Lotz",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California, San Francisco, California."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "34",
+    "journalIssueId": 2361600,
+    "dateOfPublication": "2016 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society",
+      "medlineAbbreviation": "J Orthop Res",
+      "isoabbreviation": "J Orthop Res",
+      "nlmid": "8404726",
+      "essn": "1554-527X",
+      "issn": "0736-0266"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "48-57",
+  "abstractText": "Intervertebral disc herniation rates are quadrupled in astronauts following spaceflight. While bending motions are main contributors to herniation, the effects of microgravity on the bending properties of spinal discs are unknown. Consequently, the goal of this study was to quantify the bending properties of tail discs from mice with or without microgravity exposure. Caudal motion segments from six mice returned from a 30-day Bion M1 mission and eight vivarium controls were loaded to failure in four-point bending. After testing, specimens were processed using histology to determine the location of failure, and adjacent motion segments were scanned with micro-computed tomography (μCT) to quantify bone properties. We observed that spaceflight significantly shortened the nonlinear toe region of the force-displacement curve by 32% and reduced the bending strength by 17%. Flight mouse spinal segments tended to fail within the growth plate and epiphyseal bone, while controls tended to fail at the disc-vertebra junction. Spaceflight significantly reduced vertebral bone volume fraction, bone mineral density, and trabecular thickness, which may explain the tendency of flight specimens to fail within the epiphyseal bone. Together, these results indicate that vertebral bone loss during spaceflight may degrade spine bending properties and contribute to increased disc herniation risk in astronauts.",
+  "affiliation": "University of California, San Francisco, California.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 AR066262",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AP11G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM89G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NCC 9‐58",
+        "agency": "National Space Biomedical Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR063705",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AP25G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tail"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Resorption",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Murine",
+      "Intervertebral disc",
+      "Spaceflight",
+      "Herniation",
+      "Four-point Bending"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jor.23029"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5477841"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5477841?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jor.23029"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 30,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS868218",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-06-14",
+  "dateOfCreation": "2015-08-19",
+  "firstIndexDate": "2015-08-19",
+  "fullTextReceivedDate": "2020-10-28",
+  "dateOfRevision": "2020-07-28",
+  "electronicPublicationDate": "2015-08-31",
+  "firstPublicationDate": "2015-08-31"
+}

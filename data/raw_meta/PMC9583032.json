@@ -1,0 +1,403 @@
+{
+  "id": "36277820",
+  "source": "MED",
+  "pmid": "36277820",
+  "pmcid": "PMC9583032",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9583032"
+    ]
+  },
+  "doi": "10.1016/j.patter.2022.100550",
+  "title": "Routine omics collection is a golden opportunity for European human research in space and analog environments.",
+  "authorString": "Cope H, Willis CRG, MacKay MJ, Rutter LA, Toh LS, Williams PM, Herranz R, Borg J, Bezdan D, Giacomello S, Muratani M, Mason CE, Etheridge T, Szewczyk NJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willis CRG",
+        "firstName": "Craig R G",
+        "lastName": "Willis",
+        "initials": "CRG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-0433-2144"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701, USA."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute, Ohio University, Athens, OH 45701, USA."
+            },
+            {
+              "affiliation": "School of Chemistry and Biosciences, Faculty of Life Sciences, University of Bradford, Bradford BD7 1DP, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay MJ",
+        "firstName": "Matthew J",
+        "lastName": "MacKay",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutter LA",
+        "firstName": "Lindsay A",
+        "lastName": "Rutter",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center, and Department of Genome Biology, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toh LS",
+        "firstName": "Li Shean",
+        "lastName": "Toh",
+        "initials": "LS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9228-6266"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Williams PM",
+        "firstName": "Philip M",
+        "lastName": "Williams",
+        "initials": "PM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1822-2133"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Borg J",
+        "firstName": "Joseph",
+        "lastName": "Borg",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2220-5651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Biomedical Science, Faculty of Health Sciences, University of Malta, Msida MSD 2080, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bezdan D",
+        "firstName": "Daniela",
+        "lastName": "Bezdan",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medical Genetics and Applied Genomics, University of Tübingen, Tübingen, Germany."
+            },
+            {
+              "affiliation": "NGS Competence Center Tübingen (NCCT), University of Tübingen, Tübingen, Germany."
+            },
+            {
+              "affiliation": "yuri GmbH, Meckenbeuren, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giacomello S",
+        "firstName": "Stefania",
+        "lastName": "Giacomello",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Science for Life Laboratory, KTH Royal Institute of Technology, 17165 Stockholm, Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0276-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center, and Department of Genome Biology, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Sport and Health Science, College of Life and Environmental Sciences, University of Exeter, Exeter EX1 2LU, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK."
+            },
+            {
+              "affiliation": "Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701, USA."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute, Ohio University, Athens, OH 45701, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0276-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1822-2133"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2220-5651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9228-6266"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-0433-2144"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "3",
+    "journalIssueId": 3443849,
+    "dateOfPublication": "2022 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-10-01",
+    "journal": {
+      "title": "Patterns (New York, N.Y.)",
+      "medlineAbbreviation": "Patterns (N Y)",
+      "issn": "2666-3899",
+      "essn": "2666-3899",
+      "isoabbreviation": "Patterns (N Y)",
+      "nlmid": "101767765"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "100550",
+  "abstractText": "Widespread generation and analysis of omics data have revolutionized molecular medicine on Earth, yet its power to yield new mechanistic insights and improve occupational health during spaceflight is still to be fully realized in humans. Nevertheless, rapid technological advancements and ever-regular spaceflight programs mean that longitudinal, standardized, and cost-effective collection of human space omics data are firmly within reach. Here, we consider the practicality and scientific return of different sampling methods and omic types in the context of human spaceflight. We also appraise ethical and legal considerations pertinent to omics data derived from European astronauts and spaceflight participants (SFPs). Ultimately, we propose that a routine omics collection program in spaceflight and analog environments presents a golden opportunity. Unlocking this bright future of artificial intelligence (AI)-driven analyses and personalized medicine approaches will require further investigation into best practices, including policy design and standardization of omics data, metadata, and sampling methods.",
+  "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Artificial intelligence",
+      "Personalized Medicine",
+      "Biobank",
+      "Commercial Spaceflight",
+      "International Space Station",
+      "Multiomics",
+      "Longitudinal Monitoring",
+      "European Space Agency",
+      "Gdpr",
+      "Astronaut Ethics"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.patter.2022.100550"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9583032"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9583032?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 17,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-10-24",
+  "firstIndexDate": "2022-10-24",
+  "fullTextReceivedDate": "2022-10-22",
+  "dateOfRevision": "2022-10-25",
+  "electronicPublicationDate": "2022-07-30",
+  "firstPublicationDate": "2022-07-30"
+}

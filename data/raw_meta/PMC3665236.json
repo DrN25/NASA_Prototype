@@ -1,0 +1,338 @@
+{
+  "id": "23628944",
+  "source": "MED",
+  "pmid": "23628944",
+  "pmcid": "PMC3665236",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3665236"
+    ]
+  },
+  "doi": "10.3791/50020",
+  "title": "Multi-analyte biochip (MAB) based on all-solid-state ion-selective electrodes (ASSISE) for physiological research.",
+  "authorString": "Wan Salim WW, Zeitchek MA, Hermann AC, Ricco AJ, Tan M, Selch F, Fleming E, Bebout BM, Bader MM, Ul Haque A, Porterfield DM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wan Salim WW",
+        "firstName": "Wan W Amani",
+        "lastName": "Wan Salim",
+        "initials": "WW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1607-105X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural and Biological Engineering, Birck-Bindley Physiological Sensing Facility, Purdue University. asalim@purdue.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zeitchek MA",
+        "firstName": "Michael A",
+        "lastName": "Zeitchek",
+        "initials": "MA"
+      },
+      {
+        "fullName": "Hermann AC",
+        "firstName": "Andrew C",
+        "lastName": "Hermann",
+        "initials": "AC"
+      },
+      {
+        "fullName": "Ricco AJ",
+        "firstName": "Antonio J",
+        "lastName": "Ricco",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2355-4984"
+        }
+      },
+      {
+        "fullName": "Tan M",
+        "firstName": "Ming",
+        "lastName": "Tan",
+        "initials": "M"
+      },
+      {
+        "fullName": "Selch F",
+        "firstName": "Florian",
+        "lastName": "Selch",
+        "initials": "F"
+      },
+      {
+        "fullName": "Fleming E",
+        "firstName": "Erich",
+        "lastName": "Fleming",
+        "initials": "E"
+      },
+      {
+        "fullName": "Bebout BM",
+        "firstName": "Brad M",
+        "lastName": "Bebout",
+        "initials": "BM"
+      },
+      {
+        "fullName": "Bader MM",
+        "firstName": "Mamoun M",
+        "lastName": "Bader",
+        "initials": "MM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4743-6747"
+        }
+      },
+      {
+        "fullName": "Ul Haque A",
+        "firstName": "Aeraj",
+        "lastName": "Ul Haque",
+        "initials": "A"
+      },
+      {
+        "fullName": "Porterfield DM",
+        "firstName": "D Marshall",
+        "lastName": "Porterfield",
+        "initials": "DM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3339-4766"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2355-4984"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4743-6747"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1607-105X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3339-4766"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "74",
+    "journalIssueId": 2472218,
+    "dateOfPublication": "2013 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-04-01",
+    "journal": {
+      "title": "Journal of visualized experiments : JoVE",
+      "medlineAbbreviation": "J Vis Exp",
+      "issn": "1940-087X",
+      "essn": "1940-087X",
+      "isoabbreviation": "J Vis Exp",
+      "nlmid": "101313252"
+    }
+  },
+  "pubYear": "2013",
+  "abstractText": "Lab-on-a-chip (LOC) applications in environmental, biomedical, agricultural, biological, and spaceflight research require an ion-selective electrode (ISE) that can withstand prolonged storage in complex biological media (1-4). An all-solid-state ion-selective-electrode (ASSISE) is especially attractive for the aforementioned applications. The electrode should have the following favorable characteristics: easy construction, low maintenance, and (potential for) miniaturization, allowing for batch processing. A microfabricated ASSISE intended for quantifying H(+), Ca(2+), and CO3(2-) ions was constructed. It consists of a noble-metal electrode layer (i.e. Pt), a transduction layer, and an ion-selective membrane (ISM) layer. The transduction layer functions to transduce the concentration-dependent chemical potential of the ion-selective membrane into a measurable electrical signal. The lifetime of an ASSISE is found to depend on maintaining the potential at the conductive layer/membrane interface (5-7). To extend the ASSISE working lifetime and thereby maintain stable potentials at the interfacial layers, we utilized the conductive polymer (CP) poly(3,4-ethylenedioxythiophene) (PEDOT) (7-9) in place of silver/silver chloride (Ag/AgCl) as the transducer layer. We constructed the ASSISE in a lab-on-a-chip format, which we called the multi-analyte biochip (MAB) (Figure 1). Calibrations in test solutions demonstrated that the MAB can monitor pH (operational range pH 4-9), CO3(2-) (measured range 0.01 mM - 1 mM), and Ca(2+) (log-linear range 0.01 mM to 1 mM). The MAB for pH provides a near-Nernstian slope response after almost one month storage in algal medium. The carbonate biochips show a potentiometric profile similar to that of a conventional ion-selective electrode. Physiological measurements were employed to monitor biological activity of the model system, the microalga Chlorella vulgaris. The MAB conveys an advantage in size, versatility, and multiplexed analyte sensing capability, making it applicable to many confined monitoring situations, on Earth or in space. Biochip Design and Experimental Methods The biochip is 10 x 11 mm in dimension and has 9 ASSISEs designated as working electrodes (WEs) and 5 Ag/AgCl reference electrodes (REs). Each working electrode (WE) is 240 μm in diameter and is equally spaced at 1.4 mm from the REs, which are 480 μm in diameter. These electrodes are connected to electrical contact pads with a dimension of 0.5 mm x 0.5 mm. The schematic is shown in Figure 2. Cyclic voltammetry (CV) and galvanostatic deposition methods are used to electropolymerize the PEDOT films using a Bioanalytical Systems Inc. (BASI) C3 cell stand (Figure 3). The counter-ion for the PEDOT film is tailored to suit the analyte ion of interest. A PEDOT with poly(styrenesulfonate) counter ion (PEDOT/PSS) is utilized for H(+) and CO3(2-), while one with sulphate (added to the solution as CaSO4) is utilized for Ca(2+). The electrochemical properties of the PEDOT-coated WE is analyzed using CVs in redox-active solution (i.e. 2 mM potassium ferricyanide (K3Fe(CN)6)). Based on the CV profile, Randles-Sevcik analysis was used to determine the effective surface area (10). Spin-coating at 1,500 rpm is used to cast ~2 μm thick ion-selective membranes (ISMs) on the MAB working electrodes (WEs). The MAB is contained in a microfluidic flow-cell chamber filled with a 150 μl volume of algal medium; the contact pads are electrically connected to the BASI system (Figure 4). The photosynthetic activity of Chlorella vulgaris is monitored in ambient light and dark conditions.",
+  "affiliation": "Department of Agricultural and Biological Engineering, Birck-Bindley Physiological Sensing Facility, Purdue University. asalim@purdue.edu",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chlorella vulgaris",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Silver",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Silver Compounds",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polymers",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Electrodes"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lab-On-A-Chip Devices"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bridged Bicyclo Compounds, Heterocyclic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "poly(3,4-ethylene dioxythiophene)",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Polymers",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Silver Compounds",
+        "registryNumber": "0"
+      },
+      {
+        "name": "silver chloride",
+        "registryNumber": "MWB0804EO7"
+      },
+      {
+        "name": "Silver",
+        "registryNumber": "3M4G523W1G"
+      },
+      {
+        "name": "Bridged Bicyclo Compounds, Heterocyclic",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc3665236?pdf=render"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3791/50020"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3665236"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3665236?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3791/50020"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-11-27",
+  "dateOfCreation": "2013-05-01",
+  "firstIndexDate": "2013-05-01",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-04-18",
+  "firstPublicationDate": "2013-04-18"
+}

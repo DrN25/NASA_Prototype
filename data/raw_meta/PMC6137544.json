@@ -1,0 +1,525 @@
+{
+  "id": "26085131",
+  "source": "MED",
+  "pmid": "26085131",
+  "pmcid": "PMC6137544",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6137544"
+    ]
+  },
+  "doi": "10.1096/fj.15-275073",
+  "title": "Spaceflight impairs antigen-specific tolerance induction in vivo and increases inflammatory cytokines.",
+  "authorString": "Chang TT, Spurlock SM, Candelario TL, Grenon SM, Hughes-Fulford M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chang TT",
+        "firstName": "Tammy T",
+        "lastName": "Chang",
+        "initials": "TT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA tammy.chang@ucsf.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spurlock SM",
+        "firstName": "Sandra M",
+        "lastName": "Spurlock",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Candelario TL",
+        "firstName": "Tara Lynne T",
+        "lastName": "Candelario",
+        "initials": "TL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grenon SM",
+        "firstName": "S Marlene",
+        "lastName": "Grenon",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "29",
+    "journalIssueId": 2329527,
+    "dateOfPublication": "2015 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-10-01",
+    "journal": {
+      "title": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "medlineAbbreviation": "FASEB J",
+      "issn": "0892-6638",
+      "essn": "1530-6860",
+      "isoabbreviation": "FASEB J",
+      "nlmid": "8804484"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "4122-4132",
+  "abstractText": "The health risks of a dysregulated immune response during spaceflight are important to understand as plans emerge for humans to embark on long-term space travel to Mars. In this first-of-its-kind study, we used adoptive transfer of T-cell receptor transgenic OT-II CD4 T cells to track an in vivo antigen-specific immune response that was induced during the course of spaceflight. Experimental mice destined for spaceflight and mice that remained on the ground received transferred OT-II cells and cognate peptide stimulation with ovalbumin (OVA) 323-339 plus the inflammatory adjuvant, monophosphoryl lipid A. Control mice in both flight and ground cohorts received monophosphoryl lipid A alone without additional OVA stimulation. Numbers of OT-II cells in flight mice treated with OVA were significantly increased by 2-fold compared with ground mice treated with OVA, suggesting that tolerance induction was impaired by spaceflight. Production of proinflammatory cytokines were significantly increased in flight compared with ground mice, including a 5-fold increase in IFN-γ and a 10-fold increase in IL-17. This study is the first to show that immune tolerance may be impaired in spaceflight, leading to excessive inflammatory responses.",
+  "affiliation": "*Department of Surgery and Department of Medicine, University of California, San Franscisco, San Francisco, California, USA; and Northern California Institute for Research and Education, San Francisco, California, USA tammy.chang@ucsf.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "K08 DK093708",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH3 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K23 HL122446",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH07ZTT001N",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "CD4-Positive T-Lymphocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Congenic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lipid A",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AA",
+              "qualifierName": "analogs & derivatives",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ovalbumin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Antigen, T-Cell",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Inflammation Mediators",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Interleukin-17",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adjuvants, Immunologic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antigens",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adoptive Transfer"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Flow Cytometry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Division",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immune Tolerance",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Interferon-gamma",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Inflammation",
+      "T-cell Tolerance",
+      "Transgenic Model",
+      "T-cell Memory"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antigens",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Ovalbumin",
+        "registryNumber": "9006-59-1"
+      },
+      {
+        "name": "Adjuvants, Immunologic",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Lipid A",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Antigen, T-Cell",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Inflammation Mediators",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Interleukin-17",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Interferon-gamma",
+        "registryNumber": "82115-62-6"
+      },
+      {
+        "name": "monophosphoryl lipid A",
+        "registryNumber": "MWC0ET1L2P"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.15-275073"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6137544"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.15-275073"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-01-15",
+  "dateOfCreation": "2015-06-19",
+  "firstIndexDate": "2015-06-19",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-06-17",
+  "firstPublicationDate": "2015-06-17"
+}

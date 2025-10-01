@@ -1,0 +1,381 @@
+{
+  "id": "36514162",
+  "source": "MED",
+  "pmid": "36514162",
+  "pmcid": "PMC9746133",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9746133"
+    ]
+  },
+  "doi": "10.1186/s13059-022-02824-6",
+  "title": "Spatial omics technologies at multimodal and single cell/subcellular level.",
+  "authorString": "Park J, Kim J, Lewy T, Rice CM, Elemento O, Rendeiro AF, Mason CE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Park J",
+        "firstName": "Jiwoon",
+        "lastName": "Park",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "Junbum",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lewy T",
+        "firstName": "Tyler",
+        "lastName": "Lewy",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rice CM",
+        "firstName": "Charles M",
+        "lastName": "Rice",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elemento O",
+        "firstName": "Olivier",
+        "lastName": "Elemento",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Caryl and Israel Englander Institute for Precision Medicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rendeiro AF",
+        "firstName": "André F",
+        "lastName": "Rendeiro",
+        "initials": "AF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9362-5373"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Caryl and Israel Englander Institute for Precision Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9362-5373"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "23",
+    "journalIssueId": 3467232,
+    "dateOfPublication": "2022 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-12-01",
+    "journal": {
+      "title": "Genome biology",
+      "medlineAbbreviation": "Genome Biol",
+      "isoabbreviation": "Genome Biol",
+      "nlmid": "100960660",
+      "essn": "1474-760X",
+      "issn": "1474-7596"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "256",
+  "abstractText": "Spatial omics technologies enable a deeper understanding of cellular organizations and interactions within a tissue of interest. These assays can identify specific compartments or regions in a tissue with differential transcript or protein abundance, delineate their interactions, and complement other methods in defining cellular phenotypes. A variety of spatial methodologies are being developed and commercialized; however, these techniques differ in spatial resolution, multiplexing capability, scale/throughput, and coverage. Here, we review the current and prospective landscape of single cell to subcellular resolution spatial omics technologies and analysis tools to provide a comprehensive picture for both research and clinical applications.",
+  "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "review-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "LLS 9238-16",
+        "agency": "Leukemia and Lymphoma Society",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 CA249054",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI151059",
+        "agency": "Division of Microbiology and Infectious Diseases, National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI161444",
+        "agency": "Division of Microbiology and Infectious Diseases, National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 AI070084",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "LLS-MCL7001-18",
+        "agency": "Leukemia and Lymphoma Society",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCL7001-18",
+        "agency": "Leukemia and Lymphoma Society",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH18ZTT001N-FG2",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI161444",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01CA249054",
+        "agency": "Division of Cancer Epidemiology and Genetics, National Cancer Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC22K0254",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI158676",
+        "agency": "Division of Microbiology and Infectious Diseases, National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01MH117406",
+        "agency": "National Institute of Mental Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI151059",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI158676",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prospective Studies"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Proteomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Genomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://genomebiology.biomedcentral.com/counter/pdf/10.1186/s13059-022-02824-6"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s13059-022-02824-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9746133"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9746133?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 76,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-12-15",
+  "dateOfCreation": "2022-12-13",
+  "firstIndexDate": "2022-12-22",
+  "fullTextReceivedDate": "2022-12-20",
+  "dateOfRevision": "2025-01-04",
+  "electronicPublicationDate": "2022-12-13",
+  "firstPublicationDate": "2022-12-13"
+}

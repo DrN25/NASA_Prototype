@@ -1,0 +1,366 @@
+{
+  "id": "29577086",
+  "source": "MED",
+  "pmid": "29577086",
+  "pmcid": "PMC5864415",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5864415"
+    ]
+  },
+  "doi": "10.1128/msystems.00218-17",
+  "title": "KatharoSeq Enables High-Throughput Microbiome Analysis from Low-Biomass Samples.",
+  "authorString": "Minich JJ, Zhu Q, Janssen S, Hendrickson R, Amir A, Vetter R, Hyde J, Doty MM, Stillwell K, Benardini J, Kim JH, Allen EE, Venkateswaran K, Knight R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Minich JJ",
+        "firstName": "Jeremiah J",
+        "lastName": "Minich",
+        "initials": "JJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7202-965X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Marine Biology Research Division, Scripps Institution of Oceanography, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhu Q",
+        "firstName": "Qiyun",
+        "lastName": "Zhu",
+        "initials": "Q",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3568-6271"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Janssen S",
+        "firstName": "Stefan",
+        "lastName": "Janssen",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0955-0589"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hendrickson R",
+        "firstName": "Ryan",
+        "lastName": "Hendrickson",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Amir A",
+        "firstName": "Amnon",
+        "lastName": "Amir",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vetter R",
+        "firstName": "Russ",
+        "lastName": "Vetter",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NOAA Southwest Fisheries Science Center, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hyde J",
+        "firstName": "John",
+        "lastName": "Hyde",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NOAA Southwest Fisheries Science Center, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doty MM",
+        "firstName": "Megan M",
+        "lastName": "Doty",
+        "initials": "MM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Neonatology, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stillwell K",
+        "firstName": "Kristina",
+        "lastName": "Stillwell",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Neonatology, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benardini J",
+        "firstName": "James",
+        "lastName": "Benardini",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim JH",
+        "firstName": "Jae H",
+        "lastName": "Kim",
+        "initials": "JH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6321-2594"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Neonatology, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen EE",
+        "firstName": "Eric E",
+        "lastName": "Allen",
+        "initials": "EE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Marine Biology Research Division, Scripps Institution of Oceanography, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "Department of Computer Science and Engineering, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Knight R",
+        "firstName": "Rob",
+        "lastName": "Knight",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0975-9019"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "Center for Microbiome Innovation-Jacobs School of Engineering, University of California San Diego, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "Department of Computer Science and Engineering, University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6321-2594"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0975-9019"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3568-6271"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7202-965X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0955-0589"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "3",
+    "journalIssueId": 2662423,
+    "dateOfPublication": "2018 May-Jun",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-05-01",
+    "journal": {
+      "title": "mSystems",
+      "medlineAbbreviation": "mSystems",
+      "issn": "2379-5077",
+      "essn": "2379-5077",
+      "isoabbreviation": "mSystems",
+      "nlmid": "101680636"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e00218-17",
+  "abstractText": "Microbiome analyses of low-biomass samples are challenging because of contamination and inefficiencies, leading many investigators to employ low-throughput methods with minimal controls. We developed a new automated protocol, KatharoSeq (from the Greek katharos [clean]), that outperforms single-tube extractions while processing at least five times as fast. KatharoSeq incorporates positive and negative controls to reveal the whole bacterial community from inputs of as few as 50 cells and correctly identifies 90.6% (standard error, 0.013%) of the reads from 500 cells. To demonstrate the broad utility of KatharoSeq, we performed 16S rRNA amplicon and shotgun metagenome analyses of the Jet Propulsion Laboratory spacecraft assembly facility (SAF; <i>n</i> = 192, 96), 52 rooms of a neonatal intensive care unit (NICU; <i>n</i> = 388, 337), and an endangered-abalone-rearing facility (<i>n</i> = 192, 123), obtaining spatially resolved, unique microbiomes reproducible across hundreds of samples. The SAF, our primary focus, contains 32 sOTUs (sub-OTUs, defined as exact sequence matches) and their inferred variants identified by the deblur algorithm, with four (<i>Acinetobacter lwoffii</i>, <i>Paracoccus marcusii</i>, <i>Mycobacterium</i> sp., and <i>Novosphingobium</i>) being present in >75% of the samples. According to microbial spatial topography, the most abundant cleanroom contaminant, <i>A. lwoffii</i>, is related to human foot traffic exposure. In the NICU, we have been able to discriminate environmental exposure related to patient infectious disease, and in the abalone facility, we show that microbial communities reflect the marine environment rather than human input. Consequently, we demonstrate the feasibility and utility of large-scale, low-biomass metagenomic analyses using the KatharoSeq protocol. <b>IMPORTANCE</b> Various indoor, outdoor, and host-associated environments contain small quantities of microbial biomass and represent a niche that is often understudied because of technical constraints. Many studies that attempt to evaluate these low-biomass microbiome samples are riddled with erroneous results that are typically false positive signals obtained during the sampling process. We have investigated various low-biomass kits and methods to determine the limit of detection of these pipelines. Here we present KatharoSeq, a high-throughput protocol combining laboratory and bioinformatic methods that can differentiate a true positive signal in samples with as few as 50 to 500 cells. We demonstrate the application of this method in three unique low-biomass environments, including a SAF, a hospital NICU, and an abalone-rearing facility.",
+  "affiliation": "Marine Biology Research Division, Scripps Institution of Oceanography, La Jolla, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Vibrio",
+      "Acinetobacter",
+      "Staphylococcus",
+      "Abalone",
+      "Microbial ecology",
+      "Nicu",
+      "Metagenomics",
+      "Neonatal Intensive Care Unit",
+      "Built Environment",
+      "Low Biomass",
+      "16S Rrna Amplicon"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/mSystems.00218-17"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5864415"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5864415?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 106,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2018-03-27",
+  "firstIndexDate": "2018-03-27",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2018-03-13",
+  "firstPublicationDate": "2018-03-13"
+}

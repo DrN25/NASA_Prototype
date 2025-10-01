@@ -1,0 +1,116 @@
+{
+  "id": "40297099",
+  "source": "MED",
+  "pmid": "40297099",
+  "pmcid": "PMC12034070",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC12034070"
+    ]
+  },
+  "doi": "10.1016/j.asmr.2024.101022",
+  "title": "Blood Flow Restriction Training: A Tool to Enhance Rehabilitation and Build Athlete Resiliency.",
+  "authorString": "Murphy M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Murphy M",
+        "firstName": "Mark",
+        "lastName": "Murphy",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Sports Performance and Research (CSPaR) at Mass General Brigham, Foxborough, Massachusetts, U.S.A."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "7",
+    "journalIssueId": 3934011,
+    "dateOfPublication": "2025 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-04-01",
+    "journal": {
+      "title": "Arthroscopy, sports medicine, and rehabilitation",
+      "medlineAbbreviation": "Arthrosc Sports Med Rehabil",
+      "isoabbreviation": "Arthrosc Sports Med Rehabil",
+      "nlmid": "101765256",
+      "essn": "2666-061X",
+      "issn": "2666-061X"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "101022",
+  "abstractText": "Blood flow restriction training (BFRT) is a tool utilized in rehabilitation and injury prevention to improve muscle strength and size, particularly in load-compromised individuals. BFRT facilitates gains in muscular strength and hypertrophy at lower loads, allowing for accelerated recovery and less disuse atrophy. BFRT must be applied appropriately and with caution, particularly in individuals with cardiovascular concerns. There are applications for BFRT across a wide spectrum of human performance training and in rehabilitation of both lower and upper extremity conditions, providing a high-quality adjunct to improve muscle strength, power, and endurance.<h4>Level of evidence</h4>Level V, expert opinion.",
+  "affiliation": "Center for Sports Performance and Research (CSPaR) at Mass General Brigham, Foxborough, Massachusetts, U.S.A.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.asmr.2024.101022"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12034070"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12034070?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2025-04-29",
+  "firstIndexDate": "2025-04-29",
+  "fullTextReceivedDate": "2025-04-29",
+  "dateOfRevision": "2025-04-30",
+  "electronicPublicationDate": "2024-10-10",
+  "firstPublicationDate": "2024-10-10"
+}

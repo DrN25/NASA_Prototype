@@ -1,0 +1,147 @@
+{
+  "id": "27446039",
+  "source": "MED",
+  "pmid": "27446039",
+  "pmcid": "PMC4923109",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4923109"
+    ]
+  },
+  "doi": "10.3389/fmicb.2016.00999",
+  "title": "Cultivation of Staphylococcus epidermidis in the Human Spaceflight Environment Leads to Alterations in the Frequency and Spectrum of Spontaneous Rifampicin-Resistance Mutations in the rpoB Gene.",
+  "authorString": "Fajardo-Cavazos P, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Fajardo-Cavazos P",
+        "firstName": "Patricia",
+        "lastName": "Fajardo-Cavazos",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island FL, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "7",
+    "journalIssueId": 2378182,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "issn": "1664-302X",
+      "essn": "1664-302X",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "999",
+  "abstractText": "Bacteria of the genus Staphylococcus are persistent inhabitants of human spaceflight habitats and represent potential opportunistic pathogens. The effect of the human spaceflight environment on the growth and the frequency of mutations to antibiotic resistance in the model organism Staphylococcus epidermidis strain ATCC12228 was investigated. Six cultures of the test organism were cultivated in biological research in canisters-Petri dish fixation units for 122 h on orbit in the International Space Station (ISS) as part of the SpaceX-3 resupply mission. Asynchronous ground controls (GCs) consisted of identical sets of cultures cultivated for 122 h in the ISS Environmental Simulator at Kennedy Space Center. S. epidermidis exhibited significantly lower viable counts but significantly higher frequencies of mutation to rifampicin (Rif) resistance in space vs. GC cultures. The spectrum of mutations in the rpoB gene leading to Rif(R) was altered in S. epidermidis isolates cultivated in the ISS compared to GCs. The results suggest that the human spaceflight environment induces unique physiologic stresses on growing bacterial cells leading to changes in mutagenic potential.",
+  "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island FL, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AN70G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mutation",
+      "Space flight",
+      "Staphylococcus epidermidis",
+      "Antibiotic Resistance",
+      "rpoB",
+      "rifampicin"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2016.00999"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4923109"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4923109?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 33,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-07-22",
+  "dateOfCreation": "2016-07-23",
+  "firstIndexDate": "2016-07-24",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2016-06-28",
+  "firstPublicationDate": "2016-06-28"
+}

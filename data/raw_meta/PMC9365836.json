@@ -1,0 +1,215 @@
+{
+  "id": "35948598",
+  "source": "MED",
+  "pmid": "35948598",
+  "pmcid": "PMC9365836",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9365836"
+    ]
+  },
+  "doi": "10.1038/s41526-022-00217-4",
+  "title": "Characterization of gene expression profiles in the mouse brain after 35 days of spaceflight mission.",
+  "authorString": "Holley JM, Stanbouly S, Pecaut MJ, Willey JS, Delp M, Mao XW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Holley JM",
+        "firstName": "Jacob M",
+        "lastName": "Holley",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0484-904X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA, 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stanbouly S",
+        "firstName": "Seta",
+        "lastName": "Stanbouly",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA, 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA, 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest University, School of Medicine, Winston-Salem, NC, 27101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp M",
+        "firstName": "Michael",
+        "lastName": "Delp",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutrition, Food and Exercise Sciences, Florida State University, Tallahassee, FL, 32306, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA, 92350, USA. xmao@llu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0484-904X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "8",
+    "journalIssueId": 3400662,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "35",
+  "abstractText": "It has been proposed that neuroinflammatory response plays an important role in the neurovascular remodeling in the brain after stress. The goal of the present study was to characterize changes in the gene expression profiles associated with neuroinflammation, neuronal function, metabolism and stress in mouse brain tissue. Ten-week old male C57BL/6 mice were launched to the International Space Station (ISS) on SpaceX-12 for a 35-day mission. Within 38 ± 4 h of splashdown, mice were returned to Earth alive. Brain tissues were collected for analysis. A novel digital color-coded barcode counting technology (NanoString<sup>TM</sup>) was used to evaluate gene expression profiles in the spaceflight mouse brain. A set of 54 differently expressed genes (p < 0.05) significantly segregates the habitat ground control (GC) group from flight (FLT) group. Many pathways associated with cellular stress, inflammation, apoptosis, and metabolism were significantly altered by flight conditions. A decrease in the expression of genes important for oligodendrocyte differentiation and myelin sheath maintenance was observed. Moreover, mRNA expression of many genes related to anti-viral signaling, reactive oxygen species (ROS) generation, and bacterial immune response were significantly downregulated. Here we report that significantly altered immune reactions may be closely associated with spaceflight-induced stress responses and have an impact on the neuronal function.",
+  "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA, 92350, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-022-00217-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9365836"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9365836?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-08-10",
+  "firstIndexDate": "2022-08-11",
+  "fullTextReceivedDate": "2022-08-15",
+  "dateOfRevision": "2022-08-14",
+  "electronicPublicationDate": "2022-08-10",
+  "firstPublicationDate": "2022-08-10"
+}

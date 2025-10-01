@@ -1,0 +1,177 @@
+{
+  "id": "32241853",
+  "source": "MED",
+  "pmid": "32241853",
+  "pmcid": "PMC7118179",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7118179"
+    ]
+  },
+  "doi": "10.1128/mra.00003-20",
+  "title": "Identification of Metagenome-Assembled Genomes Containing Antimicrobial Resistance Genes, Isolated from an Advanced Water Treatment Facility.",
+  "authorString": "Stamps BW, Spear JR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stamps BW",
+        "firstName": "Blake W",
+        "lastName": "Stamps",
+        "initials": "BW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9713-9014"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Civil and Environmental Engineering, Colorado School of Mines, Golden, Colorado, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spear JR",
+        "firstName": "John R",
+        "lastName": "Spear",
+        "initials": "JR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4664-7438"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Civil and Environmental Engineering, Colorado School of Mines, Golden, Colorado, USA jspear@mines.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9713-9014"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4664-7438"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "14",
+    "volume": "9",
+    "journalIssueId": 2932116,
+    "dateOfPublication": "2020 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-04-01",
+    "journal": {
+      "title": "Microbiology resource announcements",
+      "medlineAbbreviation": "Microbiol Resour Announc",
+      "issn": "2576-098X",
+      "essn": "2576-098X",
+      "isoabbreviation": "Microbiol Resour Announc",
+      "nlmid": "101728794"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "e00003-20",
+  "abstractText": "Here, we present 95 metagenome-assembled genomes (MAGs) that harbor antimicrobial resistance genes, isolated from samples obtained in a large advanced wastewater reclamation facility prior to microfiltration. The MAGs were not in abundance after filtration at the facility and represent a useful resource to the water treatment community at large.",
+  "affiliation": "Department of Civil and Environmental Engineering, Colorado School of Mines, Golden, Colorado, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "G-2017-9853",
+        "agency": "Alfred P. Sloan Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R16AC00127",
+        "agency": "Bureau of Reclamation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1128/mra.00003-20"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/MRA.00003-20"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7118179"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7118179?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "gca",
+      "biosample"
+    ]
+  },
+  "dateOfCreation": "2020-04-04",
+  "firstIndexDate": "2020-04-04",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-04-02",
+  "firstPublicationDate": "2020-04-02"
+}

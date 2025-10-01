@@ -1,0 +1,310 @@
+{
+  "id": "36938359",
+  "source": "MED",
+  "pmid": "36938359",
+  "pmcid": "PMC10020673",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10020673"
+    ]
+  },
+  "doi": "10.1016/j.bioflm.2023.100108",
+  "title": "Microbial isolation and characterization from two flex lines from the urine processor assembly onboard the international space station.",
+  "authorString": "Nguyen HN, Sharp GM, Stahl-Rommel S, Velez Justiniano YA, Castro CL, Nelman-Gonzalez M, O'Rourke A, Lee MD, Williamson J, McCool C, Crucian B, Clark KW, Jain M, Castro-Wallace SL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nguyen HN",
+        "firstName": "Hang Ngoc",
+        "lastName": "Nguyen",
+        "initials": "HN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sharp GM",
+        "firstName": "G Marie",
+        "lastName": "Sharp",
+        "initials": "GM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stahl-Rommel S",
+        "firstName": "Sarah",
+        "lastName": "Stahl-Rommel",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Velez Justiniano YA",
+        "firstName": "Yo-Ann",
+        "lastName": "Velez Justiniano",
+        "initials": "YA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Systems Department, NASA Marshall Space Flight Center, Huntsville, AL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Castro CL",
+        "firstName": "Christian L",
+        "lastName": "Castro",
+        "initials": "CL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2271-0073"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelman-Gonzalez M",
+        "firstName": "Mayra",
+        "lastName": "Nelman-Gonzalez",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Rourke A",
+        "firstName": "Aubrie",
+        "lastName": "O'Rourke",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Exploration Research and Technology, NASA Kennedy Space Center, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee MD",
+        "firstName": "Michael D",
+        "lastName": "Lee",
+        "initials": "MD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Williamson J",
+        "firstName": "Jill",
+        "lastName": "Williamson",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Systems Department, NASA Marshall Space Flight Center, Huntsville, AL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McCool C",
+        "firstName": "Chelsea",
+        "lastName": "McCool",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jacobs, Huntsville, AL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian B",
+        "firstName": "Brian",
+        "lastName": "Crucian",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clark KW",
+        "firstName": "Kenneth W",
+        "lastName": "Clark",
+        "initials": "KW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jain M",
+        "firstName": "Miten",
+        "lastName": "Jain",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, Department of Physics, Northeastern University, Boston, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Castro-Wallace SL",
+        "firstName": "Sarah L",
+        "lastName": "Castro-Wallace",
+        "initials": "SL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2271-0073"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 3481524,
+    "dateOfPublication": "2023 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-12-01",
+    "journal": {
+      "title": "Biofilm",
+      "medlineAbbreviation": "Biofilm",
+      "isoabbreviation": "Biofilm",
+      "nlmid": "101764202",
+      "essn": "2590-2075",
+      "issn": "2590-2075"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "100108",
+  "abstractText": "Urine, humidity condensate, and other sources of non-potable water are processed onboard the International Space Station (ISS) by the Water Recovery System (WRS) yielding potable water. While some means of microbial control are in place, including a phosphoric acid/hexavalent chromium urine pretreatment solution, many areas within the WRS are not available for routine microbial monitoring. Due to refurbishment needs, two flex lines from the Urine Processor Assembly (UPA) within the WRS were removed and returned to Earth. The water from within these lines, as well as flush water, was microbially evaluated. Culture and culture-independent analysis revealed the presence of <i>Burkholderia</i>, <i>Paraburkholderia</i>, and <i>Leifsonia</i>. Fungal culture also identified <i>Fusarium</i> and <i>Lecythophora</i>. Hybrid <i>de novo</i> genome analysis of the five distinct <i>Burkholderia</i> isolates identified them as <i>B. contaminans,</i> while the two <i>Paraburkholderia</i> isolates were identified as <i>P. fungorum</i>. Chromate-resistance gene clusters were identified through pangenomic analysis that differentiated these genomes from previously studied isolates recovered from the point-of-use potable water dispenser and/or current NCBI references, indicating that unique populations exist within distinct niches in the WRS. Beyond genomic analysis, fixed samples directly from the lines were imaged by environmental scanning electron microscopy, which detailed networks of fungal-bacterial biofilms. This is the first evidence of biofilm formation within flex lines from the UPA onboard the ISS. For all bacteria isolated, biofilm potential was further characterized, with the <i>B. contaminans</i> isolates demonstrating the most considerable biofilm formation. Moreover, the genomes of the <i>B. contaminans</i> revealed secondary metabolite gene clusters associated with quorum sensing, biofilm formation, antifungal compounds, and hemolysins. The potential production of these gene cluster metabolites was phenotypically evaluated through biofilm, bacterial-fungal interaction, and hemolytic assays. Collectively, these data identify the UPA flex lines as a unique ecological niche and novel area of biofilm growth within the WRS. Further investigation of these organisms and their resistance profiles will enable engineering controls directed toward biofilm prevention in future space station water systems.",
+  "affiliation": "JES Tech, Houston, TX, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Environmental microbiology",
+      "biofilms",
+      "Spaceflight",
+      "International Space Station",
+      "Pangenome"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bioflm.2023.100108"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10020673"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10020673?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCreation": "2023-03-20",
+  "firstIndexDate": "2023-03-21",
+  "fullTextReceivedDate": "2023-03-20",
+  "dateOfRevision": "2023-03-21",
+  "electronicPublicationDate": "2023-03-02",
+  "firstPublicationDate": "2023-03-02"
+}

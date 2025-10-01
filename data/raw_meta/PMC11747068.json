@@ -1,0 +1,428 @@
+{
+  "id": "39833543",
+  "source": "MED",
+  "pmid": "39833543",
+  "pmcid": "PMC11747068",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11747068"
+    ]
+  },
+  "doi": "10.1007/s00018-024-05572-x",
+  "title": "Single-cell RNA sequencing of the carotid artery and femoral artery of rats exposed to hindlimb unloading.",
+  "authorString": "Li C, Pan Y, Wang Y, Li X, Tie Y, Li S, Wang R, Zhao X, Fan J, Yan X, Wang Y, Sun X.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Li C",
+        "firstName": "Chengfei",
+        "lastName": "Li",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1356-7466"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pan Y",
+        "firstName": "Yikai",
+        "lastName": "Pan",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang Y",
+        "firstName": "Yuan",
+        "lastName": "Wang",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li X",
+        "firstName": "Xi",
+        "lastName": "Li",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tie Y",
+        "firstName": "Yateng",
+        "lastName": "Tie",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li S",
+        "firstName": "Shuhan",
+        "lastName": "Li",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang R",
+        "firstName": "Ruonan",
+        "lastName": "Wang",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhao X",
+        "firstName": "Xingcheng",
+        "lastName": "Zhao",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fan J",
+        "firstName": "Jieyi",
+        "lastName": "Fan",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yan X",
+        "firstName": "Xianchun",
+        "lastName": "Yan",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "State Key Laboratory of Cancer Biology, Department of Biochemistry and Molecular Biology, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China. yanxianchun@163.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang Y",
+        "firstName": "Yongchun",
+        "lastName": "Wang",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China. wangych@fmmu.edu.cn."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun X",
+        "firstName": "Xiqing",
+        "lastName": "Sun",
+        "initials": "X",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6982-5316"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China. sunxiqing1965@163.com."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5649-5012"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6982-5316"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1356-7466"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "82",
+    "journalIssueId": 3879277,
+    "dateOfPublication": "2025 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-01-01",
+    "journal": {
+      "title": "Cellular and molecular life sciences : CMLS",
+      "medlineAbbreviation": "Cell Mol Life Sci",
+      "isoabbreviation": "Cell Mol Life Sci",
+      "nlmid": "9705402",
+      "essn": "1420-9071",
+      "issn": "1420-682X"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "50",
+  "abstractText": "<h4>Background</h4>Prolonged spaceflight is known to cause vascular deconditioning and remodeling. Tail suspension, a widely used spaceflight analog, is reported to result in vascular remodeling of rats. However, little is known about the cellular atlas of the heterogeneous cells of CA and FA from hindlimb-unloaded rats.<h4>Methods</h4>Firstly, we leveraged scRNA-seq to perform clustering analysis to identify diverse cell populations and sub-clusters within CA and FA from rats subjected to 3 months of hindlimb unloading. The dysregulated genes specific for artery types and cell types in HU group compared to Con were unraveled. Then R package \"Cellchat\" was used to reveal ligand-receptor cellular communication. At last, the TF network analysis was performed using the SCENIC R package to predict the pivotal TFs in rat artery remodeling induced by hindlimb unloading.<h4>Results</h4>Clustering analysis identified ECs, SMCs, fibroblasts, and a spectrum of immune cells, as well as neuronal and stem cells. Notably, an increased percentage of ECs in the CA and a diminished proportion of SMCs in both CA and FA were observed following tail suspension. Intersection of dysregulated genes specific for artery type and cell type after tail suspension revealed several gene sets involved in ECM remodeling, inflammation, vasoconstriction, etc. Fibroblasts, in particular, exhibited the most significant gene expression variability, highlighting their plasticity. Subclustering within ECs, SMCs and fibroblasts revealed specialized subsets engaged in processes such as EndoMT and cell cycle checkpoint regulation. Additionally, enhanced intercellular interactions among major cell types, especially between SMC and fibroblast, underscored the importance of cell communication in vascular remodeling. Several TFs were identified as potentially influential in the vascular remodeling process under simulated microgravity conditions.<h4>Conclusions</h4>This study presents the first cellular atlas of the conductive arteries in hindlimb-unloaded rats, revealing a spectrum of dysregulated gene profiles. The identification of the subclusters of ECs, SMCs and fibroblasts, cellular communication analysis and transcription factors prediction are also included in this work. The findings provide a reference for future research on vascular deconditioning following long-duration spaceflight.",
+  "affiliation": "Department of Aerospace Medical Training, School of Aerospace Medicine, Fourth Military Medical University, 169 Chang Le Xi Road, Xi'an, 710032, China.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "32100952",
+        "agency": "National Natural Science Foundation of China",
+        "orderIn": 0
+      },
+      {
+        "grantId": "12132012",
+        "agency": "National Natural Science Foundation of China",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Carotid Arteries",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Femoral Artery",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, RNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Single-Cell Analysis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vascular Remodeling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Transcription factor",
+      "femoral artery",
+      "Weightlessness",
+      "carotid artery",
+      "Cellular Communication",
+      "Single-cell Rna Sequencing"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00018-024-05572-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11747068"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11747068?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR915041",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-05-02",
+  "dateOfCreation": "2025-01-20",
+  "firstIndexDate": "2025-01-22",
+  "fullTextReceivedDate": "2025-01-23",
+  "dateOfRevision": "2025-05-02",
+  "electronicPublicationDate": "2025-01-21",
+  "firstPublicationDate": "2025-01-21"
+}

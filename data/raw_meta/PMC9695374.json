@@ -1,0 +1,359 @@
+{
+  "id": "36362993",
+  "source": "MED",
+  "pmid": "36362993",
+  "pmcid": "PMC9695374",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9695374"
+    ]
+  },
+  "doi": "10.3390/life12111838",
+  "title": "Mitochondria-Targeted Human Catalase in the Mouse Longevity MCAT Model Mitigates Head-Tilt Bedrest-Induced Neuro-Inflammation in the Hippocampus.",
+  "authorString": "Rubinstein L, Kiffer F, Puukila S, Lowe MG, Goo B, Luthens A, Schreurs AS, Torres SM, Steczina S, Tahimic CGT, Allen AR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rubinstein L",
+        "firstName": "Linda",
+        "lastName": "Rubinstein",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8161-8512"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association USRA, Columbia, MD 21046, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "The Joseph Sagol Neuroscience Center, Sheba Research Hospital, Ramat Gan 52621, Israel."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiffer F",
+        "firstName": "Frederico",
+        "lastName": "Kiffer",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5269-3951"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Division of Radiation Health Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR 72205, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Puukila S",
+        "firstName": "Stephanie",
+        "lastName": "Puukila",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8932-5503"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association USRA, Columbia, MD 21046, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lowe MG",
+        "firstName": "Moniece G",
+        "lastName": "Lowe",
+        "initials": "MG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goo B",
+        "firstName": "Brie",
+        "lastName": "Goo",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Luthens A",
+        "firstName": "Amalia",
+        "lastName": "Luthens",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX 77002, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torres SM",
+        "firstName": "Samantha M",
+        "lastName": "Torres",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steczina S",
+        "firstName": "Sonette",
+        "lastName": "Steczina",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5415-828X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "KBR, Houston, TX 77002, USA."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL 32224, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen AR",
+        "firstName": "Antiño R",
+        "lastName": "Allen",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Division of Radiation Health Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR 72205, USA."
+            },
+            {
+              "affiliation": "Neurobiology and Developmental Sciences, University of Arkansas for Medical Sciences, Little Rock, AR 72205, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5269-3951"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8161-8512"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8932-5503"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5415-828X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "12",
+    "journalIssueId": 3455928,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1838",
+  "abstractText": "Microgravity (modeled by head-tilt bedrest and hind-limb unloading), experienced during prolonged spaceflight, results in neurological consequences, central nervous system (CNS) dysfunction, and potentially impairment during the performance of critical tasks. Similar pathologies are observed in bedrest, sedentary lifestyle, and muscle disuse on Earth. In our previous study, we saw that head-tilt bedrest together with social isolation upregulated the milieu of pro-inflammatory cytokines in the hippocampus and plasma. These changes were mitigated in a MCAT mouse model overexpressing human catalase in the mitochondria, pointing out the importance of ROS signaling in this stress response. Here, we used a head-tilt model in socially housed mice to tease out the effects of head-tilt bedrest without isolation. In order to find the underlying molecular mechanisms that provoked the cytokine response, we measured CD68, an indicator of microglial activation in the hippocampus, as well as changes in normal in-cage behavior. We hypothesized that hindlimb unloading (HU) will elicit microglial hippocampal activations, which will be mitigated in the MCAT ROS-quenching mice model. Indeed, we saw an elevation of the activated microglia CD68 marker following HU in the hippocampus, and this pathology was mitigated in MCAT mice. Additionally, we identified cytokines in the hippocampus, which had significant positive correlations with CD68 and negative correlations with exploratory behaviors, indicating a link between neuroinflammation and behavioral consequences. Unveiling a correlation between molecular and behavioral changes could reveal a biomarker indicative of these responses and could also result in a potential target for the treatment and prevention of cognitive changes following long space missions and/or muscle disuse on Earth.",
+  "affiliation": "Universities Space Research Association USRA, Columbia, MD 21046, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 CA258673",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH 1R01CA258673",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "ROS",
+      "CNS",
+      "Microglia",
+      "Mcat",
+      "Hind Limb Unloading"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/12/11/1838/pdf?version=1668006707"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12111838"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9695374"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9695374?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-11-11",
+  "firstIndexDate": "2022-11-12",
+  "fullTextReceivedDate": "2022-11-28",
+  "dateOfRevision": "2023-06-06",
+  "electronicPublicationDate": "2022-11-09",
+  "firstPublicationDate": "2022-11-09"
+}

@@ -1,0 +1,331 @@
+{
+  "id": "30658467",
+  "source": "MED",
+  "pmid": "30658467",
+  "pmcid": "PMC6359015",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6359015"
+    ]
+  },
+  "doi": "10.3390/ijms20020390",
+  "title": "HSFA2 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight.",
+  "authorString": "Zupanska AK, LeFrois C, Ferl RJ, Paul AL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zupanska AK",
+        "firstName": "Agata K",
+        "lastName": "Zupanska",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, USA. zupanska@live.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "LeFrois C",
+        "firstName": "Collin",
+        "lastName": "LeFrois",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, USA. clefrois@ufl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, USA. robferl@ufl.edu."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL 32610, USA. robferl@ufl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, USA. alp@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "20",
+    "journalIssueId": 2770598,
+    "dateOfPublication": "2019 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "E390",
+  "abstractText": "Heat Shock Factor A2 (HsfA2) is part of the Heat Shock Factor (HSF) network, and plays an essential role beyond heat shock in environmental stress responses and cellular homeostatic control. <i>Arabidopsis thaliana</i> cell cultures derived from wild type (WT) ecotype Col-0 and a knockout line deficient in the gene encoding HSFA2 (HSFA2 KO) were grown aboard the International Space Station (ISS) to ascertain whether the HSF network functions in the adaptation to the novel environment of spaceflight. Microarray gene expression data were analyzed using a two-part comparative approach. First, genes differentially expressed between the two environments (spaceflight to ground) were identified within the same genotype, which represented physiological adaptation to spaceflight. Second, gene expression profiles were compared between the two genotypes (HSFA2 KO to WT) within the same environment, which defined genes uniquely required by each genotype on the ground and in spaceflight-adapted states. Results showed that the endoplasmic reticulum (ER) stress and unfolded protein response (UPR) define the HSFA2 KO cells' physiological state irrespective of the environment, and likely resulted from a deficiency in the chaperone-mediated protein folding machinery in the mutant. Results further suggested that additional to its universal stress response role, <i>HsfA2</i> also has specific roles in the physiological adaptation to spaceflight through cell wall remodeling, signal perception and transduction, and starch biosynthesis. Disabling <i>HsfA2</i> altered the physiological state of the cells, and impacted the mechanisms induced to adapt to spaceflight, and identified <i>HsfA2</i>-dependent genes that are important to the adaption of wild type cells to spaceflight. Collectively these data indicate a non-thermal role for the HSF network in spaceflight adaptation.",
+  "affiliation": "Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, USA. zupanska@live.com.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AK80G and NNX12AN69G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Biological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cell Differentiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Biological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Knockout Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heat Shock Transcription Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Heat shock",
+      "Arabidopsis",
+      "Plant cell culture",
+      "Microgravity",
+      "Spaceflight",
+      "Undifferentiated Cells"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Heat Shock Transcription Factors",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/20/2/390/pdf?version=1547722962"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms20020390"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6359015"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6359015?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "arrayexpress",
+      "go"
+    ]
+  },
+  "dateOfCompletion": "2019-05-01",
+  "dateOfCreation": "2019-01-20",
+  "firstIndexDate": "2019-01-19",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2020-02-25",
+  "electronicPublicationDate": "2019-01-17",
+  "firstPublicationDate": "2019-01-17"
+}

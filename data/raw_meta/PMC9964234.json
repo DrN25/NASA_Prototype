@@ -1,0 +1,177 @@
+{
+  "id": "36836933",
+  "source": "MED",
+  "pmid": "36836933",
+  "pmcid": "PMC9964234",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9964234"
+    ]
+  },
+  "doi": "10.3390/life13020576",
+  "title": "Designing a Novel Monitoring Approach for the Effects of Space Travel on Astronauts' Health.",
+  "authorString": "Sakharkar A, Yang J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sakharkar A",
+        "firstName": "Anurag",
+        "lastName": "Sakharkar",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4873-1932"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Arts and Science, University of Saskatchewan, 9 Campus Drive, Saskatoon, SK S7N 5A5, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang J",
+        "firstName": "Jian",
+        "lastName": "Yang",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Pharmacy and Nutrition, University of Saskatchewan, 107 Wiggins Road, Saskatoon, SK S7N 5E5, Canada."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4873-1932"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "13",
+    "journalIssueId": 3513112,
+    "dateOfPublication": "2023 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-02-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "576",
+  "abstractText": "Space exploration and extraterrestrial civilization have fascinated humankind since the earliest days of human history. It was only in the last century that humankind finally began taking significant steps towards these goals by sending astronauts into space, landing on the moon, and building the International Space Station. However, space voyage is very challenging and dangerous, and astronauts are under constant space radiation and microgravity. It has been shown that astronauts are at a high risk of developing a broad range of diseases/disorders. Thus, it is critical to develop a rapid and effective assay to monitor astronauts' health in space. In this study, gene expression and correlation patterns were analyzed for 10 astronauts (8 male and 2 female) using the publicly available microarray dataset E-GEOD-74708. We identified 218 differentially expressed genes between In-flight and Pre-flight and noticed that space travel decreased genome regulation and gene correlations across the entire genome, as well as individual signaling pathways. Furthermore, we systematically developed a shortlist of 32 genes that could be used to monitor astronauts' health during space travel. Further studies, including microgravity experiments, are warranted to optimize and validate the proposed assay.",
+  "affiliation": "College of Arts and Science, University of Saskatchewan, 9 Campus Drive, Saskatoon, SK S7N 5A5, Canada.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "424844",
+        "agency": "University of Saskatchewan",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Space flight",
+      "Health",
+      "Transcriptome",
+      "Diagnostic Assay"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/13/2/576/pdf?version=1676712901"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life13020576"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9964234"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9964234?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR451162",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-02-25",
+  "firstIndexDate": "2023-02-26",
+  "fullTextReceivedDate": "2023-02-27",
+  "dateOfRevision": "2023-02-27",
+  "electronicPublicationDate": "2023-02-18",
+  "firstPublicationDate": "2023-02-18"
+}

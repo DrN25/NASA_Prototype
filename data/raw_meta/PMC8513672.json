@@ -1,0 +1,500 @@
+{
+  "id": "33793057",
+  "source": "MED",
+  "pmid": "33793057",
+  "pmcid": "PMC8513672",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8513672"
+    ]
+  },
+  "doi": "10.1111/apha.13656",
+  "title": "Dichotomous effects on lymphatic transport with loss of caveolae in mice.",
+  "authorString": "Baranwal G, Creed HA, Cromer WE, Wang W, Upchurch BD, Smithhart MC, Vadlamani SS, Clark MC, Busbuso NC, Blais SN, Reyna AJ, Dongaonkar RM, Zawieja DC, Rutkowski JM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Baranwal G",
+        "firstName": "Gaurav",
+        "lastName": "Baranwal",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0148-6650"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Creed HA",
+        "firstName": "Heidi A",
+        "lastName": "Creed",
+        "initials": "HA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8670-429X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cromer WE",
+        "firstName": "Walter E",
+        "lastName": "Cromer",
+        "initials": "WE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang W",
+        "firstName": "Wei",
+        "lastName": "Wang",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Upchurch BD",
+        "firstName": "Bradley D",
+        "lastName": "Upchurch",
+        "initials": "BD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7952-5050"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smithhart MC",
+        "firstName": "Matt C",
+        "lastName": "Smithhart",
+        "initials": "MC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vadlamani SS",
+        "firstName": "Suman S",
+        "lastName": "Vadlamani",
+        "initials": "SS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clark MC",
+        "firstName": "Mary-Catherine C",
+        "lastName": "Clark",
+        "initials": "MC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Busbuso NC",
+        "firstName": "Napoleon C",
+        "lastName": "Busbuso",
+        "initials": "NC"
+      },
+      {
+        "fullName": "Blais SN",
+        "firstName": "Stephanie N",
+        "lastName": "Blais",
+        "initials": "SN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reyna AJ",
+        "firstName": "Andrea J",
+        "lastName": "Reyna",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5325-1696"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dongaonkar RM",
+        "firstName": "Ranjeet M",
+        "lastName": "Dongaonkar",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Veterinary Physiology & Pharmacology, Texas A&M University College of Veterinary Medicine & Biomedical Sciences, College Station, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zawieja DC",
+        "firstName": "David C",
+        "lastName": "Zawieja",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkowski JM",
+        "firstName": "Joseph M",
+        "lastName": "Rutkowski",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4197-0236"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5325-1696"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7952-5050"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0148-6650"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4197-0236"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8670-429X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "232",
+    "journalIssueId": 3208955,
+    "dateOfPublication": "2021 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-08-01",
+    "journal": {
+      "title": "Acta physiologica (Oxford, England)",
+      "medlineAbbreviation": "Acta Physiol (Oxf)",
+      "isoabbreviation": "Acta Physiol (Oxf)",
+      "nlmid": "101262545",
+      "essn": "1748-1716",
+      "issn": "1748-1708"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "e13656",
+  "abstractText": "<h4>Aim</h4>Fluid and macromolecule transport from the interstitium into and through lymphatic vessels is necessary for tissue homeostasis. While lymphatic capillary structure suggests that passive, paracellular transport would be the predominant route of macromolecule entry, active caveolae-mediated transcellular transport has been identified in lymphatic endothelial cells (LECs) in vitro. Caveolae also mediate a wide array of endothelial cell processes, including nitric oxide regulation. Thus, how does the lack of caveolae impact \"lymphatic function\"?<h4>Methods</h4>Various aspects of lymphatic transport were measured in mice constitutively lacking caveolin-1 (\"CavKO\"), the protein required for caveolae formation in endothelial cells, and in mice with a LEC-specific Cav1 gene deletion (Lyve1-Cre x Cav1<sup>flox/flox</sup> ; \"LyCav\") and ex vivo in their vessels and cells.<h4>Results</h4>In each model, lymphatic architecture was largely unchanged. The lymphatic conductance, or initial tissue uptake, was significantly higher in both CavKO mice and LyCav mice by quantitative microlymphangiography and the permeability to 70 kDa dextran was significantly increased in monolayers of LECs isolated from CavKO mice. Conversely, transport within the lymphatic system to the sentinel node was significantly reduced in anaesthetized CavKO and LyCav mice. Isolated, cannulated collecting vessel studies identified significantly reduced phasic contractility when lymphatic endothelium lacks caveolae. Inhibition of nitric oxide synthase was able to partially restore ex vivo vessel contractility.<h4>Conclusion</h4>Macromolecule transport across lymphatics is increased with loss of caveolae, yet phasic contractility reduced, resulting in reduced overall lymphatic transport function. These studies identify lymphatic caveolar biology as a key regulator of active lymphatic transport functions.",
+  "affiliation": "Division of Lymphatic Biology, Department of Medical Physiology, Texas A&M University College of Medicine, Bryan, TX, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01DK119497",
+        "agency": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 HL123420",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01HL123420",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "17GRNT33671220",
+        "agency": "American Heart Association",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01DK120493",
+        "agency": "National Institute of Diabetes and Digestive and Kidney Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DK119497",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01HL123420",
+        "agency": "National Heart, Lung, and Blood Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DK120493",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endothelium, Vascular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caveolae",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endothelial Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lymphatic Vessels"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nitric Oxide Synthase",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caveolin 1"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Nitric oxide",
+      "Caveolin-1",
+      "Lymphatic Permeability",
+      "Lymph Propulsion",
+      "Lymphatic Contractility"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Nitric Oxide Synthase",
+        "registryNumber": "EC 1.14.13.39"
+      },
+      {
+        "name": "Caveolin 1",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/apha.13656"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/apha.13656"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8513672"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8513672?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/apha.13656"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "34057826",
+        "source": "MED",
+        "reference": "Acta Physiol (Oxf). 2021 Aug;232(4):e13697. doi: 10.1111/apha.13697",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1745158",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-08-23",
+  "dateOfCreation": "2021-04-01",
+  "firstIndexDate": "2021-04-02",
+  "fullTextReceivedDate": "2021-10-16",
+  "dateOfRevision": "2021-10-15",
+  "electronicPublicationDate": "2021-04-09",
+  "firstPublicationDate": "2021-04-09"
+}

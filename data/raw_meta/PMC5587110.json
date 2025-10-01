@@ -1,0 +1,696 @@
+{
+  "id": "28877184",
+  "source": "MED",
+  "pmid": "28877184",
+  "pmcid": "PMC5587110",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5587110"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0183480",
+  "title": "Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station.",
+  "authorString": "Parra M, Jung J, Boone TD, Tran L, Blaber EA, Brown M, Chin M, Chinn T, Cohen J, Doebler R, Hoang D, Hyde E, Lera M, Luzod LT, Mallinson M, Marcu O, Mohamedaly Y, Ricco AJ, Rubins K, Sgarlato GD, Talavera RO, Tong P, Uribe E, Williams J, Wu D, Yousuf R, Richey CS, Schonfeld J, Almeida EAC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Parra M",
+        "firstName": "Macarena",
+        "lastName": "Parra",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jung J",
+        "firstName": "Jimmy",
+        "lastName": "Jung",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boone TD",
+        "firstName": "Travis D",
+        "lastName": "Boone",
+        "initials": "TD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Office of the Director, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tran L",
+        "firstName": "Luan",
+        "lastName": "Tran",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blaber EA",
+        "firstName": "Elizabeth A",
+        "lastName": "Blaber",
+        "initials": "EA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brown M",
+        "firstName": "Mark",
+        "lastName": "Brown",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Applications Development, Claremont Biosolutions, Upland, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin M",
+        "firstName": "Matthew",
+        "lastName": "Chin",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chinn T",
+        "firstName": "Tori",
+        "lastName": "Chinn",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cohen J",
+        "firstName": "Jacob",
+        "lastName": "Cohen",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Office of the Director, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doebler R",
+        "firstName": "Robert",
+        "lastName": "Doebler",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Applications Development, Claremont Biosolutions, Upland, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoang D",
+        "firstName": "Dzung",
+        "lastName": "Hoang",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hyde E",
+        "firstName": "Elizabeth",
+        "lastName": "Hyde",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5113-3581"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lera M",
+        "firstName": "Matthew",
+        "lastName": "Lera",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-6401-4930"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            },
+            {
+              "affiliation": "Flight Systems Implementation Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Luzod LT",
+        "firstName": "Louie T",
+        "lastName": "Luzod",
+        "initials": "LT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mallinson M",
+        "firstName": "Mark",
+        "lastName": "Mallinson",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Marcu O",
+        "firstName": "Oana",
+        "lastName": "Marcu",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mohamedaly Y",
+        "firstName": "Youssef",
+        "lastName": "Mohamedaly",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ricco AJ",
+        "firstName": "Antonio J",
+        "lastName": "Ricco",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2355-4984"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Stanford University, Palo Alto, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rubins K",
+        "firstName": "Kathleen",
+        "lastName": "Rubins",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sgarlato GD",
+        "firstName": "Gregory D",
+        "lastName": "Sgarlato",
+        "initials": "GD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Talavera RO",
+        "firstName": "Rafael O",
+        "lastName": "Talavera",
+        "initials": "RO",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tong P",
+        "firstName": "Peter",
+        "lastName": "Tong",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Millenium Engineering & Integration Co, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Uribe E",
+        "firstName": "Eddie",
+        "lastName": "Uribe",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Williams J",
+        "firstName": "Jeffrey",
+        "lastName": "Williams",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Astronaut Corps, NASA Johnson Space Center, Houston, Texas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu D",
+        "firstName": "Diana",
+        "lastName": "Wu",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            },
+            {
+              "affiliation": "Mission Design Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yousuf R",
+        "firstName": "Rukhsana",
+        "lastName": "Yousuf",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "KBRWyle, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richey CS",
+        "firstName": "Charles S",
+        "lastName": "Richey",
+        "initials": "CS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association, Mountain View, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schonfeld J",
+        "firstName": "Julie",
+        "lastName": "Schonfeld",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Engineering Systems Division, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Almeida EAC",
+        "firstName": "Eduardo A C",
+        "lastName": "Almeida",
+        "initials": "EAC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3420-6651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5113-3581"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2355-4984"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3420-6651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-6401-4930"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "protocols"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "12",
+    "journalIssueId": 2591647,
+    "dateOfPublication": "2017 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e0183480",
+  "abstractText": "The International Space Station (ISS) National Laboratory is dedicated to studying the effects of space on life and physical systems, and to developing new science and technologies for space exploration. A key aspect of achieving these goals is to operate the ISS National Lab more like an Earth-based laboratory, conducting complex end-to-end experimentation, not limited to simple microgravity exposure. Towards that end NASA developed a novel suite of molecular biology laboratory tools, reagents, and methods, named WetLab-2, uniquely designed to operate in microgravity, and to process biological samples for real-time gene expression analysis on-orbit. This includes a novel fluidic RNA Sample Preparation Module and fluid transfer devices, all-in-one lyophilized PCR assays, centrifuge, and a real-time PCR thermal cycler. Here we describe the results from the WetLab-2 validation experiments conducted in microgravity during ISS increment 47/SPX-8. Specifically, quantitative PCR was performed on a concentration series of DNA calibration standards, and Reverse Transcriptase-quantitative PCR was conducted on RNA extracted and purified on-orbit from frozen Escherichia coli and mouse liver tissue. Cycle threshold (Ct) values and PCR efficiencies obtained on-orbit from DNA standards were similar to Earth (1 g) controls. Also, on-orbit multiplex analysis of gene expression from bacterial cells and mammalian tissue RNA samples was successfully conducted in about 3 h, with data transmitted within 2 h of experiment completion. Thermal cycling in microgravity resulted in the trapping of gas bubbles inside septa cap assay tubes, causing small but measurable increases in Ct curve noise and variability. Bubble formation was successfully suppressed in a rapid follow-up on-orbit experiment using standard caps to pressurize PCR tubes and reduce gas release during heating cycles. The WetLab-2 facility now provides a novel operational on-orbit research capability for molecular biology and demonstrates the feasibility of more complex wet bench experiments in the ISS National Lab environment.",
+  "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Validation Study",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "International Space Station (ISS) Program at Johnson Space Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Liver",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Freeze Drying"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reproducibility of Results"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Real-Time Polymerase Chain Reaction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Multiplex Polymerase Chain Reaction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "RNA",
+        "registryNumber": "63231-63-0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0183480"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5587110"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5587110?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-10-16",
+  "dateOfCreation": "2017-09-07",
+  "firstIndexDate": "2017-09-07",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2019-12-10",
+  "electronicPublicationDate": "2017-09-06",
+  "firstPublicationDate": "2017-09-06"
+}

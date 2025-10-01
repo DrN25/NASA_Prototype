@@ -1,0 +1,482 @@
+{
+  "id": "32267726",
+  "source": "MED",
+  "pmid": "32267726",
+  "pmcid": "PMC7415877",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7415877"
+    ]
+  },
+  "doi": "10.1089/ast.2019.2181",
+  "title": "Molecular Muscle Experiment: Hardware and Operational Lessons for Future Astrobiology Space Experiments.",
+  "authorString": "Pollard AK, Gaffney CJ, Deane CS, Balsamo M, Cooke M, Ellwood RA, Hewitt JE, Mierzwa BE, Mariani A, Vanapalli SA, Etheridge T, Szewczyk NJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Pollard AK",
+        "firstName": "Amelia K",
+        "lastName": "Pollard",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gaffney CJ",
+        "firstName": "Christopher J",
+        "lastName": "Gaffney",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7990-2792"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, United Kingdom."
+            },
+            {
+              "affiliation": "Lancaster Medical School, Furness College, Lancaster University, Lancaster, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Deane CS",
+        "firstName": "Colleen S",
+        "lastName": "Deane",
+        "initials": "CS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2281-6479"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Balsamo M",
+        "firstName": "Michele",
+        "lastName": "Balsamo",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2315-4761"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kayser Italia, Livorno, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cooke M",
+        "firstName": "Michael",
+        "lastName": "Cooke",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2081-3466"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, United Kingdom."
+            },
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ellwood RA",
+        "firstName": "Rebecca A",
+        "lastName": "Ellwood",
+        "initials": "RA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0412-7530"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hewitt JE",
+        "firstName": "Jennifer E",
+        "lastName": "Hewitt",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mierzwa BE",
+        "firstName": "Beata E",
+        "lastName": "Mierzwa",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cellular and Molecular Medicine, Ludwig Institute for Cancer Research, University of California San Diego, La Jolla, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mariani A",
+        "firstName": "Alessandro",
+        "lastName": "Mariani",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kayser Italia, Livorno, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3588-8711"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, United Kingdom."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7990-2792"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0412-7530"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2281-6479"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2315-4761"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3588-8711"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2081-3466"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "20",
+    "journalIssueId": 2995305,
+    "dateOfPublication": "2020 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-08-01",
+    "journal": {
+      "title": "Astrobiology",
+      "medlineAbbreviation": "Astrobiology",
+      "isoabbreviation": "Astrobiology",
+      "nlmid": "101088083",
+      "essn": "1557-8070",
+      "issn": "1531-1074"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "935-943",
+  "abstractText": "Biology experiments in space seek to increase our understanding of what happens to life beyond Earth and how we can safely send life beyond Earth. Spaceflight is associated with many (mal)adaptations in physiology, including decline in musculoskeletal, cardiovascular, vestibular, and immune systems. Biological experiments in space are inherently challenging to implement. Development of hardware and validation of experimental conditions are critical to ensure the collection of high-quality data. The model organism <b><i>Caenorhabditis elegans</i></b> has been studied in space for more than 20 years to better understand spaceflight-induced (patho)physiology, particularly spaceflight-induced muscle decline. These experiments have used a variety of hardware configurations. Despite this, hardware used in the past was not available for our most recent experiment, the Molecular Muscle Experiment (MME). Therefore, we had to design and validate flight hardware for MME. MME provides a contemporary example of many of the challenges faced by researchers conducting <b><i>C. elegans</i></b> experiments onboard the International Space Station. Here, we describe the hardware selection and validation, in addition to the ground-based experiment scientific validation testing. These experiences and operational solutions allow others to replicate and/or improve our experimental design on future missions.",
+  "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, United Kingdom.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Validation Study",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BB/P025781/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R005737/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MR/T026014/1",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Equipment Design"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Exobiology",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Adaptation, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cardiovascular Deconditioning"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Spaceflight",
+      "Astrobiology",
+      "C. Elegans—"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2019.2181"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7415877"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7415877?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-07-26",
+  "dateOfCreation": "2020-04-09",
+  "firstIndexDate": "2020-04-09",
+  "fullTextReceivedDate": "2020-08-12",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2020-04-08",
+  "firstPublicationDate": "2020-04-08"
+}

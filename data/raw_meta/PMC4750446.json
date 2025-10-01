@@ -1,0 +1,361 @@
+{
+  "id": "26867002",
+  "source": "MED",
+  "pmid": "26867002",
+  "pmcid": "PMC4750446",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4750446"
+    ]
+  },
+  "doi": "10.1038/srep21343",
+  "title": "Dried plum diet protects from bone loss caused by ionizing radiation.",
+  "authorString": "Schreurs AS, Shirazi-Fard Y, Shahnazari M, Alwood JS, Truong TA, Tahimic CG, Limoli CL, Turner ND, Halloran B, Globus RK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "A-S",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirazi-Fard Y",
+        "firstName": "Y",
+        "lastName": "Shirazi-Fard",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shahnazari M",
+        "firstName": "M",
+        "lastName": "Shahnazari",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "J S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Truong TA",
+        "firstName": "T A",
+        "lastName": "Truong",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CG",
+        "firstName": "C G T",
+        "lastName": "Tahimic",
+        "initials": "CG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Limoli CL",
+        "firstName": "C L",
+        "lastName": "Limoli",
+        "initials": "CL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, University of California Irvine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner ND",
+        "firstName": "N D",
+        "lastName": "Turner",
+        "initials": "ND",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7737-7277"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutrition and Food Science, Texas A&M University."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Halloran B",
+        "firstName": "B",
+        "lastName": "Halloran",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Division of Endocrinology, University of California San Francisco."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "R K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7737-7277"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "6",
+    "journalIssueId": 2460748,
+    "dateOfPublication": "2016 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-02-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "21343",
+  "abstractText": "Bone loss caused by ionizing radiation is a potential health concern for radiotherapy patients, radiation workers and astronauts. In animal studies, exposure to ionizing radiation increases oxidative damage in skeletal tissues, and results in an imbalance in bone remodeling initiated by increased bone-resorbing osteoclasts. Therefore, we evaluated various candidate interventions with antioxidant or anti-inflammatory activities (antioxidant cocktail, dihydrolipoic acid, ibuprofen, dried plum) both for their ability to blunt the expression of resorption-related genes in marrow cells after irradiation with either gamma rays (photons, 2 Gy) or simulated space radiation (protons and heavy ions, 1 Gy) and to prevent bone loss. Dried plum was most effective in reducing the expression of genes related to bone resorption (Nfe2l2, Rankl, Mcp1, Opg, TNF-α) and also preventing later cancellous bone decrements caused by irradiation with either photons or heavy ions. Thus, dietary supplementation with DP may prevent the skeletal effects of radiation exposures either in space or on Earth.",
+  "affiliation": "Bone and Signaling Laboratory, Space Biosciences Division, NASA Ames Research Center.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Fruit"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bone Resorption",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PC",
+              "qualifierName": "prevention & control",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation Injuries, Experimental",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PC",
+              "qualifierName": "prevention & control",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gamma Rays",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Dietary Supplements"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prunus domestica"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/srep21343"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4750446"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4750446?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 38,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-12-27",
+  "dateOfCreation": "2016-02-12",
+  "firstIndexDate": "2016-02-12",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2016-02-11",
+  "firstPublicationDate": "2016-02-11"
+}

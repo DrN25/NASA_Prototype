@@ -1,0 +1,394 @@
+{
+  "id": "27680492",
+  "source": "MED",
+  "pmid": "27680492",
+  "pmcid": "PMC7324008",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7324008"
+    ]
+  },
+  "doi": "10.1002/jnr.23958",
+  "title": "Simulated microgravity enhances oligodendrocyte mitochondrial function and lipid metabolism.",
+  "authorString": "Espinosa-Jeffrey A, Nguyen K, Kumar S, Toshimasa O, Hirose R, Reue K, Vergnes L, Kinchen J, Vellis J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California. aracelisakura@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nguyen K",
+        "firstName": "Kevin",
+        "lastName": "Nguyen",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kumar S",
+        "firstName": "Shalini",
+        "lastName": "Kumar",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toshimasa O",
+        "firstName": "Ochiai",
+        "lastName": "Toshimasa",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Systems Engineering Department, Integrated Defense & Space Systems, Mitsubishi Heavy Industries, LTD, Kobe, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hirose R",
+        "firstName": "Ryuji",
+        "lastName": "Hirose",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Systems Engineering Department, Integrated Defense & Space Systems, Mitsubishi Heavy Industries, LTD, Kobe, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reue K",
+        "firstName": "Karen",
+        "lastName": "Reue",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, California."
+            },
+            {
+              "affiliation": "Molecular Biology Institute, University of California, Los Angeles, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vergnes L",
+        "firstName": "Laurent",
+        "lastName": "Vergnes",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8804-589X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Human Genetics, David Geffen School of Medicine, University of California, Los Angeles, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kinchen J",
+        "firstName": "Jason",
+        "lastName": "Kinchen",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vellis J",
+        "firstName": "Jean de",
+        "lastName": "Vellis",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8804-589X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "94",
+    "journalIssueId": 2464173,
+    "dateOfPublication": "2016 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-12-01",
+    "journal": {
+      "title": "Journal of neuroscience research",
+      "medlineAbbreviation": "J Neurosci Res",
+      "isoabbreviation": "J Neurosci Res",
+      "nlmid": "7600111",
+      "essn": "1097-4547",
+      "issn": "0360-4012"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "1434-1450",
+  "abstractText": "The primary energy sources of mammalian cells are proteins, fats, and sugars that are processed by well-known biochemical mechanisms that have been discovered and studied in 1G (terrestrial gravity). Here we sought to determine how simulated microgravity (sim-µG) impacts both energy and lipid metabolism in oligodendrocytes (OLs), the myelin-forming cells in the central nervous system. We report increased mitochondrial respiration and increased glycolysis 24 hr after exposure to sim-µG. Moreover, examination of the secretome after 3 days' exposure of OLs to sim-µG increased the Krebs cycle (Krebs and Weitzman, ) flux in sim-µG. The secretome study also revealed a significant increase in the synthesis of fatty acids and complex lipids such as 1,2-dipalmitoyl-GPC (5.67); lysolipids like 1-oleoyl-GPE (4.48) were also increased by microgravity. Although longer-chain lipids were not observed in this study, it is possible that at longer time points OLs would have continued moving forward toward the synthesis of lipids that constitute myelin. For centuries, basic developmental biology research has been the pillar of an array of discoveries that have led to clinical applications; we believe that studies using microgravity will open new avenues to our understanding of the brain in health and disease-in particular, to the discovery of new molecules and mechanisms impossible to unveil while in 1G. © 2016 Wiley Periodicals, Inc.",
+  "affiliation": "Intellectual and Developmental Disabilities Research Center, Semel Institute for Neuroscience and Human Behavior, Departments of Neurobiology, Psychiatry and Biobehavioral Sciences, David Geffen School of Medicine at UCLA, Los Angeles, California. aracelisakura@gmail.com.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U54 HD087101",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH HD004612",
+        "agency": "Functional Visualization Core",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 HD004612",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10RR026744",
+        "agency": "National Center for Research Resources",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 RR026744",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54HD087101-01",
+        "agency": "Functional Visualization Core",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 HL090553",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oligodendroglia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myelin Sheath",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Citric Acid Cycle"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Energy Metabolism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glycolysis"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lipid Metabolism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neural Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Energy metabolism",
+      "Simulated microgravity",
+      "lipid metabolism",
+      "Myelination",
+      "Oligodendrocytes",
+      "Mitochondrial Function"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jnr.23958"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7324008"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7324008?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jnr.23958"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS815135",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "rrid"
+    ]
+  },
+  "dateOfCompletion": "2017-11-20",
+  "dateOfCreation": "2016-09-30",
+  "firstIndexDate": "2016-09-30",
+  "fullTextReceivedDate": "2020-10-28",
+  "dateOfRevision": "2020-07-01",
+  "electronicPublicationDate": "2016-09-28",
+  "firstPublicationDate": "2016-09-28"
+}

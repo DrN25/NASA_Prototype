@@ -1,0 +1,231 @@
+{
+  "id": "38089794",
+  "source": "MED",
+  "pmid": "38089794",
+  "pmcid": "PMC10712242",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10712242"
+    ]
+  },
+  "doi": "10.3389/fpls.2023.1260429",
+  "title": "Integrative transcriptomics and proteomics profiling of <i>Arabidopsis thaliana</i> elucidates novel mechanisms underlying spaceflight adaptation.",
+  "authorString": "Olanrewaju GO, Haveman NJ, Naldrett MJ, Paul AL, Ferl RJ, Wyatt SE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Olanrewaju GO",
+        "firstName": "Gbolaga O",
+        "lastName": "Olanrewaju",
+        "initials": "GO",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, United States."
+            },
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University Athens, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haveman NJ",
+        "firstName": "Natasha J",
+        "lastName": "Haveman",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Utilization & Life Sciences Office (UB-A), Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Naldrett MJ",
+        "firstName": "Michael J",
+        "lastName": "Naldrett",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Proteomics & Metabolomics Facility, Nebraska Center for Biotechnology, University of Nebraska-Lincoln, Lincoln, NE, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Office of Research, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wyatt SE",
+        "firstName": "Sarah E",
+        "lastName": "Wyatt",
+        "initials": "SE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, United States."
+            },
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University Athens, OH, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3497063,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1260429",
+  "abstractText": "Spaceflight presents a unique environment with complex stressors, including microgravity and radiation, that can influence plant physiology at molecular levels. Combining transcriptomics and proteomics approaches, this research gives insights into the coordination of transcriptome and proteome in Arabidopsis' molecular and physiological responses to Spaceflight environmental stress. Arabidopsis seedlings were germinated and grown in microgravity (µ<i>g</i>) aboard the International Space Station (ISS) in NASA Biological Research in Canisters - Light Emitting Diode (BRIC LED) hardware, with the ground control established on Earth. At 10 days old, seedlings were frozen in RNA-later and returned to Earth. RNA-seq transcriptomics and TMT-labeled LC-MS/MS proteomic analysis of cellular fractionates from the plant tissues suggest the alteration of the photosynthetic machinery (PSII and PSI) in spaceflight, with the plant shifting photosystem core-regulatory proteins in an organ-specific manner to adapt to the microgravity environment. An overview of the ribosome, spliceosome, and proteasome activities in spaceflight revealed a significant abundance of transcripts and proteins involved in protease binding, nuclease activities, and mRNA binding in spaceflight, while those involved in tRNA binding, exoribonuclease activity, and RNA helicase activity were less abundant in spaceflight. CELLULOSE SYNTHASES (CESA1, CESA3, CESA5, CESA7) and CELLULOSE-LIKE PROTEINS (CSLE1, CSLG3), involved in cellulose deposition and TUBULIN COFACTOR B (TFCB) had reduced abundance in spaceflight. This contrasts with the increased expression of UDP-ARABINOPYRANOSE MUTASEs, involved in the biosynthesis of cell wall non-cellulosic polysaccharides, in spaceflight. Both transcripts and proteome suggested an altered polar auxin redistribution, lipid, and ionic intracellular transportation in spaceflight. Analyses also suggest an increased metabolic energy requirement for plants in Space than on Earth, hence, the activation of several shunt metabolic pathways. This study provides novel insights, based on integrated RNA and protein data, on how plants adapt to the spaceflight environment and it is a step further at achieving sustainable crop production in Space.",
+  "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Gravitropism",
+      "Proteomics",
+      "Spaceflight",
+      "Rnaseq",
+      "International Space Station",
+      "Tmt",
+      "Bric Led"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.3389/fpls.2023.1260429"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2023.1260429"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10712242"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10712242?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-12-13",
+  "firstIndexDate": "2023-12-22",
+  "fullTextReceivedDate": "2023-12-13",
+  "dateOfRevision": "2024-10-15",
+  "electronicPublicationDate": "2023-11-27",
+  "firstPublicationDate": "2023-11-27"
+}

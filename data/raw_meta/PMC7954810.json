@@ -1,0 +1,252 @@
+{
+  "id": "33712627",
+  "source": "MED",
+  "pmid": "33712627",
+  "pmcid": "PMC7954810",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7954810"
+    ]
+  },
+  "doi": "10.1038/s41526-021-00139-7",
+  "title": "Effects of spaceflight aboard the International Space Station on mouse estrous cycle and ovarian gene expression.",
+  "authorString": "Hong X, Ratri A, Choi SY, Tash JS, Ronca AE, Alwood JS, Christenson LK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hong X",
+        "firstName": "Xiaoman",
+        "lastName": "Hong",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, Kansas City, KS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ratri A",
+        "firstName": "Anamika",
+        "lastName": "Ratri",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, Kansas City, KS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Choi SY",
+        "firstName": "Sungshin Y",
+        "lastName": "Choi",
+        "initials": "SY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA-Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tash JS",
+        "firstName": "Joseph S",
+        "lastName": "Tash",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, Kansas City, KS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca AE",
+        "firstName": "April E",
+        "lastName": "Ronca",
+        "initials": "AE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Department of Obstetrics & Gynecology, Wake Forest Medical School, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6702-6673"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Christenson LK",
+        "firstName": "Lane K",
+        "lastName": "Christenson",
+        "initials": "LK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3846-5674"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, Kansas City, KS, USA. lchristenson@kumc.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6702-6673"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3846-5674"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3128190,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "11",
+  "abstractText": "Ovarian steroids dramatically impact normal homeostatic and metabolic processes of most tissues within the body, including muscle, bone, neural, immune, cardiovascular, and reproductive systems. Determining the effects of spaceflight on the ovary and estrous cycle is, therefore, critical to our understanding of all spaceflight experiments using female mice. Adult female mice (n = 10) were exposed to and sacrificed on-orbit after 37 days of spaceflight in microgravity. Contemporary control (preflight baseline, vivarium, and habitat; n = 10/group) groups were maintained at the Kennedy Space Center, prior to sacrifice and similar tissue collection at the NASA Ames Research Center. Ovarian tissues were collected and processed for RNA and steroid analyses at initial carcass thaw. Vaginal wall tissue collected from twice frozen/thawed carcasses was fixed for estrous cycle stage determinations. The proportion of animals in each phase of the estrous cycle (i.e., proestrus, estrus, metestrus, and diestrus) did not appreciably differ between baseline, vivarium, and flight mice, while habitat control mice exhibited greater numbers in diestrus. Ovarian tissue steroid concentrations indicated no differences in estradiol across groups, while progesterone levels were lower (p < 0.05) in habitat and flight compared to baseline females. Genes involved in ovarian steroidogenic function were not differentially expressed across groups. As ovarian estrogen can dramatically impact multiple non-reproductive tissues, these data support vaginal wall estrous cycle classification of all female mice flown in space. Additionally, since females exposed to long-term spaceflight were observed at different estrous cycle stages, this indicates females are likely undergoing ovarian cyclicity and may yet be fertile.",
+  "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, Kansas City, KS, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB48G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB48G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R24 HD102061",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-021-00139-7.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-021-00139-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7954810"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7954810?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 27,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-03-13",
+  "firstIndexDate": "2021-03-14",
+  "fullTextReceivedDate": "2021-03-30",
+  "dateOfRevision": "2022-01-14",
+  "electronicPublicationDate": "2021-03-12",
+  "firstPublicationDate": "2021-03-12"
+}

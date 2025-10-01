@@ -1,0 +1,415 @@
+{
+  "id": "31685639",
+  "source": "MED",
+  "pmid": "31685639",
+  "pmcid": "PMC6876156",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6876156"
+    ]
+  },
+  "doi": "10.1073/pnas.1909210116",
+  "title": "Swim exercise in <i>Caenorhabditis elegans</i> extends neuromuscular and gut healthspan, enhances learning ability, and protects against neurodegeneration.",
+  "authorString": "Laranjeiro R, Harinath G, Hewitt JE, Hartman JH, Royal MA, Meyer JN, Vanapalli SA, Driscoll M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Laranjeiro R",
+        "firstName": "Ricardo",
+        "lastName": "Laranjeiro",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7665-0833"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Harinath G",
+        "firstName": "Girish",
+        "lastName": "Harinath",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hewitt JE",
+        "firstName": "Jennifer E",
+        "lastName": "Hewitt",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8798-1811"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hartman JH",
+        "firstName": "Jessica H",
+        "lastName": "Hartman",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nicholas School of the Environment, Duke University, Durham, NC 27708."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Royal MA",
+        "firstName": "Mary Anne",
+        "lastName": "Royal",
+        "initials": "MA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meyer JN",
+        "firstName": "Joel N",
+        "lastName": "Meyer",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1219-0983"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nicholas School of the Environment, Duke University, Durham, NC 27708."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6036-1949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Driscoll M",
+        "firstName": "Monica",
+        "lastName": "Driscoll",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8751-7429"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854; driscoll@dls.rutgers.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6036-1949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7665-0833"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8751-7429"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8798-1811"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1219-0983"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "recommended_reviews",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "47",
+    "volume": "116",
+    "journalIssueId": 2883773,
+    "dateOfPublication": "2019 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-11-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876",
+      "essn": "1091-6490",
+      "issn": "0027-8424"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "23829-23839",
+  "abstractText": "Regular physical exercise is the most efficient and accessible intervention known to promote healthy aging in humans. The molecular and cellular mechanisms that mediate system-wide exercise benefits, however, remain poorly understood, especially as applies to tissues that do not participate directly in training activity. The establishment of exercise protocols for short-lived genetic models will be critical for deciphering fundamental mechanisms of transtissue exercise benefits to healthy aging. Here we document optimization of a long-term swim exercise protocol for <i>Caenorhabditis elegans</i> and we demonstrate its benefits to diverse aging tissues, even if exercise occurs only during a restricted phase of adulthood. We found that multiple daily swim sessions are essential for exercise adaptation, leading to body wall muscle improvements in structural gene expression, locomotory performance, and mitochondrial morphology. Swim exercise training enhances whole-animal health parameters, such as mitochondrial respiration and midlife survival, increases functional healthspan of the pharynx and intestine, and enhances nervous system health by increasing learning ability and protecting against neurodegeneration in models of tauopathy, Alzheimer's disease, and Huntington's disease. Remarkably, swim training only during early adulthood induces long-lasting systemic benefits that in several cases are still detectable well into midlife. Our data reveal the broad impact of swim exercise in promoting extended healthspan of multiple <i>C. elegans</i> tissues, underscore the potency of early exercise experience to influence long-term health, and establish the foundation for exploiting the powerful advantages of this genetic model for the dissection of the exercise-dependent molecular circuitry that confers system-wide health benefits to aging adults.",
+  "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "18POST33960502",
+        "agency": "American Heart Association",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AG051995",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AG051995",
+        "agency": "HHS | NIH | National Institute on Aging",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01ES028218",
+        "agency": "HHS | NIH | National Institute of Environmental Health Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 ES028218",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32 ES027306",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32ES027306",
+        "agency": "HHS | NIH | National Institute of Environmental Health Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Laranjeiro-2015",
+        "agency": "Life Sciences Research Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intestines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Learning"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Physiological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Swimming"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nervous System Physiological Phenomena"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Neuroprotection"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Aging",
+      "Caenorhabditis elegans",
+      "Muscle",
+      "Exercise",
+      "Neurodegeneration"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1909210116"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6876156"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6876156?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR78600",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 58,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCompletion": "2020-04-02",
+  "dateOfCreation": "2019-11-06",
+  "firstIndexDate": "2019-11-06",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-04-12",
+  "electronicPublicationDate": "2019-11-04",
+  "firstPublicationDate": "2019-11-04"
+}

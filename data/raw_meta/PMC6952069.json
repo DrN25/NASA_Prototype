@@ -1,0 +1,755 @@
+{
+  "id": "31629686",
+  "source": "MED",
+  "pmid": "31629686",
+  "pmcid": "PMC6952069",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6952069"
+    ]
+  },
+  "doi": "10.1016/j.cels.2019.09.004",
+  "title": "MetaMiner: A Scalable Peptidogenomics Approach for Discovery of Ribosomal Peptide Natural Products with Blind Modifications from Microbial Communities.",
+  "authorString": "Cao L, Gurevich A, Alexander KL, Naman CB, Leão T, Glukhov E, Luzzatto-Knaan T, Vargas F, Quinn R, Bouslimani A, Nothias LF, Singh NK, Sanders JG, Benitez RAS, Thompson LR, Hamid MN, Morton JT, Mikheenko A, Shlemov A, Korobeynikov A, Friedberg I, Knight R, Venkateswaran K, Gerwick WH, Gerwick L, Dorrestein PC, Pevzner PA, Mohimani H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cao L",
+        "firstName": "Liu",
+        "lastName": "Cao",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6326-712X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gurevich A",
+        "firstName": "Alexey",
+        "lastName": "Gurevich",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5855-3519"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. Petersburg State University, St. Petersburg, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alexander KL",
+        "firstName": "Kelsey L",
+        "lastName": "Alexander",
+        "initials": "KL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA; Department of Chemistry and Biochemistry, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Naman CB",
+        "firstName": "C Benjamin",
+        "lastName": "Naman",
+        "initials": "CB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4361-506X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA; Li Dak Sum Yip Yio Chin Kenneth Li Marine Biopharmaceutical Research Center, Department of Marine Pharmacy, College of Food and Pharmaceutical Sciences, Ningbo University, Ningbo, Zhejiang, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Leão T",
+        "firstName": "Tiago",
+        "lastName": "Leão",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Glukhov E",
+        "firstName": "Evgenia",
+        "lastName": "Glukhov",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Luzzatto-Knaan T",
+        "firstName": "Tal",
+        "lastName": "Luzzatto-Knaan",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8392-0501"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vargas F",
+        "firstName": "Fernando",
+        "lastName": "Vargas",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Quinn R",
+        "firstName": "Robby",
+        "lastName": "Quinn",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouslimani A",
+        "firstName": "Amina",
+        "lastName": "Bouslimani",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nothias LF",
+        "firstName": "Louis Felix",
+        "lastName": "Nothias",
+        "initials": "LF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6711-6719"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanders JG",
+        "firstName": "Jon G",
+        "lastName": "Sanders",
+        "initials": "JG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6077-4014"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California, San Diego School of Medicine, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benitez RAS",
+        "firstName": "Rodolfo A S",
+        "lastName": "Benitez",
+        "initials": "RAS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California, San Diego School of Medicine, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thompson LR",
+        "firstName": "Luke R",
+        "lastName": "Thompson",
+        "initials": "LR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences and Northern Gulf Institute, University of Southern Mississippi, Hattiesburg, MS, USA; Ocean Chemistry and Ecosystems Division, Atlantic Oceanographic and Meteorological Laboratory, National Oceanic and Atmospheric Administration, stationed at Southwest Fisheries Science Center, La Jolla, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hamid MN",
+        "firstName": "Md-Nafiz",
+        "lastName": "Hamid",
+        "initials": "MN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Veterinary Microbiology and Preventive Medicine, Iowa State University, Ames, IA, USA; Interdepartmental program in Bioinformatics and Computational Biology, Iowa State University, Ames, IA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morton JT",
+        "firstName": "James T",
+        "lastName": "Morton",
+        "initials": "JT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California, San Diego School of Medicine, San Diego, CA, USA; Department of Computer Science and Engineering, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mikheenko A",
+        "firstName": "Alla",
+        "lastName": "Mikheenko",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3400-9719"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. Petersburg State University, St. Petersburg, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shlemov A",
+        "firstName": "Alexander",
+        "lastName": "Shlemov",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2317-8587"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. Petersburg State University, St. Petersburg, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Korobeynikov A",
+        "firstName": "Anton",
+        "lastName": "Korobeynikov",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Algorithmic Biotechnology, Institute of Translational Biomedicine, St. Petersburg State University, St. Petersburg, Russia; Department of Mathematics and Mechanics, St. Petersburg State University, St. Petersburg, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Friedberg I",
+        "firstName": "Iddo",
+        "lastName": "Friedberg",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1789-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Veterinary Microbiology and Preventive Medicine, Iowa State University, Ames, IA, USA; Interdepartmental program in Bioinformatics and Computational Biology, Iowa State University, Ames, IA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Knight R",
+        "firstName": "Rob",
+        "lastName": "Knight",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0975-9019"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California, San Diego School of Medicine, San Diego, CA, USA; Department of Computer Science and Engineering, University of California, San Diego, San Diego, CA, USA; Center for Microbiome Innovation, Jacobs School of Engineering, University of California San Diego, San Diego, CA, USA; Department of Bioengineering, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gerwick WH",
+        "firstName": "William H",
+        "lastName": "Gerwick",
+        "initials": "WH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gerwick L",
+        "firstName": "Lena",
+        "lastName": "Gerwick",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography and Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dorrestein PC",
+        "firstName": "Pieter C",
+        "lastName": "Dorrestein",
+        "initials": "PC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Collaborative Mass Spectrometry Innovation Center, Skaggs School of Pharmacy and Pharmaceutical Sciences, University of California, San Diego, San Diego, CA, USA; Center for Microbiome Innovation, Jacobs School of Engineering, University of California San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pevzner PA",
+        "firstName": "Pavel A",
+        "lastName": "Pevzner",
+        "initials": "PA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Computer Science and Engineering, University of California, San Diego, San Diego, CA, USA; Center for Microbiome Innovation, Jacobs School of Engineering, University of California San Diego, San Diego, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mohimani H",
+        "firstName": "Hosein",
+        "lastName": "Mohimani",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, USA; Department of Computer Science and Engineering, University of California, San Diego, San Diego, CA, USA. Electronic address: hoseinm@andrew.cmu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6077-4014"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6711-6719"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0975-9019"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1789-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2317-8587"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4361-506X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5855-3519"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6326-712X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8392-0501"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3400-9719"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "9",
+    "journalIssueId": 2896042,
+    "dateOfPublication": "2019 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-12-01",
+    "journal": {
+      "title": "Cell systems",
+      "medlineAbbreviation": "Cell Syst",
+      "isoabbreviation": "Cell Syst",
+      "nlmid": "101656080",
+      "essn": "2405-4720",
+      "issn": "2405-4712"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "600-608.e4",
+  "abstractText": "Ribosomally synthesized and post-translationally modified peptides (RiPPs) are an important class of natural products that contain antibiotics and a variety of other bioactive compounds. The existing methods for discovery of RiPPs by combining genome mining and computational mass spectrometry are limited to discovering specific classes of RiPPs from small datasets, and these methods fail to handle unknown post-translational modifications. Here, we present MetaMiner, a software tool for addressing these challenges that is compatible with large-scale screening platforms for natural product discovery. After searching millions of spectra in the Global Natural Products Social (GNPS) molecular networking infrastructure against just eight genomic and metagenomic datasets, MetaMiner discovered 31 known and seven unknown RiPPs from diverse microbial communities, including human microbiome and lichen microbiome, and microorganisms isolated from the International Space Station.",
+  "affiliation": "Computational Biology Department, Carnegie Mellon University, Pittsburgh, PA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P41 GM103484",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM097509",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 CA009523",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "agency": "Saint Petersburg State University",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DP2 GM137413",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM107550",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "Carnegie Mellon University",
+        "orderIn": 0
+      },
+      {
+        "agency": "United States - Israel Binational Agricultural Research and Development Fund",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM118815",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "Coordenação de Aperfeiçoamento de Pessoal de Nível Superior",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM065490",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "Russian Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ribosomes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Peptides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Computational Biology",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Processing, Post-Translational",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Software"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Metagenomics",
+      "Microbial Metabolites",
+      "Natural Products Discovery",
+      "Computational Mass Spectrometry",
+      "Ribosomally Synthesized And Post-translationally Modified Peptides"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Peptides",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cels.2019.09.004"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6952069"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6952069?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cels.2019.09.004"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 49,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1545138",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-08-25",
+  "dateOfCreation": "2019-10-21",
+  "firstIndexDate": "2019-10-22",
+  "fullTextReceivedDate": "2020-12-21",
+  "dateOfRevision": "2020-12-18",
+  "electronicPublicationDate": "2019-10-16",
+  "firstPublicationDate": "2019-10-16",
+  "embargoDate": "2020-12-18"
+}

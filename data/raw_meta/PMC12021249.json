@@ -1,0 +1,248 @@
+{
+  "id": "40273127",
+  "source": "MED",
+  "pmid": "40273127",
+  "pmcid": "PMC12021249",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC12021249"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0318143",
+  "title": "Development of a size-separation technique to isolate Caenorhabditis elegans embryos using mesh filters.",
+  "authorString": "Jhaveri NS, Mastronardo MK, Collins JB, Andersen EC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Jhaveri NS",
+        "firstName": "Nikita S",
+        "lastName": "Jhaveri",
+        "initials": "NS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Johns Hopkins University, Baltimore, Maryland, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mastronardo MK",
+        "firstName": "Maya K",
+        "lastName": "Mastronardo",
+        "initials": "MK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Johns Hopkins University, Baltimore, Maryland, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Collins JB",
+        "firstName": "J B",
+        "lastName": "Collins",
+        "initials": "JB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0808-5216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Johns Hopkins University, Baltimore, Maryland, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Andersen EC",
+        "firstName": "Erik C",
+        "lastName": "Andersen",
+        "initials": "EC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0229-9651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Johns Hopkins University, Baltimore, Maryland, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0229-9651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0808-5216"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "20",
+    "journalIssueId": 3921906,
+    "dateOfPublication": "2025 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "e0318143",
+  "abstractText": "The free-living nematode Caenorhabditis elegans has been routinely used to study gene functions, genetic interactions, and conserved signaling pathways. Most experiments require that the animals are synchronized to be at the same specific developmental stage. Bleach synchronization is traditionally used to obtain a population of staged embryos, but the method can have harmful effects on the embryos. The physical separation of differently sized animals is preferred but often difficult to perform because some developmental stages are the same sizes as others. Microfluidic device filters have been used as alternatives, but they are expensive and require customization to scale up the preparation of staged animals. Here, we present a protocol for the synchronization of embryos using mesh filters. Using filtration, we obtained a higher yield of embryos per plate than using the standard bleach synchronization protocol and at a scale beyond microfluidic devices. Importantly, filtration has no deleterious effects on downstream larval development assays. In conclusion, we have exploited the differences in the sizes of C. elegans developmental stages to isolate embryo cultures suitable for use in high-throughput assays.",
+  "affiliation": "Department of Biology, Johns Hopkins University, Baltimore, Maryland, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "1751035",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "agency": "Johns Hopkins University",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Embryo, Nonmammalian",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EM",
+              "qualifierName": "embryology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Filtration",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0318143"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12021249"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12021249?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-24",
+  "dateOfCreation": "2025-04-24",
+  "firstIndexDate": "2025-04-25",
+  "fullTextReceivedDate": "2025-04-28",
+  "dateOfRevision": "2025-04-26",
+  "electronicPublicationDate": "2025-04-24",
+  "firstPublicationDate": "2025-04-24"
+}

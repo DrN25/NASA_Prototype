@@ -1,0 +1,362 @@
+{
+  "id": "36830740",
+  "source": "MED",
+  "pmid": "36830740",
+  "pmcid": "PMC9953463",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9953463"
+    ]
+  },
+  "doi": "10.3390/biom13020371",
+  "title": "Transcriptomic Effects on the Mouse Heart Following 30 Days on the International Space Station.",
+  "authorString": "Veliz AL, Mamoun L, Hughes L, Vega R, Holmes B, Monteon A, Bray J, Pecaut MJ, Kearns-Jonker M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Veliz AL",
+        "firstName": "Alicia L",
+        "lastName": "Veliz",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2529-7181"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mamoun L",
+        "firstName": "Lana",
+        "lastName": "Mamoun",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6533-9724"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hughes L",
+        "firstName": "Lorelei",
+        "lastName": "Hughes",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4056-3292"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vega R",
+        "firstName": "Richard",
+        "lastName": "Vega",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Holmes B",
+        "firstName": "Bailey",
+        "lastName": "Holmes",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Monteon A",
+        "firstName": "Andrea",
+        "lastName": "Monteon",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bray J",
+        "firstName": "Jillian",
+        "lastName": "Bray",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kearns-Jonker M",
+        "firstName": "Mary",
+        "lastName": "Kearns-Jonker",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8989-3698"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6533-9724"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4056-3292"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8989-3698"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2529-7181"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "13",
+    "journalIssueId": 3513087,
+    "dateOfPublication": "2023 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-02-01",
+    "journal": {
+      "title": "Biomolecules",
+      "medlineAbbreviation": "Biomolecules",
+      "issn": "2218-273X",
+      "essn": "2218-273X",
+      "isoabbreviation": "Biomolecules",
+      "nlmid": "101596414"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "371",
+  "abstractText": "Efforts to understand the impact of spaceflight on the human body stem from growing interest in long-term space travel. Multiple organ systems are affected by microgravity and radiation, including the cardiovascular system. Previous transcriptomic studies have sought to reveal the changes in gene expression after spaceflight. However, little is known about the impact of long-term spaceflight on the mouse heart in vivo. This study focuses on the transcriptomic changes in the hearts of female C57BL/6J mice flown on the International Space Station (ISS) for 30 days. RNA was isolated from the hearts of three flight and three comparable ground control mice and RNA sequencing was performed. Our analyses showed that 1147 transcripts were significantly regulated after spaceflight. The MAPK, PI3K-Akt, and GPCR signaling pathways were predicted to be activated. Transcripts related to cytoskeleton breakdown and organization were upregulated, but no significant change in the expression of extracellular matrix (ECM) components or oxidative stress pathway-associated transcripts occurred. Our results indicate an absence of cellular senescence, and a significant upregulation of transcripts associated with the cell cycle. Transcripts related to cellular maintenance and survival were most affected by spaceflight, suggesting that cardiovascular transcriptome initiates an adaptive response to long-term spaceflight.",
+  "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AN34G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AN34G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphatidylinositol 3-Kinases"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Oxidative stress",
+      "Signaling",
+      "Adaptive response",
+      "Cardiovascular system",
+      "Spaceflight",
+      "Transcriptomics",
+      "Rna Sequencing",
+      "International Space Station"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Phosphatidylinositol 3-Kinases",
+        "registryNumber": "EC 2.7.1.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2218-273X/13/2/371/pdf?version=1677147889"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/biom13020371"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9953463"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9953463?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-02-28",
+  "dateOfCreation": "2023-02-25",
+  "firstIndexDate": "2023-02-26",
+  "fullTextReceivedDate": "2023-02-27",
+  "dateOfRevision": "2023-03-10",
+  "electronicPublicationDate": "2023-02-15",
+  "firstPublicationDate": "2023-02-15"
+}

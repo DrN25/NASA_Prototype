@@ -1,0 +1,470 @@
+{
+  "id": "30577490",
+  "source": "MED",
+  "pmid": "30577490",
+  "pmcid": "PMC6337482",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6337482"
+    ]
+  },
+  "doi": "10.3390/ijms20010007",
+  "title": "Proteomic Analysis of Mouse Brain Subjected to Spaceflight.",
+  "authorString": "Mao XW, Sandberg LB, Gridley DS, Herrmann EC, Zhang G, Raghavan R, Zubarev RA, Zhang B, Stodieck LS, Ferguson VL, Bateman TA, Pecaut MJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma Linda University School of Medicine, Loma Linda, CA 92354, USA. xmao@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sandberg LB",
+        "firstName": "Lawrence B",
+        "lastName": "Sandberg",
+        "initials": "LB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA. lsandberg@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gridley DS",
+        "firstName": "Daila S",
+        "lastName": "Gridley",
+        "initials": "DS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma Linda University School of Medicine, Loma Linda, CA 92354, USA. dgridley@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herrmann EC",
+        "firstName": "E Clifford",
+        "lastName": "Herrmann",
+        "initials": "EC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA. cherrmann@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang G",
+        "firstName": "Guangyu",
+        "lastName": "Zhang",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA. guangyuzhang@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Raghavan R",
+        "firstName": "Ravi",
+        "lastName": "Raghavan",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Human Anatomy, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA. rraghavan@llu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zubarev RA",
+        "firstName": "Roman A",
+        "lastName": "Zubarev",
+        "initials": "RA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9839-2089"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Biochemistry and Biophysics, Biomedicum, Karolinska Institutet, SE 17177 Stockholm, Sweden. Roman.Zubarev@ki.se."
+            },
+            {
+              "affiliation": "Department of Pharmacological and Technological Chemistry, I.M. Sechenov First Moscow State Medical University, Moscow 119991, Russia. Roman.Zubarev@ki.se."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang B",
+        "firstName": "Bo",
+        "lastName": "Zhang",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8890-8416"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Biochemistry and Biophysics, Biomedicum, Karolinska Institutet, SE 17177 Stockholm, Sweden. Bo.Zhang@ki.se."
+            },
+            {
+              "affiliation": "Department of Pharmacological and Technological Chemistry, I.M. Sechenov First Moscow State Medical University, Moscow 119991, Russia. Bo.Zhang@ki.se."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9867-5644"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO 80303, USA. stodieck@colorado.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferguson VL",
+        "firstName": "Virginia L",
+        "lastName": "Ferguson",
+        "initials": "VL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, University of Colorado at Boulder, Boulder, CO 80303, USA. Virginia.Ferguson@colorado.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bateman TA",
+        "firstName": "Ted A",
+        "lastName": "Bateman",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of North Carolina at Chapel Hill, Chapel Hill, NC 27599, USA. tbateman@email.unc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma Linda University School of Medicine, Loma Linda, CA 92354, USA. mpecaut@llu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8890-8416"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9839-2089"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9867-5644"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "20",
+    "journalIssueId": 2763442,
+    "dateOfPublication": "2018 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-12-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "E7",
+  "abstractText": "There is evidence that spaceflight poses acute and late risks to the central nervous system. To explore possible mechanisms, the proteomic changes following spaceflight in mouse brain were characterized. Space Shuttle Atlantis (STS-135) was launched from the Kennedy Space Center (KSC) on a 13-day mission. Within 3⁻5 h after landing, brain tissue was collected to evaluate protein expression profiles using quantitative proteomic analysis. Our results showed that there were 26 proteins that were significantly altered after spaceflight in the gray and/or white matter. While there was no overlap between the white and gray matter in terms of individual proteins, there was overlap in terms of function, synaptic plasticity, vesical activity, protein/organelle transport, and metabolism. Our data demonstrate that exposure to the spaceflight environment induces significant changes in protein expression related to neuronal structure and metabolic function. This might lead to a significant impact on brain structural and functional integrity that could affect the outcome of space missions.",
+  "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences, Loma Linda University School of Medicine, Loma Linda, CA 92354, USA. xmao@llu.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX10AJ31G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intracellular Space",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Proteomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glycolysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metabolome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "White Matter",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gray Matter",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brain",
+      "Microgravity",
+      "Proteomics",
+      "Spaceflight"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/20/1/7/pdf?version=1545303356"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms20010007"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6337482"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6337482?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR62087",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 19,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-04-11",
+  "dateOfCreation": "2018-12-23",
+  "firstIndexDate": "2018-12-31",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-02-25",
+  "electronicPublicationDate": "2018-12-20",
+  "firstPublicationDate": "2018-12-20"
+}

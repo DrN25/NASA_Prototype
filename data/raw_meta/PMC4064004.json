@@ -1,0 +1,313 @@
+{
+  "id": "23698585",
+  "source": "MED",
+  "pmid": "23698585",
+  "pmcid": "PMC4064004",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4064004"
+    ]
+  },
+  "doi": "10.1038/nrm3588",
+  "title": "Organization of the ER-Golgi interface for membrane traffic control.",
+  "authorString": "Brandizzi F, Barlowe C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "DOE Plant Research Laboratory and Department of Plant Biology, Michigan State University, East Lansing, Michigan 48824, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barlowe C",
+        "firstName": "Charles",
+        "lastName": "Barlowe",
+        "initials": "C"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "14",
+    "journalIssueId": 2041309,
+    "dateOfPublication": "2013 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-06-01",
+    "journal": {
+      "title": "Nature reviews. Molecular cell biology",
+      "medlineAbbreviation": "Nat Rev Mol Cell Biol",
+      "isoabbreviation": "Nat Rev Mol Cell Biol",
+      "nlmid": "100962782",
+      "essn": "1471-0080",
+      "issn": "1471-0072"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "382-392",
+  "abstractText": "Coat protein complex I (COPI) and COPII are required for bidirectional membrane trafficking between the endoplasmic reticulum (ER) and the Golgi. While these core coat machineries and other transport factors are highly conserved across species, high-resolution imaging studies indicate that the organization of the ER-Golgi interface is varied in eukaryotic cells. Regulation of COPII assembly, in some cases to manage distinct cellular cargo, is emerging as one important component in determining this structure. Comparison of the ER-Golgi interface across different systems, particularly mammalian and plant cells, reveals fundamental elements and distinct organization of this interface. A better understanding of how these interfaces are regulated to meet varying cellular secretory demands should provide key insights into the mechanisms that control efficient trafficking of proteins and lipids through the secretory pathway.",
+  "affiliation": "DOE Plant Research Laboratory and Department of Plant Biology, Michigan State University, East Lansing, Michigan 48824, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM52549",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R37 GM052549",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM052549",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intracellular Membranes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "COP-Coated Vesicles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endoplasmic Reticulum",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Golgi Apparatus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Coat Protein Complex I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biological Transport, Active",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Coat Protein Complex I",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/nrm3588"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4064004"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4064004?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/nrm3588"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "24496388",
+        "source": "MED",
+        "reference": "Nat Rev Mol Cell Biol. 2014 Mar;15(3):1. doi: 10.1038/nrm3588-c2",
+        "type": "Comment in",
+        "orderIn": 1
+      },
+      {
+        "id": "24496389",
+        "source": "MED",
+        "reference": "Nat Rev Mol Cell Biol. 2014 Mar;15(3):1. doi: 10.1038/nrm3588-c1",
+        "type": "Comment in",
+        "orderIn": 2
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 370,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS581152",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-08-06",
+  "dateOfCreation": "2013-05-24",
+  "firstIndexDate": "2013-05-25",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2022-03-18",
+  "firstPublicationDate": "2013-06-01"
+}

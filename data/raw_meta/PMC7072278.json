@@ -1,0 +1,397 @@
+{
+  "id": "32045996",
+  "source": "MED",
+  "pmid": "32045996",
+  "pmcid": "PMC7072278",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7072278"
+    ]
+  },
+  "doi": "10.3390/cancers12020381",
+  "title": "NASA GeneLab Platform Utilized for Biological Response to Space Radiation in Animal Models.",
+  "authorString": "McDonald JT, Stainforth R, Miller J, Cahill T, da Silveira WA, Rathi KS, Hardiman G, Taylor D, Costes SV, Chauhan V, Meller R, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "McDonald JT",
+        "firstName": "J Tyson",
+        "lastName": "McDonald",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4300-6827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "RadBioX Services LLC, Okemos, MI 48864, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stainforth R",
+        "firstName": "Robert",
+        "lastName": "Stainforth",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Consumer and Clinical Radiation Protection Bureau, Health Canada, Ottawa, ON K1A-1C1, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller J",
+        "firstName": "Jack",
+        "lastName": "Miller",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1741-8297"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cahill T",
+        "firstName": "Thomas",
+        "lastName": "Cahill",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3607-6069"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast, BT9 5DL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian A",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6370-2884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast, BT9 5DL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rathi KS",
+        "firstName": "Komal S",
+        "lastName": "Rathi",
+        "initials": "KS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5534-6904"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Informatics, The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hardiman G",
+        "firstName": "Gary",
+        "lastName": "Hardiman",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4558-0400"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast, BT9 5DL, UK."
+            },
+            {
+              "affiliation": "Department of Medicine, Medical University of South Carolina, Charleston, SC 29425, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taylor D",
+        "firstName": "Deanne",
+        "lastName": "Taylor",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3302-4610"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Informatics, The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "The Center for Mitochondrial and Epigenomic Medicine, The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "The Department of Pediatrics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chauhan V",
+        "firstName": "Vinita",
+        "lastName": "Chauhan",
+        "initials": "V",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4498-0915"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Consumer and Clinical Radiation Protection Bureau, Health Canada, Ottawa, ON K1A-1C1, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meller R",
+        "firstName": "Robert",
+        "lastName": "Meller",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3528-8019"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology and Pharmacology, Morehouse School of Medicine, Atlanta, GA 30310, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5534-6904"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6370-2884"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3302-4610"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4498-0915"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1741-8297"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3528-8019"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3607-6069"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4300-6827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4558-0400"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "12",
+    "journalIssueId": 2909799,
+    "dateOfPublication": "2020 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-02-01",
+    "journal": {
+      "title": "Cancers",
+      "medlineAbbreviation": "Cancers (Basel)",
+      "isoabbreviation": "Cancers (Basel)",
+      "nlmid": "101526829",
+      "essn": "2072-6694",
+      "issn": "2072-6694"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E381",
+  "abstractText": "<b>Background:</b> Ionizing radiation from galactic cosmic rays (GCR) is one of the major risk factors that will impact the health of astronauts on extended missions outside the protective effects of the Earth's magnetic field. The NASA GeneLab project has detailed information on radiation exposure using animal models with curated dosimetry information for spaceflight experiments. <b>Methods:</b> We analyzed multiple GeneLab omics datasets associated with both ground-based and spaceflight radiation studies that included <i>in vivo</i> and <i>in vitro</i> approaches. A range of ions from protons to iron particles with doses from 0.1 to 1.0 Gy for ground studies, as well as samples flown in low Earth orbit (LEO) with total doses of 1.0 mGy to 30 mGy, were utilized. <b>Results:</b> From this analysis, we were able to identify distinct biological signatures associating specific ions with specific biological responses due to radiation exposure in space. For example, we discovered changes in mitochondrial function, ribosomal assembly, and immune pathways as a function of dose. <b>Conclusions:</b> We provided a summary of how the GeneLab's rich database of omics experiments with animal models can be used to generate novel hypotheses to better understand human health risks from GCR exposures.",
+  "affiliation": "RadBioX Services LLC, Okemos, MI 48864, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "Division of Space Life and Physical Sciences Research and Applications",
+        "agency": "NASA’s Space Biology Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54CA118638",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Division of Space Life and Physical Sciences Research and Applications",
+        "agency": "NASA's Space Biology Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54CA118638",
+        "agency": "National Cancer Institute",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Space radiation",
+      "Dosimetry",
+      "Hze",
+      "Transcriptomics",
+      "Nasa",
+      "Galactic Cosmic Rays",
+      "Genelab"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/cancers12020381"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7072278"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7072278?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-02-13",
+  "firstIndexDate": "2020-02-13",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-03-28",
+  "electronicPublicationDate": "2020-02-07",
+  "firstPublicationDate": "2020-02-07"
+}

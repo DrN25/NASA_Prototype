@@ -1,0 +1,580 @@
+{
+  "id": "37887314",
+  "source": "MED",
+  "pmid": "37887314",
+  "pmcid": "PMC10605753",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10605753"
+    ]
+  },
+  "doi": "10.3390/cells12202470",
+  "title": "Spaceflight Induces Strength Decline in <i>Caenorhabditis elegans</i>.",
+  "authorString": "Soni P, Edwards H, Anupom T, Rahman M, Lesanpezeshki L, Blawzdziewicz J, Cope H, Gharahdaghi N, Scott D, Toh LS, Williams PM, Etheridge T, Szewczyk N, Willis CRG, Vanapalli SA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Soni P",
+        "firstName": "Purushottam",
+        "lastName": "Soni",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6531-7197"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Edwards H",
+        "firstName": "Hunter",
+        "lastName": "Edwards",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anupom T",
+        "firstName": "Taslim",
+        "lastName": "Anupom",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rahman M",
+        "firstName": "Mizanur",
+        "lastName": "Rahman",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lesanpezeshki L",
+        "firstName": "Leila",
+        "lastName": "Lesanpezeshki",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blawzdziewicz J",
+        "firstName": "Jerzy",
+        "lastName": "Blawzdziewicz",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2446-3654"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            },
+            {
+              "affiliation": "Department of Physics and Astronomy, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gharahdaghi N",
+        "firstName": "Nima",
+        "lastName": "Gharahdaghi",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4650-244X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott D",
+        "firstName": "Daniel",
+        "lastName": "Scott",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, University of Nottingham, Nottingham NG7 2UH, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toh LS",
+        "firstName": "Li Shean",
+        "lastName": "Toh",
+        "initials": "LS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9228-6266"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Williams PM",
+        "firstName": "Philip M",
+        "lastName": "Williams",
+        "initials": "PM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1822-2133"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Pharmacy, University of Nottingham, Nottingham NG7 2RD, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Sport and Health Sciences, College of Life and Environmental Sciences, University of Exeter, Exeter EX1 2LU, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk N",
+        "firstName": "Nathaniel",
+        "lastName": "Szewczyk",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby DE22 3DT, UK."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willis CRG",
+        "firstName": "Craig R G",
+        "lastName": "Willis",
+        "initials": "CRG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-0433-2144"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Chemistry and Biosciences, Faculty of Life Sciences, University of Bradford, Bradford BD7 1DP, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6036-1949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6036-1949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6531-7197"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1822-2133"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2446-3654"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4650-244X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9228-6266"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-0433-2144"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "20",
+    "volume": "12",
+    "journalIssueId": 3653844,
+    "dateOfPublication": "2023 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-10-01",
+    "journal": {
+      "title": "Cells",
+      "medlineAbbreviation": "Cells",
+      "issn": "2073-4409",
+      "essn": "2073-4409",
+      "isoabbreviation": "Cells",
+      "nlmid": "101600052"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "2470",
+  "abstractText": "<b>Background:</b> Understanding and countering the well-established negative health consequences of spaceflight remains a primary challenge preventing safe deep space exploration. Targeted/personalized therapeutics are at the forefront of space medicine strategies, and cross-species molecular signatures now define the 'typical' spaceflight response. However, a lack of direct genotype-phenotype associations currently limits the robustness and, therefore, the therapeutic utility of putative mechanisms underpinning pathological changes in flight. <b>Methods:</b> We employed the worm <i>Caenorhabditis elegans</i> as a validated model of space biology, combined with 'NemaFlex-S' microfluidic devices for assessing animal strength production as one of the most reproducible physiological responses to spaceflight. Wild-type and <i>dys-1</i> (BZ33) strains (a Duchenne muscular dystrophy (DMD) model for comparing predisposed muscle weak animals) were cultured on the International Space Station in chemically defined media before loading second-generation gravid adults into NemaFlex-S devices to assess individual animal strength. These same cultures were then frozen on orbit before returning to Earth for next-generation sequencing transcriptomic analysis. <b>Results:</b> Neuromuscular strength was lower in flight <i>versus</i> ground controls (16.6% decline, <i>p</i> < 0.05), with <i>dys-1</i> significantly more (23% less strength, <i>p</i> < 0.01) affected than wild types. The transcriptional gene ontology signatures characterizing both strains of weaker animals in flight strongly corroborate previous results across species, enriched for upregulated stress response pathways and downregulated mitochondrial and cytoskeletal processes. Functional gene cluster analysis extended this to implicate decreased neuronal function, including abnormal calcium handling and acetylcholine signaling, in space-induced strength declines under the predicted control of UNC-89 and DAF-19 transcription factors. Finally, gene modules specifically altered in <i>dys-1</i> animals in flight again cluster to neuronal/neuromuscular pathways, suggesting strength loss in DMD comprises a strong neuronal component that predisposes these animals to exacerbated strength loss in space. <b>Conclusions:</b> Highly reproducible gene signatures are strongly associated with space-induced neuromuscular strength loss across species and neuronal changes in calcium/acetylcholine signaling require further study. These results promote targeted medical efforts towards and provide an in vivo model for safely sending animals and people into deep space in the near future.",
+  "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNJ15GK01C",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16GG, NNJ15GK01C, NSSC22K0250, NSSC22K0278",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16GG",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSSC22K0250",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "EP/S023305/1",
+        "agency": "Horizon Center for Doctoral Training at the University of Nottingham",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/S002863/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSSC22K0278",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "agency": "Osteopathic Heritage Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Acetylcholine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dystrophin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Dystrophin",
+      "Gene Expression",
+      "Spaceflight",
+      "Muscle Strength",
+      "C. Elegans",
+      "Omics",
+      "Muscle Atrophy",
+      "International Space Station",
+      "Astropharmacy"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "dys-1 protein, C elegans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Dystrophin",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Acetylcholine",
+        "registryNumber": "N9YNS0M02X"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2073-4409/12/20/2470/pdf?version=1697534104"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/cells12202470"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10605753"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10605753?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-10-30",
+  "dateOfCreation": "2023-10-27",
+  "firstIndexDate": "2023-10-28",
+  "fullTextReceivedDate": "2023-10-30",
+  "dateOfRevision": "2024-02-10",
+  "electronicPublicationDate": "2023-10-17",
+  "firstPublicationDate": "2023-10-17"
+}

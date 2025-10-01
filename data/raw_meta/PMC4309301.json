@@ -1,0 +1,338 @@
+{
+  "id": "25654107",
+  "source": "MED",
+  "pmid": "25654107",
+  "pmcid": "PMC4309301",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4309301"
+    ]
+  },
+  "doi": "10.1155/2015/475935",
+  "title": "A tissue retrieval and postharvest processing regimen for rodent reproductive tissues compatible with long-term storage on the international space station and postflight biospecimen sharing program.",
+  "authorString": "Gupta V, Holets-Bondar L, Roby KF, Enders G, Tash JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gupta V",
+        "firstName": "Vijayalaxmi",
+        "lastName": "Gupta",
+        "initials": "V",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6339-5570"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular & Integrative Physiology, University of Kansas Medical Center, Mail Stop 3050, 3901 Rainbow Boulevard, HLSIC 3098, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Holets-Bondar L",
+        "firstName": "Lesya",
+        "lastName": "Holets-Bondar",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular & Integrative Physiology, University of Kansas Medical Center, Mail Stop 3050, 3901 Rainbow Boulevard, HLSIC 3098, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roby KF",
+        "firstName": "Katherine F",
+        "lastName": "Roby",
+        "initials": "KF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, University of Kansas Medical Center, Kansas City, KS 66160, USA ; Institute for Reproductive Health and Regenerative Medicine, University of Kansas Medical Center, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Enders G",
+        "firstName": "George",
+        "lastName": "Enders",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, University of Kansas Medical Center, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tash JS",
+        "firstName": "Joseph S",
+        "lastName": "Tash",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular & Integrative Physiology, University of Kansas Medical Center, Mail Stop 3050, 3901 Rainbow Boulevard, HLSIC 3098, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6339-5570"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "2015",
+    "journalIssueId": 2246988,
+    "dateOfPublication": "2015 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "BioMed research international",
+      "medlineAbbreviation": "Biomed Res Int",
+      "isoabbreviation": "Biomed Res Int",
+      "nlmid": "101600173",
+      "essn": "2314-6141",
+      "issn": "2314-6133"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "475935",
+  "abstractText": "Collection and processing of tissues to preserve space flight effects from animals after return to Earth is challenging. Specimens must be harvested with minimal time after landing to minimize postflight readaptation alterations in protein expression/translation, posttranslational modifications, and expression, as well as changes in gene expression and tissue histological degradation after euthanasia. We report the development of a widely applicable strategy for determining the window of optimal species-specific and tissue-specific posteuthanasia harvest that can be utilized to integrate into multi-investigator Biospecimen Sharing Programs. We also determined methods for ISS-compatible long-term tissue storage (10 months at -80°C) that yield recovery of high quality mRNA and protein for western analysis after sample return. Our focus was reproductive tissues. The time following euthanasia where tissues could be collected and histological integrity was maintained varied with tissue and species ranging between 1 and 3 hours. RNA quality was preserved in key reproductive tissues fixed in RNAlater up to 40 min after euthanasia. Postfixation processing was also standardized for safe shipment back to our laboratory. Our strategy can be adapted for other tissues under NASA's Biospecimen Sharing Program or similar multi-investigator tissue sharing opportunities.",
+  "affiliation": "Department of Molecular & Integrative Physiology, University of Kansas Medical Center, Mail Stop 3050, 3901 Rainbow Boulevard, HLSIC 3098, Kansas City, KS 66160, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX09AP04G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genitalia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genitalia, Female",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gerbillinae"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Preservation, Biological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue and Organ Harvesting",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue Fixation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Stability"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "RNA",
+        "registryNumber": "63231-63-0"
+      },
+      {
+        "name": "Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1155/2015/475935"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4309301"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4309301?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-10-12",
+  "dateOfCreation": "2015-02-06",
+  "firstIndexDate": "2015-02-06",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2022-04-09",
+  "electronicPublicationDate": "2015-01-13",
+  "firstPublicationDate": "2015-01-13"
+}

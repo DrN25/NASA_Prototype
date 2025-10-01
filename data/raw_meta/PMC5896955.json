@@ -1,0 +1,638 @@
+{
+  "id": "29561262",
+  "source": "MED",
+  "pmid": "29561262",
+  "pmcid": "PMC5896955",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5896955"
+    ]
+  },
+  "doi": "10.7554/elife.33285",
+  "title": "The signaling lipid sphingosine 1-phosphate regulates mechanical pain.",
+  "authorString": "Hill RZ, Hoffman BU, Morita T, Campos SM, Lumpkin EA, Brem RB, Bautista DM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hill RZ",
+        "firstName": "Rose Z",
+        "lastName": "Hill",
+        "initials": "RZ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9558-6400"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoffman BU",
+        "firstName": "Benjamin U",
+        "lastName": "Hoffman",
+        "initials": "BU",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9831-4061"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Cellular Biophysics, Columbia University College of Physicians and Surgeons, New York, United States."
+            },
+            {
+              "affiliation": "Medical Scientist Training Program, Columbia University, New York, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morita T",
+        "firstName": "Takeshi",
+        "lastName": "Morita",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8570-6744"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Campos SM",
+        "firstName": "Stephanie M",
+        "lastName": "Campos",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lumpkin EA",
+        "firstName": "Ellen A",
+        "lastName": "Lumpkin",
+        "initials": "EA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1166-3374"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Cellular Biophysics, Columbia University College of Physicians and Surgeons, New York, United States."
+            },
+            {
+              "affiliation": "Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brem RB",
+        "firstName": "Rachel B",
+        "lastName": "Brem",
+        "initials": "RB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, University of California, Berkeley, Berkeley, United States."
+            },
+            {
+              "affiliation": "Buck Institute for Research on Aging, Novato, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bautista DM",
+        "firstName": "Diana M",
+        "lastName": "Bautista",
+        "initials": "DM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6809-8951"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, United States."
+            },
+            {
+              "affiliation": "Neurobiology Course, Marine Biological Laboratory, Woods Hole, United States."
+            },
+            {
+              "affiliation": "Helen Wills Neuroscience Institute, University of California, Berkeley, Berkeley, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9558-6400"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1166-3374"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6809-8951"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8570-6744"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9831-4061"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "7",
+    "journalIssueId": 2655513,
+    "dateOfPublication": "2018 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-03-01",
+    "journal": {
+      "title": "eLife",
+      "medlineAbbreviation": "Elife",
+      "isoabbreviation": "Elife",
+      "nlmid": "101579614",
+      "essn": "2050-084X",
+      "issn": "2050-084X"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e33285",
+  "abstractText": "Somatosensory neurons mediate responses to diverse mechanical stimuli, from innocuous touch to noxious pain. While recent studies have identified distinct populations of A mechanonociceptors (AMs) that are required for mechanical pain, the molecular underpinnings of mechanonociception remain unknown. Here, we show that the bioactive lipid sphingosine 1-phosphate (S1P) and S1P Receptor 3 (S1PR3) are critical regulators of acute mechanonociception. Genetic or pharmacological ablation of S1PR3, or blockade of S1P production, significantly impaired the behavioral response to noxious mechanical stimuli, with no effect on responses to innocuous touch or thermal stimuli. These effects are mediated by fast-conducting A mechanonociceptors, which displayed a significant decrease in mechanosensitivity in S1PR3 mutant mice. We show that S1PR3 signaling tunes mechanonociceptor excitability via modulation of KCNQ2/3 channels. Our findings define a new role for S1PR3 in regulating neuronal excitability and establish the importance of S1P/S1PR3 signaling in the setting of mechanical pain thresholds.",
+  "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, Berkeley, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NS077224",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NS077224",
+        "agency": "National Institute of Neurological Disorders and Stroke",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR051219",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Faculty Scholar Award",
+        "agency": "Howard Hughes Medical Institute",
+        "acronym": "HHMI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM007367",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NS105449",
+        "agency": "National Institute of Neurological Disorders and Stroke",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NS098097",
+        "agency": "National Institute of Neurological Disorders and Stroke",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM007232",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F31 NS105449",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NS105449",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR059385",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R25 NS063307",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM007367",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR059385",
+        "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 NS077224",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR051219",
+        "agency": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR059385",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM007367",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR051219",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NS098097",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R56 NS098097",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ganglia, Spinal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mechanoreceptors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Transgenic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Knockout"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sphingosine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AA",
+              "qualifierName": "analogs & derivatives",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lysophospholipids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Lysosphingolipid",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pain Threshold"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "KCNQ2 Potassium Channel",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "KCNQ3 Potassium Channel",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sphingosine-1-Phosphate Receptors"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mouse",
+      "Pain",
+      "Nociception",
+      "Neuroscience",
+      "Somatosensation",
+      "Neuronal Excitability",
+      "Gpcr Signaling",
+      "Mechanical Pain"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "sphingosine 1-phosphate",
+        "registryNumber": "26993-30-6"
+      },
+      {
+        "name": "Lysophospholipids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Lysosphingolipid",
+        "registryNumber": "0"
+      },
+      {
+        "name": "KCNQ2 potassium channel",
+        "registryNumber": "0"
+      },
+      {
+        "name": "KCNQ3 potassium channel",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sphingosine",
+        "registryNumber": "NGZ37HRE42"
+      },
+      {
+        "name": "Sphingosine-1-Phosphate Receptors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "S1pr3 protein, mouse",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.7554/elife.33285"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.7554/eLife.33285"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5896955"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5896955?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR15395",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 35,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2019-06-24",
+  "dateOfCreation": "2018-03-22",
+  "firstIndexDate": "2018-03-22",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2023-11-12",
+  "electronicPublicationDate": "2018-03-21",
+  "firstPublicationDate": "2018-03-21"
+}

@@ -1,0 +1,330 @@
+{
+  "id": "36503581",
+  "source": "MED",
+  "pmid": "36503581",
+  "pmcid": "PMC9743659",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9743659"
+    ]
+  },
+  "doi": "10.1186/s40168-022-01358-0",
+  "title": "Multidrug-resistant Acinetobacter pittii is adapting to and exhibiting potential succession aboard the International Space Station.",
+  "authorString": "Tierney BT, Singh NK, Simpson AC, Hujer AM, Bonomo RA, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tierney BT",
+        "firstName": "Braden T",
+        "lastName": "Tierney",
+        "initials": "BT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7533-8802"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medical College, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simpson AC",
+        "firstName": "Anna C",
+        "lastName": "Simpson",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hujer AM",
+        "firstName": "Andrea M",
+        "lastName": "Hujer",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Case Western Reserve University School of Medicine, Cleveland, OH, 44106, USA."
+            },
+            {
+              "affiliation": "Louis Stokes Cleveland Department of Veterans Affairs Medical Center, Cleveland, OH, 44106, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bonomo RA",
+        "firstName": "Robert A",
+        "lastName": "Bonomo",
+        "initials": "RA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Case Western Reserve University School of Medicine, Cleveland, OH, 44106, USA."
+            },
+            {
+              "affiliation": "Louis Stokes Cleveland Department of Veterans Affairs Medical Center, Cleveland, OH, 44106, USA."
+            },
+            {
+              "affiliation": "Departments of Biochemistry, Pharmacology, Molecular Biology and Microbiology, and Proteomics and Bioinformatics, Case Western Reserve University School of Medicine, Cleveland, OH, 44106, USA."
+            },
+            {
+              "affiliation": "CWRU-Cleveland VAMC Center for Antimicrobial Resistance and Epidemiology (Case VA CARES), Cleveland, OH, 44106, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medical College, New York, NY, 10065, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7533-8802"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3465259,
+    "dateOfPublication": "2022 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-12-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "210",
+  "abstractText": "<h4>Background</h4>Monitoring the adaptation of microorganisms to the extreme environment of the International Space Station (ISS) is crucial to understanding microbial evolution and infection prevention. Acinetobacter pittii is an opportunistic nosocomial pathogen, primarily impacting immunocompromised patients, that was recently isolated from two missions aboard the ISS.<h4>Results</h4>Here, we report how ISS-associated A. pittii (n = 20 genomes) has formed its own genetically and functionally discrete clade distinct from most Earth-bound isolates (n = 291 genomes). The antimicrobial susceptibility testing of ISS strains and two related clinical isolates demonstrated that ISS strains acquired more resistance, specifically with regard to expanded-spectrum cephalosporins, despite no prediction of increased resistance based on genomic analysis of resistance genes. By investigating 402 longitudinal environmental and host-associated ISS metagenomes, we observed that viable A. pittii is increasing in relative abundance and therefore potentially exhibiting succession, being identified in >2X more metagenomic samples in back-to-back missions. ISS strains additionally contain functions that enable them to survive in harsh environments, including the transcriptional regulator LexA. Via a genome-wide association study, we identified a high level of mutational burden in methionine sulfoxide reductase genes relative to the most closely related Earth strains.<h4>Conclusions</h4>Overall, these results indicated a step forward in understanding how microorganisms might evolve and alter their antibiotic resistance phenotype in extreme, resource-limited, human-built environments. Video Abstract.",
+  "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medical College, New York, NY, 10065, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "OPP1151054",
+        "agency": "Bill & Melinda Gates Foundation - Grand Challenges Explorations Initiative",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI151059",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "agency": "WorldQuant Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G-2015-13964",
+        "agency": "Alfred P. Sloan Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "OPP1151054",
+        "agency": "Bill and Melinda Gates Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "I13-0052",
+        "agency": "Starr Cancer Consortium",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI151059",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI151059",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Acinetobacter",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome-Wide Association Study"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenome"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01358-0"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-022-01358-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9743659"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9743659?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 21,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gca"
+    ]
+  },
+  "dateOfCompletion": "2022-12-16",
+  "dateOfCreation": "2022-12-12",
+  "firstIndexDate": "2022-12-22",
+  "fullTextReceivedDate": "2022-12-24",
+  "dateOfRevision": "2024-09-08",
+  "electronicPublicationDate": "2022-12-12",
+  "firstPublicationDate": "2022-12-12"
+}

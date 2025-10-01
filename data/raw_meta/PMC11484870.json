@@ -1,0 +1,480 @@
+{
+  "id": "39414932",
+  "source": "MED",
+  "pmid": "39414932",
+  "pmcid": "PMC11484870",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11484870"
+    ]
+  },
+  "doi": "10.1038/s42003-024-07022-7",
+  "title": "Author Correction: To boldly go where no microRNAs have gone before: spaceflight impact on risk for small-for-gestational-age infants.",
+  "authorString": "Corti G, Kim J, Enguita FJ, Guarnieri JW, Grossman LI, Costes SV, Fuentealba M, Scott RT, Magrini A, Sanders LM, Singh K, Sen CK, Juran CM, Paul AM, Furman D, Calleja-Agius J, Mason CE, Galeano D, Bottini M, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Corti G",
+        "firstName": "Giada",
+        "lastName": "Corti",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Experimental Medicine, University of Rome Tor Vergata, Rome, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "JangKeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Enguita FJ",
+        "firstName": "Francisco J",
+        "lastName": "Enguita",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8072-8557"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Instituto de Medicina Molecular João Lobo Antunes, Faculdade de Medicina, Universidade de Lisboa, Lisboa, Portugal."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guarnieri JW",
+        "firstName": "Joseph W",
+        "lastName": "Guarnieri",
+        "initials": "JW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Mitochondrial and Epigenomic Medicine, Division of Human Genetics, The Children's Hospital of Philadelphia, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grossman LI",
+        "firstName": "Lawrence I",
+        "lastName": "Grossman",
+        "initials": "LI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Molecular Medicine and Genetics, Wayne State University School of Medicine, Detroit, MI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuentealba M",
+        "firstName": "Matias",
+        "lastName": "Fuentealba",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Buck Institute for Research on Aging, Novato, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0654-5661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Magrini A",
+        "firstName": "Andrea",
+        "lastName": "Magrini",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedicine and Prevention, University of Rome Tor Vergata, Rome, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanders LM",
+        "firstName": "Lauren M",
+        "lastName": "Sanders",
+        "initials": "LM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9393-0861"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh K",
+        "firstName": "Kanhaiya",
+        "lastName": "Singh",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McGowan Institute for Regenerative Medicine and Department of Surgery, University of Pittsburgh, Pittsburgh, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sen CK",
+        "firstName": "Chandan K",
+        "lastName": "Sen",
+        "initials": "CK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McGowan Institute for Regenerative Medicine and Department of Surgery, University of Pittsburgh, Pittsburgh, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Juran CM",
+        "firstName": "Cassandra M",
+        "lastName": "Juran",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Embry-Riddle Aeronautical University, Department of Human Factors and Behavioral Neurobiology, Daytona Beach, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Embry-Riddle Aeronautical University, Department of Human Factors and Behavioral Neurobiology, Daytona Beach, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Furman D",
+        "firstName": "David",
+        "lastName": "Furman",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3654-9519"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Buck Institute for Research on Aging, Novato, CA, USA."
+            },
+            {
+              "affiliation": "Stanford 1000 Immunomes Project, Stanford University School of Medicine, Stanford, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Calleja-Agius J",
+        "firstName": "Jean",
+        "lastName": "Calleja-Agius",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6369-0297"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy, Faculty of Medicine and Surgery, University of Malta, Msida, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galeano D",
+        "firstName": "Diego",
+        "lastName": "Galeano",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1748-7148"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Facultad de Ingeniería, Universidad Nacional de Asunción, MF9M + 958, San Lorenzo, Paraguay."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bottini M",
+        "firstName": "Massimo",
+        "lastName": "Bottini",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Experimental Medicine, University of Rome Tor Vergata, Rome, Italy."
+            },
+            {
+              "affiliation": "Sanford Children's Health Research Center, Sanford Burnham Prebys, La Jolla, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McGowan Institute for Regenerative Medicine and Department of Surgery, University of Pittsburgh, Pittsburgh, PA, USA. beheshti@pitt.edu."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. beheshti@pitt.edu."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA. beheshti@pitt.edu."
+            },
+            {
+              "affiliation": "Center for Space Biomedicine, University of Pittsburgh, Pittsburgh, PA, USA. beheshti@pitt.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6369-0297"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9393-0861"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1748-7148"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3654-9519"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8072-8557"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0654-5661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3833437,
+    "dateOfPublication": "2024 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-10-01",
+    "journal": {
+      "title": "Communications biology",
+      "medlineAbbreviation": "Commun Biol",
+      "issn": "2399-3642",
+      "essn": "2399-3642",
+      "isoabbreviation": "Commun Biol",
+      "nlmid": "101719179"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1339",
+  "affiliation": "Department of Experimental Medicine, University of Rome Tor Vergata, Rome, Italy.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s42003-024-07022-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11484870"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11484870?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "39369042",
+        "source": "MED",
+        "reference": "Commun Biol. 2024 Oct 5;7(1):1268. doi: 10.1038/s42003-024-06944-6",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "N",
+  "hasTextMinedTerms": "N",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-10-16",
+  "firstIndexDate": "2024-10-17",
+  "fullTextReceivedDate": "2024-10-31",
+  "dateOfRevision": "2024-10-19",
+  "electronicPublicationDate": "2024-10-16",
+  "firstPublicationDate": "2024-10-16"
+}

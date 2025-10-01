@@ -1,0 +1,441 @@
+{
+  "id": "30071103",
+  "source": "MED",
+  "pmid": "30071103",
+  "pmcid": "PMC6091969",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6091969"
+    ]
+  },
+  "doi": "10.1371/journal.ppat.1007229",
+  "title": "Macrophages inhibit Aspergillus fumigatus germination and neutrophil-mediated fungal killing.",
+  "authorString": "Rosowski EE, Raffa N, Knox BP, Golenberg N, Keller NP, Huttenlocher A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rosowski EE",
+        "firstName": "Emily E",
+        "lastName": "Rosowski",
+        "initials": "EE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6761-1098"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Raffa N",
+        "firstName": "Nicholas",
+        "lastName": "Raffa",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0112-5262"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            },
+            {
+              "affiliation": "Microbiology Doctoral Training Program, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Knox BP",
+        "firstName": "Benjamin P",
+        "lastName": "Knox",
+        "initials": "BP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            },
+            {
+              "affiliation": "Microbiology Doctoral Training Program, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Golenberg N",
+        "firstName": "Netta",
+        "lastName": "Golenberg",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            },
+            {
+              "affiliation": "Graduate Program in Cellular and Molecular Biology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keller NP",
+        "firstName": "Nancy P",
+        "lastName": "Keller",
+        "initials": "NP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4386-9473"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            },
+            {
+              "affiliation": "Department of Bacteriology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Huttenlocher A",
+        "firstName": "Anna",
+        "lastName": "Huttenlocher",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            },
+            {
+              "affiliation": "Department of Pediatrics, University of Wisconsin-Madison, Madison, Wisconsin, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4386-9473"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6761-1098"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0112-5262"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "protocols",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "14",
+    "journalIssueId": 2711584,
+    "dateOfPublication": "2018 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-08-01",
+    "journal": {
+      "title": "PLoS pathogens",
+      "medlineAbbreviation": "PLoS Pathog",
+      "isoabbreviation": "PLoS Pathog",
+      "nlmid": "101238921",
+      "essn": "1553-7374",
+      "issn": "1553-7366"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e1007229",
+  "abstractText": "In immunocompromised individuals, Aspergillus fumigatus causes invasive fungal disease that is often difficult to treat. Exactly how immune mechanisms control A. fumigatus in immunocompetent individuals remains unclear. Here, we use transparent zebrafish larvae to visualize and quantify neutrophil and macrophage behaviors in response to different A. fumigatus strains. We find that macrophages form dense clusters around spores, establishing a protective niche for fungal survival. Macrophages exert these protective effects by inhibiting fungal germination, thereby inhibiting subsequent neutrophil recruitment and neutrophil-mediated killing. Germination directly drives fungal clearance as faster-growing CEA10-derived strains are killed better in vivo than slower-growing Af293-derived strains. Additionally, a CEA10 pyrG-deficient strain with impaired germination is cleared less effectively by neutrophils. Host inflammatory activation through Myd88 is required for killing of a CEA10-derived strain but not sufficient for killing of an Af293-derived strain, further demonstrating the role of fungal-intrinsic differences in the ability of a host to clear an infection. Altogether, we describe a new role for macrophages in the persistence of A. fumigatus and highlight the ability of different A. fumigatus strains to adopt diverse modes of virulence.",
+  "affiliation": "Department of Medical Microbiology and Immunology, University of Wisconsin-Madison, Madison, Wisconsin, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "T32 GM008449",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "5T32GM008349-28",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32AI113956",
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R35 GM118027",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32 AI113956",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R35GM118027-01",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM008349",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "5R01AI065728-10",
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI065728",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neutrophils",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Macrophages",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organisms, Genetically Modified"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals, Genetically Modified"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Zebrafish",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EM",
+              "qualifierName": "embryology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spores, Fungal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aspergillus fumigatus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aspergillosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phagocytosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cytotoxicity, Immunologic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Larva"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.ppat.1007229"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6091969"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6091969?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 91,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-01-22",
+  "dateOfCreation": "2018-08-03",
+  "firstIndexDate": "2018-08-03",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2019-07-19",
+  "electronicPublicationDate": "2018-08-02",
+  "firstPublicationDate": "2018-08-02"
+}

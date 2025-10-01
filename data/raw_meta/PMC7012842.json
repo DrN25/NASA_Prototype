@@ -1,0 +1,334 @@
+{
+  "id": "32047211",
+  "source": "MED",
+  "pmid": "32047211",
+  "pmcid": "PMC7012842",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7012842"
+    ]
+  },
+  "doi": "10.1038/s41598-020-58898-4",
+  "title": "Validation of a New Rodent Experimental System to Investigate Consequences of Long Duration Space Habitation.",
+  "authorString": "Choi SY, Saravia-Butler A, Shirazi-Fard Y, Leveson-Gower D, Stodieck LS, Cadena SM, Beegle J, Solis S, Ronca A, Globus RK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Choi SY",
+        "firstName": "Sungshin Y",
+        "lastName": "Choi",
+        "initials": "SY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler A",
+        "firstName": "Amanda",
+        "lastName": "Saravia-Butler",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7505-2743"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Logyx, LLC, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirazi-Fard Y",
+        "firstName": "Yasaman",
+        "lastName": "Shirazi-Fard",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Leveson-Gower D",
+        "firstName": "Dennis",
+        "lastName": "Leveson-Gower",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Department of Aerospace Engineering Sciences, University of Colorado, Boulder, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cadena SM",
+        "firstName": "Samuel M",
+        "lastName": "Cadena",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Novartis Institutes for Biomedical Research, Cambridge, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beegle J",
+        "firstName": "Janet",
+        "lastName": "Beegle",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Solis S",
+        "firstName": "Stephanie",
+        "lastName": "Solis",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "LifeSource Biomedical Services LLC, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca A",
+        "firstName": "April",
+        "lastName": "Ronca",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Department of Obstetrics & Gynecology, Wake Forest Medical School, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. Ruth.K.Globus@NASA.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7505-2743"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 2908367,
+    "dateOfPublication": "2020 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-02-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "2336",
+  "abstractText": "Animal models are useful for exploring the health consequences of prolonged spaceflight. Capabilities were developed to perform experiments in low earth orbit with on-board sample recovery, thereby avoiding complications caused by return to Earth. For NASA's Rodent Research-1 mission, female mice (ten 32 wk C57BL/6NTac; ten 16 wk C57BL/6J) were launched on an unmanned vehicle, then resided on the International Space Station for 21/22d or 37d in microgravity. Mice were euthanized on-orbit, livers and spleens dissected, and remaining tissues frozen in situ for later analyses. Mice appeared healthy by daily video health checks and body, adrenal, and spleen weights of 37d-flight (FLT) mice did not differ from ground controls housed in flight hardware (GC), while thymus weights were 35% greater in FLT than GC. Mice exposed to 37d of spaceflight displayed elevated liver mass (33%) and select enzyme activities compared to GC, whereas 21/22d-FLT mice did not. FLT mice appeared more physically active than respective GC while soleus muscle showed expected atrophy. RNA and enzyme activity levels in tissues recovered on-orbit were of acceptable quality. Thus, this system establishes a new capability for conducting long-duration experiments in space, enables sample recovery on-orbit, and avoids triggering standard indices of chronic stress.",
+  "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Validation Study",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "NASA, Space Biology Program and ISS Program, U.S.Government",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Liver",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-020-58898-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7012842"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7012842?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 33,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-03-12",
+  "dateOfCreation": "2020-02-13",
+  "firstIndexDate": "2020-02-13",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-03-12",
+  "electronicPublicationDate": "2020-02-11",
+  "firstPublicationDate": "2020-02-11"
+}

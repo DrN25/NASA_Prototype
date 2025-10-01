@@ -1,0 +1,329 @@
+{
+  "id": "39256883",
+  "source": "MED",
+  "pmid": "39256883",
+  "pmcid": "PMC11386075",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11386075"
+    ]
+  },
+  "doi": "10.1186/s40168-024-01864-3",
+  "title": "Predicting how varying moisture conditions impact the microbiome of dust collected from the International Space Station.",
+  "authorString": "Nastasi N, Bope A, Meyer ME, Horack JM, Dannemiller KC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nastasi N",
+        "firstName": "Nicholas",
+        "lastName": "Nastasi",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Environmental Science Graduate Program, Ohio State University, Columbus, OH, 43210, USA."
+            },
+            {
+              "affiliation": "Department of Civil, College of Engineering, Environmental, and Geodetic Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA."
+            },
+            {
+              "affiliation": "Division of Environmental Health Sciences, College of Public Health, Ohio State University, Columbus, OH, 43210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bope A",
+        "firstName": "Ashleigh",
+        "lastName": "Bope",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Environmental Science Graduate Program, Ohio State University, Columbus, OH, 43210, USA."
+            },
+            {
+              "affiliation": "Department of Civil, College of Engineering, Environmental, and Geodetic Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA."
+            },
+            {
+              "affiliation": "Division of Environmental Health Sciences, College of Public Health, Ohio State University, Columbus, OH, 43210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meyer ME",
+        "firstName": "Marit E",
+        "lastName": "Meyer",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Glenn Research Center, Cleveland, OH, 44135, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Horack JM",
+        "firstName": "John M",
+        "lastName": "Horack",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical and Aerospace Engineering, College of Engineering and John Glenn College of Public Affairs, Ohio State University, Columbus, OH, 43210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dannemiller KC",
+        "firstName": "Karen C",
+        "lastName": "Dannemiller",
+        "initials": "KC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4754-6804"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Civil, College of Engineering, Environmental, and Geodetic Engineering, Ohio State University, 470 Hitchcock Hall, 2050 Neil Ave, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu."
+            },
+            {
+              "affiliation": "Division of Environmental Health Sciences, College of Public Health, Ohio State University, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu."
+            },
+            {
+              "affiliation": "Sustainability Institute, The Ohio State University, Columbus, OH, 43210, USA. Dannemiller.70@osu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4754-6804"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "12",
+    "journalIssueId": 3824190,
+    "dateOfPublication": "2024 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-09-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "171",
+  "abstractText": "<h4>Background</h4>The commercialization of space travel will soon lead to many more people living and working in unique built environments similar to the International Space Station, which is a specialized closed environment that contains its own indoor microbiome. Unintended microbial growth can occur in these environments as in buildings on Earth from elevated moisture, such as from a temporary ventilation system failure. This growth can drive negative health outcomes and degrade building materials. We need a predictive approach for modeling microbial growth in these critical indoor spaces.<h4>Results</h4>Here, we demonstrate that even short exposures to varying elevated relative humidity can facilitate rapid microbial growth and microbial community composition changes in dust from spacecraft. We modeled fungal growth in dust from the International Space Station using the time-of-wetness framework with activation and deactivation limited growth occurring at 85% and 100% relative humidity, respectively. Fungal concentrations ranged from an average of 4.4 × 10<sup>6</sup> spore equivalents per milligram of dust in original dust with no exposure to relative humidity to up to 2.1 × 10<sup>10</sup> when exposed to 100% relative humidity for 2 weeks. As relative humidity and time-elevated increased, fungal diversity was significantly reduced for both alpha (Q < 0.05) and beta (R<sup>2</sup> = 0.307, P = 0.001) diversity metrics. Bacteria were unable to be modeled using the time-of-wetness framework. However, bacterial communities did change based on constant relative humidity incubations for both beta (R<sup>2</sup> = 0.22, P = 0.001) and alpha diversity decreasing with increasing moisture starting at 85% relative humidity (Q < 0.05).<h4>Conclusion</h4>Our results demonstrate that moisture conditions can be used to develop and predict changes in fungal growth and composition onboard human-occupied spacecraft. This predictive model can be expanded upon to include other spacecraft environmental factors such as microgravity, elevated carbon dioxide conditions, and radiation exposure. Understanding microbial growth in spacecraft can help better protect astronaut health, fortify spacecraft integrity, and promote planetary protection as human activity increases in low-Earth orbit, the moon, Mars, and beyond. Video Abstract.",
+  "affiliation": "Environmental Science Graduate Program, Ohio State University, Columbus, OH, 43210, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0429",
+        "agency": "NASA  Space Biology Grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0429",
+        "agency": "NASA Space Biology Grant",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Fungi",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Dust",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Air Microbiology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Humidity"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Fungi",
+      "Space biology",
+      "Relative humidity",
+      "Moisture",
+      "Mold",
+      "Spacecraft",
+      "Microbiome",
+      "Built Environment"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Dust",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-024-01864-3"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11386075"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11386075?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR812675",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-09-11",
+  "dateOfCreation": "2024-09-10",
+  "firstIndexDate": "2024-09-11",
+  "fullTextReceivedDate": "2024-10-28",
+  "dateOfRevision": "2024-09-14",
+  "electronicPublicationDate": "2024-09-10",
+  "firstPublicationDate": "2024-09-10"
+}

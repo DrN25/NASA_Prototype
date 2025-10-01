@@ -1,0 +1,486 @@
+{
+  "id": "31676506",
+  "source": "MED",
+  "pmid": "31676506",
+  "pmcid": "PMC6945029",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6945029"
+    ]
+  },
+  "doi": "10.1534/g3.119.400349",
+  "title": "Immune Suppressive Extracellular Vesicle Proteins of <i>Leptopilina heterotoma</i> Are Encoded in the Wasp Genome.",
+  "authorString": "Wey B, Heavner ME, Wittmeyer KT, Briese T, Hopper KR, Govind S, Govind S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wey B",
+        "firstName": "Brian",
+        "lastName": "Wey",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0895-5584"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, 10031."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Heavner ME",
+        "firstName": "Mary Ellen",
+        "lastName": "Heavner",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4625-4228"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, 10031."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, 10016."
+            },
+            {
+              "affiliation": "Laboratory of Host-Pathogen Biology, Rockefeller University, 1230 York Ave, New York, 10065."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wittmeyer KT",
+        "firstName": "Kameron T",
+        "lastName": "Wittmeyer",
+        "initials": "KT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2461-3488"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "USDA-ARS, Beneficial Insect Introductions Research Unit, Newark, DE 19713, and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Briese T",
+        "firstName": "Thomas",
+        "lastName": "Briese",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4819-8963"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center of Infection and Immunity, and Department of Epidemiology, Mailman School of Public Health, Columbia University, New York, 10032."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hopper KR",
+        "firstName": "Keith R",
+        "lastName": "Hopper",
+        "initials": "KR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8197-2519"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "USDA-ARS, Beneficial Insect Introductions Research Unit, Newark, DE 19713, and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, 10031, sgovind@ccny.cuny.edu."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, 10016."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5273-9101"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, 10031, sgovind@ccny.cuny.edu."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, 10016."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4819-8963"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5273-9101"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8197-2519"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0895-5584"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2461-3488"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4625-4228"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 2899176,
+    "dateOfPublication": "2020 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "G3 (Bethesda, Md.)",
+      "medlineAbbreviation": "G3 (Bethesda)",
+      "isoabbreviation": "G3 (Bethesda)",
+      "nlmid": "101566598",
+      "essn": "2160-1836",
+      "issn": "2160-1836"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "1-12",
+  "abstractText": "<i>Leptopilina heterotoma</i> are obligate parasitoid wasps that develop in the body of their <i>Drosophila</i> hosts. During oviposition, female wasps introduce venom into the larval hosts' body cavity. The venom contains discrete, 300 nm-wide, mixed-strategy extracellular vesicles (MSEVs), until recently referred to as virus-like particles. While the crucial immune suppressive functions of <i>L. heterotoma</i> MSEVs have remained undisputed, their biotic nature and origin still remain controversial. In recent proteomics analyses of <i>L. heterotoma</i> MSEVs, we identified 161 proteins in three classes: conserved eukaryotic proteins, infection and immunity related proteins, and proteins without clear annotation. Here we report 246 additional proteins from the <i>L. heterotoma</i> MSEV proteome. An enrichment analysis of the entire proteome supports vesicular nature of these structures. Sequences for more than 90% of these proteins are present in the whole-body transcriptome. Sequencing and <i>de novo</i> assembly of the 460 Mb-sized <i>L. heterotoma</i> genome revealed 90% of MSEV proteins have coding regions within the genomic scaffolds. Altogether, these results explain the stable association of MSEVs with their wasps, and like other wasp structures, their vertical inheritance. While our results do not rule out a viral origin of MSEVs, they suggest that a similar strategy for co-opting cellular machinery for immune suppression may be shared by other wasps to gain advantage over their hosts. These results are relevant to our understanding of the evolution of figitid and related wasp species.",
+  "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, 10031.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "F31 GM111052",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G12 MD007603",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103446",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wasps",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PY",
+              "qualifierName": "pathogenicity",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Insect Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wasp Venoms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Vesicles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Drosophila",
+      "Organelle",
+      "immune suppression",
+      "Vlp",
+      "Whole Genome Sequencing",
+      "Extracellular Vesicle",
+      "Host-parasite",
+      "Leptopilina Heterotoma",
+      "Endoparasitoid Wasp"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Insect Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Wasp Venoms",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Proteome",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1534/g3.119.400349"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1534/g3.119.400349"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6945029"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6945029?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 16,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "pxd",
+      "doi",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2020-06-08",
+  "dateOfCreation": "2019-11-03",
+  "firstIndexDate": "2019-11-03",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2024-03-27",
+  "electronicPublicationDate": "2020-01-07",
+  "firstPublicationDate": "2020-01-07"
+}

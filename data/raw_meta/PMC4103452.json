@@ -1,0 +1,198 @@
+{
+  "id": "25202579",
+  "source": "MED",
+  "pmid": "25202579",
+  "pmcid": "PMC4103452",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4103452"
+    ]
+  },
+  "doi": "10.3732/apps.1300034",
+  "title": "A method for preparing spaceflight RNAlater-fixed Arabidopsis thaliana (Brassicaceae) tissue for scanning electron microscopy.",
+  "authorString": "Schultz ER, Kelley KL, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Schultz ER",
+        "firstName": "Eric R",
+        "lastName": "Schultz",
+        "initials": "ER",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida, Gainesville, Florida 32611 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kelley KL",
+        "firstName": "Karen L",
+        "lastName": "Kelley",
+        "initials": "KL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, Florida 32610 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida, Gainesville, Florida 32611 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida, Gainesville, Florida 32611 USA ; Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, Florida 32610 USA ; Horticultural Sciences Department, University of Florida, Gainesville, Florida 32611 USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "1",
+    "journalIssueId": 2200361,
+    "dateOfPublication": "2013 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-08-01",
+    "journal": {
+      "title": "Applications in plant sciences",
+      "medlineAbbreviation": "Appl Plant Sci",
+      "issn": "2168-0450",
+      "essn": "2168-0450",
+      "isoabbreviation": "Appl Plant Sci",
+      "nlmid": "101590473"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "apps.1300034",
+  "abstractText": "<h4>Unlabelled</h4><h4>Premise of the study</h4>In spaceflight experiments, tissues for morphologic study are fixed in 3% glutaraldehyde, while tissues for molecular study are fixed in RNAlater; thus, an experiment containing both study components requires multiple fixation strategies. The possibility of using RNAlater-fixed materials for standard SEM-based morphometric investigation was explored to expand the library of tissues available for analysis and maximize usage of samples returned from spaceflight, but these technologies have wide application to any situation where recovery of biological resources is limited. •<h4>Methods and results</h4>RNAlater-fixed samples were desalinated in distilled water, dehydrated through graded methanol, plunged into liquid ethane, and transferred to cryovials for freeze-substitution. Sample tissues were critical point dried, mounted, sputter-coated, and imaged. •<h4>Conclusions</h4>The protocol resulted in acceptable SEM images from RNAlater-fixed Arabidopsis thaliana tissue. The majority of the tissues remained intact, including general morphology and finer details such as root hairs and trichomes.",
+  "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida, Gainesville, Florida 32611 USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX07AH270",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AL96G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Scanning electron microscopy",
+      "Arabidopsis thaliana",
+      "SEM",
+      "Spaceflight",
+      "Rnalater"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3732/apps.1300034"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4103452"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4103452?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 3,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-09-09",
+  "dateOfCreation": "2014-09-10",
+  "firstIndexDate": "2014-09-10",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-07-29",
+  "firstPublicationDate": "2013-07-29"
+}

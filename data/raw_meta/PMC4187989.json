@@ -1,0 +1,393 @@
+{
+  "id": "25070093",
+  "source": "MED",
+  "pmid": "25070093",
+  "pmcid": "PMC4187989",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4187989"
+    ]
+  },
+  "doi": "10.1128/aac.03683-14",
+  "title": "Sigma S-dependent antioxidant defense protects stationary-phase Escherichia coli against the bactericidal antibiotic gentamicin.",
+  "authorString": "Wang JH, Singh R, Benoit M, Keyhan M, Sylvester M, Hsieh M, Thathireddy A, Hsieh YJ, Matin AC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang JH",
+        "firstName": "Jing-Hung",
+        "lastName": "Wang",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh R",
+        "firstName": "Rachna",
+        "lastName": "Singh",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9041-0251"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benoit M",
+        "firstName": "Michael",
+        "lastName": "Benoit",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keyhan M",
+        "firstName": "Mimi",
+        "lastName": "Keyhan",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sylvester M",
+        "firstName": "Matthew",
+        "lastName": "Sylvester",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hsieh M",
+        "firstName": "Michael",
+        "lastName": "Hsieh",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Urology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thathireddy A",
+        "firstName": "Anuradha",
+        "lastName": "Thathireddy",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Urology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hsieh YJ",
+        "firstName": "Yi-Ju",
+        "lastName": "Hsieh",
+        "initials": "YJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Urology, Stanford University School of Medicine, Stanford, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matin AC",
+        "firstName": "A C",
+        "lastName": "Matin",
+        "initials": "AC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4468-980X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA a.matin@stanford.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9041-0251"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4468-980X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "plain_english"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "58",
+    "journalIssueId": 2202070,
+    "dateOfPublication": "2014 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-10-01",
+    "journal": {
+      "title": "Antimicrobial agents and chemotherapy",
+      "medlineAbbreviation": "Antimicrob Agents Chemother",
+      "isoabbreviation": "Antimicrob Agents Chemother",
+      "nlmid": "0315061",
+      "essn": "1098-6596",
+      "issn": "0066-4804"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "5964-5975",
+  "abstractText": "Stationary-phase bacteria are important in disease. The σ(s)-regulated general stress response helps them become resistant to disinfectants, but the role of σ(s) in bacterial antibiotic resistance has not been elucidated. Loss of σ(s) rendered stationary-phase Escherichia coli more sensitive to the bactericidal antibiotic gentamicin (Gm), and proteomic analysis suggested involvement of a weakened antioxidant defense. Use of the psfiA genetic reporter, 3'-(p-hydroxyphenyl) fluorescein (HPF) dye, and Amplex Red showed that Gm generated more reactive oxygen species (ROS) in the mutant. HPF measurements can be distorted by cell elongation, but Gm did not affect stationary-phase cell dimensions. Coadministration of the antioxidant N-acetyl cysteine (NAC) decreased drug lethality particularly in the mutant, as did Gm treatment under anaerobic conditions that prevent ROS formation. Greater oxidative stress, due to insufficient quenching of endogenous ROS and/or respiration-linked electron leakage, therefore contributed to the greater sensitivity of the mutant; infection by a uropathogenic strain in mice showed this to be the case also in vivo. Disruption of antioxidant defense by eliminating the quencher proteins, SodA/SodB and KatE/SodA, or the pentose phosphate pathway proteins, Zwf/Gnd and TalA, which provide NADPH for ROS decomposition, also generated greater oxidative stress and killing by Gm. Thus, besides its established mode of action, Gm also kills stationary-phase bacteria by generating oxidative stress, and targeting the antioxidant defense of E. coli can enhance its efficacy. Relevant aspects of the current controversy on the role of ROS in killing by bactericidal drugs of exponential-phase bacteria, which represent a different physiological state, are discussed.",
+  "affiliation": "Department of Microbiology and Immunology, Stanford University School of Medicine, Stanford, California, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DK087895",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K08 DK087895",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gentamicins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sigma Factor",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Bacterial Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Bacterial Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Gentamicins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sigma Factor",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AAC.03683-14"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4187989"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4187989?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aac.03683-14"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-05-20",
+  "dateOfCreation": "2014-07-30",
+  "firstIndexDate": "2014-07-30",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-07-28",
+  "firstPublicationDate": "2014-07-28"
+}

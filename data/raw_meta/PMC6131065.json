@@ -1,0 +1,407 @@
+{
+  "id": "29984852",
+  "source": "MED",
+  "pmid": "29984852",
+  "pmcid": "PMC6131065",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6131065"
+    ]
+  },
+  "doi": "10.1111/eos.12541",
+  "title": "Response of the mouse sublingual gland to spaceflight.",
+  "authorString": "Dagdeviren D, Beallias J, Khan I, Mednieks MI, Hand AR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dagdeviren D",
+        "firstName": "Didem",
+        "lastName": "Dagdeviren",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Oral and Maxillofacial Radiology, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beallias J",
+        "firstName": "John",
+        "lastName": "Beallias",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khan I",
+        "firstName": "Izaz",
+        "lastName": "Khan",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mednieks MI",
+        "firstName": "Maija I",
+        "lastName": "Mednieks",
+        "initials": "MI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Oral Health and Diagnostic Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hand AR",
+        "firstName": "Arthur R",
+        "lastName": "Hand",
+        "initials": "AR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1519-3573"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1519-3573"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "126",
+    "journalIssueId": 2725842,
+    "dateOfPublication": "2018 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-10-01",
+    "journal": {
+      "title": "European journal of oral sciences",
+      "medlineAbbreviation": "Eur J Oral Sci",
+      "isoabbreviation": "Eur J Oral Sci",
+      "nlmid": "9504563",
+      "essn": "1600-0722",
+      "issn": "0909-8836"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "373-381",
+  "abstractText": "The ultrastructure and immunohistochemistry of secretory proteins of sublingual glands were studied in mice flown on the US space shuttles Discovery [Space Transportation System (STS)-131] and Atlantis (STS-135). No differences in mucous acinar or serous demilune cell structure were observed between sublingual glands of ground (control) and flight mice. In contrast, previous studies showed autophagy and apoptosis of parotid serous acinar cells in flight mice. The expression of parotid secretory protein (PSP) in sublingual demilune cells of STS-131 flight mice was significantly increased compared with ground (control) mice but decreased in STS-135 flight mice. Similarly, expression of mucin (MUC-19) in acinar cells and expression of the type II regulatory subunit of protein kinase A (PKA-RII) in demilune cells were increased in STS-131 flight mice and decreased in STS-135 flight mice, but not significantly. Demilune cell and parotid protein (DCPP) was slightly decreased in mice from both flights, and nuclear PKA-RII was slightly increased. These results indicate that the response of salivary glands to spaceflight conditions varies among the different glands, cell types, and secretory proteins. Additionally, the spaceflight environment, including the effects of microgravity, modifies protein expression. Determining changes in salivary proteins may lead to development of non-invasive methods to assess the physiological status of astronauts.",
+  "affiliation": "Division of Oral and Maxillofacial Radiology, School of Dental Medicine, University of Connecticut, Farmington, CT, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX09AP13G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AP13G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1S10RR024742",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 RR024742",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1S10RR024742",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P‐536",
+        "agency": "Connecticut Space Grant College Consortium",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Parotid Gland"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sublingual Gland",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Submandibular Gland",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Nucleus"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cyclic AMP-Dependent Protein Kinases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mucins"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunohistochemistry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States National Aeronautics and Space Administration"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Autophagy"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salivary Proteins and Peptides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Electron microscopy",
+      "Immunohistochemistry",
+      "Protein expression",
+      "Microgravity",
+      "Salivary Gland Structure"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Mucins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cyclic AMP-Dependent Protein Kinases",
+        "registryNumber": "EC 2.7.11.11"
+      },
+      {
+        "name": "Salivary Proteins and Peptides",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6131065"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/eos.12541"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6131065"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6131065?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/eos.12541"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS970068",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-06-24",
+  "dateOfCreation": "2018-07-10",
+  "firstIndexDate": "2018-07-09",
+  "fullTextReceivedDate": "2020-10-26",
+  "dateOfRevision": "2019-10-01",
+  "electronicPublicationDate": "2018-07-09",
+  "firstPublicationDate": "2018-07-09",
+  "embargoDate": "2019-10-01"
+}

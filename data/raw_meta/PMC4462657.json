@@ -1,0 +1,418 @@
+{
+  "id": "25016531",
+  "source": "MED",
+  "pmid": "25016531",
+  "pmcid": "PMC4462657",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4462657"
+    ]
+  },
+  "doi": "10.1093/gerona/glu090",
+  "title": "MnSOD overexpression reduces fibrosis and pro-apoptotic signaling in the aging mouse heart.",
+  "authorString": "Kwak HB, Lee Y, Kim JH, Van Remmen H, Richardson AG, Lawler JM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kwak HB",
+        "firstName": "Hyo-Bum",
+        "lastName": "Kwak",
+        "initials": "HB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Kinesiology, Redox Biology and Cell Signaling Laboratory, Texas A&M University, College Station. Department of Kinesiology, Inha University, Incheon, South Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee Y",
+        "firstName": "Yang",
+        "lastName": "Lee",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Kinesiology, Redox Biology and Cell Signaling Laboratory, Texas A&M University, College Station."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim JH",
+        "firstName": "Jong-Hee",
+        "lastName": "Kim",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Kinesiology, Redox Biology and Cell Signaling Laboratory, Texas A&M University, College Station. Department of Health and Human Performance, University of Houston, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Van Remmen H",
+        "firstName": "Holly",
+        "lastName": "Van Remmen",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Free Radical Biology and Aging Research Program, Oklahoma Medical Research Foundation."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richardson AG",
+        "firstName": "Arlan G",
+        "lastName": "Richardson",
+        "initials": "AG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Reynolds Oklahoma Center on Aging, University of Oklahoma Health Science Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lawler JM",
+        "firstName": "John M",
+        "lastName": "Lawler",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Kinesiology, Redox Biology and Cell Signaling Laboratory, Texas A&M University, College Station. jml2621@neo.tamu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "70",
+    "journalIssueId": 2272767,
+    "dateOfPublication": "2015 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-05-01",
+    "journal": {
+      "title": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+      "medlineAbbreviation": "J Gerontol A Biol Sci Med Sci",
+      "isoabbreviation": "J Gerontol A Biol Sci Med Sci",
+      "nlmid": "9502837",
+      "essn": "1758-535X",
+      "issn": "1079-5006"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "533-544",
+  "abstractText": "Contractility of the heart is impaired with advancing age via mechanical remodeling, as myocytes are lost through apoptosis and collagenous fibers accumulate. Exercise training confers protection against fibrosis and apoptosis in the aging heart, but the mechanisms remain poorly understood. We recently reported that exercise training elevates Mn isoform of superoxide dismutase (MnSOD) in the aging heart, concomitant with reduction in oxidative stress and fibrosis. Here, we tested the hypothesis that overexpression of MnSOD would be causal in protection against fibrosis and apoptosis in the aging heart. Hearts were extracted from young (8 months) wild-type, young mice overexpressing the Sod2 (MnSOD) gene, old (28 months) wild-type, and old transgenic mice. Left ventricle MnSOD protein levels were elevated in young mice overexpressing the Sod2 (MnSOD) gene and old transgenic mice. MnSODTg mice exhibited lower oxidative stress (total hydroperoxides, 4-hydroxynonenal, and 8-isoprostane) in the old group. Age-related cardiac remodeling and fibrosis was mitigated in MnSOD Tg mice with reductions in extramyocyte space (-65%), collagen-I, and transforming growth factor-β. Pro-apoptotic markers Bax (-38%) and caspase-3 cleavage (-41%) were reduced and apoptosis (terminal deoxynucleotidyl transferase-mediated dUTP nick-end labeling-positive nuclei, DNA laddering) was mitigated in MnSOD Tg hearts compared with old wild-type. We conclude that MnSOD elevation is indeed protective against oxidative stress, fibrosis, and apoptosis in the aging heart.",
+  "affiliation": "Department of Health and Kinesiology, Redox Biology and Cell Signaling Laboratory, Texas A&M University, College Station. Department of Kinesiology, Inha University, Incheon, South Korea.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR054084",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "I01 BX002595",
+        "agency": "BLRD VA",
+        "acronym": "BX",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocardium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Transgenic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fibrosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Collagen Type I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Superoxide Dismutase",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transforming Growth Factor beta",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blotting, Western"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "In Situ Nick-End Labeling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aging",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "bcl-2-Associated X Protein",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caspase 3",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Superoxide dismutase",
+      "Aging",
+      "Heart",
+      "Oxidative stress",
+      "Fibrosis."
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Superoxide Dismutase",
+        "registryNumber": "EC 1.15.1.1"
+      },
+      {
+        "name": "Transforming Growth Factor beta",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Collagen Type I",
+        "registryNumber": "0"
+      },
+      {
+        "name": "bcl-2-Associated X Protein",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Bax protein, mouse",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caspase 3",
+        "registryNumber": "EC 3.4.22.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/gerona/glu090"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4462657"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4462657?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/gerona/glu090"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 39,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-06-12",
+  "dateOfCreation": "2014-07-14",
+  "firstIndexDate": "2014-07-15",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-07-11",
+  "firstPublicationDate": "2014-07-11"
+}

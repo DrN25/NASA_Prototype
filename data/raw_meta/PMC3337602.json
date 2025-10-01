@@ -1,0 +1,149 @@
+{
+  "id": "22570786",
+  "source": "MED",
+  "pmid": "22570786",
+  "pmcid": "PMC3337602",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3337602"
+    ]
+  },
+  "doi": "10.1155/2012/481983",
+  "title": "Low-dose, ionizing radiation and age-related changes in skeletal microarchitecture.",
+  "authorString": "Alwood JS, Kumar A, Tran LH, Wang A, Limoli CL, Globus RK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, NASA Ames Research Center, Mail Stop 236-7, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kumar A",
+        "firstName": "Akhilesh",
+        "lastName": "Kumar",
+        "initials": "A"
+      },
+      {
+        "fullName": "Tran LH",
+        "firstName": "Luan H",
+        "lastName": "Tran",
+        "initials": "LH"
+      },
+      {
+        "fullName": "Wang A",
+        "firstName": "Angela",
+        "lastName": "Wang",
+        "initials": "A"
+      },
+      {
+        "fullName": "Limoli CL",
+        "firstName": "Charles L",
+        "lastName": "Limoli",
+        "initials": "CL"
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "2012",
+    "journalIssueId": 1904067,
+    "dateOfPublication": "2012 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-01-01",
+    "journal": {
+      "title": "Journal of aging research",
+      "medlineAbbreviation": "J Aging Res",
+      "issn": "2090-2204",
+      "essn": "2090-2212",
+      "isoabbreviation": "J Aging Res",
+      "nlmid": "101543460"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "481983",
+  "abstractText": "Osteoporosis can profoundly affect the aged as a consequence of progressive bone loss; high-dose ionizing radiation can cause similar changes, although less is known about lower doses (≤100 cGy). We hypothesized that exposure to relatively low doses of gamma radiation accelerates structural changes characteristic of skeletal aging. Mice (C57BL/6J-10 wk old, male) were irradiated (total body; 0-sham, 1, 10 or 100 cGy (137)Cs) and tissues harvested on the day of irradiation, 1 or 4 months later. Microcomputed tomography was used to quantify microarchitecture of high turnover, cancellous bone. Irradiation at 100 cGy caused transient microarchitectural changes over one month that were only evident at longer times in controls (4 months). Ex vivo bone cell differentiation from the marrow was unaffected by gamma radiation. In conclusion, acute ionizing gamma irradiation at 100 cGy (but not at 1 cGy or 10 cGy) exacerbated microarchitectural changes normally found during progressive, postpubertal aging prior to the onset of age-related osteoporosis.",
+  "affiliation": "Bone and Signaling Laboratory, NASA Ames Research Center, Mail Stop 236-7, Moffett Field, CA 94035, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DE-SC0001507",
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1155/2012/481983"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3337602"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3337602?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 24,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2012-08-23",
+  "dateOfCreation": "2012-05-10",
+  "firstIndexDate": "2012-05-10",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2012-04-18",
+  "firstPublicationDate": "2012-04-18"
+}

@@ -1,0 +1,195 @@
+{
+  "id": "40297318",
+  "source": "MED",
+  "pmid": "40297318",
+  "pmcid": "PMC12034939",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC12034939"
+    ]
+  },
+  "doi": "10.1002/ece3.71371",
+  "title": "MHC Diversity Across Time and Space.",
+  "authorString": "Cortazar-Chinarro M, King KC, Lillie M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cortazar-Chinarro M",
+        "firstName": "Maria",
+        "lastName": "Cortazar-Chinarro",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4604-1441"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MEMEG/Department of Biology Faculty of Science, Lund University Lund Sweden."
+            },
+            {
+              "affiliation": "Department of Earth Ocean and Atmospheric Sciences University of British Columbia Vancouver British Columbia Canada."
+            },
+            {
+              "affiliation": "Department of Ecology and Genetics, Animal Ecology Uppsala University Uppsala Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "King KC",
+        "firstName": "Kayla C",
+        "lastName": "King",
+        "initials": "KC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Zoology University of British Columbia Vancouver British Columbia Canada."
+            },
+            {
+              "affiliation": "Department of Microbiology & Immunology University of British Columbia Vancouver British Columbia Canada."
+            },
+            {
+              "affiliation": "Department of Biology University of Oxford Oxford UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lillie M",
+        "firstName": "Mette",
+        "lastName": "Lillie",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ecology and Genetics, Animal Ecology Uppsala University Uppsala Sweden."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4604-1441"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "15",
+    "journalIssueId": 3922461,
+    "dateOfPublication": "2025 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-04-01",
+    "journal": {
+      "title": "Ecology and evolution",
+      "medlineAbbreviation": "Ecol Evol",
+      "issn": "2045-7758",
+      "essn": "2045-7758",
+      "isoabbreviation": "Ecol Evol",
+      "nlmid": "101566408"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "e71371",
+  "abstractText": "Most natural populations are genetically diverse. Understanding how diversity is maintained and distributed across time and space can provide insights into the potential for evolution and extinction of populations. Immunogenetic diversity aids individuals and populations in resisting infectious disease, with many studies linking resistance to genes encoding adaptive immune responses, such as the major histocompatibility complex (MHC) genes. The MHC is particularly important for advancing our understanding of local adaptive processes and host-parasite interactions. Here, we review the emerging work and theory exploring the geographic and temporal patterns of MHC diversity in the wild and how they are shaped by selective and demographic processes. We discuss patterns of variation along latitudinal and altitudinal gradients and place this in the context of Latitude Diversity Gradient and Central Marginal Theories. We emphasize how MHC diversity is often lower at the edges of species distributions, particularly in high-latitude and high-altitude regions. We also discuss MHC diversity in natural populations facing climate change. As climate change accelerates and emerging parasites spread, reduced immunogenetic diversity could severely threaten wildlife populations, compromising their resilience and long-term survival. We propose that including immunogenetic diversity into a larger database of environmental and parasite data would allow biologists to test hypotheses regarding host-parasite coevolution and develop effective measures for conservation.",
+  "affiliation": "MEMEG/Department of Biology Faculty of Science, Lund University Lund Sweden.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "802242",
+        "agency": "European Research Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2019‐06352",
+        "agency": "Vetenskapsrådet",
+        "orderIn": 0
+      },
+      {
+        "grantId": "COEVOPRO 802242",
+        "agency": "European Research Council",
+        "acronym": "ERC_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Genetic diversity",
+      "Climate change",
+      "MHC",
+      "Host–parasite Interactions",
+      "Evolutionary Processes"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/ece3.71371"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12034939"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12034939?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2025-04-29",
+  "firstIndexDate": "2025-04-29",
+  "fullTextReceivedDate": "2025-04-30",
+  "dateOfRevision": "2025-04-30",
+  "electronicPublicationDate": "2025-04-28",
+  "firstPublicationDate": "2025-04-28"
+}

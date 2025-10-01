@@ -1,0 +1,453 @@
+{
+  "id": "28798168",
+  "source": "MED",
+  "pmid": "28798168",
+  "pmcid": "PMC5552977",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5552977"
+    ]
+  },
+  "doi": "10.1128/genomea.00680-17",
+  "title": "Draft Genome Sequences from a Novel Clade of <i>Bacillus cereus Sensu Lato</i> Strains, Isolated from the International Space Station.",
+  "authorString": "Venkateswaran K, Checinska Sielaff A, Ratnayake S, Pope RK, Blank TE, Stepanov VG, Fox GE, van Tongeren SP, Torres C, Allen J, Jaing C, Pierson D, Perry J, Koren S, Phillippy A, Klubnik J, Treangen TJ, Rosovitz MJ, Bergman NH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov nicholas.bergman@nbacc.dhs.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Checinska Sielaff A",
+        "firstName": "Aleksandra",
+        "lastName": "Checinska Sielaff",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ratnayake S",
+        "firstName": "Shashikala",
+        "lastName": "Ratnayake",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pope RK",
+        "firstName": "Robert K",
+        "lastName": "Pope",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blank TE",
+        "firstName": "Thomas E",
+        "lastName": "Blank",
+        "initials": "TE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stepanov VG",
+        "firstName": "Victor G",
+        "lastName": "Stepanov",
+        "initials": "VG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5540-7914"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fox GE",
+        "firstName": "George E",
+        "lastName": "Fox",
+        "initials": "GE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Tongeren SP",
+        "firstName": "Sandra P",
+        "lastName": "van Tongeren",
+        "initials": "SP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7727-1165"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology, University of Groningen, University Medical Center Groningen, Groningen, The Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torres C",
+        "firstName": "Clinton",
+        "lastName": "Torres",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen J",
+        "firstName": "Jonathan",
+        "lastName": "Allen",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4359-8263"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9933-3005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pierson D",
+        "firstName": "Duane",
+        "lastName": "Pierson",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Johnson Space Center, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Perry J",
+        "firstName": "Jay",
+        "lastName": "Perry",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Marshall Space Flight Center, Huntsville, Alabama, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koren S",
+        "firstName": "Sergey",
+        "lastName": "Koren",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1472-8962"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Phillippy A",
+        "firstName": "Adam",
+        "lastName": "Phillippy",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2983-8934"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Klubnik J",
+        "firstName": "Joy",
+        "lastName": "Klubnik",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Treangen TJ",
+        "firstName": "Todd J",
+        "lastName": "Treangen",
+        "initials": "TJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosovitz MJ",
+        "firstName": "M J",
+        "lastName": "Rosovitz",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bergman NH",
+        "firstName": "Nicholas H",
+        "lastName": "Bergman",
+        "initials": "NH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Biodefense Analysis and Countermeasures Center, Ft. Detrick, Maryland, USA kjvenkat@jpl.nasa.gov nicholas.bergman@nbacc.dhs.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5540-7914"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7727-1165"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9933-3005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1472-8962"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4359-8263"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0296-4017"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2983-8934"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "32",
+    "volume": "5",
+    "journalIssueId": 2586495,
+    "dateOfPublication": "2017 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-08-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "issn": "2169-8287",
+      "essn": "2169-8287",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e00680-17",
+  "abstractText": "The draft genome sequences of six <i>Bacillus</i> strains, isolated from the International Space Station and belonging to the <i>Bacillus anthracis</i>-<i>B. cereus</i>-<i>B. thuringiensis</i> group, are presented here. These strains were isolated from the Japanese Experiment Module (one strain), U.S. Harmony Node 2 (three strains), and Russian Segment Zvezda Module (two strains).",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov nicholas.bergman@nbacc.dhs.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AO-LS-99-MAP-LSS-018",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MG-064/MG-068",
+        "agency": "SRON",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AJ29G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1506453",
+        "agency": "NASA | Jet Propulsion Laboratory",
+        "orderIn": 0
+      },
+      {
+        "grantId": "HSHQDC-07-C-00020",
+        "agency": "U.S. Department of Homeland Security",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.00680-17"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5552977"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5552977?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 15,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2017-08-12",
+  "firstIndexDate": "2017-08-11",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2017-08-10",
+  "firstPublicationDate": "2017-08-10"
+}

@@ -1,0 +1,587 @@
+{
+  "id": "33336201",
+  "source": "MED",
+  "pmid": "33336201",
+  "pmcid": "PMC7733874",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7733874"
+    ]
+  },
+  "doi": "10.1016/j.patter.2020.100148",
+  "title": "A New Era for Space Life Science: International Standards for Space Omics Processing.",
+  "authorString": "Rutter L, Barker R, Bezdan D, Cope H, Costes SV, Degoricija L, Fisch KM, Gabitto MI, Gebre S, Giacomello S, Gilroy S, Green SJ, Mason CE, Reinsch SS, Szewczyk NJ, Taylor DM, Galazka JM, Herranz R, Muratani M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rutter L",
+        "firstName": "Lindsay",
+        "lastName": "Rutter",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center and Department of Genome Biology, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barker R",
+        "firstName": "Richard",
+        "lastName": "Barker",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5681-9857"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bezdan D",
+        "firstName": "Daniela",
+        "lastName": "Bezdan",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1203-8239"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medical Virology and Epidemiology of Viral Diseases, University Hospital, Tubingen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Computer Science, University of Nottingham, Nottingham NG8 1BB, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Degoricija L",
+        "firstName": "Lovorka",
+        "lastName": "Degoricija",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fisch KM",
+        "firstName": "Kathleen M",
+        "lastName": "Fisch",
+        "initials": "KM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Computational Biology & Bioinformatics, Department of Medicine, University of California, San Diego, La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gabitto MI",
+        "firstName": "Mariano I",
+        "lastName": "Gabitto",
+        "initials": "MI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Flatiron Institute, Center for Computational Biology, Simons Foundation, New York, NY 10010, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gebre S",
+        "firstName": "Samrawit",
+        "lastName": "Gebre",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8963-4856"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giacomello S",
+        "firstName": "Stefania",
+        "lastName": "Giacomello",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0738-1574"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SciLifeLab, KTH Royal Institute of Technology, Stockholm 17165, Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Green SJ",
+        "firstName": "Stefan J",
+        "lastName": "Green",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Genome Research Core, University of Illinois at Chicago, Chicago, IL 60612, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY 10021, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY 10065, USA."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch SS",
+        "firstName": "Sigrid S",
+        "lastName": "Reinsch",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute (OMNI), Ohio University, Athens, OH 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taylor DM",
+        "firstName": "Deanne M",
+        "lastName": "Taylor",
+        "initials": "DM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical and Health Informatics, The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Department of Pediatrics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raul",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas \"Margarita Salas\" (CSIC), Ramiro de Maeztu 9, Madrid 28040, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0276-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center and Department of Genome Biology, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5681-9857"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0276-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1203-8239"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8963-4856"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0738-1574"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "1",
+    "journalIssueId": 3067215,
+    "dateOfPublication": "2020 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-12-01",
+    "journal": {
+      "title": "Patterns (New York, N.Y.)",
+      "medlineAbbreviation": "Patterns (N Y)",
+      "isoabbreviation": "Patterns (N Y)",
+      "nlmid": "101767765",
+      "essn": "2666-3899",
+      "issn": "2666-3899"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "100148",
+  "abstractText": "Space agencies have announced plans for human missions to the Moon to prepare for Mars. However, the space environment presents stressors that include radiation, microgravity, and isolation. Understanding how these factors affect biology is crucial for safe and effective crewed space exploration. There is a need to develop countermeasures, to adapt plants and microbes for nutrient sources and bioregenerative life support, and to limit pathogen infection. Scientists across the world are conducting space omics experiments on model organisms and, more recently, on humans. Optimal extraction of actionable scientific discoveries from these precious datasets will only occur at the collective level with improved standardization. To address this shortcoming, we established ISSOP (International Standards for Space Omics Processing), an international consortium of scientists who aim to enhance standard guidelines between space biologists at a global level. Here we introduce our consortium and share past lessons learned and future challenges related to spaceflight omics.",
+  "affiliation": "Transborder Medical Research Center and Department of Genome Biology, Faculty of Medicine, University of Tsukuba, Tsukuba, Ibaraki 305-8575, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "University of Nottingham",
+        "orderIn": 0
+      },
+      {
+        "grantId": "EP/S023305/1",
+        "agency": "UKRI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JP20H03234",
+        "agency": "Japan Society for the Promotion of Science",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01MH117406",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20382",
+        "agency": "Japan Society for the Promotion of Science",
+        "orderIn": 0
+      },
+      {
+        "agency": "Children’s Hospital of Philadelphia Research Institute",
+        "orderIn": 0
+      },
+      {
+        "agency": "UC San Diego",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2274208",
+        "agency": "Engineering and Physical Sciences Research Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2017-01066_3",
+        "agency": "Formas grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0132",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JP15H05940",
+        "agency": "Japan Society for the Promotion of Science",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000131202/20/NL/PG/pt",
+        "agency": "Formas grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1 TR001442",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      },
+      {
+        "agency": "WorldQuant Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/P025781/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "JP15K21745",
+        "agency": "Japan Society for the Promotion of Science",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1TR001442",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "Horizon Centre",
+        "orderIn": 0
+      },
+      {
+        "agency": "Department of Biomedical and Health Informatics",
+        "orderIn": 0
+      },
+      {
+        "agency": "Pershing Square Sohn Cancer Research Alliance",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Standardization",
+      "Metadata",
+      "Omics",
+      "Esa",
+      "Jaxa",
+      "Nasa",
+      "Genelab",
+      "Issop",
+      "Twins Study"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.patter.2020.100148"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7733874"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7733874?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 36,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2020-12-18",
+  "firstIndexDate": "2020-12-24",
+  "fullTextReceivedDate": "2020-12-18",
+  "dateOfRevision": "2024-08-04",
+  "electronicPublicationDate": "2020-11-25",
+  "firstPublicationDate": "2020-11-25"
+}

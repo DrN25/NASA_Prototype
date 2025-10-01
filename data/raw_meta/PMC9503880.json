@@ -1,0 +1,213 @@
+{
+  "id": "36144316",
+  "source": "MED",
+  "pmid": "36144316",
+  "pmcid": "PMC9503880",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9503880"
+    ]
+  },
+  "doi": "10.3390/microorganisms10091714",
+  "title": "Microbial Burden Estimation of Food Items, Built Environments, and the International Space Station Using Film Media.",
+  "authorString": "Simpson AC, Suzuki T, Miller DR, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Simpson AC",
+        "firstName": "Anna C",
+        "lastName": "Simpson",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Suzuki T",
+        "firstName": "Takeo",
+        "lastName": "Suzuki",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9886-8558"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research & Development Division, Kikkoman Corporation, Noda 278-0037, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller DR",
+        "firstName": "Daniel R",
+        "lastName": "Miller",
+        "initials": "DR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9886-8558"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "10",
+    "journalIssueId": 3428612,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "Microorganisms",
+      "medlineAbbreviation": "Microorganisms",
+      "issn": "2076-2607",
+      "essn": "2076-2607",
+      "isoabbreviation": "Microorganisms",
+      "nlmid": "101625893"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1714",
+  "abstractText": "The use of film media involves considerably less preparation, waste, and incubator space than conventional agar-media-based assays and has proven in past studies to provide counts of cultivable microbes similar to those of traditional agar media. Film media also have the advantage of allowing sample volumes similar to those used in pour plates and, therefore, are well-suited for cultivable microbial counts in extremely low-biomass environments such as clean rooms or space habitats, particularly where the subsequent isolation of colonies is necessary. As the preparation of film media plates relies on water cohesion/adhesion rather than manual spreading, they may have future applications in low- or microgravity settings. In this study, cultivable microbial count performance was compared between agar media and film media in three kinds of samples: food items, surfaces in built environments on Earth (homes), and on the environmental surfaces of the International Space Station (ISS). Easy Plates (Kikkoman Corporation) and Petrifilm (3M) were compared with traditional agar plating for food and home surfaces, while only Easy Plates were compared with agar for ISS samples. For both food items and built environments on Earth, both types of film media performed comparably to agar media for bacterial counts, with R<sup>2</sup> values of 0.94-0.96. Fungal counts for built-environment samples had a lower correlation between film and agar counts, with R<sup>2</sup> values of 0.72-0.73. Samples from the ISS, which ranged from below detection to 10<sup>3</sup> CFU per 100 cm<sup>2</sup>, had R<sup>2</sup> values of 0.80 for bacterial counts and 0.73 for fungal counts, partially due to multiple samples recording below the detection limit for agar or too numerous to count, and the growth of fungal species on R2A medium. The species compositions of isolates picked from agar vs. film media plates were similar; however, further phylogenetic analysis is needed to confirm the differential microbial diversity composition. Overall, film media such as Easy Plates and Petrifilm are viable alternatives to agar plates for low-biomass built environments as well as for food samples, and the two brands tested in this study performed equally well.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Drive, Pasadena, CA 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1604",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA postdoctoral program fellowship",
+        "orderIn": 0
+      },
+      {
+        "grantId": "n/a",
+        "agency": "Kikkoman (Japan)",
+        "orderIn": 0
+      },
+      {
+        "agency": "Kikkoman Corporation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1604",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "CFU",
+      "International Space Station",
+      "Petrifilm",
+      "Agar Media",
+      "Environmental Microbiome",
+      "Easy Plate",
+      "Film Media"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/microorganisms10091714"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9503880"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9503880?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-09-23",
+  "firstIndexDate": "2022-09-26",
+  "fullTextReceivedDate": "2022-09-26",
+  "dateOfRevision": "2022-09-28",
+  "electronicPublicationDate": "2022-08-25",
+  "firstPublicationDate": "2022-08-25"
+}

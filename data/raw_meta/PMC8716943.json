@@ -1,0 +1,171 @@
+{
+  "id": "34975959",
+  "source": "MED",
+  "pmid": "34975959",
+  "pmcid": "PMC8716943",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8716943"
+    ]
+  },
+  "doi": "10.3389/fpls.2021.777119",
+  "title": "Bundling up the Role of the Actin Cytoskeleton in Primary Root Growth.",
+  "authorString": "García-González J, van Gelderen K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "García-González J",
+        "firstName": "Judith",
+        "lastName": "García-González",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3752-4102"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Experimental Plant Biology, Faculty of Science, Charles University, Prague, Czechia."
+            },
+            {
+              "affiliation": "Laboratory of Hormonal Regulations in Plants, Institute of Experimental Botany, Czech Academy of Sciences, Prague, Czechia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Gelderen K",
+        "firstName": "Kasper",
+        "lastName": "van Gelderen",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7809-2812"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Ecophysiology, Department of Biology, Faculty of Science, Utrecht University, Utrecht, Netherlands."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7809-2812"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3752-4102"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "12",
+    "journalIssueId": 3109446,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "777119",
+  "abstractText": "Primary root growth is required by the plant to anchor in the soil and reach out for nutrients and water, while dealing with obstacles. Efficient root elongation and bending depends upon the coordinated action of environmental sensing, signal transduction, and growth responses. The actin cytoskeleton is a highly plastic network that constitutes a point of integration for environmental stimuli and hormonal pathways. In this review, we present a detailed compilation highlighting the importance of the actin cytoskeleton during primary root growth and we describe how actin-binding proteins, plant hormones, and actin-disrupting drugs affect root growth and root actin. We also discuss the feedback loop between actin and root responses to light and gravity. Actin affects cell division and elongation through the control of its own organization. We remark upon the importance of longitudinally oriented actin bundles as a hallmark of cell elongation as well as the role of the actin cytoskeleton in protein trafficking and vacuolar reshaping during this process. The actin network is shaped by a plethora of actin-binding proteins; however, there is still a large gap in connecting the molecular function of these proteins with their developmental effects. Here, we summarize their function and known effects on primary root growth with a focus on their high level of specialization. Light and gravity are key factors that help us understand root growth directionality. The response of the root to gravity relies on hormonal, particularly auxin, homeostasis, and the actin cytoskeleton. Actin is necessary for the perception of the gravity stimulus via the repositioning of sedimenting statoliths, but it is also involved in mediating the growth response via the trafficking of auxin transporters and cell elongation. Furthermore, auxin and auxin analogs can affect the composition of the actin network, indicating a potential feedback loop. Light, in its turn, affects actin organization and hence, root growth, although its precise role remains largely unknown. Recently, fundamental studies with the latest techniques have given us more in-depth knowledge of the role and organization of actin in the coordination of root growth; however, there remains a lot to discover, especially in how actin organization helps cell shaping, and therefore root growth.",
+  "affiliation": "Department of Experimental Plant Biology, Faculty of Science, Charles University, Prague, Czechia.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "865.17.002",
+        "agency": "Dutch Research Council (NWO)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Light",
+      "Actin",
+      "Gravitropism",
+      "Cell elongation",
+      "actin-binding protein",
+      "auxin",
+      "root growth"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2021.777119"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8716943"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8716943?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-01-03",
+  "firstIndexDate": "2022-01-03",
+  "fullTextReceivedDate": "2022-01-03",
+  "dateOfRevision": "2022-01-04",
+  "electronicPublicationDate": "2021-12-16",
+  "firstPublicationDate": "2021-12-16"
+}

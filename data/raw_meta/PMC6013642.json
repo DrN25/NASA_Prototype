@@ -1,0 +1,175 @@
+{
+  "id": "29930033",
+  "source": "MED",
+  "pmid": "29930033",
+  "pmcid": "PMC6013642",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6013642"
+    ]
+  },
+  "doi": "10.1128/genomea.00476-18",
+  "title": "Draft Genome Sequence of a Clinical Isolate of Fusarium fujikuroi Isolated from a Male Patient with Acute Myeloid Leukemia.",
+  "authorString": "Urbaniak C, Dadwal S, Bagramyan K, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dadwal S",
+        "firstName": "Sanjeet",
+        "lastName": "Dadwal",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "City of Hope National Medical Center, Duarte, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bagramyan K",
+        "firstName": "Karine",
+        "lastName": "Bagramyan",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Beckman Research Institute, City of Hope National Medical Center, Duarte, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "25",
+    "volume": "6",
+    "journalIssueId": 2698975,
+    "dateOfPublication": "2018 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-06-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808",
+      "essn": "2169-8287",
+      "issn": "2169-8287"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e00476-18",
+  "abstractText": "Here, we present the draft whole-genome sequence of a clinical isolate of <i>Fusarium fujikuroi</i> cultured from a patient undergoing chemotherapy for refractory acute myeloid leukemia.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "19-12829-26",
+        "agency": "Space Biology NNH12ZTT001N",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Postdoctoral program",
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.00476-18"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6013642"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6013642?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-06-23",
+  "firstIndexDate": "2018-06-23",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-09-29",
+  "electronicPublicationDate": "2018-06-21",
+  "firstPublicationDate": "2018-06-21"
+}

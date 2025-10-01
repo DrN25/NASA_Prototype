@@ -1,0 +1,313 @@
+{
+  "id": "36277726",
+  "source": "MED",
+  "pmid": "36277726",
+  "pmcid": "PMC9582271",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9582271"
+    ]
+  },
+  "doi": "10.3389/fendo.2022.959743",
+  "title": "Leptin and environmental temperature as determinants of bone marrow adiposity in female mice.",
+  "authorString": "Turner RT, Nesser KL, Philbrick KA, Wong CP, Olson DA, Branscum AJ, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nesser KL",
+        "firstName": "Kira L",
+        "lastName": "Nesser",
+        "initials": "KL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "Kenneth A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "13",
+    "journalIssueId": 3311505,
+    "dateOfPublication": "2022 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-01-01",
+    "journal": {
+      "title": "Frontiers in endocrinology",
+      "medlineAbbreviation": "Front Endocrinol (Lausanne)",
+      "issn": "1664-2392",
+      "essn": "1664-2392",
+      "isoabbreviation": "Front Endocrinol (Lausanne)",
+      "nlmid": "101555782"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "959743",
+  "abstractText": "Bone marrow adipose tissue (BMAT) levels are higher in distal femur metaphysis of female mice housed at thermoneutral (32°C) than in mice housed at 22°C, as are abdominal white adipose tissue (WAT) mass, and serum leptin levels. We performed two experiments to explore the role of increased leptin in temperature-enhanced accrual of BMAT. First, we supplemented 6-week-old female C57BL/6J (B6) mice with leptin for 2 weeks at 10 µg/d using a subcutaneously implanted osmotic pump. Controls consisted of <i>ad libitum</i> (<i>ad lib</i>) fed mice and mice pair fed to match food intake of leptin-supplemented mice. The mice were maintained at 32°C for the duration of treatment. At necropsy, serum leptin in leptin-supplemented mice did not differ from <i>ad lib</i> mice, suggesting suppression of endogenous leptin production. In support, <i>Ucp1</i> expression in BAT, percent body fat, and abdominal WAT mass were lower in leptin-supplemented mice. Leptin-supplemented mice also had lower BMAT and higher bone formation in distal femur metaphysis compared to the <i>ad lib</i> group, changes not replicated by pair-feeding. In the second experiment, BMAT response was evaluated in 6-week-old female B6 wild type (WT), leptin-deficient <i>ob/ob</i> and leptin-treated (0.3 μg/d) <i>ob/ob</i> mice housed at 32°C for the 2-week duration of the treatment. Compared to mice sacrificed at baseline (22°C), BMAT increased in <i>ob/ob</i> mice as well as WT mice, indicating a leptin independent response to increased temperature. However, infusion of <i>ob/ob</i> mice with leptin, at a dose rate having negligible effects on either energy metabolism or serum leptin levels, attenuated the increase in BMAT. In summary, increased housing temperature and increased leptin have independent but opposing effects on BMAT in mice.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bone Marrow",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Temperature"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adiposity"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Leptin",
+      "Histomorphometry",
+      "Room Temperature",
+      "Thermoneutral",
+      "Marrow Adipose Tissue",
+      "Bmat"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.3389/fendo.2022.959743"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fendo.2022.959743"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9582271"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9582271?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-10-25",
+  "dateOfCreation": "2022-10-24",
+  "firstIndexDate": "2022-10-24",
+  "fullTextReceivedDate": "2022-10-22",
+  "dateOfRevision": "2022-10-26",
+  "electronicPublicationDate": "2022-10-06",
+  "firstPublicationDate": "2022-10-06"
+}

@@ -1,0 +1,341 @@
+{
+  "id": "20522735",
+  "source": "MED",
+  "pmid": "20522735",
+  "pmcid": "PMC3774184",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3774184"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.00014.2009",
+  "title": "Partial weight suspension: a novel murine model for investigating adaptation to reduced musculoskeletal loading.",
+  "authorString": "Wagner EB, Granzella NP, Saito H, Newman DJ, Young LR, Bouxsein ML.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wagner EB",
+        "firstName": "Erika B",
+        "lastName": "Wagner",
+        "initials": "EB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Health Science and Technology, Harvard-Massachusetts Institute of Technology, Cambridge, MA, USA. erika@mit.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Granzella NP",
+        "firstName": "Nicholas P",
+        "lastName": "Granzella",
+        "initials": "NP"
+      },
+      {
+        "fullName": "Saito H",
+        "firstName": "Hiroaki",
+        "lastName": "Saito",
+        "initials": "H"
+      },
+      {
+        "fullName": "Newman DJ",
+        "firstName": "Dava J",
+        "lastName": "Newman",
+        "initials": "DJ"
+      },
+      {
+        "fullName": "Young LR",
+        "firstName": "Laurence R",
+        "lastName": "Young",
+        "initials": "LR"
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "109",
+    "journalIssueId": 1753439,
+    "dateOfPublication": "2010 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-08-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536",
+      "essn": "1522-1601",
+      "issn": "8750-7587"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "350-357",
+  "abstractText": "We developed a new model of hypodynamic loading to support mice in chronic conditions of partial weight bearing, enabling simulations of reduced gravity environments and related clinical conditions. The novel hardware allows for reduced loading between 10 and 80% of normal body weight on all four limbs and enables characteristic quadrupedal locomotion. Ten-week-old female BALB/cByJ mice were supported for 21 days under Mars-analog suspension (38% weight bearing) and compared with age-matched and jacketed (100% weight bearing) controls. After an initial adaptation, weight gain did not differ between groups, suggesting low levels of animal stress. Relative to age-matched controls, mice exposed to Mars-analog loading had significantly lower muscle mass (-23% gastrocnemius wet mass, P < 0.0001); trabecular and cortical bone morphology (i.e., trabecular bone volume: -24% at the distal femur, and cortical thickness: -11% at the femoral midshaft, both P < 0.001); and biomechanical properties of the femoral midshaft (i.e., -27% ultimate moment, P < 0.001). Bone formation indexes were decreased compared with age-matched full-weight-bearing mice, whereas resorption parameters were largely unchanged. Singly housed, full-weight-bearing controls with forelimb jackets were largely similar to age-matched, group-housed controls, although a few variables differed and warrant further investigation. Altogether, these data provide strong rationale for use of our new model of partial weight bearing to further explore the musculoskeletal response to reduced loading environments.",
+  "affiliation": "Division of Health Science and Technology, Harvard-Massachusetts Institute of Technology, Cambridge, MA, USA. erika@mit.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNG 04-GN71H",
+        "agency": "PHS HHS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AR057522",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "EO01001",
+        "agency": "PHS HHS",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femur",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred BALB C"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscular Atrophy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Equipment Design"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteogenesis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Eating"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Locomotion"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mars"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomechanical Phenomena"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free after 12 months",
+        "availabilityCode": "F12",
+        "documentStyle": "html",
+        "site": "intl-jap.physiology.org",
+        "url": "http://intl-jap.physiology.org/cgi/content/full/109/2/350"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "abs",
+        "site": "intl-jap.physiology.org",
+        "url": "http://intl-jap.physiology.org/cgi/content/abstract/109/2/350"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00014.2009"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3774184"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00014.2009"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 35,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-04-09",
+  "dateOfCreation": "2010-06-05",
+  "firstIndexDate": "2010-08-20",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-06-03",
+  "firstPublicationDate": "2010-06-03"
+}

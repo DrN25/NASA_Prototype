@@ -1,0 +1,616 @@
+{
+  "id": "37308480",
+  "source": "MED",
+  "pmid": "37308480",
+  "pmcid": "PMC10261121",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10261121"
+    ]
+  },
+  "doi": "10.1038/s41526-023-00292-1",
+  "title": "Future space experiment platforms for astrobiology and astrochemistry research.",
+  "authorString": "Elsaesser A, Burr DJ, Mabey P, Urso RG, Billi D, Cockell C, Cottin H, Kish A, Leys N, van Loon JJWA, Mateo-Marti E, Moissl-Eichinger C, Onofri S, Quinn RC, Rabbow E, Rettberg P, de la Torre Noetzel R, Slenzka K, Ricco AJ, de Vera JP, Westall F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Elsaesser A",
+        "firstName": "Andreas",
+        "lastName": "Elsaesser",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3781-8290"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Freie Universitaet Berlin, Department of Physics, Arnimallee 14, 14195, Berlin, Germany. a.elsaesser@fu-berlin.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Burr DJ",
+        "firstName": "David J",
+        "lastName": "Burr",
+        "initials": "DJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4208-034X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Freie Universitaet Berlin, Department of Physics, Arnimallee 14, 14195, Berlin, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mabey P",
+        "firstName": "Paul",
+        "lastName": "Mabey",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Freie Universitaet Berlin, Department of Physics, Arnimallee 14, 14195, Berlin, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urso RG",
+        "firstName": "Riccardo Giovanni",
+        "lastName": "Urso",
+        "initials": "RG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6926-1434"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "INAF-Osservatorio Astrofisico di Catania, Via Santa Sofia 78, 95123, Catania, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Billi D",
+        "firstName": "Daniela",
+        "lastName": "Billi",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Rome Tor Vergata, Via della Ricerca Scientifica, 00133, Rome, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cockell C",
+        "firstName": "Charles",
+        "lastName": "Cockell",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3662-0503"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cottin H",
+        "firstName": "Hervé",
+        "lastName": "Cottin",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9170-5265"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Univ Paris Est Creteil and Université Paris Cité, CNRS, LISA, F-94010, Créteil, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kish A",
+        "firstName": "Adrienne",
+        "lastName": "Kish",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0081-5870"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Muséum National d'Histoire Naturelle (MNHN), Molécules de Communication et Adaptation des Microorganismes (MCAM), CNRS, 57 rue Cuvier, 75005, Paris, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Leys N",
+        "firstName": "Natalie",
+        "lastName": "Leys",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4556-5211"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Interdisciplinary Biosciences Group, Belgian Nuclear Research Centre, SCK CEN, 2400, Mol, Belgium."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Loon JJWA",
+        "firstName": "Jack J W A",
+        "lastName": "van Loon",
+        "initials": "JJWA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9051-6016"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Dutch Experiment Support Center (DESC), Department of Oral and Maxillofacial Surgery/Oral Pathology, Amsterdam Bone Center (ABC), Amsterdam UMC Location VU University Medical Center (VUmc) & Academic Centre for Dentistry Amsterdam (ACTA), Gustav Mahlerlaan 3004, 1081 LA, Amsterdam, The Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mateo-Marti E",
+        "firstName": "Eva",
+        "lastName": "Mateo-Marti",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4709-4676"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Astrobiología (CAB), CSIC-INTA, Carretera de Ajalvir km 4, 28850 Torrejón de Ardoz, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moissl-Eichinger C",
+        "firstName": "Christine",
+        "lastName": "Moissl-Eichinger",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Hygiene, Microbiology and Environmental Medicine, Medical University of Graz, Neue Stiftingtalstraße 6, 8010, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Onofri S",
+        "firstName": "Silvano",
+        "lastName": "Onofri",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8872-1440"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ecological and Biological Sciences (DEB), University of Tuscia, Largo dell'Università snc, 01100, Viterbo, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Quinn RC",
+        "firstName": "Richard C",
+        "lastName": "Quinn",
+        "initials": "RC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rabbow E",
+        "firstName": "Elke",
+        "lastName": "Rabbow",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center (DLR), Institute of Aerospace Medicine, Radiation Biology Department, Linder Höhe, 51147, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rettberg P",
+        "firstName": "Petra",
+        "lastName": "Rettberg",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4439-2395"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center (DLR), Institute of Aerospace Medicine, Radiation Biology Department, Linder Höhe, 51147, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "de la Torre Noetzel R",
+        "firstName": "Rosa",
+        "lastName": "de la Torre Noetzel",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Instituto Nacional de Técnica Aeroespacial (INTA), Departamento de Observación de la Tierra, 28850 Torrejón de Ardoz, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Slenzka K",
+        "firstName": "Klaus",
+        "lastName": "Slenzka",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KS-3D-3D-Printing and Laser Services, In der Heide 16, 27243, Gross Ippener, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ricco AJ",
+        "firstName": "Antonio J",
+        "lastName": "Ricco",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2355-4984"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "de Vera JP",
+        "firstName": "Jean-Pierre",
+        "lastName": "de Vera",
+        "initials": "JP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9530-5821"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center (DLR), Space Operations and Astronaut Training, Microgravity User Support Center (MUSC), Linder Höhe, 51147, Cologne, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Westall F",
+        "firstName": "Frances",
+        "lastName": "Westall",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre National de la Recherche Scientifique (CNRS), Centre de Biophysique Moléculaire, Orléans, France."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6926-1434"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8872-1440"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9051-6016"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9170-5265"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0081-5870"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2355-4984"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3781-8290"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4208-034X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4556-5211"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9530-5821"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3662-0503"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4439-2395"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4709-4676"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 3582167,
+    "dateOfPublication": "2023 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-06-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "43",
+  "abstractText": "Space experiments are a technically challenging but a scientifically important part of astrobiology and astrochemistry research. The International Space Station (ISS) is an excellent example of a highly successful and long-lasting research platform for experiments in space, that has provided a wealth of scientific data over the last two decades. However, future space platforms present new opportunities to conduct experiments with the potential to address key topics in astrobiology and astrochemistry. In this perspective, the European Space Agency (ESA) Topical Team Astrobiology and Astrochemistry (with feedback from the wider scientific community) identifies a number of key topics and summarizes the 2021 \"ESA SciSpacE Science Community White Paper\" for astrobiology and astrochemistry. We highlight recommendations for the development and implementation of future experiments, discuss types of in situ measurements, experimental parameters, exposure scenarios and orbits, and identify knowledge gaps and how to advance scientific utilization of future space-exposure platforms that are either currently under development or in an advanced planning stage. In addition to the ISS, these platforms include CubeSats and SmallSats, as well as larger platforms such as the Lunar Orbital Gateway. We also provide an outlook for in situ experiments on the Moon and Mars, and welcome new possibilities to support the search for exoplanets and potential biosignatures within and beyond our solar system.",
+  "affiliation": "Freie Universitaet Berlin, Department of Physics, Arnimallee 14, 14195, Berlin, Germany. a.elsaesser@fu-berlin.de.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "426601242",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "426601242",
+        "agency": "Deutsche Forschungsgemeinschaft (German Research Foundation)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB1623",
+        "agency": "Bundesministerium für Wirtschaft und Technologie (Federal Ministry of Economics and Technology)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB2023",
+        "agency": "Bundesministerium für Wirtschaft und Technologie",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Freigeist 92951",
+        "agency": "Volkswagen Foundation (VolkswagenStiftung)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "RCUK | Science and Technology Facilities Council (STFC)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB2023",
+        "agency": "Bundesministerium für Wirtschaft und Technologie (Federal Ministry of Economics and Technology)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB1152",
+        "agency": "Bundesministerium für Wirtschaft und Technologie",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Freigeist 92951",
+        "agency": "Volkswagen Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000136280/21/NL/KML/rk",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000136280/21/NL/KML/rk",
+        "agency": "European Space Agency (ESA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "490702919",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB1152",
+        "agency": "Bundesministerium für Wirtschaft und Technologie (Federal Ministry of Economics and Technology)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ANR-21-CE49-0017-01_ACT",
+        "agency": "Agence Nationale de la Recherche",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IPF-2018-469",
+        "agency": "Einstein Stiftung Berlin",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IPF-2018-469",
+        "agency": "Einstein Stiftung Berlin (Einstein Foundation Berlin)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB1623",
+        "agency": "Bundesministerium für Wirtschaft und Technologie",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB2023",
+        "agency": "Bundesministerium für Wirtschaft und Energie",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ANR-21-CE49-0017-01_ACT",
+        "agency": "Agence Nationale de la Recherche (French National Research Agency)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "RCUK | Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "490702919",
+        "agency": "Deutsche Forschungsgemeinschaft (German Research Foundation)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "50WB2023",
+        "agency": "Bundesministerium für Wirtschaft und Energie (Federal Ministry for Economic Affairs and Energy)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R000875/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-023-00292-1.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-023-00292-1"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10261121"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10261121?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-06-12",
+  "firstIndexDate": "2023-06-13",
+  "fullTextReceivedDate": "2023-06-17",
+  "dateOfRevision": "2023-06-16",
+  "electronicPublicationDate": "2023-06-12",
+  "firstPublicationDate": "2023-06-12"
+}

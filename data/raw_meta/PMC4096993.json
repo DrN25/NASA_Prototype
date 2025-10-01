@@ -1,0 +1,249 @@
+{
+  "id": "24737619",
+  "source": "MED",
+  "pmid": "24737619",
+  "pmcid": "PMC4096993",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4096993"
+    ]
+  },
+  "doi": "10.1111/2049-632x.12180",
+  "title": "Mimicking the host and its microenvironment in vitro for studying mucosal infections by Pseudomonas aeruginosa.",
+  "authorString": "Crabbé A, Ledesma MA, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Crabbé A",
+        "firstName": "Aurélie",
+        "lastName": "Crabbé",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3084-4418"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ledesma MA",
+        "firstName": "Maria A",
+        "lastName": "Ledesma",
+        "initials": "MA"
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3084-4418"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "71",
+    "journalIssueId": 2168981,
+    "dateOfPublication": "2014 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-06-01",
+    "journal": {
+      "title": "Pathogens and disease",
+      "medlineAbbreviation": "Pathog Dis",
+      "issn": "2049-632X",
+      "essn": "2049-632X",
+      "isoabbreviation": "Pathog Dis",
+      "nlmid": "101595366"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "1-19",
+  "abstractText": "Why is a healthy person protected from Pseudomonas aeruginosa infections, while individuals with cystic fibrosis or damaged epithelium are particularly susceptible to this opportunistic pathogen? To address this question, it is essential to thoroughly understand the dynamic interplay between the host microenvironment and P. aeruginosa. Therefore, using model systems that represent key aspects of human mucosal tissues in health and disease allows recreating in vivo host-pathogen interactions in a physiologically relevant manner. In this review, we discuss how factors of mucosal tissues, such as apical-basolateral polarity, junctional complexes, extracellular matrix proteins, mucus, multicellular complexity (including indigenous microbiota), and other physicochemical factors affect P. aeruginosa pathogenesis and are thus important to mimic in vitro. We highlight in vitro cell and tissue culture model systems of increasing complexity that have been used over the past 35 years to study the infectious disease process of P. aeruginosa, mainly focusing on lung models, and their respective advantages and limitations. Continued improvements of in vitro models based on our expanding knowledge of host microenvironmental factors that participate in P. aeruginosa pathogenesis will help advance fundamental understanding of pathogenic mechanisms and increase the translational potential of research findings from bench to the patient's bedside.",
+  "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "RC4 HL106625",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RC4 HL 106625",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mucous Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas aeruginosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas Infections",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Models, Theoretical"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Host-Pathogen Interactions"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Cell differentiation",
+      "Host-pathogen interactions",
+      "Cystic Fibrosis",
+      "Microbiome",
+      "Three-dimensional",
+      "Epithelial Injury"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/2049-632X.12180"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4096993"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4096993?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/2049-632x.12180"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 41,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS586687",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-01-22",
+  "dateOfCreation": "2014-04-17",
+  "firstIndexDate": "2014-04-17",
+  "fullTextReceivedDate": "2020-10-16",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-05-23",
+  "firstPublicationDate": "2014-05-23"
+}

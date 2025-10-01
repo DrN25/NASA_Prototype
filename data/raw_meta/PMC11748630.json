@@ -1,0 +1,324 @@
+{
+  "id": "39824847",
+  "source": "MED",
+  "pmid": "39824847",
+  "pmcid": "PMC11748630",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11748630"
+    ]
+  },
+  "doi": "10.1038/s41598-024-81394-y",
+  "title": "Analyzing the relationship between gene expression and phenotype in space-flown mice using a causal inference machine learning ensemble.",
+  "authorString": "Casaletto JA, Scott RT, Myrick M, Mackintosh G, Chok H, Saravia-Butler A, Hoarfrost A, Galazka JM, Sanders LM, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Casaletto JA",
+        "firstName": "James A",
+        "lastName": "Casaletto",
+        "initials": "JA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2339-5362"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, NASA Ames, Mountain View, USA. james.casaletto@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Myrick M",
+        "firstName": "Makenna",
+        "lastName": "Myrick",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry, University of Florida, Gainesville, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mackintosh G",
+        "firstName": "Graham",
+        "lastName": "Mackintosh",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bay Area Environmental Research, NASA Ames, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chok H",
+        "firstName": "Hamed",
+        "lastName": "Chok",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, NASA Ames, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler A",
+        "firstName": "Amanda",
+        "lastName": "Saravia-Butler",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoarfrost A",
+        "firstName": "Adrienne",
+        "lastName": "Hoarfrost",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1006-9661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Marine Science, University of Georgia, Athens, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanders LM",
+        "firstName": "Lauren M",
+        "lastName": "Sanders",
+        "initials": "LM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, Mountain View, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, Mountain View, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2339-5362"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1006-9661"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3878777,
+    "dateOfPublication": "2025 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-01-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "2363",
+  "abstractText": "Spaceflight has several detrimental effects on human and rodent health. For example, liver dysfunction is a common phenotype observed in space-flown rodents, and this dysfunction is partially reflected in transcriptomic changes. Studies linking transcriptomics with liver dysfunction rely on tools which exploit correlation, but these tools make no attempt to disambiguate true correlations from spurious ones. In this work, we use a machine learning ensemble of causal inference methods called the Causal Research and Inference Search Platform (CRISP) which was developed to predict causal features of a binary response variable from high-dimensional input. We used CRISP to identify genes robustly correlated with a lipid density phenotype using transcriptomic and histological data from the NASA Open Science Data Repository (OSDR). Our approach identified genes and molecular targets not predicted by previous traditional differential gene expression analyses. These genes are likely to play a pivotal role in the liver dysfunction observed in space-flown rodents, and this work opens the door to identifying novel countermeasures for space travel.",
+  "affiliation": "Blue Marble Space Institute of Science, NASA Ames, Mountain View, USA. james.casaletto@gmail.com.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Liver",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Machine Learning"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-024-81394-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11748630"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11748630?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR613181",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "Link created based on a title-first author match",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-01-17",
+  "dateOfCreation": "2025-01-17",
+  "firstIndexDate": "2025-01-20",
+  "fullTextReceivedDate": "2025-01-24",
+  "dateOfRevision": "2025-06-04",
+  "electronicPublicationDate": "2025-01-18",
+  "firstPublicationDate": "2025-01-18"
+}

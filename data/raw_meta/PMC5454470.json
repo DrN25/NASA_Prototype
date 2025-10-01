@@ -1,0 +1,388 @@
+{
+  "id": "28228581",
+  "source": "MED",
+  "pmid": "28228581",
+  "pmcid": "PMC5454470",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5454470"
+    ]
+  },
+  "doi": "10.1152/jn.00240.2016",
+  "title": "Spaceflight-induced synaptic modifications within hair cells of the mammalian utricle.",
+  "authorString": "Sultemeier DR, Choy KR, Schweizer FE, Hoffman LF.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sultemeier DR",
+        "firstName": "David R",
+        "lastName": "Sultemeier",
+        "initials": "DR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Head & Neck Surgery, David Geffen School of Medicine, University of California, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Choy KR",
+        "firstName": "Kristel R",
+        "lastName": "Choy",
+        "initials": "KR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Head & Neck Surgery, David Geffen School of Medicine, University of California, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schweizer FE",
+        "firstName": "Felix E",
+        "lastName": "Schweizer",
+        "initials": "FE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, David Geffen School of Medicine, University of California, Los Angeles, California; and."
+            },
+            {
+              "affiliation": "Brain Research Institute, David Geffen School of Medicine, University of California, Los Angeles, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoffman LF",
+        "firstName": "Larry F",
+        "lastName": "Hoffman",
+        "initials": "LF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Head & Neck Surgery, David Geffen School of Medicine, University of California, Los Angeles, California; lfh@g.ucla.edu."
+            },
+            {
+              "affiliation": "Brain Research Institute, David Geffen School of Medicine, University of California, Los Angeles, California."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "117",
+    "journalIssueId": 2562607,
+    "dateOfPublication": "2017 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-06-01",
+    "journal": {
+      "title": "Journal of neurophysiology",
+      "medlineAbbreviation": "J Neurophysiol",
+      "issn": "0022-3077",
+      "essn": "1522-1598",
+      "isoabbreviation": "J Neurophysiol",
+      "nlmid": "0375404"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "2163-2178",
+  "abstractText": "Exposure to the microgravity conditions of spaceflight alleviates the load normally imposed by the Earth's gravitational field on the inner ear utricular epithelia. Previous ultrastructural investigations have shown that spaceflight induces an increase in synapse density within hair cells of the rat utricle. However, the utricle exhibits broad physiological heterogeneity across different epithelial regions, and it is unknown whether capabilities for synaptic plasticity generalize to hair cells across its topography. To achieve systematic and broader sampling of the epithelium than was previously conducted, we used immunohistochemistry and volumetric image analyses to quantify synapse distributions across representative utricular regions in specimens from mice exposed to spaceflight (a 15-day mission of the space shuttle Discovery). These measures were compared with similarly sampled Earth-bound controls. Following paraformaldehyde fixation and microdissection, immunohistochemistry was performed on intact specimens to label presynaptic ribbons (anti-CtBP2) and postsynaptic receptor complexes (anti-Shank1A). Synapses were identified as closely apposed pre- and postsynaptic puncta. Epithelia from horizontal semicircular canal cristae served as \"within-specimen\" controls, whereas utricles and cristae from Earth-bound cohorts served as experimental controls. We found that synapse densities decreased in the medial extrastriolae of microgravity specimens compared with experimental controls, whereas they were unchanged in the striolae and horizontal cristae from the two conditions. These data demonstrate that structural plasticity was topographically localized to the utricular region that encodes very low frequency and static changes in linear acceleration, and illuminates the remarkable capabilities of utricular hair cells for synaptic plasticity in adapting to novel gravitational environments.<b>NEW & NOTEWORTHY</b> Spaceflight imposes a radically different sensory environment from that in which the inner ear utricle normally operates. We investigated synaptic modifications in utricles from mice flown aboard a space shuttle mission. Structural synaptic plasticity was detected in the medial extrastriola, a region associated with encoding static head position, as decreased synapse density. These results are remarkably congruent with a recent report of decreased utricular function in astronauts immediately after returning from the International Space Station.",
+  "affiliation": "Department of Head & Neck Surgery, David Geffen School of Medicine, University of California, Los Angeles, California.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX09AL57G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hair Cells, Vestibular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Synapses",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Formaldehyde"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polymers"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Alcohol Oxidoreductases"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA-Binding Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nerve Tissue Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphoproteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fixatives"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Confocal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microdissection"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue Preservation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunohistochemistry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cohort Studies"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neuronal Plasticity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Co-Repressor Proteins"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Plasticity",
+      "Resampling",
+      "Synaptic Ribbon",
+      "Ribeye",
+      "Linear Mixed Effects",
+      "Ctbp2",
+      "Shank1a"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Polymers",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Phosphoproteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Nerve Tissue Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Fixatives",
+        "registryNumber": "0"
+      },
+      {
+        "name": "DNA-Binding Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "SHANK1 protein, mouse",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Alcohol Oxidoreductases",
+        "registryNumber": "EC 1.1.-"
+      },
+      {
+        "name": "Co-Repressor Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Formaldehyde",
+        "registryNumber": "1HG84L3525"
+      },
+      {
+        "name": "paraform",
+        "registryNumber": "Y19UC83H8E"
+      },
+      {
+        "name": "Ctbp2 protein, mouse",
+        "registryNumber": "EC 1.1.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/jn.00240.2016"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5454470"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/jn.00240.2016"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-03-14",
+  "dateOfCreation": "2017-02-24",
+  "firstIndexDate": "2017-02-24",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-12-09",
+  "electronicPublicationDate": "2017-02-22",
+  "firstPublicationDate": "2017-02-22",
+  "embargoDate": "2018-06-01"
+}

@@ -1,0 +1,303 @@
+{
+  "id": "21739498",
+  "source": "MED",
+  "pmid": "21739498",
+  "pmcid": "PMC3190158",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3190158"
+    ]
+  },
+  "doi": "10.1002/pro.686",
+  "title": "The oligomeric state of the truncated mechanosensitive channel of large conductance shows no variance in vivo.",
+  "authorString": "Iscla I, Wray R, Blount P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Iscla I",
+        "firstName": "Irene",
+        "lastName": "Iscla",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8936-430X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, University of Texas Southwestern Medical Center, Dallas, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wray R",
+        "firstName": "Robin",
+        "lastName": "Wray",
+        "initials": "R"
+      },
+      {
+        "fullName": "Blount P",
+        "firstName": "Paul",
+        "lastName": "Blount",
+        "initials": "P"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8936-430X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "20",
+    "journalIssueId": 1857713,
+    "dateOfPublication": "2011 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-09-01",
+    "journal": {
+      "title": "Protein science : a publication of the Protein Society",
+      "medlineAbbreviation": "Protein Sci",
+      "isoabbreviation": "Protein Sci",
+      "nlmid": "9211750",
+      "essn": "1469-896X",
+      "issn": "0961-8368"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "1638-1642",
+  "abstractText": "The mechanosensitive channel of large conductance (MscL) from E. coli serves as an emergency release valve allowing the cell to survive acute osmotic downshock. It is one of the best studied mechanosensitive channels and serves as a paradigm for how a protein can sense and respond to membrane tension. Two MscL crystal structures of the orthologs M. tuberculosis and S. aureus have been solved showing pentameric and tetrameric structures, respectively. Several studies followed to understand whether the discrepancy in their stoichiometry was a species difference or a consequence of the protein manipulation for crystallization. Two independent studies now agree that the full-length S. aureus MscL is actually a pentamer, not tetramer. While detergents appear to play a role in modifying the oligomeric state of the protein, a cytoplasmic helical bundle has also been implicated. Here, we evaluate the role of the C-terminal region of S. aureus MscL in the oligomerization of the channel in native membranes by using an in vivo disulfide-trapping technique. We find that the oligomeric state of S. aureus MscLs with different C-terminal truncations, including the one used to obtain the tetrameric S. aureus MscL crystal structure, are pentamers in vivo. Thus, the C-terminal domain of the S. aureus protein only plays a critical role in the oligomeric state of the SaMscL protein when it is solubilized in detergent.",
+  "affiliation": "Department of Physiology, University of Texas Southwestern Medical Center, Dallas, Texas, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNH08ZTT003N NRA",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM61028",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "I-1420",
+        "agency": "Welch Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM61028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RP100146",
+        "agency": "Cancer Prevention and Research Institute of Texas,",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mycobacterium tuberculosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Staphylococcus aureus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacterial Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Multimerization"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "MscL protein, E coli",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Bacterial Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Escherichia coli Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/pro.686"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3190158"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3190158?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/pro.686"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 26,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2012-04-25",
+  "dateOfCreation": "2011-07-09",
+  "firstIndexDate": "2011-07-09",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2011-07-19",
+  "firstPublicationDate": "2011-07-19"
+}

@@ -1,0 +1,204 @@
+{
+  "id": "25225498",
+  "source": "MED",
+  "pmid": "25225498",
+  "pmcid": "PMC4150462",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4150462"
+    ]
+  },
+  "doi": "10.3389/fpls.2014.00425",
+  "title": "Endoplasmic reticulum-shape and function in stress translation.",
+  "authorString": "Brandizzi F, Frigerio L, Howell SH, Schäfer P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Research Laboratory, Department of Energy, Michigan State University East Lansing, MI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Frigerio L",
+        "firstName": "Lorenzo",
+        "lastName": "Frigerio",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4100-6022"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, University of Warwick Coventry, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Howell SH",
+        "firstName": "Stephen H",
+        "lastName": "Howell",
+        "initials": "SH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Development and Cell Biology, Plant Sciences Institute, Iowa State University Ames, IA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schäfer P",
+        "firstName": "Patrick",
+        "lastName": "Schäfer",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0366-6858"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, University of Warwick Coventry, UK."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0366-6858"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4100-6022"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2120434,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "425",
+  "affiliation": "Plant Research Laboratory, Department of Energy, Michigan State University East Lansing, MI, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "editorial",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BB/M000052/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Programmed cell death",
+      "Cysteine endopeptidase",
+      "Caspases",
+      "ER stress",
+      "Unfolded protein response (UPR)",
+      "Myosins",
+      "Er Associated Degradation (Erad)",
+      "Bzip Transcription Factors",
+      "Er Bodies"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2014.00425"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4150462"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4150462?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-09-16",
+  "dateOfCreation": "2014-09-17",
+  "firstIndexDate": "2014-09-17",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-09-01",
+  "firstPublicationDate": "2014-09-01"
+}

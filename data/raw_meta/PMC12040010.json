@@ -1,0 +1,320 @@
+{
+  "id": "40295272",
+  "source": "MED",
+  "pmid": "40295272",
+  "pmcid": "PMC12040010",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC12040010"
+    ]
+  },
+  "doi": "10.1097/md.0000000000042125",
+  "title": "Cryptococcus albidus meningitis: A case report and literature review.",
+  "authorString": "Wang G, Liu H, Wang X, Li Z.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang G",
+        "firstName": "Genzhu",
+        "lastName": "Wang",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Beijing Electric Power Hospital of State Grid Co. of China, Capital Medical University Electric Teaching Hospital, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu H",
+        "firstName": "Hang",
+        "lastName": "Liu",
+        "initials": "H"
+      },
+      {
+        "fullName": "Wang X",
+        "firstName": "Xiaoying",
+        "lastName": "Wang",
+        "initials": "X"
+      },
+      {
+        "fullName": "Li Z",
+        "firstName": "Zhongdong",
+        "lastName": "Li",
+        "initials": "Z",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0382-3136"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0382-3136"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "104",
+    "journalIssueId": 3934098,
+    "dateOfPublication": "2025 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-04-01",
+    "journal": {
+      "title": "Medicine",
+      "medlineAbbreviation": "Medicine (Baltimore)",
+      "isoabbreviation": "Medicine (Baltimore)",
+      "nlmid": "2985248R",
+      "essn": "1536-5964",
+      "issn": "0304-5412"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "e42125",
+  "abstractText": "<h4>Rationale</h4>Central nervous system (CNS) infections caused by Cryptococcus albidus are rarely reported, but are often associated with high mortality rates. Clinical data on the appropriate use of liposomal-amphotericin B (liposomal-AmB) with cryptococcal meningitis are limited. Here, we report for the first time the efficacious and safe use of the ideal bodyweight to calculate the dose of liposomal-AmB for a severely obese patient with C albidus meningitis. We also review the cases of CNS infection caused by C albidus and its related species.<h4>Patient concerns</h4>A severely obese female patient was admitted to neurosurgical ward with lesions in the intracranial space and accompanying headache. Brain magnetic resonance imaging revealed prominent lesions in the right parietal and left frontal insular region. After glioma resection, C albidus was isolated from her cerebrospinal fluid samples.<h4>Diagnoses, interventions, and outcomes</h4>She diagnosed histopathologically with a Cryptococcus species infection. The culture from her cerebrospinal fluid sample showed the growth of yeast-like colonies, which were identified as C albidus with mass spectrometry. She was treated with liposomal-AmB (50 mg day-1 intravenously) plus 5-fluorocytosine (10 g day-1 orally in 4 divided doses) for 6 weeks. The patient was asymptomatic at the time of discharge.<h4>Lessons</h4>CNS infections of C albidus were uncommon. Using ideal bodyweight to calculate the dose of liposomal-AmB should be considered for severely obese patients with C albidus meningitis.",
+  "affiliation": "Beijing Electric Power Hospital of State Grid Co. of China, Capital Medical University Electric Teaching Hospital, Beijing, China.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Review",
+      "Journal Article",
+      "Case Reports"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2022001",
+        "agency": "Beijing Electric Power Hospital Doctoral Fund Project",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cryptococcus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Meningitis, Cryptococcal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CO",
+              "qualifierName": "complications",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DI",
+              "qualifierName": "diagnosis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DT",
+              "qualifierName": "drug therapy",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CO",
+              "qualifierName": "complications",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Amphotericin B",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Flucytosine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Antifungal Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Magnetic Resonance Imaging"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Review",
+      "Case Report",
+      "Cryptococcal Meningitis",
+      "Central Nervous System Infection",
+      "Liposomal-amphotericin B",
+      null
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antifungal Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "liposomal amphotericin B",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Amphotericin B",
+        "registryNumber": "7XU7A7DROE"
+      },
+      {
+        "name": "Flucytosine",
+        "registryNumber": "D83282DT06"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1097/md.0000000000042125"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1097/MD.0000000000042125"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12040010"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12040010?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-29",
+  "dateOfCreation": "2025-04-28",
+  "firstIndexDate": "2025-04-29",
+  "fullTextReceivedDate": "2025-05-02",
+  "dateOfRevision": "2025-09-04",
+  "firstPublicationDate": "2025-04-01"
+}

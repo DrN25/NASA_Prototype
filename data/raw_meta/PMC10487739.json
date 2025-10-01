@@ -1,0 +1,355 @@
+{
+  "id": "37686374",
+  "source": "MED",
+  "pmid": "37686374",
+  "pmcid": "PMC10487739",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10487739"
+    ]
+  },
+  "doi": "10.3390/ijms241713569",
+  "title": "Spaceflight-Induced Gene Expression Profiles in the Mouse Brain Are Attenuated by Treatment with the Antioxidant BuOE.",
+  "authorString": "Kremsky I, Ali S, Stanbouly S, Holley J, Justinen S, Pecaut M, Crapo J, Mao X.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kremsky I",
+        "firstName": "Isaac",
+        "lastName": "Kremsky",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            },
+            {
+              "affiliation": "Center for Genomics, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ali S",
+        "firstName": "Samir",
+        "lastName": "Ali",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stanbouly S",
+        "firstName": "Seta",
+        "lastName": "Stanbouly",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4297-0078"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Holley J",
+        "firstName": "Jacob",
+        "lastName": "Holley",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0484-904X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Justinen S",
+        "firstName": "Stephen",
+        "lastName": "Justinen",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut M",
+        "firstName": "Michael",
+        "lastName": "Pecaut",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crapo J",
+        "firstName": "James",
+        "lastName": "Crapo",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Division of Pulmonary, Critical Care & Sleep Medicine, National Jewish Health, University of Colorado Denver, Denver, CO 80206, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao X",
+        "firstName": "Xiaowen",
+        "lastName": "Mao",
+        "initials": "X",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0484-904X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4297-0078"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "24",
+    "journalIssueId": 3630662,
+    "dateOfPublication": "2023 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-09-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "13569",
+  "abstractText": "The demands of deep space pose a health risk to the central nervous system that has long been a concern when sending humans to space. While little is known about how spaceflight affects transcription spatially in the brain, a greater understanding of this process has the potential to aid strategies that mitigate the effects of spaceflight on the brain. Therefore, we performed GeoMx Digital Spatial Profiling of mouse brains subjected to either spaceflight or grounded controls. Four brain regions were selected: Cortex, Frontal Cortex, Corunu Ammonis I, and Dentate Gyrus. Antioxidants have emerged as a potential means of attenuating the effects of spaceflight, so we treated a subset of the mice with a superoxide dismutase mimic, MnTnBuOE-2-PyP 5+ (BuOE). Our analysis revealed hundreds of differentially expressed genes due to spaceflight in each of the four brain regions. Both common and region-specific transcriptomic responses were observed. Metabolic pathways and pathways sensitive to oxidative stress were enriched in the four brain regions due to spaceflight. These findings enhance our understanding of brain regional variation in susceptibility to spaceflight conditions. BuOE reduced the transcriptomic effects of spaceflight at a large number of genes, suggesting that this compound may attenuate oxidative stress-induced brain damage caused by the spaceflight environment.",
+  "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "LLU Department of Basic Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0310",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB41G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB41G",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brain",
+      "Gene Expression",
+      "Spaceflight",
+      "regional difference",
+      "Digital Spatial Profiling"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/24/17/13569/pdf?version=1693557312"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms241713569"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10487739"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10487739?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-09-11",
+  "dateOfCreation": "2023-09-09",
+  "firstIndexDate": "2023-09-10",
+  "fullTextReceivedDate": "2023-09-11",
+  "dateOfRevision": "2023-09-11",
+  "electronicPublicationDate": "2023-09-01",
+  "firstPublicationDate": "2023-09-01"
+}

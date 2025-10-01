@@ -1,0 +1,389 @@
+{
+  "id": "32312311",
+  "source": "MED",
+  "pmid": "32312311",
+  "pmcid": "PMC7171750",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7171750"
+    ]
+  },
+  "doi": "10.1186/s40168-020-00830-z",
+  "title": "The influence of spaceflight on the astronaut salivary microbiome and the search for a microbiome biomarker for viral reactivation.",
+  "authorString": "Urbaniak C, Lorenzi H, Thissen J, Jaing C, Crucian B, Sams C, Pierson D, Venkateswaran K, Mehta S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lorenzi H",
+        "firstName": "Hernan",
+        "lastName": "Lorenzi",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Infectious Diseases, J. Craig Venter Institute, Rockville, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thissen J",
+        "firstName": "James",
+        "lastName": "Thissen",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4693-5886"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9933-3005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian B",
+        "firstName": "Brian",
+        "lastName": "Crucian",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sams C",
+        "firstName": "Clarence",
+        "lastName": "Sams",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pierson D",
+        "firstName": "Duane",
+        "lastName": "Pierson",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mehta S",
+        "firstName": "Satish",
+        "lastName": "Mehta",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9933-3005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4693-5886"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "8",
+    "journalIssueId": 2931184,
+    "dateOfPublication": "2020 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-04-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147",
+      "essn": "2049-2618",
+      "issn": "2049-2618"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "56",
+  "abstractText": "<h4>Background</h4>Spaceflight impacts astronauts in many ways but little is known on how spaceflight affects the salivary microbiome and the consequences of these changes on astronaut health, such as viral reactivation. In order to understand this, the salivary microbiome was analyzed with 16S rRNA gene amplicon sequencing, and saliva viral titers were analyzed with quantitative polymerase chain reaction (qPCR) with primers specific for Epstein-Barr virus (EBV), herpes simplex virus (HSV), and varicella zoster virus (VZV) from 10 astronauts pre-flight, in-flight, and post-flight.<h4>Results</h4>Streptococcus was the most abundant organism in the saliva, making up 8% of the total organisms detected, and their diversity decreased during spaceflight. Other organisms that had statistically significant changes were Proteobacteria and Fusobacteria which increased during flight and Actinobacteria which decreased during flight. At the genus level, Catonella, Megasphera, and Actinobacillus were absent in more than half of saliva samples collected pre-flight but were then detected during flight. In those subjects that already had these genera pre-flight, their relative abundances increased during flight. Correlation analyses between the microbiome and viral titers revealed a positive correlation with Gracilibacteria, Absconditabacteria, and Abiotrophia and a negative correlation between Oribacterium, Veillonella, and Haemophilus. There was also a significant positive correlation between microbiome richness and EBV viral titers.<h4>Conclusions</h4>This is the first study to look at how the salivary microbiome changes as a result of spaceflight and the search for bacterial biomarkers for viral reactivation. Further studies examining the role of specific organisms that were shown to be correlative and predictive in viral reactivation, a serious problem in astronauts during spaceflight, could lead to mitigation strategies to help prevent disease during both short and long duration space missions. Video abstract.",
+  "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "SMO-105",
+        "agency": "Johnson Space Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "Jet Propulsion Laboratory",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AB02G",
+        "agency": "Johnson Space Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Saliva",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viruses",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viral Load"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Virus Activation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Spaceflight",
+      "Viral Reactivation",
+      "International Space Station",
+      "Salivary Microbiome",
+      "Astronaut Microbiome"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-020-00830-z"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7171750"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7171750?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 37,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-02-04",
+  "dateOfCreation": "2020-04-22",
+  "firstIndexDate": "2020-04-24",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-02-04",
+  "electronicPublicationDate": "2020-04-20",
+  "firstPublicationDate": "2020-04-20"
+}

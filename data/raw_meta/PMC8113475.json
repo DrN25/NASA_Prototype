@@ -1,0 +1,248 @@
+{
+  "id": "33976230",
+  "source": "MED",
+  "pmid": "33976230",
+  "pmcid": "PMC8113475",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8113475"
+    ]
+  },
+  "doi": "10.1038/s41526-021-00143-x",
+  "title": "Rad-Bio-App: a discovery environment for biologists to explore spaceflight-related radiation exposures.",
+  "authorString": "Barker R, Costes SV, Miller J, Gebre SG, Lombardino J, Gilroy S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Barker R",
+        "firstName": "Richard",
+        "lastName": "Barker",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5681-9857"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI, USA. dr.richard.barker@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller J",
+        "firstName": "Jack",
+        "lastName": "Miller",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, CA, USA."
+            },
+            {
+              "affiliation": "Wyle Labs, NASA Ames Research Center, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gebre SG",
+        "firstName": "Samrawit G",
+        "lastName": "Gebre",
+        "initials": "SG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wyle Labs, NASA Ames Research Center, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lombardino J",
+        "firstName": "Jonathan",
+        "lastName": "Lombardino",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6921-909X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microbiology Doctoral Training Program, University of Wisconsin-Madison, Microbial Sciences Building, Madison, WI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI, USA. sgilroy@wisc.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5681-9857"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6921-909X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3168815,
+    "dateOfPublication": "2021 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-05-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "15",
+  "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI, USA. dr.richard.barker@gmail.com.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "GeneLab Project at NASA Ames Research Center, through NASA’s Space Biology Program in the Division of Space Life and Physical Sciences Research and Applications",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0132",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0132",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "86NM0018D000",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "86NM0018D000",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-021-00143-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8113475"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8113475?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-05-12",
+  "firstIndexDate": "2021-05-13",
+  "fullTextReceivedDate": "2021-05-14",
+  "dateOfRevision": "2021-05-15",
+  "electronicPublicationDate": "2021-05-11",
+  "firstPublicationDate": "2021-05-11"
+}

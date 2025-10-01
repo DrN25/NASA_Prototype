@@ -1,0 +1,737 @@
+{
+  "id": "30635418",
+  "source": "MED",
+  "pmid": "30635418",
+  "pmcid": "PMC6386654",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6386654"
+    ]
+  },
+  "doi": "10.1073/pnas.1817322116",
+  "title": "Symbiotic organs shaped by distinct modes of genome evolution in cephalopods.",
+  "authorString": "Belcaid M, Casaburi G, McAnulty SJ, Schmidbaur H, Suria AM, Moriano-Gutierrez S, Pankey MS, Oakley TH, Kremer N, Koch EJ, Collins AJ, Nguyen H, Lek S, Goncharenko-Foster I, Minx P, Sodergren E, Weinstock G, Rokhsar DS, McFall-Ngai M, Simakov O, Foster JS, Nyholm SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Belcaid M",
+        "firstName": "Mahdi",
+        "lastName": "Belcaid",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Casaburi G",
+        "firstName": "Giorgio",
+        "lastName": "Casaburi",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL 32953."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McAnulty SJ",
+        "firstName": "Sarah J",
+        "lastName": "McAnulty",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 06269."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schmidbaur H",
+        "firstName": "Hannah",
+        "lastName": "Schmidbaur",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0099-7491"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Evolution and Development, University of Vienna, 1090 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Suria AM",
+        "firstName": "Andrea M",
+        "lastName": "Suria",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8800-8717"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 06269."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moriano-Gutierrez S",
+        "firstName": "Silvia",
+        "lastName": "Moriano-Gutierrez",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5901-4920"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pankey MS",
+        "firstName": "M Sabrina",
+        "lastName": "Pankey",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7061-9613"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ecology, Evolution, and Marine Biology Department, University of California, Santa Barbara, CA 93106."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Oakley TH",
+        "firstName": "Todd H",
+        "lastName": "Oakley",
+        "initials": "TH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4478-915X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ecology, Evolution, and Marine Biology Department, University of California, Santa Barbara, CA 93106."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kremer N",
+        "firstName": "Natacha",
+        "lastName": "Kremer",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratoire de Biométrie et Biologie Evolutive, Université de Lyon, Claude Bernard University Lyon 1, CNRS, UMR 5558, 69100 Villeurbanne, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koch EJ",
+        "firstName": "Eric J",
+        "lastName": "Koch",
+        "initials": "EJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Collins AJ",
+        "firstName": "Andrew J",
+        "lastName": "Collins",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1813-5523"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 06269."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nguyen H",
+        "firstName": "Hoan",
+        "lastName": "Nguyen",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jackson Laboratory for Genomic Medicine, Farmington, CT 06032."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lek S",
+        "firstName": "Sai",
+        "lastName": "Lek",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jackson Laboratory for Genomic Medicine, Farmington, CT 06032."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goncharenko-Foster I",
+        "firstName": "Irina",
+        "lastName": "Goncharenko-Foster",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL 32953."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Minx P",
+        "firstName": "Patrick",
+        "lastName": "Minx",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McDonnell Genome Institute, Washington University, St. Louis, MO 63108."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sodergren E",
+        "firstName": "Erica",
+        "lastName": "Sodergren",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jackson Laboratory for Genomic Medicine, Farmington, CT 06032."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weinstock G",
+        "firstName": "George",
+        "lastName": "Weinstock",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jackson Laboratory for Genomic Medicine, Farmington, CT 06032."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rokhsar DS",
+        "firstName": "Daniel S",
+        "lastName": "Rokhsar",
+        "initials": "DS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8704-2224"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Genetics Unit, Okinawa Institute of Science and Technology, Okinawa 904-0495, Japan."
+            },
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of California, Berkeley, CA 94720."
+            },
+            {
+              "affiliation": "Department of Energy, Joint Genome Institute, Walnut Creek, CA 94598."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McFall-Ngai M",
+        "firstName": "Margaret",
+        "lastName": "McFall-Ngai",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simakov O",
+        "firstName": "Oleg",
+        "lastName": "Simakov",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3585-4511"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Evolution and Development, University of Vienna, 1090 Vienna, Austria; oleg.simakov@univie.ac.at jfoster@ufl.edu spencer.nyholm@uconn.edu."
+            },
+            {
+              "affiliation": "Molecular Genetics Unit, Okinawa Institute of Science and Technology, Okinawa 904-0495, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foster JS",
+        "firstName": "Jamie S",
+        "lastName": "Foster",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8603-4006"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL 32953; oleg.simakov@univie.ac.at jfoster@ufl.edu spencer.nyholm@uconn.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nyholm SV",
+        "firstName": "Spencer V",
+        "lastName": "Nyholm",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5597-1945"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT 06269; oleg.simakov@univie.ac.at jfoster@ufl.edu spencer.nyholm@uconn.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5597-1945"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8603-4006"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8800-8717"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0099-7491"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1813-5523"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3585-4511"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4478-915X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5901-4920"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7061-9613"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8704-2224"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "116",
+    "journalIssueId": 2784550,
+    "dateOfPublication": "2019 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-02-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876",
+      "essn": "1091-6490",
+      "issn": "0027-8424"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "3030-3035",
+  "abstractText": "Microbes have been critical drivers of evolutionary innovation in animals. To understand the processes that influence the origin of specialized symbiotic organs, we report the sequencing and analysis of the genome of <i>Euprymna scolopes</i>, a model cephalopod with richly characterized host-microbe interactions. We identified large-scale genomic reorganization shared between <i>E. scolopes</i> and <i>Octopus bimaculoides</i> and posit that this reorganization has contributed to the evolution of cephalopod complexity. To reveal genomic signatures of host-symbiont interactions, we focused on two specialized organs of <i>E. scolopes</i>: the light organ, which harbors a monoculture of <i>Vibrio fischeri</i>, and the accessory nidamental gland (ANG), a reproductive organ containing a bacterial consortium. Our findings suggest that the two symbiotic organs within <i>E. scolopes</i> originated by different evolutionary mechanisms. Transcripts expressed in these microbe-associated tissues displayed their own unique signatures in both coding sequences and the surrounding regulatory regions. Compared with other tissues, the light organ showed an abundance of genes associated with immunity and mediating light, whereas the ANG was enriched in orphan genes known only from <i>E. scolopes</i> Together, these analyses provide evidence for different patterns of genomic evolution of symbiotic organs within a single host.",
+  "affiliation": "Pacific Biosciences Research Center, University of Hawaii, Honolulu, HI 96822.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AM44G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI050661",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 OD011024",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "none",
+        "agency": "University of Wisconsin-Madison",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOS 1557914",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P 30686",
+        "agency": "Austrian Science Fund FWF",
+        "acronym": "FWF_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "none",
+        "agency": "University of Connecticut",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-OD11024",
+        "agency": "HHS | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30686-B29",
+        "agency": "Austrian Science Fund FWF",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-AI50661",
+        "agency": "HHS | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "none",
+        "agency": "Okinawa Institute of Science and Technology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Symbiosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cephalopoda",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Octopodiformes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Decapodiformes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aliivibrio fischeri",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Host Microbial Interactions",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Evolution",
+      "Symbiosis",
+      "Genomics",
+      "Cephalopods",
+      "Transcriptomics"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.pnas.org/content/pnas/116/8/3030.full.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1817322116"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6386654"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6386654?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "30674665",
+        "source": "MED",
+        "reference": "Proc Natl Acad Sci U S A. 2019 Feb 19;116(8):2799-2801. doi: 10.1073/pnas.1822166116.",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 105,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2019-05-03",
+  "dateOfCreation": "2019-01-13",
+  "firstIndexDate": "2019-01-13",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2019-01-11",
+  "firstPublicationDate": "2019-01-11"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "28034853",
+  "source": "MED",
+  "pmid": "28034853",
+  "pmcid": "PMC5201052",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5201052"
+    ]
+  },
+  "doi": "10.1128/genomea.01263-16",
+  "title": "Draft Genome Sequences of Biosafety Level 2 Opportunistic Pathogens Isolated from the Environmental Surfaces of the International Space Station.",
+  "authorString": "Checinska Sielaff A, Singh NK, Allen JE, Thissen J, Jaing C, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Checinska Sielaff A",
+        "firstName": "Aleksandra",
+        "lastName": "Checinska Sielaff",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen JE",
+        "firstName": "Jonathan E",
+        "lastName": "Allen",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4359-8263"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thissen J",
+        "firstName": "James",
+        "lastName": "Thissen",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4693-5886"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9933-3005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9933-3005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4359-8263"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4693-5886"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "4",
+    "journalIssueId": 2498558,
+    "dateOfPublication": "2016 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-12-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808",
+      "essn": "2169-8287",
+      "issn": "2169-8287"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "e01263-16",
+  "abstractText": "The draft genome sequences of 20 biosafety level 2 (BSL-2) opportunistic pathogens isolated from the environmental surfaces of the International Space Station (ISS) were presented. These genomic sequences will help in understanding the influence of microgravity on the pathogenicity and virulence of these strains when compared with Earth strains.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AJ29G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "19-12829-27",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.01263-16"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5201052"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5201052?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 18,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2016-12-31",
+  "firstIndexDate": "2017-01-01",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2016-12-29",
+  "firstPublicationDate": "2016-12-29"
+}

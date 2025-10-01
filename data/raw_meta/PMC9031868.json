@@ -1,0 +1,205 @@
+{
+  "id": "35454986",
+  "source": "MED",
+  "pmid": "35454986",
+  "pmcid": "PMC9031868",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9031868"
+    ]
+  },
+  "doi": "10.3390/life12040495",
+  "title": "Understanding the Complexities and Changes of the Astronaut Microbiome for Successful Long-Duration Space Missions.",
+  "authorString": "Tesei D, Jewczynko A, Lynch AM, Urbaniak C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tesei D",
+        "firstName": "Donatella",
+        "lastName": "Tesei",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3247-066X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biotechnology, University of Natural Resources and Life Sciences, 1190 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jewczynko A",
+        "firstName": "Anna",
+        "lastName": "Jewczynko",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1951-3415"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Waterloo, Waterloo, ON N2L 3G1, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lynch AM",
+        "firstName": "Anne M",
+        "lastName": "Lynch",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pulmonary Medicine, The University of Texas MD Anderson Cancer Center, Houston, TX 77030, USA."
+            },
+            {
+              "affiliation": "Graduate Program in Developmental Biology, Baylor College of Medicine, Houston, TX 77030, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "ZIN Technologies Inc., Middleburg Heights, OH 44130, USA."
+            },
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3247-066X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1951-3415"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "12",
+    "journalIssueId": 3346916,
+    "dateOfPublication": "2022 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-03-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "495",
+  "abstractText": "During space missions, astronauts are faced with a variety of challenges that are unique to spaceflight and that have been known to cause physiological changes in humans over a period of time. Several of these changes occur at the microbiome level, a complex ensemble of microbial communities residing in various anatomic sites of the human body, with a pivotal role in regulating the health and behavior of the host. The microbiome is essential for day-to-day physiological activities, and alterations in microbiome composition and function have been linked to various human diseases. For these reasons, understanding the impact of spaceflight and space conditions on the microbiome of astronauts is important to assess significant health risks that can emerge during long-term missions and to develop countermeasures. Here, we review various conditions that are caused by long-term space exploration and discuss the role of the microbiome in promoting or ameliorating these conditions, as well as space-related factors that impact microbiome composition. The topics explored pertain to microgravity, radiation, immunity, bone health, cognitive function, gender differences and pharmacomicrobiomics. Connections are made between the trifecta of spaceflight, the host and the microbiome, and the significance of these interactions for successful long-term space missions.",
+  "affiliation": "Department of Biotechnology, University of Natural Resources and Life Sciences, 1190 Vienna, Austria.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "F31 HL165914",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC21K0320",
+        "agency": "NASA 2020 Space Biology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Spaceflight",
+      "Microbiome",
+      "Astronaut",
+      "Human Exploration"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12040495"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9031868"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9031868?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 22,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-04-23",
+  "firstIndexDate": "2022-04-24",
+  "fullTextReceivedDate": "2022-04-27",
+  "dateOfRevision": "2023-07-14",
+  "electronicPublicationDate": "2022-03-28",
+  "firstPublicationDate": "2022-03-28"
+}

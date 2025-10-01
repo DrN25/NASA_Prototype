@@ -1,0 +1,440 @@
+{
+  "id": "25587034",
+  "source": "MED",
+  "pmid": "25587034",
+  "pmcid": "PMC4349987",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4349987"
+    ]
+  },
+  "doi": "10.1074/mcp.m114.042697",
+  "title": "Proteomic study of microsomal proteins reveals a key role for Arabidopsis annexin 1 in mediating heat stress-induced increase in intracellular calcium levels.",
+  "authorString": "Wang X, Ma X, Wang H, Li B, Clark G, Guo Y, Roux S, Sun D, Tang W.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang X",
+        "firstName": "Xu",
+        "lastName": "Wang",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ma X",
+        "firstName": "Xiaolong",
+        "lastName": "Ma",
+        "initials": "X",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4457-1951"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang H",
+        "firstName": "Hui",
+        "lastName": "Wang",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li B",
+        "firstName": "Bingjie",
+        "lastName": "Li",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clark G",
+        "firstName": "Greg",
+        "lastName": "Clark",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "§Department of Molecular Biosciences, University of Texas, Austin, Texas 78712."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guo Y",
+        "firstName": "Yi",
+        "lastName": "Guo",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roux S",
+        "firstName": "Stan",
+        "lastName": "Roux",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "§Department of Molecular Biosciences, University of Texas, Austin, Texas 78712."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun D",
+        "firstName": "Daye",
+        "lastName": "Sun",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tang W",
+        "firstName": "Wenqiang",
+        "lastName": "Tang",
+        "initials": "W",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2972-5748"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China, tangwq@mail.hebtu.edu.cn."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0272-0015"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2972-5748"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4457-1951"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "14",
+    "journalIssueId": 2260314,
+    "dateOfPublication": "2015 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-03-01",
+    "journal": {
+      "title": "Molecular & cellular proteomics : MCP",
+      "medlineAbbreviation": "Mol Cell Proteomics",
+      "isoabbreviation": "Mol Cell Proteomics",
+      "nlmid": "101125647",
+      "essn": "1535-9484",
+      "issn": "1535-9476"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "686-694",
+  "abstractText": "To understand the early signaling steps in the response of plant cells to increased environmental temperature, 2-D difference gel electrophoresis was used to study the proteins in microsomes of Arabidopsis seedlings that are regulated early during heat stress. Using mass spectrometry, 19 microsomal proteins that showed an altered expression level within 5 min after heat treatment were identified. Among these proteins, annexin 1 (AtANN1) was one of those up-regulated rapidly after heat-shock treatment. Functional studies show loss-of-function mutants for AtANN1 and its close homolog AtANN2 were more sensitive to heat-shock treatment, whereas plants overexpressing AtANN1 showed more resistance to this treatment. Correspondingly, the heat-induced expression of heat-shock proteins and heat-shock factors is inhibited in ann1/ann2 double mutant, and the heat-activated increase in cytoplasmic calcium concentration ([Ca(2+)]cyt) is greatly impaired in the ann1 mutant and almost undetectable in ann1/ann2 double mutant. Taken together these results suggest that AtANN1 is important in regulating the heat-induced increase in [Ca(2+)]cyt and in the response of Arabidopsis seedlings to heat stress.",
+  "affiliation": "From the ‡Key Laboratory of Molecular and Cellular Biology of Ministry of Education, Hebei Collaboration Innovation Center for Cell Signaling, Hebei Key Laboratory of Molecular and Cellular Biology, College of Life Science, Hebei Normal University, Shijiazhuang, Hebei 050024, China.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytoplasm",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microsomes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Annexins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Annexin A2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Up-Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heat-Shock Response"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hot Temperature"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Annexins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Annexin A2",
+        "registryNumber": "0"
+      },
+      {
+        "name": "annexin 1, Arabidopsis",
+        "registryNumber": "EC 1.11.1-"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1074/mcp.M114.042697"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4349987"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4349987?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1074/mcp.m114.042697"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 49,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-12-03",
+  "dateOfCreation": "2015-01-15",
+  "firstIndexDate": "2015-01-15",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2022-03-16",
+  "electronicPublicationDate": "2015-01-13",
+  "firstPublicationDate": "2015-01-13"
+}

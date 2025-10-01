@@ -1,0 +1,380 @@
+{
+  "id": "20808807",
+  "source": "MED",
+  "pmid": "20808807",
+  "pmcid": "PMC2925951",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2925951"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0012348",
+  "title": "Growth performance and root transcriptome remodeling of Arabidopsis in response to Mars-like levels of magnesium sulfate.",
+  "authorString": "Visscher AM, Paul AL, Kirst M, Guy CL, Schuerger AC, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Visscher AM",
+        "firstName": "Anne M",
+        "lastName": "Visscher",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, Florida, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        }
+      },
+      {
+        "fullName": "Kirst M",
+        "firstName": "Matias",
+        "lastName": "Kirst",
+        "initials": "M"
+      },
+      {
+        "fullName": "Guy CL",
+        "firstName": "Charles L",
+        "lastName": "Guy",
+        "initials": "CL"
+      },
+      {
+        "fullName": "Schuerger AC",
+        "firstName": "Andrew C",
+        "lastName": "Schuerger",
+        "initials": "AC"
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "related_data",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "5",
+    "journalIssueId": 2468633,
+    "dateOfPublication": "2010 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-08-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "issn": "1932-6203",
+      "essn": "1932-6203",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "e12348",
+  "abstractText": "<h4>Background</h4>Martian regolith (unconsolidated surface material) is a potential medium for plant growth in bioregenerative life support systems during manned missions on Mars. However, hydrated magnesium sulfate mineral levels in the regolith of Mars can reach as high as 10 wt%, and would be expected to be highly inhibitory to plant growth.<h4>Methodology and principal findings</h4>Disabling ion transporters AtMRS2-10 and AtSULTR1;2, which are plasma membrane localized in peripheral root cells, is not an effective way to confer tolerance to magnesium sulfate soils. Arabidopsis mrs2-10 and sel1-10 knockout lines do not mitigate the growth inhibiting impacts of high MgSO(4).7H(2)O concentrations observed with wildtype plants. A global approach was used to identify novel genes with potential to enhance tolerance to high MgSO(4).7H(2)O (magnesium sulfate) stress. The early Arabidopsis root transcriptome response to elevated concentrations of magnesium sulfate was characterized in Col-0, and also between Col-0 and the mutant line cax1-1, which was confirmed to be relatively tolerant of high levels of MgSO(4).7H(2)O in soil solution. Differentially expressed genes in Col-0 treated for 45 min. encode enzymes primarily involved in hormone metabolism, transcription factors, calcium-binding proteins, kinases, cell wall related proteins and membrane-based transporters. Over 200 genes encoding transporters were differentially expressed in Col-0 up to 180 min. of exposure, and one of the first down-regulated genes was CAX1. The importance of this early response in wildtype Arabidopsis is exemplified in the fact that only four transcripts were differentially expressed between Col-0 and cax1-1 at 180 min. after initiation of treatment.<h4>Conclusions/significance</h4>The results provide a solid basis for the understanding of the metabolic response of plants to elevated magnesium sulfate soils; it is the first transcriptome analysis of plants in this environment. The results foster the development of Mars soil-compatible plants by showing that cax1 mutants exhibit partial tolerance to magnesium sulfate, and by elucidating a small subset (500 vs. >10,000) of candidate genes for mutation or metabolic engineering that will enhance tolerance to magnesium sulfate soils.",
+  "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, Florida, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Magnesium Sulfate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Transport Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antiporters",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cation Transport Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extraterrestrial Environment",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Drug"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mars"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Magnesium Sulfate",
+        "registryNumber": "7487-88-9"
+      },
+      {
+        "name": "Membrane Transport Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cation Transport Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antiporters",
+        "registryNumber": "0"
+      },
+      {
+        "name": "calcium-hydrogen antiporters",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0012348"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2925951"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2925951?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 31,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "ARXPR",
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go"
+    ]
+  },
+  "dateOfCompletion": "2010-11-04",
+  "dateOfCreation": "2010-09-03",
+  "firstIndexDate": "2010-11-05",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-08-23",
+  "firstPublicationDate": "2010-08-23"
+}

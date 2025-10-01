@@ -1,0 +1,378 @@
+{
+  "id": "29320559",
+  "source": "MED",
+  "pmid": "29320559",
+  "pmcid": "PMC5761896",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5761896"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0190982",
+  "title": "Characterization of the naive murine antibody repertoire using unamplified high-throughput sequencing.",
+  "authorString": "Rettig TA, Ward C, Bye BA, Pecaut MJ, Chapes SK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rettig TA",
+        "firstName": "Trisha A",
+        "lastName": "Rettig",
+        "initials": "TA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7434-9182"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, Kansas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ward C",
+        "firstName": "Claire",
+        "lastName": "Ward",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1486-4403"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, Kansas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bye BA",
+        "firstName": "Bailey A",
+        "lastName": "Bye",
+        "initials": "BA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, Kansas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences, Loma Linda University, Loma Linda, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, Kansas, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7434-9182"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1486-4403"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "13",
+    "journalIssueId": 2633893,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e0190982",
+  "abstractText": "Antibody specificity and diversity are generated through the enzymatic splicing of genomic gene segments within each B cell. Antibodies are heterodimers of heavy- and light-chains encoded on separate loci. We studied the antibody repertoire from pooled, splenic tissue of unimmunized, adult female C57BL/6J mice, using high-throughput sequencing (HTS) without amplification of antibody transcripts. We recovered over 90,000 heavy-chain and over 135,000 light-chain immunoglobulin sequences. Individual V-, D-, and J-gene segment usage was uniform among the three mouse pools, particularly in highly abundant gene segments, with low frequency V-gene segments not being detected in all pools. Despite the similar usage of individual gene segments, the repertoire of individual B-cell CDR3 amino acid sequences in each mouse pool was highly varied, affirming the combinatorial diversity in the B-cell pool that has been previously demonstrated. There also was some skewing in the V-gene segments that were detected depending on chromosomal location. This study presents a unique, non-primer biased glimpse of the conventionally housed, unimmunized antibody repertoire of the C57BL6/J mouse.",
+  "affiliation": "Division of Biology, Kansas State University, Manhattan, Kansas, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P20 RR016475",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB45G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "Kansas State University (US)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM103418 ",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM103418",
+        "agency": "Foundation for the National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "Kansas State University College of Veterinary Medicine",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AN34G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "B-Lymphocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunoglobulin Variable Region",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antibody Diversity"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Antibody Specificity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunoglobulin Heavy Chains",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunoglobulin Light Chains",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "High-Throughput Nucleotide Sequencing",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Immunoglobulin Variable Region",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Immunoglobulin Heavy Chains",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Immunoglobulin Light Chains",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0190982"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5761896"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5761896?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 33,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-02-12",
+  "dateOfCreation": "2018-01-11",
+  "firstIndexDate": "2018-01-11",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2019-06-10",
+  "electronicPublicationDate": "2018-01-10",
+  "firstPublicationDate": "2018-01-10"
+}

@@ -1,0 +1,246 @@
+{
+  "id": "33505359",
+  "source": "MED",
+  "pmid": "33505359",
+  "pmcid": "PMC7829349",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7829349"
+    ]
+  },
+  "doi": "10.3389/fmicb.2020.515319",
+  "title": "Genomic and Functional Characterization of &lt;i&gt;Enterococcus faecalis&lt;/i&gt; Isolates Recovered From the International Space Station and Their Potential for Pathogenicity.",
+  "authorString": "Bryan NC, Lebreton F, Gilmore M, Ruvkun G, Zuber MT, Carr CE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Bryan NC",
+        "firstName": "Noelle C",
+        "lastName": "Bryan",
+        "initials": "NC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lebreton F",
+        "firstName": "Francois",
+        "lastName": "Lebreton",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ophthalmology, Massachusetts Eye and Ear Infirmary, Boston, MA, United States."
+            },
+            {
+              "affiliation": "Walter Reed Army Institute of Research, Silver Spring, MD, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilmore M",
+        "firstName": "Michael",
+        "lastName": "Gilmore",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ophthalmology, Massachusetts Eye and Ear Infirmary, Boston, MA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ruvkun G",
+        "firstName": "Gary",
+        "lastName": "Ruvkun",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology, Massachusetts General Hospital, Boston, MA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zuber MT",
+        "firstName": "Maria T",
+        "lastName": "Zuber",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carr CE",
+        "firstName": "Christopher E",
+        "lastName": "Carr",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7946-5622"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, United States."
+            },
+            {
+              "affiliation": "Department of Molecular Biology, Massachusetts General Hospital, Boston, MA, United States."
+            },
+            {
+              "affiliation": "Georgia Institute of Technology, Atlanta, GA, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7946-5622"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2907387,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977",
+      "essn": "1664-302X",
+      "issn": "1664-302X"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "515319",
+  "abstractText": "<i>Enterococcus faecalis</i> is a multidrug resistant, opportunistic human pathogen and a leading cause of hospital acquired infections. Recently, isolates have been recovered from the air and surfaces onboard the International Space Station (ISS). Pangenomic and functional analyses were carried out to assess their potential impact on astronaut health. Genomes of each ISS isolate, and both clinical and commensal reference strains, were evaluated for their core and unique gene content, acquired antibiotic resistance genes, phage, plasmid content, and virulence traits. In order to determine their potential survival when outside of the human host, isolates were also challenged with three weeks of desiccation at 30% relative humidity. Finally, pathogenicity of the ISS strains was evaluated in the model organism <i>Caenorhabditis elegans.</i> At the culmination of this study, there were no defining signatures that separated known pathogenic strains from the more commensal phenotypes using the currently available resources. As a result, the current reliance on database information alone must be shifted to experimentally evaluated genotypic and phenotypic characteristics of clinically relevant microorganisms.",
+  "affiliation": "Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AF85G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0688",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0688",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Desiccation tolerance",
+      "Pathogenicity",
+      "Antibiotic Resistance",
+      "Enterococcus faecalis",
+      "Pangenome",
+      "International Space Station (Iss)"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.515319/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2020.515319"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7829349"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7829349?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 12,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "biosample"
+    ]
+  },
+  "dateOfCreation": "2021-01-28",
+  "firstIndexDate": "2021-01-29",
+  "fullTextReceivedDate": "2021-01-27",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2021-01-11",
+  "firstPublicationDate": "2021-01-11"
+}

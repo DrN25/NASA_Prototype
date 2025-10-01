@@ -1,0 +1,181 @@
+{
+  "id": "22934100",
+  "source": "MED",
+  "pmid": "22934100",
+  "pmcid": "PMC3422896",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3422896"
+    ]
+  },
+  "doi": "10.3389/fpls.2012.00190",
+  "title": "14-3-3 phosphoprotein interaction networks - does isoform diversity present functional interaction specification?",
+  "authorString": "Paul AL, Denison FC, Schultz ER, Zupanska AK, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida Gainesville, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Denison FC",
+        "firstName": "Fiona C",
+        "lastName": "Denison",
+        "initials": "FC"
+      },
+      {
+        "fullName": "Schultz ER",
+        "firstName": "Eric R",
+        "lastName": "Schultz",
+        "initials": "ER"
+      },
+      {
+        "fullName": "Zupanska AK",
+        "firstName": "Agata K",
+        "lastName": "Zupanska",
+        "initials": "AK"
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "3",
+    "journalIssueId": 1937543,
+    "dateOfPublication": "2012 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "190",
+  "abstractText": "The 14-3-3 proteins have emerged as major phosphoprotein interaction proteins and thereby constitute a key node in the Arabidopsis Interactome Map, a node through which a large number of important signals pass. Throughout their history of discovery and description, the 14-3-3s have been described as protein families and there has been some evidence that the different 14-3-3 family members within any organism might carry isoform-specific functions. However, there has also been evidence for redundancy of 14-3-3 function, suggesting that the perceived 14-3-3 diversity may be the accumulation of neutral mutations over evolutionary time and as some 14-3-3 genes develop tissue or organ-specific expression. This situation has led to a currently unresolved question - does 14-3-3 isoform sequence diversity indicate functional diversity at the biochemical or cellular level? We discuss here some of the key observations on both sides of the resulting debate, and present a set of contrastable observations to address the theory functional diversity does exist among 14-3-3 isoforms. The resulting model suggests strongly that there are indeed functional specificities in the 14-3-3s of Arabidopsis. The model further suggests that 14-3-3 diversity and specificity should enter into the discussion of 14-3-3 roles in signal transduction and be directly approached in 14-3-3 experimentation. It is hoped that future studies involving 14-3-3s will continue to address specificity in experimental design and analysis.",
+  "affiliation": "Program in Plant Molecular and Cellular Biology, Horticultural Science Department, University of Florida Gainesville, FL, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Plant",
+      "Subcellular localization",
+      "GRF",
+      "14-3-3 Isoform Specificity"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2012.00190/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2012.00190"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3422896"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3422896?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 90,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "arrayexpress"
+    ]
+  },
+  "dateOfCompletion": "2012-08-30",
+  "dateOfCreation": "2012-08-31",
+  "firstIndexDate": "2012-08-31",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2023-11-04",
+  "electronicPublicationDate": "2012-08-20",
+  "firstPublicationDate": "2012-08-20"
+}

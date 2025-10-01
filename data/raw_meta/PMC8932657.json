@@ -1,0 +1,342 @@
+{
+  "id": "35302846",
+  "source": "MED",
+  "pmid": "35302846",
+  "pmcid": "PMC8932657",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8932657"
+    ]
+  },
+  "doi": "10.1126/sciadv.abn0485",
+  "title": "Piezo1 regulates the regenerative capacity of skeletal muscles via orchestration of stem cell morphological states.",
+  "authorString": "Ma N, Chen D, Lee JH, Kuri P, Hernandez EB, Kocan J, Mahmood H, Tichy ED, Rompolas P, Mourkioti F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ma N",
+        "firstName": "Nuoying",
+        "lastName": "Ma",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4562-9892"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Bioengineering Graduate Program, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen D",
+        "firstName": "Delia",
+        "lastName": "Chen",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1889-8720"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee JH",
+        "firstName": "Ji-Hyung",
+        "lastName": "Lee",
+        "initials": "JH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6201-0739"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kuri P",
+        "firstName": "Paola",
+        "lastName": "Kuri",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4219-8417"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Dermatology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hernandez EB",
+        "firstName": "Edward Blake",
+        "lastName": "Hernandez",
+        "initials": "EB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kocan J",
+        "firstName": "Jacob",
+        "lastName": "Kocan",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2754-8549"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mahmood H",
+        "firstName": "Hamd",
+        "lastName": "Mahmood",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tichy ED",
+        "firstName": "Elisia D",
+        "lastName": "Tichy",
+        "initials": "ED",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rompolas P",
+        "firstName": "Panteleimon",
+        "lastName": "Rompolas",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9135-7651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Dermatology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Department of Cell and Developmental Biology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mourkioti F",
+        "firstName": "Foteini",
+        "lastName": "Mourkioti",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7119-6640"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Department of Cell and Developmental Biology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            },
+            {
+              "affiliation": "Penn Institute for Regenerative Medicine, Musculoskeletal Program, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6201-0739"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9135-7651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2754-8549"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7119-6640"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1889-8720"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4219-8417"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4562-9892"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "8",
+    "journalIssueId": 3330112,
+    "dateOfPublication": "2022 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-03-01",
+    "journal": {
+      "title": "Science advances",
+      "medlineAbbreviation": "Sci Adv",
+      "isoabbreviation": "Sci Adv",
+      "nlmid": "101653440",
+      "essn": "2375-2548",
+      "issn": "2375-2548"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "eabn0485",
+  "abstractText": "Muscle stem cells (MuSCs) are essential for tissue homeostasis and regeneration, but the potential contribution of MuSC morphology to in vivo function remains unknown. Here, we demonstrate that quiescent MuSCs are morphologically heterogeneous and exhibit different patterns of cellular protrusions. We classified quiescent MuSCs into three functionally distinct stem cell states: responsive, intermediate, and sensory. We demonstrate that the shift between different stem cell states promotes regeneration and is regulated by the sensing protein Piezo1. Pharmacological activation of Piezo1 is sufficient to prime MuSCs toward more responsive cells. Piezo1 deletion in MuSCs shifts the distribution toward less responsive cells, mimicking the disease phenotype we find in dystrophic muscles. We further demonstrate that Piezo1 reactivation ameliorates the MuSC morphological and regenerative defects of dystrophic muscles. These findings advance our fundamental understanding of how stem cells respond to injury and identify Piezo1 as a key regulator for adjusting stem cell states essential for regeneration.",
+  "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 EY030599",
+        "agency": "NEI NIH HHS",
+        "acronym": "EY",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR075914",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL146662",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 OD021633",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1126/sciadv.abn0485"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8932657"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8932657?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 79,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-03-18",
+  "firstIndexDate": "2022-03-19",
+  "fullTextReceivedDate": "2022-04-04",
+  "dateOfRevision": "2024-09-23",
+  "electronicPublicationDate": "2022-03-18",
+  "firstPublicationDate": "2022-03-18"
+}

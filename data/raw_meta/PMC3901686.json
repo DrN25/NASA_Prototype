@@ -1,0 +1,531 @@
+{
+  "id": "24475130",
+  "source": "MED",
+  "pmid": "24475130",
+  "pmcid": "PMC3901686",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3901686"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0086485",
+  "title": "Toll mediated infection response is altered by gravity and spaceflight in Drosophila.",
+  "authorString": "Taylor K, Kleinhesselink K, George MD, Morgan R, Smallwood T, Hammonds AS, Fuller PM, Saelao P, Alley J, Gibbs AG, Hoshizaki DK, von Kalm L, Fuller CA, Beckingham KM, Kimbrell DA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Taylor K",
+        "firstName": "Katherine",
+        "lastName": "Taylor",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Biology, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kleinhesselink K",
+        "firstName": "Kurt",
+        "lastName": "Kleinhesselink",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Biology, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "George MD",
+        "firstName": "Michael D",
+        "lastName": "George",
+        "initials": "MD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Microbiology and Immunology, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morgan R",
+        "firstName": "Rachel",
+        "lastName": "Morgan",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Central Florida, Orlando, Florida, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smallwood T",
+        "firstName": "Tangi",
+        "lastName": "Smallwood",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Central Florida, Orlando, Florida, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hammonds AS",
+        "firstName": "Ann S",
+        "lastName": "Hammonds",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genome Dynamics, Lawrence Berkeley National Laboratory, Berkeley, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuller PM",
+        "firstName": "Patrick M",
+        "lastName": "Fuller",
+        "initials": "PM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, Physiology and Behavior, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saelao P",
+        "firstName": "Perot",
+        "lastName": "Saelao",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1171-9187"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Biology, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alley J",
+        "firstName": "Jeff",
+        "lastName": "Alley",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laverlam International, Butte, Montana, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gibbs AG",
+        "firstName": "Allen G",
+        "lastName": "Gibbs",
+        "initials": "AG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, University of Nevada, Las Vegas, Nevada, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoshizaki DK",
+        "firstName": "Deborah K",
+        "lastName": "Hoshizaki",
+        "initials": "DK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, University of Nevada, Las Vegas, Nevada, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "von Kalm L",
+        "firstName": "Laurence",
+        "lastName": "von Kalm",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Central Florida, Orlando, Florida, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuller CA",
+        "firstName": "Charles A",
+        "lastName": "Fuller",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, Physiology and Behavior, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beckingham KM",
+        "firstName": "Kathleen M",
+        "lastName": "Beckingham",
+        "initials": "KM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry and Cell Biology, Rice University, Houston, Texas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kimbrell DA",
+        "firstName": "Deborah A",
+        "lastName": "Kimbrell",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Biology, University of California Davis, Davis, California, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1171-9187"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 2110422,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "e86485",
+  "abstractText": "Space travel presents unlimited opportunities for exploration and discovery, but requires better understanding of the biological consequences of long-term exposure to spaceflight. Immune function in particular is relevant for space travel. Human immune responses are weakened in space, with increased vulnerability to opportunistic infections and immune-related conditions. In addition, microorganisms can become more virulent in space, causing further challenges to health. To understand these issues better and to contribute to design of effective countermeasures, we used the Drosophila model of innate immunity to study immune responses in both hypergravity and spaceflight. Focusing on infections mediated through the conserved Toll and Imd signaling pathways, we found that hypergravity improves resistance to Toll-mediated fungal infections except in a known gravitaxis mutant of the yuri gagarin gene. These results led to the first spaceflight project on Drosophila immunity, in which flies that developed to adulthood in microgravity were assessed for immune responses by transcription profiling on return to Earth. Spaceflight alone altered transcription, producing activation of the heat shock stress system. Space flies subsequently infected by fungus failed to activate the Toll pathway. In contrast, bacterial infection produced normal activation of the Imd pathway. We speculate on possible linkage between functional Toll signaling and the heat shock chaperone system. Our major findings are that hypergravity and spaceflight have opposing effects, and that spaceflight produces stress-related transcriptional responses and results in a specific inability to mount a Toll-mediated infection response.",
+  "affiliation": "Department of Molecular and Cellular Biology, University of California Davis, Davis, California, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Botrytis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antimicrobial Cationic Peptides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heat-Shock Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Immunocompromised Host"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hypergravity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Toll-Like Receptors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Immunity, Innate"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Toll-like receptors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Drosophila Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Heat-Shock Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antimicrobial Cationic Peptides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Mtk protein, Drosophila",
+        "registryNumber": "175280-86-1"
+      },
+      {
+        "name": "DRS protein, Drosophila",
+        "registryNumber": "159522-55-1"
+      },
+      {
+        "name": "Yuri protein, Drosophila",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/3kp9k8qb"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0086485"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3901686"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3901686?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2015-02-20",
+  "dateOfCreation": "2014-01-30",
+  "firstIndexDate": "2014-01-30",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-01-24",
+  "firstPublicationDate": "2014-01-24"
+}

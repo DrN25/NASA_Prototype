@@ -1,0 +1,221 @@
+{
+  "id": "34589093",
+  "source": "MED",
+  "pmid": "34589093",
+  "pmcid": "PMC8475764",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8475764"
+    ]
+  },
+  "doi": "10.3389/fpls.2021.691790",
+  "title": "Epigenomic Regulators <i>Elongator Complex Subunit 2</i> and <i>Methyltransferase 1</i> Differentially Condition the Spaceflight Response in Arabidopsis.",
+  "authorString": "Paul AL, Haveman N, Califar B, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haveman N",
+        "firstName": "Natasha",
+        "lastName": "Haveman",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Califar B",
+        "firstName": "Brandon",
+        "lastName": "Califar",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Genetics Institute, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Horticultural Sciences Department, University of Florida, Gainesville, FL, United States."
+            },
+            {
+              "affiliation": "Office of Research, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "12",
+    "journalIssueId": 3109446,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "691790",
+  "abstractText": "<b>Background:</b> Plants subjected to the novel environment of spaceflight show transcriptomic changes that resemble aspects of several terrestrial abiotic stress responses. Under investigation here is whether epigenetic modulations, similar to those that occur in terrestrial stress responses, have a functional role in spaceflight physiological adaptation. The Advanced Plant Experiment-04 - Epigenetic Expression experiment examined the role of cytosine methylation in spaceflight adaptation. The experiment was conducted onboard the International Space Station, and evaluated the spaceflight-altered, genome-wide methylation profiles of two methylation-regulating gene mutants [methyltransferase 1 (<i>met1-7)</i> and elongator complex subunit 2 (<i>elp2-5</i>)] along with a wild-type Col-0 control. <b>Results:</b> The <i>elp2-5</i> plants suffered in their physiological adaptation to spaceflight in that their roots failed to extend away from the seed and the overall development of the plants was greatly impaired in space. The <i>met1-7</i> plants suffered less, with their morphology affected by spaceflight in a manner similar to that of the Col-0 controls. The differentially expressed genes (DEGs) in spaceflight were dramatically different in the <i>elp2-5</i> and <i>met1-7</i> plants compared to Col-0, indicating that the disruptions in these mutants resulted in a reprogramming of their spaceflight responses, especially in <i>elp2-5</i>. Many of the genes comprising the spaceflight transcriptome of each genotype were differentially methylated in spaceflight. In Col-0 the majority of the DEGs were representative of the now familiar spaceflight response, which includes genes associated with cell wall remodeling, pathogen responses and ROS signaling. However, the spaceflight transcriptomes of <i>met1-7</i> and <i>elp2-5</i> each presented patterns of DEGs that are almost completely different than Col-0, and to each other. Further, the DEGs of the mutant genotypes suggest a more severe spaceflight stress response in the mutants, particularly in <i>elp2-5</i>. <b>Conclusion:</b> Arabidopsis physiological adaptation to spaceflight results in differential DNA methylation in an organ-specific manner. Disruption of Met1 methyltransferase function does not dramatically affect spaceflight growth or morphology, yet <i>met1-7</i> reprograms the spaceflight transcriptomic response in a unique manner. Disruption of <i>elp2-5</i> results in poor development in spaceflight grown plants, together with a diminished, dramatically reprogrammed transcriptomic response.",
+  "affiliation": "Plant Molecular and Cellular Biology Program, University of Florida, Gainesville, FL, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "DNA methylation",
+      "Microgravity",
+      "Epigenetic",
+      "Methyltransferase 1",
+      "Elongator Complex Subunit 2",
+      "Methylation Mutants",
+      "Spaceflight Adaptation"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2021.691790"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8475764"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8475764?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "rrid"
+    ]
+  },
+  "dateOfCreation": "2021-09-30",
+  "firstIndexDate": "2021-10-01",
+  "fullTextReceivedDate": "2021-09-29",
+  "dateOfRevision": "2021-10-01",
+  "electronicPublicationDate": "2021-09-13",
+  "firstPublicationDate": "2021-09-13"
+}

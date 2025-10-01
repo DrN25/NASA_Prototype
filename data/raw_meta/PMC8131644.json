@@ -1,0 +1,550 @@
+{
+  "id": "34006989",
+  "source": "MED",
+  "pmid": "34006989",
+  "pmcid": "PMC8131644",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8131644"
+    ]
+  },
+  "doi": "10.1038/s41598-021-90010-2",
+  "title": "Spaceflight and hind limb unloading induces an arthritic phenotype in knee articular cartilage and menisci of rodents.",
+  "authorString": "Kwok AT, Mohamed NS, Plate JF, Yammani RR, Rosas S, Bateman TA, Livingston E, Moore JE, Kerr BA, Lee J, Furdui CM, Tan L, Bouxsein ML, Ferguson VL, Stodieck LS, Zawieja DC, Delp MD, Mao XW, Willey JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kwok AT",
+        "firstName": "Andy T",
+        "lastName": "Kwok",
+        "initials": "AT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mohamed NS",
+        "firstName": "Nequesha S",
+        "lastName": "Mohamed",
+        "initials": "NS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Plate JF",
+        "firstName": "Johannes F",
+        "lastName": "Plate",
+        "initials": "JF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yammani RR",
+        "firstName": "Raghunatha R",
+        "lastName": "Yammani",
+        "initials": "RR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            },
+            {
+              "affiliation": "Department of Internal Medicine, Section of Molecular Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosas S",
+        "firstName": "Samuel",
+        "lastName": "Rosas",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bateman TA",
+        "firstName": "Ted A",
+        "lastName": "Bateman",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of North Carolina, Chapel Hill, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Livingston E",
+        "firstName": "Eric",
+        "lastName": "Livingston",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of North Carolina, Chapel Hill, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moore JE",
+        "firstName": "Joseph E",
+        "lastName": "Moore",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kerr BA",
+        "firstName": "Bethany A",
+        "lastName": "Kerr",
+        "initials": "BA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            },
+            {
+              "affiliation": "Department of Cancer Biology, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee J",
+        "firstName": "Jingyun",
+        "lastName": "Lee",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Section of Molecular Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            },
+            {
+              "affiliation": "Proteomics and Metabolomics Shared Resource, Comprehensive Cancer Center, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Furdui CM",
+        "firstName": "Cristina M",
+        "lastName": "Furdui",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3771-7999"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Section of Molecular Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            },
+            {
+              "affiliation": "Proteomics and Metabolomics Shared Resource, Comprehensive Cancer Center, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tan L",
+        "firstName": "Li",
+        "lastName": "Tan",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5780-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Section of Molecular Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopedic Surgery, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferguson VL",
+        "firstName": "Virginia L",
+        "lastName": "Ferguson",
+        "initials": "VL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of Colorado At Boulder, Boulder, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Aerospace Engineering Sciences, University of Colorado At Boulder, Boulder, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zawieja DC",
+        "firstName": "David C",
+        "lastName": "Zawieja",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medical Physiology, Texas A&M University Medical School, Bryan, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutrition, Food and Exercise Sciences, Florida State University, Tallahassee, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao W",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biomedical Engineering Sciences (BMES), Department of Basic Sciences, Loma Linda University, Loma Linda, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA. jwilley@wakehealth.edu."
+            },
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Wake Forest School of Medicine, Winston-Salem, NC, USA. jwilley@wakehealth.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5780-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3771-7999"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "11",
+    "journalIssueId": 3164098,
+    "dateOfPublication": "2021 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-05-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "10469",
+  "abstractText": "Reduced knee weight-bearing from prescription or sedentary lifestyles are associated with cartilage degradation; effects on the meniscus are unclear. Rodents exposed to spaceflight or hind limb unloading (HLU) represent unique opportunities to evaluate this question. This study evaluated arthritic changes in the medial knee compartment that bears the highest loads across the knee after actual and simulated spaceflight, and recovery with subsequent full weight-bearing. Cartilage and meniscal degradation in mice were measured via microCT, histology, and proteomics and/or biochemically after: (1) ~ 35 days on the International Space Station (ISS); (2) 13-days aboard the Space Shuttle Atlantis; or (3) 30 days of HLU, followed by a 49-day weight-bearing readaptation with/without exercise. Cartilage degradation post-ISS and HLU occurred at similar spatial locations, the tibial-femoral cartilage-cartilage contact point, with meniscal volume decline. Cartilage and meniscal glycosaminoglycan content were decreased in unloaded mice, with elevated catabolic enzymes (e.g., matrix metalloproteinases), and elevated oxidative stress and catabolic molecular pathway responses in menisci. After the 13-day Shuttle flight, meniscal degradation was observed. During readaptation, recovery of cartilage volume and thickness occurred with exercise. Reduced weight-bearing from either spaceflight or HLU induced an arthritic phenotype in cartilage and menisci, and exercise promoted recovery.",
+  "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30CA012197",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA012197",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB50G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cartilage, Articular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Knee Joint",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoarthritis, Knee",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glycosaminoglycans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Meniscus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Glycosaminoglycans",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41598-021-90010-2.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-021-90010-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8131644"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8131644?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 25,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-11-08",
+  "dateOfCreation": "2021-05-19",
+  "firstIndexDate": "2021-05-20",
+  "fullTextReceivedDate": "2021-05-27",
+  "dateOfRevision": "2021-11-08",
+  "electronicPublicationDate": "2021-05-18",
+  "firstPublicationDate": "2021-05-18"
+}

@@ -1,0 +1,287 @@
+{
+  "id": "24332390",
+  "source": "MED",
+  "pmid": "24332390",
+  "pmcid": "PMC4012541",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4012541"
+    ]
+  },
+  "doi": "10.1016/j.biomaterials.2013.11.063",
+  "title": "Molecular mechanisms underlying the enhanced functions of three-dimensional hepatocyte aggregates.",
+  "authorString": "Chang TT, Hughes-Fulford M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chang TT",
+        "firstName": "Tammy T",
+        "lastName": "Chang",
+        "initials": "TT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, University of California, San Francisco, CA 94143, USA; Liver Center, University of California, San Francisco, CA 94143, USA. Electronic address: tammy.chang@ucsf.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of California, San Francisco, CA 94143, USA; Northern California Institute for Research and Education, San Francisco, CA 94121, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "35",
+    "journalIssueId": 2111000,
+    "dateOfPublication": "2014 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-02-01",
+    "journal": {
+      "title": "Biomaterials",
+      "medlineAbbreviation": "Biomaterials",
+      "isoabbreviation": "Biomaterials",
+      "nlmid": "8100316",
+      "essn": "1878-5905",
+      "issn": "0142-9612"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "2162-2171",
+  "abstractText": "Three-dimensional (3D) culture of hepatocytes leads to improved and prolonged synthetic and metabolic functions, but the underlying molecular mechanisms are unknown. In order to investigate the role of 3D cell-cell interactions in maintaining hepatocyte differentiated functions ex vivo, primary mouse hepatocytes were cultured either as monolayers on tissue culture dishes (TCD) or as 3D aggregates in rotating wall vessel (RWV) bioreactors. Global gene expression analyses revealed that genes upregulated in 3D culture were distinct from those upregulated during liver development and liver regeneration. Instead, they represented a diverse array of hepatocyte-specific functional genes with significant over-representation of hepatocyte nuclear factor 4α (Hnf4a) binding sites in their promoters. Expression of Hnf4a and many of its downstream target genes were significantly increased in RWV cultures as compared to TCD. Conversely, there was concomitant suppression of mesenchymal and cytoskeletal genes in RWV cultures that were induced in TCDs. These findings illustrate the importance of 3D cell-cell interactions in maintaining fundamental molecular pathways of hepatocyte function and serve as a basis for rational design of biomaterials that aim to optimize hepatocyte functions ex vivo for biomedical applications.",
+  "affiliation": "Department of Surgery, University of California, San Francisco, CA 94143, USA; Liver Center, University of California, San Francisco, CA 94143, USA. Electronic address: tammy.chang@ucsf.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 DK026743",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30-DK026743",
+        "agency": "UCSF Liver Center Pilot/Feasibility Grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K08 DK093708",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K08-DK093708",
+        "agency": "National Institutes of Health grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH3-AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH3 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30-DK026743",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K08-DK093708",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hepatocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA Primers"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reverse Transcriptase Polymerase Chain Reaction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Base Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Real-Time Polymerase Chain Reaction"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Hepatocyte",
+      "Bioreactor",
+      "Microarray",
+      "Spheroid",
+      "Gene Expression",
+      "Three-dimensional Cell Culture"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA Primers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.biomaterials.2013.11.063"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4012541"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4012541?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.biomaterials.2013.11.063"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 40,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS544839",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2014-09-15",
+  "dateOfCreation": "2013-12-17",
+  "firstIndexDate": "2013-12-26",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-12-12",
+  "firstPublicationDate": "2013-12-12"
+}

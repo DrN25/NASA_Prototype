@@ -1,0 +1,371 @@
+{
+  "id": "37112839",
+  "source": "MED",
+  "pmid": "37112839",
+  "pmcid": "PMC10142442",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10142442"
+    ]
+  },
+  "doi": "10.3390/v15040859",
+  "title": "Inhibition of Cytomegalovirus by <i>Pentacta pygmaea</i> Fucosylated Chondroitin Sulfate Depends on Its Molecular Weight.",
+  "authorString": "Sharma P, Dwivedi R, Ray P, Shukla J, Pomin VH, Tandon R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sharma P",
+        "firstName": "Poonam",
+        "lastName": "Sharma",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Immunology and Microbial Research, Department of Cell and Molecular Biology, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dwivedi R",
+        "firstName": "Rohini",
+        "lastName": "Dwivedi",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ray P",
+        "firstName": "Priya",
+        "lastName": "Ray",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0001-4354-5807"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Immunology and Microbial Research, Department of Cell and Molecular Biology, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shukla J",
+        "firstName": "Jayanti",
+        "lastName": "Shukla",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Immunology and Microbial Research, Department of Cell and Molecular Biology, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pomin VH",
+        "firstName": "Vitor H",
+        "lastName": "Pomin",
+        "initials": "VH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5015-8880"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8996-8840"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Immunology and Microbial Research, Department of Cell and Molecular Biology, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA."
+            },
+            {
+              "affiliation": "Department of Biomolecular Sciences, University of Mississippi, Oxford, MS 38655, USA."
+            },
+            {
+              "affiliation": "Department of Medicine, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8996-8840"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5015-8880"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0001-4354-5807"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "15",
+    "journalIssueId": 3544260,
+    "dateOfPublication": "2023 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-03-01",
+    "journal": {
+      "title": "Viruses",
+      "medlineAbbreviation": "Viruses",
+      "issn": "1999-4915",
+      "essn": "1999-4915",
+      "isoabbreviation": "Viruses",
+      "nlmid": "101509722"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "859",
+  "abstractText": "Many viruses attach to host cells by first interacting with cell surface proteoglycans containing heparan sulfate (HS) glycosaminoglycan chains and then by engaging with specific receptor, resulting in virus entry. In this project, HS-virus interactions were targeted by a new fucosylated chondroitin sulfate from the sea cucumber <i>Pentacta pygmaea</i> (PpFucCS) in order to block human cytomegalovirus (HCMV) entry into cells. Human foreskin fibroblasts were infected with HCMV in the presence of PpFucCS and its low molecular weight (LMW) fractions and the virus yield at five days post-infection was assessed. The virus attachment and entry into the cells were visualized by labeling the purified virus particles with a self-quenching fluorophore octadecyl rhodamine B (R18). The native PpFucCS exhibited potent inhibitory activity against HCMV specifically blocking virus entry into the cell and the inhibitory activities of the LMW PpFucCS derivatives were proportional to their chain lengths. PpFucCS and the derived oligosaccharides did not exhibit any significant cytotoxicity; moreover, they protected the infected cells from virus-induced lytic cell death. In conclusion, PpFucCS inhibits the entry of HCMV into cells and the high MW of this carbohydrate is a key structural element to achieve the maximal anti-viral effect. This new marine sulfated glycan can be developed into a potential prophylactic and therapeutic antiviral agent against HCMV infection.",
+  "affiliation": "Center for Immunology and Microbial Research, Department of Cell and Molecular Biology, University of Mississippi Medical Center, 2500 North State Street, Jackson, MS 39216, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "1P20GM130460-01A1",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1P20GM130460-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1R03NS110996-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R03 NS110996",
+        "agency": "NINDS NIH HHS",
+        "acronym": "NS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1603",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM130460",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1R03NS110996-01A1",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Mississippi",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cytomegalovirus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cytomegalovirus Infections"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heparitin Sulfate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antiviral Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Replication"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Internalization"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "virus entry",
+      "Herpesviruses",
+      "Marine Sulfated Glycans"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antiviral Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Heparitin Sulfate",
+        "registryNumber": "9050-30-0"
+      },
+      {
+        "name": "fucosylated chondroitin sulfate",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1999-4915/15/4/859/pdf?version=1679981790"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/v15040859"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10142442"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10142442?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-05-01",
+  "dateOfCreation": "2023-04-28",
+  "firstIndexDate": "2023-04-29",
+  "fullTextReceivedDate": "2023-05-01",
+  "dateOfRevision": "2023-05-31",
+  "electronicPublicationDate": "2023-03-28",
+  "firstPublicationDate": "2023-03-28"
+}

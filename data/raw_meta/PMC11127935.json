@@ -1,0 +1,376 @@
+{
+  "id": "38796644",
+  "source": "MED",
+  "pmid": "38796644",
+  "pmcid": "PMC11127935",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11127935"
+    ]
+  },
+  "doi": "10.1038/s42003-024-06336-w",
+  "title": "Tardigrade secretory proteins protect biological structures from desiccation.",
+  "authorString": "Lim S, Reilly CB, Barghouti Z, Marelli B, Way JC, Silver PA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lim S",
+        "firstName": "Samuel",
+        "lastName": "Lim",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5373-285X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA."
+            },
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, 02115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reilly CB",
+        "firstName": "Charles B",
+        "lastName": "Reilly",
+        "initials": "CB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, 02115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barghouti Z",
+        "firstName": "Zeina",
+        "lastName": "Barghouti",
+        "initials": "Z",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8970-4041"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, MA, 02139, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Marelli B",
+        "firstName": "Benedetto",
+        "lastName": "Marelli",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5311-6961"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Civil and Environmental Engineering, Massachusetts Institute of Technology, Cambridge, MA, 02139, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Way JC",
+        "firstName": "Jeffrey C",
+        "lastName": "Way",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA."
+            },
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, 02115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Silver PA",
+        "firstName": "Pamela A",
+        "lastName": "Silver",
+        "initials": "PA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7856-4071"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA. pamela_silver@hms.harvard.edu."
+            },
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering at Harvard University, Boston, MA, 02115, USA. pamela_silver@hms.harvard.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5311-6961"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5373-285X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7856-4071"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8970-4041"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3763686,
+    "dateOfPublication": "2024 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-05-01",
+    "journal": {
+      "title": "Communications biology",
+      "medlineAbbreviation": "Commun Biol",
+      "isoabbreviation": "Commun Biol",
+      "nlmid": "101719179",
+      "essn": "2399-3642",
+      "issn": "2399-3642"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "633",
+  "abstractText": "Tardigrades, microscopic animals that survive a broad range of environmental stresses, express a unique set of proteins termed tardigrade-specific intrinsically disordered proteins (TDPs). TDPs are often expressed at high levels in tardigrades upon desiccation, and appear to mediate stress adaptation. Here, we focus on the proteins belonging to the secreted family of tardigrade proteins termed secretory-abundant heat soluble (\"SAHS\") proteins, and investigate their ability to protect diverse biological structures. Recombinantly expressed SAHS proteins prevent desiccated liposomes from fusion, and enhance desiccation tolerance of E. coli and Rhizobium tropici upon extracellular application. Molecular dynamics simulation and comparative structural analysis suggest a model by which SAHS proteins may undergo a structural transition upon desiccation, in which removal of water and solutes from a large internal cavity in SAHS proteins destabilizes the beta-sheet structure. These results highlight the potential application of SAHS proteins as stabilizing molecules for preservation of cells.",
+  "affiliation": "Department of Systems Biology, Harvard Medical School, Boston, MA, 02115, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "W911NF-19-2-0017",
+        "agency": "United States Department of Defense | Defense Advanced Research Projects Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "N000141912317",
+        "agency": "United States Department of Defense | United States Navy | Office of Naval Research",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CMMI-1752172",
+        "agency": "National Science Foundation (NSF)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "N000141912317",
+        "agency": "United States Department of Defense | United States Navy | Office of Naval Research (ONR)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Graduate Research Fellowship Program",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "W911NF-19-2-0017",
+        "agency": "United States Department of Defense | Defense Advanced Research Projects Agency (DARPA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Graduate Research Fellowship Program",
+        "agency": "National Science Foundation (NSF)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CMMI-1752172",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Desiccation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Dynamics Simulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tardigrada",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Intrinsically Disordered Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Intrinsically Disordered Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s42003-024-06336-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11127935"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11127935?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR769364",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "Link created based on a title-first author match",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "uniprot",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2024-05-25",
+  "dateOfCreation": "2024-05-25",
+  "firstIndexDate": "2024-05-26",
+  "fullTextReceivedDate": "2024-05-30",
+  "dateOfRevision": "2024-12-16",
+  "electronicPublicationDate": "2024-05-25",
+  "firstPublicationDate": "2024-05-25"
+}

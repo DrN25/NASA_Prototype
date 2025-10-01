@@ -1,0 +1,414 @@
+{
+  "id": "27816929",
+  "source": "MED",
+  "pmid": "27816929",
+  "pmcid": "PMC5181587",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5181587"
+    ]
+  },
+  "doi": "10.1093/jxb/erw418",
+  "title": "Wortmannin-induced vacuole fusion enhances amyloplast dynamics in Arabidopsis zigzag1 hypocotyls.",
+  "authorString": "Alvarez AA, Han SW, Toyota M, Brillada C, Zheng J, Gilroy S, Rojas-Pierce M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Alvarez AA",
+        "firstName": "Ashley Ann",
+        "lastName": "Alvarez",
+        "initials": "AA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Han SW",
+        "firstName": "Sang Won",
+        "lastName": "Han",
+        "initials": "SW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toyota M",
+        "firstName": "Masatsugu",
+        "lastName": "Toyota",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Japan Science and Technology Agency (JST), Precursory Research for Embryonic Science and Technology (PRESTO), Saitama, Japan."
+            },
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, USA."
+            },
+            {
+              "affiliation": "Department of Biochemistry and Molecular Biology, Saitama University, Saitama, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brillada C",
+        "firstName": "Carla",
+        "lastName": "Brillada",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zheng J",
+        "firstName": "Jiameng",
+        "lastName": "Zheng",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rojas-Pierce M",
+        "firstName": "Marcela",
+        "lastName": "Rojas-Pierce",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1051-1827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA mrojasp@ncsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1051-1827"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "22",
+    "volume": "67",
+    "journalIssueId": 2491185,
+    "dateOfPublication": "2016 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-12-01",
+    "journal": {
+      "title": "Journal of experimental botany",
+      "medlineAbbreviation": "J Exp Bot",
+      "isoabbreviation": "J Exp Bot",
+      "nlmid": "9882906",
+      "essn": "1460-2431",
+      "issn": "0022-0957"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "6459-6472",
+  "abstractText": "Gravitropism in Arabidopsis shoots depends on the sedimentation of amyloplasts in the endodermis, and a complex interplay between the vacuole and F-actin. Gravity response is inhibited in zigzag-1 (zig-1), a mutant allele of VTI11, which encodes a SNARE protein involved in vacuole fusion. zig-1 seedlings have fragmented vacuoles that fuse after treatment with wortmannin, an inhibitor of phosphatidylinositol 3-kinase, and underscore a role of phosphoinositides in vacuole fusion. Using live-cell imaging with a vertical stage microscope, we determined that young endodermal cells below the apical hook that are smaller than 70 μm in length are the graviperceptive cells in dark-grown hypocotyls. This result was confirmed by local wortmannin application to the top of zig-1 hypocotyls, which enhanced shoot gravitropism in zig-1 mutants. Live-cell imaging of zig-1 hypocotyl endodermal cells indicated that amyloplasts are trapped between juxtaposed vacuoles and their movement is severely restricted. Wortmannin-induced fusion of vacuoles in zig-1 seedlings increased the formation of transvacuolar strands, enhanced amyloplast sedimentation and partially suppressed the agravitropic phenotype of zig-1 seedlings. Hypergravity conditions at 10 g were not sufficient to displace amyloplasts in zig-1, suggesting the existence of a physical tether between the vacuole and amyloplasts. Our results overall suggest that vacuole membrane remodeling may be involved in regulating the association of vacuoles and amyloplasts during graviperception.",
+  "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "MCB-1244354",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vacuoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hypocotyl",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Androstadienes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gravitropism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Qb-SNARE Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wortmannin"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Cytoskeleton",
+      "Gravitropism",
+      "Vacuole",
+      "SNARE",
+      "Amyloplasts",
+      "Wortmannin."
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Androstadienes",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "vesicle transport v-SNARE 11 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Qb-SNARE Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "wortmannin",
+        "registryNumber": "XVA4O219QW"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/jxb/erw418"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5181587"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5181587?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-11-21",
+  "dateOfCreation": "2016-11-07",
+  "firstIndexDate": "2016-11-10",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2018-12-02",
+  "electronicPublicationDate": "2016-11-05",
+  "firstPublicationDate": "2016-11-05"
+}

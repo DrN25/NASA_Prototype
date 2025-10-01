@@ -1,0 +1,396 @@
+{
+  "id": "39596110",
+  "source": "MED",
+  "pmid": "39596110",
+  "pmcid": "PMC11593819",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11593819"
+    ]
+  },
+  "doi": "10.3390/ijms252212041",
+  "title": "Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerve and Retina.",
+  "authorString": "Kremsky I, Pergerson R, Justinen S, Stanbouly S, Willey J, Fuller CA, Takahashi S, Vitaterna MH, Bouxsein M, Mao X.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kremsky I",
+        "firstName": "Isaac",
+        "lastName": "Kremsky",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            },
+            {
+              "affiliation": "Center for Genomics, Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pergerson R",
+        "firstName": "Reyna",
+        "lastName": "Pergerson",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Justinen S",
+        "firstName": "Stephen",
+        "lastName": "Justinen",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stanbouly S",
+        "firstName": "Seta",
+        "lastName": "Stanbouly",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4297-0078"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey J",
+        "firstName": "Jeffrey",
+        "lastName": "Willey",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest University School of Medicine, Winston-Salem, NC 27101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuller CA",
+        "firstName": "Charles A",
+        "lastName": "Fuller",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, Physiology & Behavior, University of California, Davis, One Shields Avenue, Davis, CA 95616, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Takahashi S",
+        "firstName": "Satoru",
+        "lastName": "Takahashi",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8540-7760"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory Animal Resource Center in Transborder Medical Research Center, Department of Anatomy and Embryology, Institute of Medicine, University of Tsukuba, Tsukuba 305-8575, Ibaraki, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vitaterna MH",
+        "firstName": "Martha Hotz",
+        "lastName": "Vitaterna",
+        "initials": "MH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6243-2093"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Sleep and Circadian Biology, Department of Neurobiology, Northwestern University, Evanston, IL 60208, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein M",
+        "firstName": "Mary",
+        "lastName": "Bouxsein",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Advanced Orthopedic Studies, Beth Israel Deaconess Medical Center, Department of Orthopedic Surgery, Harvard Medical School, Boston, MA 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao X",
+        "firstName": "Xiaowen",
+        "lastName": "Mao",
+        "initials": "X",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6243-2093"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4297-0078"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8540-7760"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "22",
+    "volume": "25",
+    "journalIssueId": 3850339,
+    "dateOfPublication": "2024 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-11-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "12041",
+  "abstractText": "The development of eye pathology is a serious concern for astronauts who spend time in deep space. Microgravity is a major component of the spaceflight environment which could have adverse effects on ocular health. The use of centrifugation to exert forces that partially or fully mimic Earth-level gravity in space is a possible countermeasure to mitigate the effects of microgravity on the eye. Therefore, we subjected mice on the International Space Station (ISS) to microgravity (0 G) or artificial gravity by centrifugation at 0.33 G, 0.67 G, and 1 G, and then performed RNA sequencing (RNA-seq) on optic nerve and retinal tissue after returning them to Earth alive. We find that the microgravity environment induces transcriptomic changes in the optic nerve and retina consistent with an increased oxidative stress load, inflammation, apoptosis, and lipid metabolic stress. We also find that adding artificial gravity on board the ISS attenuates the transcriptomic response to microgravity in a dose-dependent manner. Such attenuation may effectively protect from and mitigate spaceflight-induced detrimental effects on ocular tissue.",
+  "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine, Loma Linda, CA 92350, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "21YT000361, 22YT000101, 23YT000129",
+        "agency": "Japan Aerospace Exploration Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32GM144273",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0310, 80NSSC19K0534, 80NSSC20K1501, 80NSSC20K1519",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Optic Nerve",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Retina",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gravity, Altered",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Retina",
+      "optic nerve",
+      "Rna-seq",
+      "Artificial Gravity",
+      "Spaceflight Associated Neuro-ocular Syndrome (Sans)"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.3390/ijms252212041"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms252212041"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11593819"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11593819?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-11-27",
+  "dateOfCreation": "2024-11-27",
+  "firstIndexDate": "2024-11-28",
+  "fullTextReceivedDate": "2024-11-29",
+  "dateOfRevision": "2024-11-30",
+  "electronicPublicationDate": "2024-11-09",
+  "firstPublicationDate": "2024-11-09"
+}

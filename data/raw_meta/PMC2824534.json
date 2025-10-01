@@ -1,0 +1,475 @@
+{
+  "id": "20034665",
+  "source": "MED",
+  "pmid": "20034665",
+  "pmcid": "PMC2824534",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2824534"
+    ]
+  },
+  "doi": "10.1016/j.biomaterials.2009.11.092",
+  "title": "In vitro generation of mechanically functional cartilage grafts based on adult human stem cells and 3D-woven poly(epsilon-caprolactone) scaffolds.",
+  "authorString": "Valonen PK, Moutos FT, Kusanagi A, Moretti MG, Diekman BO, Welter JF, Caplan AI, Guilak F, Freed LE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Valonen PK",
+        "firstName": "Piia K",
+        "lastName": "Valonen",
+        "initials": "PK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, MA 02139, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moutos FT",
+        "firstName": "Franklin T",
+        "lastName": "Moutos",
+        "initials": "FT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4237-2599"
+        }
+      },
+      {
+        "fullName": "Kusanagi A",
+        "firstName": "Akihiko",
+        "lastName": "Kusanagi",
+        "initials": "A"
+      },
+      {
+        "fullName": "Moretti MG",
+        "firstName": "Matteo G",
+        "lastName": "Moretti",
+        "initials": "MG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7301-1208"
+        }
+      },
+      {
+        "fullName": "Diekman BO",
+        "firstName": "Brian O",
+        "lastName": "Diekman",
+        "initials": "BO",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9055-4282"
+        }
+      },
+      {
+        "fullName": "Welter JF",
+        "firstName": "Jean F",
+        "lastName": "Welter",
+        "initials": "JF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1040-7918"
+        }
+      },
+      {
+        "fullName": "Caplan AI",
+        "firstName": "Arnold I",
+        "lastName": "Caplan",
+        "initials": "AI",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8677-6621"
+        }
+      },
+      {
+        "fullName": "Guilak F",
+        "firstName": "Farshid",
+        "lastName": "Guilak",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7380-0330"
+        }
+      },
+      {
+        "fullName": "Freed LE",
+        "firstName": "Lisa E",
+        "lastName": "Freed",
+        "initials": "LE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0720-8432"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7380-0330"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9055-4282"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0720-8432"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1040-7918"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7301-1208"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8677-6621"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4237-2599"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "31",
+    "journalIssueId": 1693445,
+    "dateOfPublication": "2010 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-03-01",
+    "journal": {
+      "title": "Biomaterials",
+      "medlineAbbreviation": "Biomaterials",
+      "issn": "0142-9612",
+      "essn": "1878-5905",
+      "isoabbreviation": "Biomaterials",
+      "nlmid": "8100316"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "2193-2200",
+  "abstractText": "Three-dimensionally woven poly(epsilon-caprolactone) (PCL) scaffolds were combined with adult human mesenchymal stem cells (hMSC) to engineer mechanically functional cartilage constructs in vitro. The specific objectives were to: (i) produce PCL scaffolds with cartilage-like mechanical properties, (ii) demonstrate that hMSCs formed cartilage after 21 days of culture on PCL scaffolds, and (iii) study effects of scaffold structure (loosely vs. tightly woven), culture vessel (static dish vs. oscillating bioreactor), and medium composition (chondrogenic additives with or without serum). Aggregate moduli of 21-day constructs approached normal articular cartilage for tightly woven PCL cultured in bioreactors, were lower for tightly woven PCL cultured statically, and lowest for loosely woven PCL cultured statically (p<0.05). Construct DNA, total collagen, and glycosaminoglycans (GAG) increased in a manner dependent on time, culture vessel, and medium composition. Chondrogenesis was verified histologically by rounded cells within a hyaline-like matrix that immunostained for collagen type II but not type I. Bioreactors yielded constructs with higher collagen content (p<0.05) and more homogenous matrix than static controls. Chondrogenic additives yielded constructs with higher GAG (p<0.05) and earlier expression of collagen II mRNA if serum was not present in medium. These results show feasibility of functional cartilage tissue engineering from hMSC and 3D-woven PCL scaffolds.",
+  "affiliation": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, MA 02139, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR050208",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R42 AR055414",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "SB1 AR055414",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 AR053622",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR050208",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR48852",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R41 AR055414",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR048852",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cartilage",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesenchymal Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Joint Diseases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TH",
+              "qualifierName": "therapy",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polyesters",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glycosaminoglycans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biocompatible Materials",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue Engineering",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Materials Testing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Mechanical"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tissue Scaffolds"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Glycosaminoglycans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Biocompatible Materials",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Polyesters",
+        "registryNumber": "0"
+      },
+      {
+        "name": "polycaprolactone",
+        "registryNumber": "24980-41-4"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.biomaterials.2009.11.092"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2824534"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2824534?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.biomaterials.2009.11.092"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 76,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS163978",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2010-04-16",
+  "dateOfCreation": "2009-12-26",
+  "firstIndexDate": "2010-10-27",
+  "fullTextReceivedDate": "2020-10-22",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2010-01-19",
+  "firstPublicationDate": "2010-01-19"
+}

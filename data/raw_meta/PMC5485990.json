@@ -1,0 +1,308 @@
+{
+  "id": "28561779",
+  "source": "MED",
+  "pmid": "28561779",
+  "pmcid": "PMC5485990",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5485990"
+    ]
+  },
+  "doi": "10.3390/ijms18061166",
+  "title": "Transcriptomics, NF-κB Pathway, and Their Potential Spaceflight-Related Health Consequences.",
+  "authorString": "Zhang Y, Moreno-Villanueva M, Krieger S, Ramesh GT, Neelam S, Wu H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Ye",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4883-8097"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. ye.zhang-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moreno-Villanueva M",
+        "firstName": "Maria",
+        "lastName": "Moreno-Villanueva",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. maria.moreno-villanueva@uni-konstanz.de."
+            },
+            {
+              "affiliation": "University of Konstanz, 78464 Konstanz, Germany. maria.moreno-villanueva@uni-konstanz.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Krieger S",
+        "firstName": "Stephanie",
+        "lastName": "Krieger",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov."
+            },
+            {
+              "affiliation": "KBR Wyle, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramesh GT",
+        "firstName": "Govindarajan T",
+        "lastName": "Ramesh",
+        "initials": "GT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Norfolk State University, Norfolk, VA 23504, USA. gtramesh@nsu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Neelam S",
+        "firstName": "Srujana",
+        "lastName": "Neelam",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. srujana.neelam@nasa.gov."
+            },
+            {
+              "affiliation": "University Space Research Association, Columbia, MD 21046, USA. srujana.neelam@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu H",
+        "firstName": "Honglu",
+        "lastName": "Wu",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. honglu.wu-1@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4883-8097"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "18",
+    "journalIssueId": 2560195,
+    "dateOfPublication": "2017 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-05-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "E1166",
+  "abstractText": "In space, living organisms are exposed to multiple stress factors including microgravity and space radiation. For humans, these harmful environmental factors have been known to cause negative health impacts such as bone loss and immune dysfunction. Understanding the mechanisms by which spaceflight impacts human health at the molecular level is critical not only for accurately assessing the risks associated with spaceflight, but also for developing effective countermeasures. Over the years, a number of studies have been conducted under real or simulated space conditions. RNA and protein levels in cellular and animal models have been targeted in order to identify pathways affected by spaceflight. Of the many pathways responsive to the space environment, the nuclear factor kappa-light-chain-enhancer of activated B cells (NF-κB) network appears to commonly be affected across many different cell types under the true or simulated spaceflight conditions. NF-κB is of particular interest, as it is associated with many of the spaceflight-related health consequences. This review intends to summarize the transcriptomics studies that identified NF-κB as a responsive pathway to ground-based simulated microgravity or the true spaceflight condition. These studies were carried out using either human cell or animal models. In addition, the review summarizes the studies that focused specifically on NF-κB pathway in specific cell types or organ tissues as related to the known spaceflight-related health risks including immune dysfunction, bone loss, muscle atrophy, central nerve system (CNS) dysfunction, and risks associated with space radiation. Whether the NF-κB pathway is activated or inhibited in space is dependent on the cell type, but the potential health impact appeared to be always negative. It is argued that more studies on NF-κB should be conducted to fully understand this particular pathway for the benefit of crew health in space.",
+  "affiliation": "NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. ye.zhang-1@nasa.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "NF-kappa B",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Health Status"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Regulatory Networks"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Human disease",
+      "Transcriptome",
+      "Spaceflight",
+      "Nf-κb Pathway"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "NF-kappa B",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms18061166"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5485990"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5485990?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 27,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-03-12",
+  "dateOfCreation": "2017-06-01",
+  "firstIndexDate": "2017-05-31",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2019-01-13",
+  "electronicPublicationDate": "2017-05-31",
+  "firstPublicationDate": "2017-05-31"
+}

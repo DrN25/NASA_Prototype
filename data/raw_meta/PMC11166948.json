@@ -1,0 +1,612 @@
+{
+  "id": "38862545",
+  "source": "MED",
+  "pmid": "38862545",
+  "pmcid": "PMC11166948",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11166948"
+    ]
+  },
+  "doi": "10.1038/s41467-024-49289-8",
+  "title": "Spatiotemporal expression and control of haemoglobin in space.",
+  "authorString": "Borg J, Loy C, Kim J, Buhagiar A, Chin C, Damle N, De Vlaminck I, Felice A, Liu T, Matei I, Meydan C, Muratani M, Mzava O, Overbey E, Ryon KA, Smith SM, Tierney BT, Trudel G, Zwart SR, Beheshti A, Mason CE, Borg J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Borg J",
+        "firstName": "Josef",
+        "lastName": "Borg",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Loy C",
+        "firstName": "Conor",
+        "lastName": "Loy",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "JangKeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Buhagiar A",
+        "firstName": "Alfred",
+        "lastName": "Buhagiar",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin C",
+        "firstName": "Christopher",
+        "lastName": "Chin",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2140-3197"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Damle N",
+        "firstName": "Namita",
+        "lastName": "Damle",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "De Vlaminck I",
+        "firstName": "Iwijn",
+        "lastName": "De Vlaminck",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Felice A",
+        "firstName": "Alex",
+        "lastName": "Felice",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Faculty of Medicine and Surgery, University of Malta, Msida, MSD2080, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu T",
+        "firstName": "Tammy",
+        "lastName": "Liu",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9172-5634"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ottawa Hospital Research Institute, Department of Medicine, Ottawa, Ontario, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matei I",
+        "firstName": "Irina",
+        "lastName": "Matei",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5712-8430"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meydan C",
+        "firstName": "Cem",
+        "lastName": "Meydan",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0663-6216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0276-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genome Biology, Institute of Medicine, University of Tsukuba, Tsukuba, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mzava O",
+        "firstName": "Omary",
+        "lastName": "Mzava",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Meinig School of Biomedical Engineering, Cornell University, Ithaca, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey E",
+        "firstName": "Eliah",
+        "lastName": "Overbey",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ryon KA",
+        "firstName": "Krista A",
+        "lastName": "Ryon",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith SM",
+        "firstName": "Scott M",
+        "lastName": "Smith",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9313-7900"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, Human Health and Performance Directorate, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tierney BT",
+        "firstName": "Braden T",
+        "lastName": "Tierney",
+        "initials": "BT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7533-8802"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Trudel G",
+        "firstName": "Guy",
+        "lastName": "Trudel",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5254-4294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ottawa Hospital Research Institute, Department of Medicine, Ottawa, Ontario, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zwart SR",
+        "firstName": "Sara R",
+        "lastName": "Zwart",
+        "initials": "SR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8694-0180"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, Human Health and Performance Directorate, NASA Johnson Space Center, Houston, TX, USA."
+            },
+            {
+              "affiliation": "University of Texas Medical Branch, Galveston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. afshin.beheshti@nasa.gov."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA. afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10065, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Borg J",
+        "firstName": "Joseph",
+        "lastName": "Borg",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2220-5651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta. joseph.j.borg@um.edu.mt."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5254-4294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8694-0180"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9313-7900"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0276-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0663-6216"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2140-3197"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2220-5651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5712-8430"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7533-8802"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9172-5634"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3778419,
+    "dateOfPublication": "2024 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-06-01",
+    "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "issn": "2041-1723",
+      "essn": "2041-1723",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "4927",
+  "abstractText": "It is now widely recognised that the environment in space activates a diverse set of genes involved in regulating fundamental cellular pathways. This includes the activation of genes associated with blood homoeostasis and erythropoiesis, with a particular emphasis on those involved in globin chain production. Haemoglobin biology provides an intriguing model for studying space omics, as it has been extensively explored at multiple -omic levels, spanning DNA, RNA, and protein analyses, in both experimental and clinical contexts. In this study, we examined the developmental expression of haemoglobin over time and space using a unique suite of multi-omic datasets available on NASA GeneLab, from the NASA Twins Study, the JAXA CFE study, and the Inspiration4 mission. Our findings reveal significant variations in globin gene expression corresponding to the distinct spatiotemporal characteristics of the collected samples. This study sheds light on the dynamic nature of globin gene regulation in response to the space environment and provides valuable insights into the broader implications of space omics research.",
+  "affiliation": "Faculty of Health Sciences, University of Malta, Msida, MSD2080, Malta.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 ES032638",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hemoglobins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Erythropoiesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Hemoglobins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-024-49289-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166948"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166948?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR682414",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-06-11",
+  "dateOfCreation": "2024-06-11",
+  "firstIndexDate": "2024-06-13",
+  "fullTextReceivedDate": "2024-06-22",
+  "dateOfRevision": "2024-06-19",
+  "electronicPublicationDate": "2024-06-11",
+  "firstPublicationDate": "2024-06-11"
+}

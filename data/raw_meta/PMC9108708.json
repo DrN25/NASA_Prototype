@@ -1,0 +1,364 @@
+{
+  "id": "35577935",
+  "source": "MED",
+  "pmid": "35577935",
+  "pmcid": "PMC9108708",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9108708"
+    ]
+  },
+  "doi": "10.1038/s41431-022-01108-8",
+  "title": "A comprehensive SARS-CoV-2 and COVID-19 review, Part 1: Intracellular overdrive for SARS-CoV-2 infection.",
+  "authorString": "Jamison DA, Anand Narayanan S, Trovão NS, Guarnieri JW, Topper MJ, Moraes-Vieira PM, Zaksas V, Singh KK, Wurtele ES, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Jamison DA Jr",
+        "firstName": "David A",
+        "lastName": "Jamison",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anand Narayanan S",
+        "firstName": "S",
+        "lastName": "Anand Narayanan",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9783-5711"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA. anarayan09@gmail.com."
+            },
+            {
+              "affiliation": "Department of Nutrition & Integrative Physiology, Florida State University, Tallahassee, FL, USA. anarayan09@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Trovão NS",
+        "firstName": "Nídia S",
+        "lastName": "Trovão",
+        "initials": "NS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2106-1166"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Fogarty International Center, National Institutes of Health, Bethesda, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guarnieri JW",
+        "firstName": "Joseph W",
+        "lastName": "Guarnieri",
+        "initials": "JW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of Philadelphia, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Topper MJ",
+        "firstName": "Michael J",
+        "lastName": "Topper",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Department of Oncology, The Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moraes-Vieira PM",
+        "firstName": "Pedro M",
+        "lastName": "Moraes-Vieira",
+        "initials": "PM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8263-786X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Department of Genetics, Evolution, Microbiology and Immunology, Institute of Biology, University of Campinas, Campinas, SP, Brazil."
+            },
+            {
+              "affiliation": "Obesity and Comorbidities research Center (OCRC), University of Campinas, Campinas, SP, Brazil."
+            },
+            {
+              "affiliation": "Experimental Medicine Research Cluster, University of Campinas, Campinas, Brazil."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zaksas V",
+        "firstName": "Viktorija",
+        "lastName": "Zaksas",
+        "initials": "V",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7916-4902"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Center for Translational Data Science, University of Chicago, Chicago, IL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh KK",
+        "firstName": "Keshav K",
+        "lastName": "Singh",
+        "initials": "KK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0047-8616"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Department of Genetics, Heersink School of Medicine, University of Alabama at Birmingham, Birmingham, AL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wurtele ES",
+        "firstName": "Eve Syrkin",
+        "lastName": "Wurtele",
+        "initials": "ES",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA."
+            },
+            {
+              "affiliation": "Center for Metabolic Biology, Bioinformatics and Computational Biology, and Genetics Development, and Cell Biology, Iowa State University, Ames, IA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "COVID-19 International Research Team, Medford, MA, USA. afshin.beheshti@nasa.gov."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA. afshin.beheshti@nasa.gov."
+            },
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7916-4902"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0047-8616"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2106-1166"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8263-786X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9783-5711"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "30",
+    "journalIssueId": 3401258,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "European journal of human genetics : EJHG",
+      "medlineAbbreviation": "Eur J Hum Genet",
+      "issn": "1018-4813",
+      "essn": "1476-5438",
+      "isoabbreviation": "Eur J Hum Genet",
+      "nlmid": "9302235"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "889-898",
+  "abstractText": "COVID-19, the disease caused by SARS-CoV-2, has claimed approximately 5 million lives and 257 million cases reported globally. This virus and disease have significantly affected people worldwide, whether directly and/or indirectly, with a virulent pathogen that continues to evolve as we race to learn how to prevent, control, or cure COVID-19. The focus of this review is on the SARS-CoV-2 virus' mechanism of infection and its proclivity at adapting and restructuring the intracellular environment to support viral replication. We highlight current knowledge and how scientific communities with expertize in viral, cellular, and clinical biology have contributed to increase our understanding of SARS-CoV-2, and how these findings may help explain the widely varied clinical observations of COVID-19 patients.",
+  "affiliation": "COVID-19 International Research Team, Medford, MA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "review-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P50 CA254897",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Replication"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "COVID-19"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "SARS-CoV-2"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41431-022-01108-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9108708"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9108708?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 53,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-08-05",
+  "dateOfCreation": "2022-05-16",
+  "firstIndexDate": "2022-05-17",
+  "fullTextReceivedDate": "2022-08-06",
+  "dateOfRevision": "2024-08-23",
+  "electronicPublicationDate": "2022-05-16",
+  "firstPublicationDate": "2022-05-16"
+}

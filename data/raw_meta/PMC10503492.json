@@ -1,0 +1,410 @@
+{
+  "id": "36070701",
+  "source": "MED",
+  "pmid": "36070701",
+  "pmcid": "PMC10503492",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10503492"
+    ]
+  },
+  "doi": "10.1016/j.celrep.2022.111279",
+  "title": "Artificial gravity partially protects space-induced neurological deficits in Drosophila melanogaster.",
+  "authorString": "Mhatre SD, Iyer J, Petereit J, Dolling-Boreham RM, Tyryshkina A, Paul AM, Gilbert R, Jensen M, Woolsey RJ, Anand S, Sowa MB, Quilici DR, Costes SV, Girirajan S, Bhattacharya S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mhatre SD",
+        "firstName": "Siddhita D",
+        "lastName": "Mhatre",
+        "initials": "SD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA; COSMIAC Research Center, University of New Mexico, Albuquerque, NM 87131, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iyer J",
+        "firstName": "Janani",
+        "lastName": "Iyer",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0666-9744"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA; Universities Space Research Association, Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Petereit J",
+        "firstName": "Juli",
+        "lastName": "Petereit",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8017-3280"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nevada Bioinformatics Center, University of Nevada, Reno, NV 89557, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dolling-Boreham RM",
+        "firstName": "Roberta M",
+        "lastName": "Dolling-Boreham",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical and Biomedical Engineering, McMaster University, Hamilton, ON L8S 4L8, Canada; Blue Marble Space Institute of Science, Seattle, WA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tyryshkina A",
+        "firstName": "Anastasia",
+        "lastName": "Tyryshkina",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry & Molecular Biology, Pennsylvania State University, University Park, PA 16802, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; Universities Space Research Association, Mountain View, CA 94043, USA; Blue Marble Space Institute of Science, Seattle, WA 94035, USA; NASA Postdoctoral Program, Universities Space Research Association, NASA Ames Research Center, Moffett Field, CA 94035, USA; Embry-Riddle Aeronautical University, Department of Human Factors and Behavioral Neurobiology, Daytona Beach, FL 32114, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilbert R",
+        "firstName": "Rachel",
+        "lastName": "Gilbert",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; NASA Postdoctoral Program, Universities Space Research Association, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jensen M",
+        "firstName": "Matthew",
+        "lastName": "Jensen",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry & Molecular Biology, Pennsylvania State University, University Park, PA 16802, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Woolsey RJ",
+        "firstName": "Rebekah J",
+        "lastName": "Woolsey",
+        "initials": "RJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nevada Proteomics Center, University of Nevada, Reno, NV 89557, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anand S",
+        "firstName": "Sulekha",
+        "lastName": "Anand",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, San Jose State University, San Jose, CA 95192, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sowa MB",
+        "firstName": "Marianne B",
+        "lastName": "Sowa",
+        "initials": "MB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Quilici DR",
+        "firstName": "David R",
+        "lastName": "Quilici",
+        "initials": "DR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nevada Proteomics Center, University of Nevada, Reno, NV 89557, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Girirajan S",
+        "firstName": "Santhosh",
+        "lastName": "Girirajan",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry & Molecular Biology, Pennsylvania State University, University Park, PA 16802, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya S",
+        "firstName": "Sharmila",
+        "lastName": "Bhattacharya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; Biological and Physical Sciences Division, NASA Headquarters, Washington DC 20024, USA. Electronic address: sharmila.bhattacharya@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8017-3280"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0666-9744"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "40",
+    "journalIssueId": 3419947,
+    "dateOfPublication": "2022 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-09-01",
+    "journal": {
+      "title": "Cell reports",
+      "medlineAbbreviation": "Cell Rep",
+      "isoabbreviation": "Cell Rep",
+      "nlmid": "101573691",
+      "essn": "2211-1247",
+      "issn": "2211-1247"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "111279",
+  "abstractText": "Spaceflight poses risks to the central nervous system (CNS), and understanding neurological responses is important for future missions. We report CNS changes in Drosophila aboard the International Space Station in response to spaceflight microgravity (SFμg) and artificially simulated Earth gravity (SF1g) via inflight centrifugation as a countermeasure. While inflight behavioral analyses of SFμg exhibit increased activity, postflight analysis displays significant climbing defects, highlighting the sensitivity of behavior to altered gravity. Multi-omics analysis shows alterations in metabolic, oxidative stress and synaptic transmission pathways in both SFμg and SF1g; however, neurological changes immediately postflight, including neuronal loss, glial cell count alterations, oxidative damage, and apoptosis, are seen only in SFμg. Additionally, progressive neuronal loss and a glial phenotype in SF1g and SFμg brains, with pronounced phenotypes in SFμg, are seen upon acclimation to Earth conditions. Overall, our results indicate that artificial gravity partially protects the CNS from the adverse effects of spaceflight.",
+  "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA; COSMIAC Research Center, University of New Mexico, Albuquerque, NM 87131, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P20 GM103440",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gravity, Altered"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Drosophila",
+      "Oxidative stress",
+      "Acclimation",
+      "Microgravity",
+      "ISS",
+      "Spaceflight",
+      "Brain Morphology",
+      "Artificial Gravity",
+      "Cp: Neuroscience"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.celrep.2022.111279"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10503492"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10503492?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.celrep.2022.111279"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1881633",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "rrid"
+    ]
+  },
+  "dateOfCompletion": "2022-09-09",
+  "dateOfCreation": "2022-09-07",
+  "firstIndexDate": "2022-09-09",
+  "fullTextReceivedDate": "2023-09-18",
+  "dateOfRevision": "2023-09-16",
+  "firstPublicationDate": "2022-09-01"
+}

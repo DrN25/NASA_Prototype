@@ -1,0 +1,224 @@
+{
+  "id": "25024843",
+  "source": "MED",
+  "pmid": "25024843",
+  "pmcid": "PMC4095884",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4095884"
+    ]
+  },
+  "doi": "10.1186/2044-5040-4-13",
+  "title": "Absence of γ-sarcoglycan alters the response of p70S6 kinase to mechanical perturbation in murine skeletal muscle.",
+  "authorString": "Moorwood C, Philippou A, Spinazzola J, Keyser B, Macarak EJ, Barton ER.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Moorwood C",
+        "firstName": "Catherine",
+        "lastName": "Moorwood",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0589-861X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University of Pennsylvania, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philippou A",
+        "firstName": "Anastassios",
+        "lastName": "Philippou",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0047-3003"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University of Pennsylvania, Philadelphia, PA, USA ; Current address: Department of Physiology, Medical School, National and Kapodistrian University of Athens, Goudi, Athens, Greece."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spinazzola J",
+        "firstName": "Janelle",
+        "lastName": "Spinazzola",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University of Pennsylvania, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keyser B",
+        "firstName": "Benjamin",
+        "lastName": "Keyser",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Macarak EJ",
+        "firstName": "Edward J",
+        "lastName": "Macarak",
+        "initials": "EJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Current address: Department of Dermatology and Cutaneous Biology, Jefferson University College of Medicine, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barton ER",
+        "firstName": "Elisabeth R",
+        "lastName": "Barton",
+        "initials": "ER",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University of Pennsylvania, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0589-861X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0047-3003"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "4",
+    "journalIssueId": 2161591,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "Skeletal muscle",
+      "medlineAbbreviation": "Skelet Muscle",
+      "isoabbreviation": "Skelet Muscle",
+      "nlmid": "101561193",
+      "essn": "2044-5040",
+      "issn": "2044-5040"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "13",
+  "abstractText": "<h4>Background</h4>The dystrophin glycoprotein complex (DGC) is located at the sarcolemma of muscle fibers, providing structural integrity. Mutations in and loss of DGC proteins cause a spectrum of muscular dystrophies. When only the sarcoglycan subcomplex is absent, muscles display severe myofiber degeneration, but little susceptibility to contractile damage, suggesting that disease occurs not by structural deficits but through aberrant signaling, namely, loss of normal mechanotransduction signaling through the sarcoglycan complex. We extended our previous studies on mechanosensitive, γ-sarcoglycan-dependent ERK1/2 phosphorylation, to determine whether additional pathways are altered with the loss of γ-sarcoglycan.<h4>Methods</h4>We examined mechanotransduction in the presence and absence of γ-sarcoglycan, using C2C12 myotubes, and primary cultures and isolated muscles from C57Bl/6 (C57) and γ-sarcoglycan-null (γ-SG(-/-)) mice. All were subjected to cyclic passive stretch. Signaling protein phosphorylation was determined by immunoblotting of lysates from stretched and non-stretched samples. Calcium dependence was assessed by maintaining muscles in calcium-free or tetracaine-supplemented Ringer's solution. Dependence on mTOR was determined by stretching isolated muscles in the presence or absence of rapamycin.<h4>Results</h4>C2C12 myotube stretch caused a robust increase in P-p70S6K, but decreased P-FAK and P-ERK2. Neither Akt nor ERK1 were responsive to passive stretch. Similar but non-significant trends were observed in C57 primary cultures in response to stretch, and γ-SG(-/-) cultures displayed no p70S6K response. In contrast, in isolated muscles, p70S6K was mechanically responsive. Basal p70S6K activation was elevated in muscles of γ-SG(-/-) mice, in a calcium-independent manner. p70S6K activation increased with stretch in both C57 and γ-SG(-/-) isolated muscles, and was sustained in γ-SG(-/-) muscles, unlike the transient response in C57 muscles. Rapamycin treatment blocked all of p70S6K activation in stretched C57 muscles, and reduced downstream S6RP phosphorylation. However, even though rapamycin treatment decreased p70S6K activation in stretched γ-SG(-/-) muscles, S6RP phosphorylation remained elevated.<h4>Conclusions</h4>p70S6K is an important component of γ-sarcoglycan-dependent mechanotransduction in skeletal muscle. Our results suggest that loss of γ-sarcoglycan uncouples the response of p70S6K to stretch and implies that γ-sarcoglycan is important for inactivation of this pathway. Overall, we assert that altered load-sensing mechanisms exist in muscular dystrophies where the sarcoglycans are absent.",
+  "affiliation": "Department of Anatomy and Cell Biology, School of Dental Medicine, University of Pennsylvania, Philadelphia, PA, USA ; Pennsylvania Muscle Institute, University of Pennsylvania, Philadelphia, PA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U54 AR052646",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "ERK1/2",
+      "Mechanotransduction",
+      "Sarcoglycanopathies",
+      "P70s6k",
+      "S6k",
+      "Sarcoglycan",
+      "P70s6 Kinase",
+      "Limb Girdle Muscular Dystrophy",
+      "Mechano-sensing",
+      "Load-sensing"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/2044-5040-4-13"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4095884"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4095884?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-07-15",
+  "dateOfCreation": "2014-07-16",
+  "firstIndexDate": "2014-07-16",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-07-01",
+  "firstPublicationDate": "2014-07-01"
+}

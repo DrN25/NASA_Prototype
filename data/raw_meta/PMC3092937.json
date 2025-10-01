@@ -1,0 +1,359 @@
+{
+  "id": "21279680",
+  "source": "MED",
+  "pmid": "21279680",
+  "pmcid": "PMC3092937",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3092937"
+    ]
+  },
+  "doi": "10.1007/s10528-010-9411-7",
+  "title": "Regulation of hemocytes in Drosophila requires dappled cytochrome b5.",
+  "authorString": "Kleinhesselink K, Conway C, Sholer D, Huang I, Kimbrell DA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kleinhesselink K",
+        "firstName": "Kurt",
+        "lastName": "Kleinhesselink",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cellular Biology, University of California, Davis, 95616, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Conway C",
+        "firstName": "Corinna",
+        "lastName": "Conway",
+        "initials": "C"
+      },
+      {
+        "fullName": "Sholer D",
+        "firstName": "David",
+        "lastName": "Sholer",
+        "initials": "D"
+      },
+      {
+        "fullName": "Huang I",
+        "firstName": "Irvin",
+        "lastName": "Huang",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8094-3919"
+        }
+      },
+      {
+        "fullName": "Kimbrell DA",
+        "firstName": "Deborah A",
+        "lastName": "Kimbrell",
+        "initials": "DA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8094-3919"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5-6",
+    "volume": "49",
+    "journalIssueId": 1831747,
+    "dateOfPublication": "2011 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-06-01",
+    "journal": {
+      "title": "Biochemical genetics",
+      "medlineAbbreviation": "Biochem Genet",
+      "issn": "0006-2928",
+      "essn": "1573-4927",
+      "isoabbreviation": "Biochem Genet",
+      "nlmid": "0126611"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "329-351",
+  "abstractText": "A major category of mutant hematopoietic phenotypes in Drosophila is melanotic tumors or nodules, which consist of abnormal and overproliferated blood cells, similar to granulomas. Our analyses of the melanotic mutant dappled have revealed a novel type of gene involved in blood cell regulation. The dappled gene is an essential gene that encodes cytochrome b5, a conserved hemoprotein that participates in electron transfer in multiple biochemical reactions and pathways. Viable mutations of dappled cause melanotic nodules and hemocyte misregulation during both hematopoietic waves of development. The sexes are similarly affected, but hemocyte number is different in females and males of both mutants and wild type. Additionally, initial tests show that curcumin enhances the dappled melanotic phenotype and establish screening of endogenous and xenobiotic compounds as a route for analysis of cytochrome b5 function. Overall, dappled provides a tractable genetic model for cytochrome b5, which has been difficult to study in higher organisms.",
+  "affiliation": "Department of Molecular and Cellular Biology, University of California, Davis, 95616, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01GM61458",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hemocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Curcumin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carrier Proteins"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metalloproteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pigmentation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Cell Count"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutagenesis, Insertional"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Alignment"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hematopoiesis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcription, Genetic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Amino Acid Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Base Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Sequence Data"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Carrier Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Metalloproteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Drosophila Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Wech protein, Drosophila",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Curcumin",
+        "registryNumber": "IT942ZTH98"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s10528-010-9411-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3092937"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3092937?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "uniprot"
+    ]
+  },
+  "dateOfCompletion": "2011-08-26",
+  "dateOfCreation": "2011-02-01",
+  "firstIndexDate": "2011-02-01",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2011-01-30",
+  "firstPublicationDate": "2011-01-30"
+}

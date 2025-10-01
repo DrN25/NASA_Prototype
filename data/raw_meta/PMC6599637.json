@@ -1,0 +1,429 @@
+{
+  "id": "30925135",
+  "source": "MED",
+  "pmid": "30925135",
+  "pmcid": "PMC6599637",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6599637"
+    ]
+  },
+  "doi": "10.1667/rr15216.1",
+  "title": "Knee and Hip Joint Cartilage Damage from Combined Spaceflight Hazards of Low-Dose Radiation Less than 1 Gy and Prolonged Hindlimb Unloading.",
+  "authorString": "Kwok AT, Moore JE, Rosas S, Kerr BA, Andrews RN, Nguyen CM, Lee J, Furdui CM, Collins BE, Munley MT, Willey JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kwok AT",
+        "firstName": "Andy T",
+        "lastName": "Kwok",
+        "initials": "AT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moore JE",
+        "firstName": "Joseph E",
+        "lastName": "Moore",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosas S",
+        "firstName": "Samuel",
+        "lastName": "Rosas",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7330-3753"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            },
+            {
+              "affiliation": "b Departments of Orthopaedic Surgery."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kerr BA",
+        "firstName": "Bethany A",
+        "lastName": "Kerr",
+        "initials": "BA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2995-7549"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "c Departments of Cancer Biology."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Andrews RN",
+        "firstName": "Rachel N",
+        "lastName": "Andrews",
+        "initials": "RN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2222-6425"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "d Departments of Pathology, Section on Comparative Medicine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nguyen CM",
+        "firstName": "Callistus M",
+        "lastName": "Nguyen",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee J",
+        "firstName": "Jingyun",
+        "lastName": "Lee",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "e Departments of Proteomics and Metabolomics Shared Resource, Comprehensive Cancer Center."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Furdui CM",
+        "firstName": "Cristina M",
+        "lastName": "Furdui",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3771-7999"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "f Departments of Internal Medicine, Section on Molecular Medicine, Wake Forest School of Medicine, Winston-Salem, North Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Collins BE",
+        "firstName": "Boyce E",
+        "lastName": "Collins",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "g Engineering Research Center for Revolutionizing Metallic Biomaterials, North Carolina A&T State University, Greensboro, North Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Munley MT",
+        "firstName": "Michael T",
+        "lastName": "Munley",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of a Radiation Oncology."
+            },
+            {
+              "affiliation": "b Departments of Orthopaedic Surgery."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2995-7549"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7330-3753"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2222-6425"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3771-7999"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "191",
+    "journalIssueId": 2826180,
+    "dateOfPublication": "2019 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-06-01",
+    "journal": {
+      "title": "Radiation research",
+      "medlineAbbreviation": "Radiat Res",
+      "issn": "0033-7587",
+      "essn": "1938-5404",
+      "isoabbreviation": "Radiat Res",
+      "nlmid": "0401245"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "497-506",
+  "abstractText": "Reduced weight bearing, and to a lesser extent radiation, during spaceflight have been shown as potential hazards to astronaut joint health. These hazards combined effect to the knee and hip joints are not well defined, particularly with low-dose exposure to radiation. In this study, we examined the individual and combined effects of varying low-dose radiation (≤1 Gy) and reduced weight bearing on the cartilage of the knee and hip joints. C57BL/6J mice (n = 80) were either tail suspended via hindlimb unloading (HLU) or remained full-weight bearing (ground). On day 6, each group was divided and irradiated with 0 Gy (sham), 0.1 Gy, 0.5 Gy or 1.0 Gy (n = 10/group), yielding eight groups: ground-sham; ground-0.1 Gy; ground-0.5 Gy; ground-1.0 Gy; HLU-sham; HLU-0.1 Gy; HLU-0.5 Gy; and HLU-1.0 Gy. On day 30, the hindlimbs, hip cartilage and serum were collected from the mice. Significant differences were identified statistically between treatment groups and the ground-sham control group, but no significant differences were observed between HLU and/or radiation groups. Contrast-enhanced micro-computed tomography (microCECT) demonstrated decrease in volume and thickness at the weight-bearing femoral-tibial cartilage-cartilage contact point in all treatment groups compared to ground-sham. Lower collagen was observed in all groups compared to ground-sham. Circulating serum cartilage oligomeric matrix protein (sCOMP), a biomarker for ongoing cartilage degradation, was increased in all of the irradiated groups compared to ground-sham, regardless of unloading. Mass spectrometry of the cartilage lining the femoral head and subsequent Ingenuity Pathway Analysis (IPA) identified a decrease in cartilage compositional proteins indicative of osteoarthritis. Our findings demonstrate that both individually and combined, HLU and exposure to spaceflight relevant radiation doses lead to cartilage degradation of the knee and hip with expression of an arthritic phenotype. Moreover, early administration of low-dose irradiation (0.1, 0.5 or 1.0 Gy) causes an active catabolic response in cartilage 24 days postirradiation. Further research is warranted with a focus on the prevention of cartilage degradation from long-term periods of reduced weight bearing and spaceflight-relevant low doses and qualities of radiation.",
+  "affiliation": "Departments of a Radiation Oncology.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U19 AI067798",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T35 OD010946",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA012197",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cartilage, Articular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hip Joint",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Knee Joint",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6599637"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1667/RR15216.1"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6599637"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6599637?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1667/rr15216.1"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 20,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1034502",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-10-18",
+  "dateOfCreation": "2019-03-30",
+  "firstIndexDate": "2019-03-30",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2020-06-01",
+  "electronicPublicationDate": "2019-03-29",
+  "firstPublicationDate": "2019-03-29",
+  "embargoDate": "2020-06-01"
+}

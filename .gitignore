@@ -1,0 +1,69 @@
+## Ignore common OS files
+.DS_Store
+Thumbs.db
+
+## Python environment and caches
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+## Logs (keep .log files tracked if you want to commit them — uncomment next line to ignore all logs)
+# logs/
+# *.log
+
+## Editor directories
+.vscode/
+.idea/
+
+## Build artefacts and language-specific
+build/
+dist/
+*.egg-info/
+
+## Java / compiled files (ignore compiled java artifacts)
+*.class
+*.jar
+*.war
+*.ear
+
+## Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## OS generated files
+ehthumbs.db
+Icon?
+
+## Secrets and IDE files
+.env
+secrets/
+
+## Database files
+*.sqlite
+*.db
+
+## FAISS and heavy binary artifacts (OPTIONAL: track if you want, comment out to track)
+#*.faiss
+#*.npy
+#*.npz
+
+## Keep user data files (PDFs, txt, json, logs) tracked per request
+# The project intentionally keeps PDF/TXT/JSON/LOG files under version control
+# so DO NOT ignore these extensions. Example entries are intentionally omitted
+# to allow committing data/:
+#   *.pdf
+#   *.txt
+#   *.json
+#   *.log
+
+## Cloudflared and local runtime
+.cloudflared/
+
+## Git LFS metadata (if you use LFS)
+.gitattributes
+
+# End of .gitignore

@@ -1,0 +1,275 @@
+{
+  "id": "40243850",
+  "source": "MED",
+  "pmid": "40243850",
+  "pmcid": "PMC11988870",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11988870"
+    ]
+  },
+  "doi": "10.3390/ijms26073058",
+  "title": "Microgravity and Cellular Biology: Insights into Cellular Responses and Implications for Human Health.",
+  "authorString": "López Garzón NA, Pinzón-Fernández MV, Saavedra T JS, Nati-Castillo HA, Arias-Intriago M, Salazar-Santoliva C, Izquierdo-Condoy JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "López Garzón NA",
+        "firstName": "Nelson Adolfo",
+        "lastName": "López Garzón",
+        "initials": "NA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Grupo de Investigación en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pinzón-Fernández MV",
+        "firstName": "María Virginia",
+        "lastName": "Pinzón-Fernández",
+        "initials": "MV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Grupo de Investigación en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saavedra T JS",
+        "firstName": "Jhan S",
+        "lastName": "Saavedra T",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Grupo de Investigación en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nati-Castillo HA",
+        "firstName": "Humberto A",
+        "lastName": "Nati-Castillo",
+        "initials": "HA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1890-4983"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Interinstitutional Internal Medicine Group (GIMI 1), Department of Internal Medicine, Universidad Libre, Cali 760031, Colombia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Arias-Intriago M",
+        "firstName": "Marlon",
+        "lastName": "Arias-Intriago",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-3717-383X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "One Health Research Group, Universidad de las Américas, Quito 170124, Ecuador."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Salazar-Santoliva C",
+        "firstName": "Camila",
+        "lastName": "Salazar-Santoliva",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "One Health Research Group, Universidad de las Américas, Quito 170124, Ecuador."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Izquierdo-Condoy JS",
+        "firstName": "Juan S",
+        "lastName": "Izquierdo-Condoy",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "One Health Research Group, Universidad de las Américas, Quito 170124, Ecuador."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1890-4983"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-3717-383X"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "26",
+    "journalIssueId": 3929486,
+    "dateOfPublication": "2025 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-03-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "3058",
+  "abstractText": "Microgravity, defined by minimal gravitational forces, represents a unique environment that profoundly influences biological systems, including human cells. This review examines the effects of microgravity on biological processes and their implications for human health. Microgravity significantly impacts the immune system by disrupting key mechanisms, such as T cell activation, cytokine production, and macrophage differentiation, leading to increased susceptibility to infections. In cancer biology, it promotes the formation of spheroids in cancer stem cells and thyroid cancer cells, which closely mimic in vivo tumor dynamics, providing novel insights for oncology research. Additionally, microgravity enhances tissue regeneration by modulating critical pathways, including Hippo and PI3K-Akt, thereby improving stem cell differentiation into hematopoietic and cardiomyocyte lineages. At the organ level, microgravity induces notable changes in hepatic metabolism, endothelial function, and bone mechanotransduction, contributing to lipid dysregulation, vascular remodeling, and accelerated bone loss. Notably, cardiomyocytes derived from human pluripotent stem cells and cultured under microgravity exhibit enhanced mitochondrial biogenesis, improved calcium handling, and advanced structural maturation, including increased sarcomere length and nuclear eccentricity. These advancements enable the development of functional cardiomyocytes, presenting promising therapeutic opportunities for treating cardiac diseases, such as myocardial infarctions. These findings underscore the dual implications of microgravity for space medicine and terrestrial health. They highlight its potential to drive advances in regenerative therapies, oncology, and immunological interventions. Continued research into the biological effects of microgravity is essential for protecting astronaut health during prolonged space missions and fostering biomedical innovations with transformative applications on Earth.",
+  "affiliation": "Grupo de Investigación en Salud (GIS), Departamento de Medicina Interna, Universidad del Cauca, Popayan 190003, Colombia.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocytes, Cardiac",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Immune system",
+      "Microgravity",
+      "Cardiomyocytes",
+      "Human health",
+      "Cancer Biology",
+      "Tissue Effects"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms26073058"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11988870"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11988870?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 3,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-17",
+  "dateOfCreation": "2025-04-17",
+  "firstIndexDate": "2025-04-18",
+  "fullTextReceivedDate": "2025-04-14",
+  "dateOfRevision": "2025-04-23",
+  "electronicPublicationDate": "2025-03-27",
+  "firstPublicationDate": "2025-03-27"
+}

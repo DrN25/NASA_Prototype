@@ -1,0 +1,320 @@
+{
+  "id": "33659873",
+  "source": "MED",
+  "pmid": "33659873",
+  "pmcid": "PMC7890410",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7890410"
+    ]
+  },
+  "doi": "10.1016/j.isci.2021.102105",
+  "title": "Spaceflight affects neuronal morphology and alters transcellular degradation of neuronal debris in adult &lt;i&gt;Caenorhabditis elegans&lt;/i&gt;.",
+  "authorString": "Laranjeiro R, Harinath G, Pollard AK, Gaffney CJ, Deane CS, Vanapalli SA, Etheridge T, Szewczyk NJ, Driscoll M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Laranjeiro R",
+        "firstName": "Ricardo",
+        "lastName": "Laranjeiro",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7665-0833"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Harinath G",
+        "firstName": "Girish",
+        "lastName": "Harinath",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pollard AK",
+        "firstName": "Amelia K",
+        "lastName": "Pollard",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gaffney CJ",
+        "firstName": "Christopher J",
+        "lastName": "Gaffney",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7990-2792"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, EX1 2LU, UK."
+            },
+            {
+              "affiliation": "Lancaster Medical School, Health Innovation One, Lancaster University, Lancaster, LA1 4AT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Deane CS",
+        "firstName": "Colleen S",
+        "lastName": "Deane",
+        "initials": "CS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2281-6479"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, EX1 2LU, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sport and Health Sciences, University of Exeter, Exeter, EX1 2LU, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC Versus Arthritis Centre for Musculoskeletal Ageing Research and NIHR Nottingham BRC, University of Nottingham, Medical School Royal Derby Hospital, Derby, DE22 3DT, UK."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurologic Institute and Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Driscoll M",
+        "firstName": "Monica",
+        "lastName": "Driscoll",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7665-0833"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7990-2792"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2281-6479"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "24",
+    "journalIssueId": 3103098,
+    "dateOfPublication": "2021 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-02-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038",
+      "essn": "2589-0042",
+      "issn": "2589-0042"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "102105",
+  "abstractText": "Extended space travel is a goal of government space agencies and private companies. However, spaceflight poses risks to human health, and the effects on the nervous system have to be better characterized. Here, we exploited the unique experimental advantages of the nematode <i>Caenorhabditis elegans</i> to explore how spaceflight affects adult neurons <i>in vivo</i>. We found that animals that lived 5 days of adulthood on the International Space Station exhibited hyperbranching in PVD and touch receptor neurons. We also found that, in the presence of a neuronal proteotoxic stress, spaceflight promotes a remarkable accumulation of neuronal-derived waste in the surrounding tissues, suggesting an impaired transcellular degradation of debris released from neurons. Our data reveal that spaceflight can significantly affect adult neuronal morphology and clearance of neuronal trash, highlighting the need to carefully assess the risks of long-duration spaceflight on the nervous system and to develop adequate countermeasures for safe space exploration.",
+  "affiliation": "Department of Molecular Biology and Biochemistry, Rutgers, The State University of New Jersey, Piscataway, NJ 08854, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MR/T026014/1",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Neuroscience",
+      "Developmental Neuroscience",
+      "Space Sciences"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2021.102105"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7890410"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7890410?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR236705",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2021-03-04",
+  "firstIndexDate": "2021-03-05",
+  "fullTextReceivedDate": "2021-03-04",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2021-01-29",
+  "firstPublicationDate": "2021-01-29"
+}

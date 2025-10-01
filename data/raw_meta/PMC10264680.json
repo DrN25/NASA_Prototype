@@ -1,0 +1,326 @@
+{
+  "id": "37324680",
+  "source": "MED",
+  "pmid": "37324680",
+  "pmcid": "PMC10264680",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10264680"
+    ]
+  },
+  "doi": "10.3389/fpls.2023.1171957",
+  "title": "The EXO70 inhibitor Endosidin2 alters plasma membrane protein composition in Arabidopsis roots.",
+  "authorString": "Li X, Zhu P, Chen YJ, Huang L, Wang D, Newton DT, Hsu CC, Lin G, Tao WA, Staiger CJ, Zhang C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Li X",
+        "firstName": "Xiaohui",
+        "lastName": "Li",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhu P",
+        "firstName": "Peipei",
+        "lastName": "Zhu",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Department of Chemistry, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen YJ",
+        "firstName": "Yen-Ju",
+        "lastName": "Chen",
+        "initials": "YJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Huang L",
+        "firstName": "Lei",
+        "lastName": "Huang",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang D",
+        "firstName": "Diwen",
+        "lastName": "Wang",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0667-3121"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Newton DT",
+        "firstName": "David T",
+        "lastName": "Newton",
+        "initials": "DT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Statistics, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hsu CC",
+        "firstName": "Chuan-Chih",
+        "lastName": "Hsu",
+        "initials": "CC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lin G",
+        "firstName": "Guang",
+        "lastName": "Lin",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0976-1987"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mathematics, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "School of Mechanical Engineering, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tao WA",
+        "firstName": "W Andy",
+        "lastName": "Tao",
+        "initials": "WA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Department of Chemistry, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Staiger CJ",
+        "firstName": "Christopher J",
+        "lastName": "Staiger",
+        "initials": "CJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Department of Biological Sciences, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang C",
+        "firstName": "Chunhua",
+        "lastName": "Zhang",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States."
+            },
+            {
+              "affiliation": "Center for Plant Biology, Purdue University, West Lafayette, IN, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0667-3121"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0976-1987"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3497063,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1171957",
+  "abstractText": "To sustain normal growth and allow rapid responses to environmental cues, plants alter the plasma membrane protein composition under different conditions presumably by regulation of delivery, stability, and internalization. Exocytosis is a conserved cellular process that delivers proteins and lipids to the plasma membrane or extracellular space in eukaryotes. The octameric exocyst complex contributes to exocytosis by tethering secretory vesicles to the correct site for membrane fusion; however, whether the exocyst complex acts universally for all secretory vesicle cargo or just for specialized subsets used during polarized growth and trafficking is currently unknown. In addition to its role in exocytosis, the exocyst complex is also known to participate in membrane recycling and autophagy. Using a previously identified small molecule inhibitor of the plant exocyst complex subunit EXO70A1, Endosidin2 (ES2), combined with a plasma membrane enrichment method and quantitative proteomic analysis, we examined the composition of plasma membrane proteins in the root of Arabidopsis seedlings, after inhibition of the ES2-targetted exocyst complex, and verified our findings by live imaging of GFP-tagged plasma membrane proteins in root epidermal cells. The abundance of 145 plasma membrane proteins was significantly reduced following short-term ES2 treatments and these likely represent candidate cargo proteins of exocyst-mediated trafficking. Gene Ontology analysis showed that these proteins play diverse functions in cell growth, cell wall biosynthesis, hormone signaling, stress response, membrane transport, and nutrient uptake. Additionally, we quantified the effect of ES2 on the spatial distribution of EXO70A1 with live-cell imaging. Our results indicate that the plant exocyst complex mediates constitutive dynamic transport of subsets of plasma membrane proteins during normal root growth.",
+  "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, IN, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DMS-1555072, DMS-1736364, DMS-1821233",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Exocytosis",
+      "Proteomics",
+      "Small Molecule Inhibitors",
+      "Exocyst",
+      "Plasma Membrane Protein Enrichment"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.3389/fpls.2023.1171957"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2023.1171957"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10264680"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10264680?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go",
+      "pxd"
+    ]
+  },
+  "dateOfCreation": "2023-06-16",
+  "firstIndexDate": "2023-06-16",
+  "fullTextReceivedDate": "2023-06-17",
+  "dateOfRevision": "2023-06-19",
+  "electronicPublicationDate": "2023-05-31",
+  "firstPublicationDate": "2023-05-31"
+}

@@ -1,0 +1,395 @@
+{
+  "id": "30466389",
+  "source": "MED",
+  "pmid": "30466389",
+  "pmcid": "PMC6251167",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6251167"
+    ]
+  },
+  "doi": "10.1186/s12866-018-1325-2",
+  "title": "Multi-drug resistant Enterobacter bugandensis species isolated from the International Space Station and comparative genomic analyses with human pathogenic strains.",
+  "authorString": "Singh NK, Bezdan D, Checinska Sielaff A, Wheeler K, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bezdan D",
+        "firstName": "Daniela",
+        "lastName": "Bezdan",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Checinska Sielaff A",
+        "firstName": "Aleksandra",
+        "lastName": "Checinska Sielaff",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            },
+            {
+              "affiliation": "Present address: Washington State University (WSU) Extension - Youth and Families Program, WSU, Pullman, WA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wheeler K",
+        "firstName": "Kevin",
+        "lastName": "Wheeler",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Allosource, Centennial, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "18",
+    "journalIssueId": 2743400,
+    "dateOfPublication": "2018 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-11-01",
+    "journal": {
+      "title": "BMC microbiology",
+      "medlineAbbreviation": "BMC Microbiol",
+      "isoabbreviation": "BMC Microbiol",
+      "nlmid": "100966981",
+      "essn": "1471-2180",
+      "issn": "1471-2180"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "175",
+  "abstractText": "<h4>Background</h4>The antimicrobial resistance (AMR) phenotypic properties, multiple drug resistance (MDR) gene profiles, and genes related to potential virulence and pathogenic properties of five Enterobacter bugandensis strains isolated from the International Space Station (ISS) were carried out and compared with genomes of three clinical strains. Whole genome sequences of ISS strains were characterized using the hybrid de novo assembly of Nanopore and Illumina reads. In addition to traditional microbial taxonomic approaches, multilocus sequence typing (MLST) analysis was performed to classify the phylogenetic lineage. Agar diffusion discs assay was performed to test antibiotics susceptibility. The draft genomes after assembly and scaffolding were annotated with the Rapid Annotations using Subsystems Technology and RNAmmer servers for downstream analysis.<h4>Results</h4>Molecular phylogeny and whole genome analysis of the ISS strains with all publicly available Enterobacter genomes revealed that ISS strains were E. bugandensis and similar to the type strain EB-247<sup>T</sup> and two clinical isolates (153_ECLO and MBRL 1077). Comparative genomic analyses of all eight E. bungandensis strains showed, a total of 4733 genes were associated with carbohydrate metabolism (635 genes), amino acid and derivatives (496 genes), protein metabolism (291 genes), cofactors, vitamins, prosthetic groups, pigments (275 genes), membrane transport (247 genes), and RNA metabolism (239 genes). In addition, 112 genes identified in the ISS strains were involved in virulence, disease, and defense. Genes associated with resistance to antibiotics and toxic compounds, including the MDR tripartite system were also identified in the ISS strains. A multiple antibiotic resistance (MAR) locus or MAR operon encoding MarA, MarB, MarC, and MarR, which regulate more than 60 genes, including upregulation of drug efflux systems that have been reported in Escherichia coli K12, was also observed in the ISS strains.<h4>Conclusion</h4>Given the MDR results for these ISS Enterobacter genomes and increased chance of pathogenicity (PathogenFinder algorithm with > 79% probability), these species pose important health considerations for future missions. Thorough genomic characterization of the strains isolated from ISS can help to understand the pathogenic potential, and inform future missions, but analyzing them in in-vivo systems is required to discern the influence of microgravity on their pathogenicity.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2 4800 Oak Grove Dr, Pasadena, CA, 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "G-2015-13964",
+        "agency": "Alfred P. Sloan Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AH50G, NNX17AB26G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 ES021006",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI129851",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "OPP1151054",
+        "agency": "Bill & Melinda Gates Foundation - Grand Challenges Explorations Initiative",
+        "orderIn": 0
+      },
+      {
+        "grantId": "19-12829-26",
+        "agency": "Space Biology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "OPP1151054",
+        "agency": "Bill and Melinda Gates Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01ES021006, 1R21AI129851",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Enterobacter",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Enterobacteriaceae Infections",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Bacterial Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbial Sensitivity Tests"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phylogeny"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Drug Resistance, Multiple, Bacterial"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome, Bacterial"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "SN",
+              "qualifierName": "statistics & numerical data",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Multilocus Sequence Typing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Whole Genome Sequencing"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Enterobacter",
+      "International Space Station",
+      "Phylogenomic Analyses"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Bacterial Agents",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://bmcmicrobiol.biomedcentral.com/track/pdf/10.1186/s12866-018-1325-2"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12866-018-1325-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6251167"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6251167?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 57,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "brenda",
+      "pfam",
+      "refseq"
+    ]
+  },
+  "dateOfCompletion": "2019-08-15",
+  "dateOfCreation": "2018-11-24",
+  "firstIndexDate": "2018-11-23",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2019-08-15",
+  "electronicPublicationDate": "2018-11-23",
+  "firstPublicationDate": "2018-11-23"
+}

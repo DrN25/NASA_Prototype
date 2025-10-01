@@ -1,0 +1,514 @@
+{
+  "id": "30274169",
+  "source": "MED",
+  "pmid": "30274169",
+  "pmcid": "PMC6213004",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6213004"
+    ]
+  },
+  "doi": "10.3390/ijms19102961",
+  "title": "Reactivation of Latent Epstein-Barr Virus: A Comparison after Exposure to Gamma, Proton, Carbon, and Iron Radiation.",
+  "authorString": "Mehta SK, Bloom DC, Plante I, Stowe R, Feiveson AH, Renner A, Dhummakupt A, Markan D, Zhang Y, Wu H, Scoles B, Cohen JI, Crucian B, Pierson DL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mehta SK",
+        "firstName": "Satish K",
+        "lastName": "Mehta",
+        "initials": "SK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4198-3261"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. satish.k.mehta@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bloom DC",
+        "firstName": "David C",
+        "lastName": "Bloom",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Genetics & Microbiology, University of Florida, Gainesville, FL 32610, USA. dbloom@UFL.EDU."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Plante I",
+        "firstName": "Ianik",
+        "lastName": "Plante",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. ianik.plante-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stowe R",
+        "firstName": "Raymond",
+        "lastName": "Stowe",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microgen Laboratoires, La Marque, TX 77568, USA. rpstowe@microgenlabs.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Feiveson AH",
+        "firstName": "Alan H",
+        "lastName": "Feiveson",
+        "initials": "AH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. alan.h.feiveson@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Renner A",
+        "firstName": "Ashlie",
+        "lastName": "Renner",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microgen Laboratoires, La Marque, TX 77568, USA. ashlin.renner@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dhummakupt A",
+        "firstName": "Adit",
+        "lastName": "Dhummakupt",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Genetics & Microbiology, University of Florida, Gainesville, FL 32610, USA. adhummakupt@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Markan D",
+        "firstName": "Dhruv",
+        "lastName": "Markan",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Albert Einstein Collège of Médicine, Bronx, NY 10461, USA. dmarkan23@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Ye",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4883-8097"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Kennedy Space Center, Cape Canaveral, FL 32899, USA. ye.zhang-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu H",
+        "firstName": "Honglu",
+        "lastName": "Wu",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. honglu.wu-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scoles B",
+        "firstName": "Blaire",
+        "lastName": "Scoles",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Genetics & Microbiology, University of Florida, Gainesville, FL 32610, USA. blaire.scoles@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cohen JI",
+        "firstName": "Jeffrey I",
+        "lastName": "Cohen",
+        "initials": "JI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Infectious Diseases, National Institutes of Health, Bethesda, MD 20892, USA. JCOHEN@niaid.nih.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian B",
+        "firstName": "Brian",
+        "lastName": "Crucian",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. brian.crucian-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pierson DL",
+        "firstName": "Duane L",
+        "lastName": "Pierson",
+        "initials": "DL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA. duane.l.pierson@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4198-3261"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4883-8097"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "19",
+    "journalIssueId": 2730041,
+    "dateOfPublication": "2018 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-09-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "E2961",
+  "abstractText": "Among the many stressors astronauts are exposed to during spaceflight, cosmic radiation may lead to various serious health effects. Specifically, space radiation may contribute to decreased immunity, which has been documented in astronauts during short- and long-duration missions, as evidenced by several changes in cellular immunity and plasma cytokine levels. Reactivation of latent herpes viruses, either directly from radiation of latently infected cells and/or from perturbation of the immune system, may result in disease in astronauts. Epstein‒Barr virus (EBV) is one of the eight human herpes viruses known to infect more than 90% of human adults and persists for the life of the host without normally causing adverse effects. Reactivation of several latent viruses in astronauts is well documented, although the mechanism of reactivation is not well understood. We studied the effect of four different types of radiation, (1) <sup>137</sup>Cs gamma rays, (2) 150-MeV protons, (3) 600 MeV/n carbon ions, and (4) 600 MeV/n iron ions on the activation of lytic gene transcription and of reactivation of EBV in a latently infected cell line (Akata) at doses of 0.1, 0.5, 1.0, and 2.0 Gy. The data showed that for all doses used in this study, lytic gene transcription was induced and median viral loads were significantly higher for all types of radiation than in corresponding control samples, with the increases detected as early as four days post-exposure and generally tapering off at later time points. The viability and size of EBV-infected Akata cells were highly variable and exhibited approximately the same trend in time for all radiation types at 0.1, 0.5, 1.0, and 2.0 Gy. This work shows that reactivation of viruses can occur due to the effect of different types of radiation on latently infected cells in the absence of changes or cytokines produced in the immune system. In general, gamma rays are more effective than protons, carbon ions, and iron ions in inducing latent virus reactivation, though these high-energy particles did induce more sustained and later reactivation of EBV lytic gene transcription. These findings also challenge the common relative biological effectiveness concept that is often used in radiobiology for other end points.",
+  "affiliation": "KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. satish.k.mehta@nasa.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "T32 AI007110",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Mehta, Satish Kumar; NNH12ZTT001N",
+        "agency": "Johnson Space Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Herpesvirus 4, Human",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Protons"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbon",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Iron",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Messenger",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Viral Load",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Latency",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Activation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Size",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Survival",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Photons"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gamma Rays"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space radiation",
+      "Virus Reactivation",
+      "Epstein‒barr Virus"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Protons",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Messenger",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Carbon",
+        "registryNumber": "7440-44-0"
+      },
+      {
+        "name": "Iron",
+        "registryNumber": "E1UOL152H7"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/19/10/2961/pdf?version=1539089304"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms19102961"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6213004"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6213004?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 11,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-01-17",
+  "dateOfCreation": "2018-10-03",
+  "firstIndexDate": "2018-10-03",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2020-11-17",
+  "electronicPublicationDate": "2018-09-28",
+  "firstPublicationDate": "2018-09-28"
+}

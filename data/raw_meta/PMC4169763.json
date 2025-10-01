@@ -1,0 +1,296 @@
+{
+  "id": "24658222",
+  "source": "MED",
+  "pmid": "24658222",
+  "pmcid": "PMC4169763",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4169763"
+    ]
+  },
+  "doi": "10.1249/mss.0000000000000342",
+  "title": "Exercise training augments regional bone and marrow blood flow during exercise.",
+  "authorString": "Stabley JN, Moningka NC, Behnke BJ, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Center for Exercise Science, Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, FL; and 2Department of Physiology and Functional Genomics, University of Florida, Gainesville, FL."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moningka NC",
+        "firstName": "Natasha C",
+        "lastName": "Moningka",
+        "initials": "NC"
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ"
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "46",
+    "journalIssueId": 2212662,
+    "dateOfPublication": "2014 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-11-01",
+    "journal": {
+      "title": "Medicine and science in sports and exercise",
+      "medlineAbbreviation": "Med Sci Sports Exerc",
+      "issn": "0195-9131",
+      "essn": "1530-0315",
+      "isoabbreviation": "Med Sci Sports Exerc",
+      "nlmid": "8005433"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "2107-2112",
+  "abstractText": "<h4>Introduction</h4>The principal nutrient artery to the femur demonstrates an increase in nitric oxide-mediated vasodilation in rats after treadmill exercise training. The present study sought to determine whether exercise training improves hindlimb bone and marrow blood flow distribution at rest and during exercise.<h4>Methods</h4>Six 8-month old male Sprague-Dawley rats were exercise trained (ET) with treadmill walking at 15 m · min(-1) up a 15° incline for 60 min · d(-1) over a 10- to 12-wk period. Sedentary (SED) control animals were acclimated to treadmill exercise for 5 min · d(-1) during the week preceding the blood flow measurements. Blood flow to nine distinct regions of the femur, tibia, and fibula was determined at rest and during low-intensity exercise (15 m · min(-1) walking, 0° incline) using the reference sample microsphere method.<h4>Results</h4>The results demonstrate an augmentation of exercise hyperemia above that observed in SED rats during exercise in only one region of the bone, the femoral diaphysis, of ET rats. However, whereas exercise hyperemia occurred in three of the nine hindlimb bone regions measured in SED rats, exercise hyperemia occurred in seven of nine regions in ET rats.<h4>Conclusions</h4>These data indicate an increase in generalized hindlimb bone and marrow blood flow during physical activity after a period of exercise training. Elevations in regional bone and marrow blood flow after training may augment medullary pressure and bone interstitial fluid flow, thus benefiting bone integrity.",
+  "affiliation": "1Center for Exercise Science, Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, FL; and 2Department of Physiology and Functional Genomics, University of Florida, Gainesville, FL.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "K01 AG031327",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AG-31317",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femur",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fibula",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tibia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Mass Index"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Physical Conditioning, Animal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Regional Blood Flow"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasodilation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hemodynamics"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1249/MSS.0000000000000342"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4169763"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4169763?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1249/mss.0000000000000342"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 26,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS575269",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-10-05",
+  "dateOfCreation": "2014-03-25",
+  "firstIndexDate": "2014-03-25",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2021-10-21",
+  "firstPublicationDate": "2014-11-01"
+}

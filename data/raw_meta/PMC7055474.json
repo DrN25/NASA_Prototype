@@ -1,0 +1,297 @@
+{
+  "id": "32174893",
+  "source": "MED",
+  "pmid": "32174893",
+  "pmcid": "PMC7055474",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7055474"
+    ]
+  },
+  "doi": "10.3389/fmicb.2020.00167",
+  "title": "<i>In situ</i> Linkage of Fungal and Bacterial Proliferation to Microbiologically Influenced Corrosion in B20 Biodiesel Storage Tanks.",
+  "authorString": "Stamps BW, Bojanowski CL, Drake CA, Nunn HS, Lloyd PF, Floyd JG, Emmerich KA, Neal AR, Crookes-Goodson WJ, Stevenson BS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stamps BW",
+        "firstName": "Blake W",
+        "lastName": "Stamps",
+        "initials": "BW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Biology, University of Oklahoma, Norman, OK, United States."
+            },
+            {
+              "affiliation": "UES, Inc., Dayton, OH, United States."
+            },
+            {
+              "affiliation": "711th Human Performance Wing, Airman Systems Directorate, Wright-Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bojanowski CL",
+        "firstName": "Caitlin L",
+        "lastName": "Bojanowski",
+        "initials": "CL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Soft Matter Materials Branch, Materials and Manufacturing Directorate, Air Force Research Laboratory, Wright-Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Drake CA",
+        "firstName": "Carrie A",
+        "lastName": "Drake",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UES, Inc., Dayton, OH, United States."
+            },
+            {
+              "affiliation": "Soft Matter Materials Branch, Materials and Manufacturing Directorate, Air Force Research Laboratory, Wright-Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nunn HS",
+        "firstName": "Heather S",
+        "lastName": "Nunn",
+        "initials": "HS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Biology, University of Oklahoma, Norman, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lloyd PF",
+        "firstName": "Pamela F",
+        "lastName": "Lloyd",
+        "initials": "PF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UES, Inc., Dayton, OH, United States."
+            },
+            {
+              "affiliation": "Soft Matter Materials Branch, Materials and Manufacturing Directorate, Air Force Research Laboratory, Wright-Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Floyd JG",
+        "firstName": "James G",
+        "lastName": "Floyd",
+        "initials": "JG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3805-8884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Biology, University of Oklahoma, Norman, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Emmerich KA",
+        "firstName": "Katelyn A",
+        "lastName": "Emmerich",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Air Force Life Cycle Management Center, Mobility Directorate, Wright Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Neal AR",
+        "firstName": "Abby R",
+        "lastName": "Neal",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Soft Matter Materials Branch, Materials and Manufacturing Directorate, Air Force Research Laboratory, Wright-Patterson AFB, Dayton, OH, United States."
+            },
+            {
+              "affiliation": "Azimuth Corporation, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crookes-Goodson WJ",
+        "firstName": "Wendy J",
+        "lastName": "Crookes-Goodson",
+        "initials": "WJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Soft Matter Materials Branch, Materials and Manufacturing Directorate, Air Force Research Laboratory, Wright-Patterson AFB, Dayton, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stevenson BS",
+        "firstName": "Bradley S",
+        "lastName": "Stevenson",
+        "initials": "BS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9432-9744"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Biology, University of Oklahoma, Norman, OK, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5147-9291"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9432-9744"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3805-8884"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2907387,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "issn": "1664-302X",
+      "essn": "1664-302X",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "167",
+  "abstractText": "Renewable fuels hold great promise for the future yet their susceptibility to biodegradation and subsequent corrosion represents a challenge that needs to be directly assessed. Biodiesel is a renewable fuel that is widely used as a substitute or extender for petroleum diesel and is composed of a mixture of fatty acid methyl esters derived from plant or animal fats. Biodiesel can be blended up to 20% v/v with ultra-low sulfur diesel (i.e., B20) and used interchangeably with diesel engines and infrastructure. The addition of biodiesel, however, has been linked to increased susceptibility to biodegradation. Microorganisms proliferating via degradation of biodiesel blends have been linked to microbiologically influenced corrosion in the laboratory, but not measured directly in storage tanks (i.e., <i>in situ</i>). To measure <i>in situ</i> microbial proliferation, fuel degradation and microbially influenced corrosion, we conducted a yearlong study of B20 storage tanks in operation at two locations, identified the microorganisms associated with fuel fouling, and measured <i>in situ</i> corrosion. The bacterial populations were more diverse than the fungal populations, and largely unique to each location. The bacterial populations included members of the <i>Acetobacteraceae, Clostridiaceae</i>, and Proteobacteria. The abundant Eukaryotes at both locations consisted of the same taxa, including a filamentous fungus within the family <i>Trichocomaceae</i>, not yet widely recognized as a contaminant of petroleum fuels, and the <i>Saccharomycetaceae</i> family of yeasts. Increases in the absolute and relative abundances of the <i>Trichocomaceae</i> were correlated with significant, visible fouling and pitting corrosion. This study identified the relationship between fouling of B20 with increased rates of corrosion and the microorganisms responsible, largely at the bottom of the sampled storage tanks. To our knowledge this is the first <i>in situ</i> study of this scale incorporating community and corrosion measurements in an active biodiesel storage environment.",
+  "affiliation": "Department of Microbiology and Plant Biology, University of Oklahoma, Norman, OK, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Biofouling",
+      "Biodegradation",
+      "Fuel",
+      "biodiesel",
+      "Biocorrosion",
+      "B20"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2020.00167"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7055474"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7055474?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR53987",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2020-03-17",
+  "firstIndexDate": "2020-03-16",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-02-25",
+  "firstPublicationDate": "2020-02-25"
+}

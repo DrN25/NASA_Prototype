@@ -1,0 +1,670 @@
+{
+  "id": "38862781",
+  "source": "MED",
+  "pmid": "38862781",
+  "pmcid": "PMC11166967",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11166967"
+    ]
+  },
+  "doi": "10.1038/s43856-024-00532-9",
+  "title": "Transcriptomics analysis reveals molecular alterations underpinning spaceflight dermatology.",
+  "authorString": "Cope H, Elsborg J, Demharter S, McDonald JT, Wernecke C, Parthasarathy H, Unadkat H, Chatrathi M, Claudio J, Reinsch S, Avci P, Zwart SR, Smith SM, Heer M, Muratani M, Meydan C, Overbey E, Kim J, Chin CR, Park J, Schisler JC, Mason CE, Szewczyk NJ, Willis CRG, Salam A, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby, DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elsborg J",
+        "firstName": "Jonas",
+        "lastName": "Elsborg",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1283-6492"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Energy Conversion and Storage, Technical University of Denmark, 2800, Kongens Lyngby, Denmark."
+            },
+            {
+              "affiliation": "Abzu, Copenhagen, 2150, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Demharter S",
+        "firstName": "Samuel",
+        "lastName": "Demharter",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7352-3994"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Abzu, Copenhagen, 2150, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDonald JT",
+        "firstName": "J Tyson",
+        "lastName": "McDonald",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4300-6827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Medicine, School of Medicine, Georgetown University, Washington D.C., WA, 20057, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wernecke C",
+        "firstName": "Chiara",
+        "lastName": "Wernecke",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5984-5858"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Department of Aerospace and Geodesy, TUM School of Engineering and Design, Technical University of Munich, Munich, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Parthasarathy H",
+        "firstName": "Hari",
+        "lastName": "Parthasarathy",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "College of Engineering and Haas School of Business, University of California, Berkeley, Berkeley, CA, 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Unadkat H",
+        "firstName": "Hriday",
+        "lastName": "Unadkat",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "School of Engineering and Applied Science, Princeton University, Princeton, NJ, 08540, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chatrathi M",
+        "firstName": "Mira",
+        "lastName": "Chatrathi",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "College of Letters and Science, University of California, Berkeley, Berkeley, CA, 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Claudio J",
+        "firstName": "Jennifer",
+        "lastName": "Claudio",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch S",
+        "firstName": "Sigrid",
+        "lastName": "Reinsch",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA GeneLab For High Schools Program (GL4HS), Space Biology Program, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Avci P",
+        "firstName": "Pinar",
+        "lastName": "Avci",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Dermatology and Allergy, University Hospital, LMU Munich, 80337, Munich, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zwart SR",
+        "firstName": "Sara R",
+        "lastName": "Zwart",
+        "initials": "SR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8694-0180"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Texas Medical Branch, Galveston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith SM",
+        "firstName": "Scott M",
+        "lastName": "Smith",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9313-7900"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, Human Health and Performance Directorate, NASA Johnson Space Center, Houston, TX, 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Heer M",
+        "firstName": "Martina",
+        "lastName": "Heer",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "IU International University of Applied Sciences, Erfurt and University of Bonn, Bonn, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0276-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Department of Genome Biology, Institute of Medicine, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meydan C",
+        "firstName": "Cem",
+        "lastName": "Meydan",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0663-6216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey E",
+        "firstName": "Eliah",
+        "lastName": "Overbey",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "Jangkeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin CR",
+        "firstName": "Christopher R",
+        "lastName": "Chin",
+        "initials": "CR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Park J",
+        "firstName": "Jiwoon",
+        "lastName": "Park",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0045-1429"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schisler JC",
+        "firstName": "Jonathan C",
+        "lastName": "Schisler",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7382-2783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McAllister Heart Institute and Department of Pharmacology, The University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Systems Biology, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Laboratory of Virology and Infectious Disease, The Rockefeller University, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Derby, DE22 3DT, UK."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH, 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willis CRG",
+        "firstName": "Craig R G",
+        "lastName": "Willis",
+        "initials": "CRG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-0433-2144"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Chemistry and Biosciences, Faculty of Life Sciences, University of Bradford, Bradford, BD7 1DP, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Salam A",
+        "firstName": "Amr",
+        "lastName": "Salam",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0907-2372"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "St John's Institute of Dermatology, King's College London, Guy's and St Thomas' NHS Foundation Trust, Guy's Hospital, Great Maze Pond, London, SE1 9RT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett field, CA, USA. afshin.beheshti@nasa.gov."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA. afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5984-5858"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7352-3994"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7382-2783"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8694-0180"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9313-7900"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0276-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0663-6216"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0907-2372"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1283-6492"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0045-1429"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4300-6827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-0433-2144"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "4",
+    "journalIssueId": 3778436,
+    "dateOfPublication": "2024 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-06-01",
+    "journal": {
+      "title": "Communications medicine",
+      "medlineAbbreviation": "Commun Med (Lond)",
+      "isoabbreviation": "Commun Med (Lond)",
+      "nlmid": "9918250414506676",
+      "essn": "2730-664X",
+      "issn": "2730-664X"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "106",
+  "abstractText": "<h4>Background</h4>Spaceflight poses a unique set of challenges to humans and the hostile spaceflight environment can induce a wide range of increased health risks, including dermatological issues. The biology driving the frequency of skin issues in astronauts is currently not well understood.<h4>Methods</h4>To address this issue, we used a systems biology approach utilizing NASA's Open Science Data Repository (OSDR) on space flown murine transcriptomic datasets focused on the skin, biochemical profiles of 50 NASA astronauts and human transcriptomic datasets generated from blood and hair samples of JAXA astronauts, as well as blood samples obtained from the NASA Twins Study, and skin and blood samples from the first civilian commercial mission, Inspiration4.<h4>Results</h4>Key biological changes related to skin health, DNA damage & repair, and mitochondrial dysregulation are identified as potential drivers for skin health risks during spaceflight. Additionally, a machine learning model is utilized to determine gene pairings associated with spaceflight response in the skin. While we identified spaceflight-induced dysregulation, such as alterations in genes associated with skin barrier function and collagen formation, our results also highlight the remarkable ability for organisms to re-adapt back to Earth via post-flight re-tuning of gene expression.<h4>Conclusion</h4>Our findings can guide future research on developing countermeasures for mitigating spaceflight-associated skin damage.",
+  "affiliation": "School of Medicine, University of Nottingham, Derby, DE22 3DT, UK.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0883",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0883",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s43856-024-00532-9"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166967"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166967?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "36798347",
+        "source": "MED",
+        "reference": "Res Sq. 2023 Feb 10:rs.3.rs-2367727. doi: 10.21203/rs.3.rs-2367727/v1",
+        "type": "Update of",
+        "orderIn": 1
+      },
+      {
+        "id": "PPR615273",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-06-11",
+  "firstIndexDate": "2024-06-13",
+  "fullTextReceivedDate": "2024-06-22",
+  "dateOfRevision": "2024-06-24",
+  "electronicPublicationDate": "2024-06-11",
+  "firstPublicationDate": "2024-06-11"
+}

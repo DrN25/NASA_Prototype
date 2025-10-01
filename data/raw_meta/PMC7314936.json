@@ -1,0 +1,223 @@
+{
+  "id": "32625217",
+  "source": "MED",
+  "pmid": "32625217",
+  "pmcid": "PMC7314936",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7314936"
+    ]
+  },
+  "doi": "10.3389/fpls.2020.00673",
+  "title": "Hardware Validation of the Advanced Plant Habitat on ISS: Canopy Photosynthesis in Reduced Gravity.",
+  "authorString": "Monje O, Richards JT, Carver JA, Dimapilis DI, Levine HG, Dufour NF, Onate BG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Monje O",
+        "firstName": "Oscar",
+        "lastName": "Monje",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3371-6043"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "AECOM Management Services Inc., LASSO, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richards JT",
+        "firstName": "Jeffrey T",
+        "lastName": "Richards",
+        "initials": "JT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "AECOM Management Services Inc., LASSO, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carver JA",
+        "firstName": "John A",
+        "lastName": "Carver",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TOSC, Jacobs Technology, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dimapilis DI",
+        "firstName": "Dinah I",
+        "lastName": "Dimapilis",
+        "initials": "DI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Levine HG",
+        "firstName": "Howard G",
+        "lastName": "Levine",
+        "initials": "HG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dufour NF",
+        "firstName": "Nicole F",
+        "lastName": "Dufour",
+        "initials": "NF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Onate BG",
+        "firstName": "Bryan G",
+        "lastName": "Onate",
+        "initials": "BG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA, UB-A, Kennedy Space Center, Merritt Island, FL, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3371-6043"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2914986,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "673",
+  "abstractText": "The Advanced Plant Habitat (APH) is the largest research plant growth facility deployed on the International Space Station (ISS). APH is a fully enclosed, closed-loop plant life support system with an environmentally controlled growth chamber designed for conducting both fundamental and applied plant research during experiments extending as long as 135 days. APH was delivered to the ISS in parts aboard two commercial resupply missions: OA-7 in April 2017 and SpaceX-11 in June 2017, and was assembled and installed in the Japanese Experiment Module Kibo in November 2018. We report here on a 7-week-long hardware validation test that utilized a root module planted with both <i>Arabidopsis</i> (cv. Col 0) and wheat (cv. Apogee) plants. The validation test examined the APH's ability to control light intensity, spectral quality, humidity, CO<sub>2</sub> concentration, photoperiod, temperature, and root zone moisture using commanding from ground facilities at the Kennedy Space Center (KSC). The test also demonstrated the execution of programmed experiment profiles that scheduled: (1) changes in environmental combinations (e.g., a daily photoperiod at constant relative humidity), (2) predetermined photographic events using the three APH cameras [overhead, sideview, and sideview near-infrared (NIR)], and (3) execution of experimental sequences during the life cycle of a crop (e.g., measure photosynthetic CO<sub>2</sub> drawdown experiments). <i>Arabidopsis</i> and wheat were grown in microgravity to demonstrate crew procedures, planting protocols and watering schemes within APH. The ability of APH to contain plant debris was assessed during the harvest of mature <i>Arabidopsis</i> plants. Wheat provided a large evaporative load that tested root zone moisture control and the recovery of transpired water by condensation. The wheat canopy was also used to validate the ability of APH to measure gas exchange of plants from non-invasive gas exchange measurements (i.e., canopy photosynthesis and respiration). These features were evaluated by executing experiment profiles that utilized the CO<sub>2</sub> drawdown technique to measure daily rates of canopy photosynthesis and dark-period CO<sub>2</sub> increase for respiration. This hardware validation test confirmed that APH can measure fundamental plant responses to spaceflight conditions.",
+  "affiliation": "AECOM Management Services Inc., LASSO, Kennedy Space Center, Merritt Island, FL, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Canopy photosynthesis",
+      "Microgravity",
+      "Elevated Co2",
+      "Controlled Environment Agriculture",
+      "Apogee Wheat",
+      "Iss Spaceflight Environment",
+      "Nasa Aph"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2020.00673/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2020.00673"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7314936"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7314936?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 9,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-07-07",
+  "firstIndexDate": "2020-07-06",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-06-18",
+  "firstPublicationDate": "2020-06-18"
+}

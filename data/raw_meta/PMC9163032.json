@@ -1,0 +1,214 @@
+{
+  "id": "35654945",
+  "source": "MED",
+  "pmid": "35654945",
+  "pmcid": "PMC9163032",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9163032"
+    ]
+  },
+  "doi": "10.1038/s41526-022-00203-w",
+  "title": "αKlotho decreases after reduced weight-bearing from both spaceflight and hindlimb unloading.",
+  "authorString": "Willey JS, Aunon-Chancellor S, Miles LA, Moore JE, Mao XW, Wallace RW, Foy MC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Section of Radiation Biology, Winston-Salem, NC, USA. jwilley@wakehealth.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aunon-Chancellor S",
+        "firstName": "Serena",
+        "lastName": "Aunon-Chancellor",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Louisiana State University Medical Center, Baton Rouge, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miles LA",
+        "firstName": "Lauren A",
+        "lastName": "Miles",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nephrology, Wake Forest School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moore JE",
+        "firstName": "Joseph E",
+        "lastName": "Moore",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Section of Radiation Biology, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao W",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Loma Linda University, Loma Linda, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wallace RW",
+        "firstName": "Robert W",
+        "lastName": "Wallace",
+        "initials": "RW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Louisiana State University Medical Center, Baton Rouge, LA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foy MC",
+        "firstName": "Matthew C",
+        "lastName": "Foy",
+        "initials": "MC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Louisiana State University Medical Center, Division of Nephrology, Baton Rouge, LA, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "8",
+    "journalIssueId": 3368432,
+    "dateOfPublication": "2022 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-06-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "18",
+  "abstractText": "Alpha(α)Klotho, a soluble transmembrane protein, facilitates calcium-phosphorus homeostasis through feedback between bone and kidney and is a potential systemic biomarker for bone-kidney health during spaceflight. We determined if: (1) plasma αKlotho was reduced after both spaceflight aboard the ISS and hindlimb unloading (HU); and (2) deficiency could be reversed with exercise. Both spaceflight and HU lowered circulating plasma αKlotho: plasma αKlotho recovered with exercise after HU.",
+  "affiliation": "Department of Radiation Oncology, Wake Forest School of Medicine, Section of Radiation Biology, Winston-Salem, NC, USA. jwilley@wakehealth.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB50G",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-022-00203-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9163032"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9163032?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-06-02",
+  "firstIndexDate": "2022-06-03",
+  "fullTextReceivedDate": "2022-06-06",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2022-06-02",
+  "firstPublicationDate": "2022-06-02"
+}

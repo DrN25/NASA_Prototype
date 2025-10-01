@@ -1,0 +1,330 @@
+{
+  "id": "31249331",
+  "source": "MED",
+  "pmid": "31249331",
+  "pmcid": "PMC6597714",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6597714"
+    ]
+  },
+  "doi": "10.1038/s41598-019-45587-0",
+  "title": "Effect of Leptin Deficiency on the Skeletal Response to Hindlimb Unloading in Adult Male Mice.",
+  "authorString": "Keune JA, Branscum AJ, Wong CP, Iwaniec UT, Turner RT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Keune JA",
+        "firstName": "Jessica A",
+        "lastName": "Keune",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA. russell.turner@oregonstate.edu."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, 97331, USA. russell.turner@oregonstate.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 2823394,
+    "dateOfPublication": "2019 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-06-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "9336",
+  "abstractText": "Based on body weight, morbidly obese leptin-deficient ob/ob mice have less bone than expected, suggesting that leptin plays a role in the skeletal response to weight bearing. To evaluate this possibility, we compared the skeletal response of wild type (WT) and ob/ob mice to hindlimb unloading (HU). Mice were individually housed at 32 °C (thermoneutral) from 4 weeks of age (rapidly growing) to 16 weeks of age (approaching skeletal maturity). Mice were then randomized into one of 4 groups (n = 10/group): (1) WT control, (2) WT HU, (3) ob/ob control, and (4) ob/ob HU and the results analyzed by 2-way ANOVA. ob/ob mice pair-fed to WT mice had normal cancellous bone volume fraction (BV/TV) in distal femur, lower femur length and total bone area, mineral content (BMC) and density (BMD), and higher cancellous bone volume fraction in lumbar vertebra (LV). HU resulted in lower BMC and BMD in total femur, and lower BV/TV in distal femur and LV in both genotypes. Cancellous bone loss in femur in both genotypes was associated with increases in osteoclast-lined bone perimeter. In summary, leptin deficiency did not attenuate HU-induced osteopenia in male mice, suggesting that leptin is not required for bone loss induced by unweighting.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR054609",
+        "agency": "U.S. Department of Health &amp; Human Services | NIH | National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Knockout"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Obese"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DF",
+              "qualifierName": "deficiency",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Imaging, Three-Dimensional"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunohistochemistry"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Age Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sex Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bone Development",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Association Studies"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-019-45587-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6597714"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6597714?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-10-23",
+  "dateOfCreation": "2019-06-29",
+  "firstIndexDate": "2019-06-29",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2023-02-15",
+  "electronicPublicationDate": "2019-06-27",
+  "firstPublicationDate": "2019-06-27"
+}

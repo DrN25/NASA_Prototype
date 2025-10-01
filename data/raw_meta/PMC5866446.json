@@ -1,0 +1,450 @@
+{
+  "id": "29025901",
+  "source": "MED",
+  "pmid": "29025901",
+  "pmcid": "PMC5866446",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5866446"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.00459.2017",
+  "title": "Effects of age and exercise training on coronary microvascular smooth muscle phenotype and function.",
+  "authorString": "Muller-Delp JM, Hotta K, Chen B, Behnke BJ, Maraj JJ, Delp MD, Lucero TR, Bramy JA, Alarcon DB, Morgan HE, Cowan MR, Haynes AD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Muller-Delp JM",
+        "firstName": "Judy M",
+        "lastName": "Muller-Delp",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5322-0611"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hotta K",
+        "firstName": "Kazuki",
+        "lastName": "Hotta",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen B",
+        "firstName": "Bei",
+        "lastName": "Chen",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Functional Genomics, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology and Johnson Cancer Research Center, Kansas State University , Manhattan, Kansas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Maraj JJ",
+        "firstName": "Joshua J",
+        "lastName": "Maraj",
+        "initials": "JJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Functional Genomics, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutrition, Food & Exercise Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lucero TR",
+        "firstName": "Tiffani R",
+        "lastName": "Lucero",
+        "initials": "TR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bramy JA",
+        "firstName": "Jeremy A",
+        "lastName": "Bramy",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alarcon DB",
+        "firstName": "David B",
+        "lastName": "Alarcon",
+        "initials": "DB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Morgan HE",
+        "firstName": "Hannah E",
+        "lastName": "Morgan",
+        "initials": "HE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cowan MR",
+        "firstName": "Morgan R",
+        "lastName": "Cowan",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haynes AD",
+        "firstName": "Anthony D",
+        "lastName": "Haynes",
+        "initials": "AD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5322-0611"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "124",
+    "journalIssueId": 2642422,
+    "dateOfPublication": "2018 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "issn": "8750-7587",
+      "essn": "1522-1601",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "140-149",
+  "abstractText": "Coronary microvascular function and blood flow responses during acute exercise are impaired in the aged heart but can be restored by exercise training. Coronary microvascular resistance is directly dependent on vascular smooth muscle function in coronary resistance arterioles; therefore, we hypothesized that age impairs contractile function and alters the phenotype of vascular smooth muscle in coronary arterioles. We further hypothesized that exercise training restores contractile function and reverses age-induced phenotypic alterations of arteriolar smooth muscle. Young and old Fischer 344 rats underwent 10 wk of treadmill exercise training or remained sedentary. At the end of training or cage confinement, contractile responses, vascular smooth muscle proliferation, and expression of contractile proteins were assessed in isolated coronary arterioles. Both receptor- and non-receptor-mediated contractile function were impaired in coronary arterioles from aged rats. Vascular smooth muscle shifted from a differentiated, contractile phenotype to a secretory phenotype with associated proliferation of smooth muscle in the arteriolar wall. Expression of smooth muscle myosin heavy chain 1 (SM1) was decreased in arterioles from aged rats, whereas expression of phospho-histone H3 and of the synthetic protein ribosomal protein S6 (rpS6) were increased. Exercise training improved contractile responses, reduced smooth muscle proliferation and expression of rpS6, and increased expression of SM1 in arterioles from old rats. Thus age-induced contractile dysfunction of coronary arterioles and emergence of a secretory smooth muscle phenotype may contribute to impaired coronary blood flow responses, but arteriolar contractile responsiveness and a younger smooth muscle phenotype can be restored with late-life exercise training. NEW & NOTEWORTHY Aging impairs contractile function of coronary arterioles and induces a shift of the vascular smooth muscle toward a proliferative, noncontractile phenotype. Late-life exercise training reverses contractile dysfunction of coronary arterioles and restores a young phenotype to the vascular smooth muscle.",
+  "affiliation": "Department of Biomedical Sciences, Florida State University , Tallahassee, Florida.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 HL077224",
+        "agency": "HHS | NIH | National Heart, Lung, and Blood Institute (NHBLI)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL090937",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG044858",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AQ57G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R56 AG068156",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL077224",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01HL90937",
+        "agency": "HHS | NIH | National Heart, Lung, and Blood Institute (NHBLI)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Smooth, Vascular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Coronary Vessels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Inbred F344"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "15-Hydroxy-11 alpha,9 alpha-(epoxymethano)prosta-5,13-dienoic Acid"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Physical Conditioning, Animal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aging",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasoconstriction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microvessels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Vasoconstriction",
+      "Vascular smooth muscle",
+      "adiponectin",
+      "Contractile Phenotype",
+      "Secretory Phenotype"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "15-Hydroxy-11 alpha,9 alpha-(epoxymethano)prosta-5,13-dienoic Acid",
+        "registryNumber": "76898-47-0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.physiology.org/doi/pdf/10.1152/japplphysiol.00459.2017"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00459.2017"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5866446"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.00459.2017"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-11-07",
+  "dateOfCreation": "2017-10-14",
+  "firstIndexDate": "2017-10-13",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2025-07-02",
+  "electronicPublicationDate": "2017-10-12",
+  "firstPublicationDate": "2017-10-12",
+  "embargoDate": "2019-01-01"
+}

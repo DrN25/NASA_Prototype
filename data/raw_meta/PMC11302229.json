@@ -1,0 +1,428 @@
+{
+  "id": "38980017",
+  "source": "MED",
+  "pmid": "38980017",
+  "pmcid": "PMC11302229",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11302229"
+    ]
+  },
+  "doi": "10.1128/spectrum.00169-24",
+  "title": "Identification and characterization of a skin microbiome on <i>Caenorhabditis elegans</i> suggests environmental microbes confer cuticle protection.",
+  "authorString": "Haghani NB, Lampe RH, Samuel BS, Chalasani SH, Matty MA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Haghani NB",
+        "firstName": "Nadia B",
+        "lastName": "Haghani",
+        "initials": "NB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-7515-6964"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lampe RH",
+        "firstName": "Robert H",
+        "lastName": "Lampe",
+        "initials": "RH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0578-3935"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microbial and Environmental Genomics, J. Craig Venter Institute, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "Integrative Oceanography Division, Scripps Institution of Oceanography, University of California, San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Samuel BS",
+        "firstName": "Buck S",
+        "lastName": "Samuel",
+        "initials": "BS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4347-3997"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Alkek Center for Metagenomics and Microbiome Research, Department of Molecular Virology and Microbiology, Baylor College of Medicine, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chalasani SH",
+        "firstName": "Sreekanth H",
+        "lastName": "Chalasani",
+        "initials": "SH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2522-8338"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "University of California San Diego, La Jolla, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matty MA",
+        "firstName": "Molly A",
+        "lastName": "Matty",
+        "initials": "MA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4542-2800"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La Jolla, California, USA."
+            },
+            {
+              "affiliation": "Biology, University of Portland, Portland, Oregon, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0578-3935"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4347-3997"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4542-2800"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2522-8338"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-7515-6964"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "12",
+    "journalIssueId": 3811873,
+    "dateOfPublication": "2024 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-08-01",
+    "journal": {
+      "title": "Microbiology spectrum",
+      "medlineAbbreviation": "Microbiol Spectr",
+      "issn": "2165-0497",
+      "essn": "2165-0497",
+      "isoabbreviation": "Microbiol Spectr",
+      "nlmid": "101634614"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "e0016924",
+  "abstractText": "In the wild, <i>C. elegans</i> are emersed in environments teeming with a veritable menagerie of microorganisms. The <i>C. elegans</i> cuticular surface serves as a barrier and first point of contact with their microbial environments. In this study, we identify microbes from <i>C. elegans</i> natural habitats that associate with its cuticle, constituting a simple \"skin microbiome.\" We rear our animals on a modified CeMbio, mCeMbio, a consortium of ecologically relevant microbes. We first combine standard microbiological methods with an adapted micro skin-swabbing tool to describe the skin-resident bacteria on the <i>C. elegans</i> surface. Furthermore, we conduct 16S rRNA gene sequencing studies to identify relative shifts in the proportion of mCeMbio bacteria upon surface-sterilization, implying distinct skin- and gut-microbiomes. We find that some strains of bacteria, including <i>Enterobacter</i> sp. JUb101<i>,</i> are primarily found on the nematode skin, while others like <i>Stenotrophomonas indicatrix</i> JUb19 and <i>Ochrobactrum vermis</i> MYb71 are predominantly found in the animal's gut. Finally, we show that this skin microbiome promotes host cuticle integrity in harsh environments. Together, we identify a skin microbiome for the well-studied nematode model and propose its value in conferring host fitness advantages in naturalized contexts.<h4>Importance</h4>The genetic model organism <i>C. elegans</i> has recently emerged as a tool for understanding host-microbiome interactions. Nearly all of these studies either focus on pathogenic or gut-resident microbes. Little is known about the existence of native, nonpathogenic skin microbes or their function. We demonstrate that members of a modified <i>C. elegans</i> model microbiome, mCeMbio, can adhere to the animal's cuticle and confer protection from noxious environments. We combine a novel micro-swab tool, the first 16S microbial sequencing data from relatively unperturbed <i>C. elegans</i>, and physiological assays to demonstrate microbially mediated protection of the skin. This work serves as a foundation to explore wild <i>C. elegans</i> skin microbiomes and use <i>C. elegans</i> as a model for skin research.",
+  "affiliation": "Molecular Neurobiology Laboratory, The Salk Institute for Biological Studies, La Jolla, California, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2011023",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01MH096881",
+        "agency": "HHS | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC22K0250",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2011023",
+        "agency": "National Science Foundation (NSF)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC22K0250",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DP2 DK116645",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DP2DK116645",
+        "agency": "HHS | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DP2DK116645",
+        "agency": "HHS | National Institutes of Health (NIH)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CSP-503338",
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH096881",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01MH096881",
+        "agency": "HHS | National Institutes of Health (NIH)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CSP-503338",
+        "agency": "U.S. Department of Energy (DOE)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Skin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "RNA, Ribosomal, 16S",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Caenorhabditis elegans",
+      "16S RNA",
+      "Microbiome",
+      "Skin Microbiota"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "RNA, Ribosomal, 16S",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1128/spectrum.00169-24"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/spectrum.00169-24"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11302229"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11302229?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR810961",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "Link created based on a title-first author match",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2024-08-08",
+  "dateOfCreation": "2024-07-09",
+  "firstIndexDate": "2024-07-09",
+  "fullTextReceivedDate": "2024-08-12",
+  "dateOfRevision": "2024-08-08",
+  "electronicPublicationDate": "2024-07-09",
+  "firstPublicationDate": "2024-07-09"
+}

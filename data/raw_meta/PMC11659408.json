@@ -1,0 +1,399 @@
+{
+  "id": "39702444",
+  "source": "MED",
+  "pmid": "39702444",
+  "pmcid": "PMC11659408",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11659408"
+    ]
+  },
+  "doi": "10.1038/s41526-024-00450-z",
+  "title": "Sex-specific cardiovascular adaptations to simulated microgravity in Sprague-Dawley rats.",
+  "authorString": "Elsangeedy E, Yamaleyeva DN, Edenhoffer NP, Deak A, Soloshenko A, Ray J, Sun X, Shaltout OH, Cruz-Diaz N, Westwood B, Kim-Shapiro D, Diz DI, Soker S, Pulgar VM, Ronca A, Willey JS, Yamaleyeva LM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Elsangeedy E",
+        "firstName": "Ebrahim",
+        "lastName": "Elsangeedy",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-7244-2813"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yamaleyeva DN",
+        "firstName": "Dina N",
+        "lastName": "Yamaleyeva",
+        "initials": "DN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Edenhoffer NP",
+        "firstName": "Nicholas P",
+        "lastName": "Edenhoffer",
+        "initials": "NP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Deak A",
+        "firstName": "Allyson",
+        "lastName": "Deak",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Soloshenko A",
+        "firstName": "Anna",
+        "lastName": "Soloshenko",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ray J",
+        "firstName": "Jonathan",
+        "lastName": "Ray",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun X",
+        "firstName": "Xuming",
+        "lastName": "Sun",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shaltout OH",
+        "firstName": "Omar H",
+        "lastName": "Shaltout",
+        "initials": "OH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cruz-Diaz N",
+        "firstName": "Nildris",
+        "lastName": "Cruz-Diaz",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Westwood B",
+        "firstName": "Brian",
+        "lastName": "Westwood",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim-Shapiro D",
+        "firstName": "Daniel",
+        "lastName": "Kim-Shapiro",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physics, Wake Forest University, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Diz DI",
+        "firstName": "Debra I",
+        "lastName": "Diz",
+        "initials": "DI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Soker S",
+        "firstName": "Shay",
+        "lastName": "Soker",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest Institute for Regenerative Medicine, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pulgar VM",
+        "firstName": "Victor M",
+        "lastName": "Pulgar",
+        "initials": "VM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0049-9150"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical & Clinical Sciences, Campbell University, Buies Creek, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca A",
+        "firstName": "April",
+        "lastName": "Ronca",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Oncology, Wake Forest University School of Medicine, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yamaleyeva LM",
+        "firstName": "Liliya M",
+        "lastName": "Yamaleyeva",
+        "initials": "LM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7801-1269"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA. lyamaley@wakehealth.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7801-1269"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0049-9150"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0009-7244-2813"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3866180,
+    "dateOfPublication": "2024 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-12-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "110",
+  "abstractText": "Men and women have different cardiovascular responses to spaceflight; however, few studies have focused on direct comparisons between sexes. We investigated the mechanisms of aortic stiffening in socially and sexually mature 20-week-old male and female Sprague Dawley (SD) rats exposed to hindlimb unloading (HLU) for 14 days. Pulse wave velocity (PWV) was greater in the aortic arch of females after HLU versus control females (n = 6-8). HLU had no effect on aortic PWV in males (n = 5-6). Aortic α smooth muscle actin, myosin, collagen, elastin, and collagen-to-elastin ratio were not different in rats of either sex following HLU. The levels of G protein-coupled estrogen receptor (GPER) were lower in the aorta of SD females exposed to HLU compared with female controls but were not altered in males. HLU females also had lower aortic PPARγ, increased oxidative stress markers, and diastolic dysfunction compared with control females. GPER agonist G1 prevented the increase in PWV and 8-hydroxy-2'-deoxyguanosine without altering PPARγ or p47phox in HLU females (n = 4 in each group) suggesting that lower GPER may contribute to arterial stiffening in the setting of simulated microgravity. This study highlights sex-specific vascular adaptations to the state of simulated microgravity.",
+  "affiliation": "Department of Surgery, Hypertension and Vascular Research Center, Wake Forest University School of Medicine, Winston-Salem, NC, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NIH NCATS UL1TR001420; PI: McClain, DA",
+        "agency": "U.S. Department of Health & Human Services | National Institutes of Health (NIH)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH NCATS UL1TR001420; PI: McClain, DA",
+        "agency": "U.S. Department of Health &amp; Human Services | National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "WFU | Translational Science Center, Wake Forest University",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-024-00450-z.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-024-00450-z"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11659408"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11659408?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR843551",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-12-20",
+  "firstIndexDate": "2024-12-20",
+  "fullTextReceivedDate": "2024-12-23",
+  "dateOfRevision": "2025-01-04",
+  "electronicPublicationDate": "2024-12-19",
+  "firstPublicationDate": "2024-12-19"
+}

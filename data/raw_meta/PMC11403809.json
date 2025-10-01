@@ -1,0 +1,317 @@
+{
+  "id": "39283686",
+  "source": "MED",
+  "pmid": "39283686",
+  "pmcid": "PMC11403809",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11403809"
+    ]
+  },
+  "doi": "10.1093/gigascience/giae066",
+  "title": "Celebrating 30 years of access to NASA Space Life Sciences data.",
+  "authorString": "Sanders LM, Lopez DK, Wood AE, Scott RT, Gebre SG, Saravia-Butler AM, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sanders LM",
+        "firstName": "Lauren M",
+        "lastName": "Sanders",
+        "initials": "LM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9393-0861"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lopez DK",
+        "firstName": "Danielle K",
+        "lastName": "Lopez",
+        "initials": "DK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0008-3348-3041"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood AE",
+        "firstName": "Alan E",
+        "lastName": "Wood",
+        "initials": "AE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0654-5661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gebre SG",
+        "firstName": "Samrawit G",
+        "lastName": "Gebre",
+        "initials": "SG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8963-4856"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler AM",
+        "firstName": "Amanda M",
+        "lastName": "Saravia-Butler",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7505-2743"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7505-2743"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9393-0861"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8963-4856"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0654-5661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0008-3348-3041"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "13",
+    "journalIssueId": 3687298,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "GigaScience",
+      "medlineAbbreviation": "Gigascience",
+      "issn": "2047-217X",
+      "essn": "2047-217X",
+      "isoabbreviation": "Gigascience",
+      "nlmid": "101596872"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "giae066",
+  "abstractText": "NASA's space life sciences research programs established a decades-long legacy of enhancing our ability to safely explore the cosmos. From Skylab and the Space Shuttle Program to the NASA Balloon Program and the International Space Station National Lab, these programs generated priceless data that continue to paint a vibrant picture of life in space. These data are available to the scientific community in various data repositories, including the NASA Ames Life Sciences Data Archive (ALSDA) and NASA GeneLab. Here we recognize the 30-year anniversary of data access through ALSDA and the 10-year anniversary of GeneLab.",
+  "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "article-commentary",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "BPS",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "United States National Aeronautics and Space Administration"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Databases, Factual"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Biological Science Disciplines"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Data",
+      "Omics",
+      "Data Archive",
+      "Open Science",
+      "Fair",
+      "Nasa"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1093/gigascience/giae066"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/gigascience/giae066"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11403809"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11403809?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/gigascience/giae066"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-09-16",
+  "dateOfCreation": "2024-09-16",
+  "firstIndexDate": "2024-09-18",
+  "fullTextReceivedDate": "2024-10-28",
+  "dateOfRevision": "2024-09-19",
+  "firstPublicationDate": "2024-01-01"
+}

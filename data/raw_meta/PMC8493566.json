@@ -1,0 +1,334 @@
+{
+  "id": "34612585",
+  "source": "MED",
+  "pmid": "34612585",
+  "pmcid": "PMC8493566",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8493566"
+    ]
+  },
+  "doi": "10.14814/phy2.15042",
+  "title": "Hindlimb suspension in Wistar rats: Sex-based differences in muscle response.",
+  "authorString": "Mortreux M, Rosa-Caldwell ME, Stiehl ID, Sung DM, Thomas NT, Fry CS, Rutkove SB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosa-Caldwell ME",
+        "firstName": "Megan E",
+        "lastName": "Rosa-Caldwell",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3829-1021"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stiehl ID",
+        "firstName": "Ian D",
+        "lastName": "Stiehl",
+        "initials": "ID",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+            },
+            {
+              "affiliation": "Department of Physics and Astronomy, Dartmouth College, Hanover, New Hampshire, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sung DM",
+        "firstName": "Dong-Min",
+        "lastName": "Sung",
+        "initials": "DM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thomas NT",
+        "firstName": "Nicholas T",
+        "lastName": "Thomas",
+        "initials": "NT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Athletic Training and Clinical Nutrition, University of Kentucky, Lexington, Kentucky, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fry CS",
+        "firstName": "Christopher S",
+        "lastName": "Fry",
+        "initials": "CS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Athletic Training and Clinical Nutrition, University of Kentucky, Lexington, Kentucky, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove SB",
+        "firstName": "Seward B",
+        "lastName": "Rutkove",
+        "initials": "SB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3829-1021"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "19",
+    "volume": "9",
+    "journalIssueId": 3243220,
+    "dateOfPublication": "2021 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-10-01",
+    "journal": {
+      "title": "Physiological reports",
+      "medlineAbbreviation": "Physiol Rep",
+      "isoabbreviation": "Physiol Rep",
+      "nlmid": "101607800",
+      "essn": "2051-817X",
+      "issn": "2051-817X"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "e15042",
+  "abstractText": "Ground-based animal models have been used extensively to understand the effects of microgravity on various physiological systems. Among them, hindlimb suspension (HLS), developed in 1979 in rats, remains the gold-standard and allows researchers to study the consequences of total unloading of the hind limbs while inducing a cephalic fluid shift. While this model has already brought valuable insights to space biology, few studies have directly compared functional decrements in the muscles of males and females during HLS. We exposed 28 adult Wistar rats (14 males and 14 females) to 14 days of HLS or normal loading (NL) to better assess how sex impacts disuse-induced muscle deconditioning. Females better maintained muscle function during HLS than males, as shown by a more moderate reduction in grip strength at 7 days (males: -37.5 ± 3.1%, females: -22.4 ± 6.5%, compared to baseline), that remains stable during the second week of unloading (males: -53.3 ± 5.7%, females: -22.4 ± 5.5%, compared to day 0) while the males exhibit a steady decrease over time (effect of sex × loading p = 0.0002, effect of sex × time × loading p = 0.0099). This was further supported by analyzing the force production in response to a tetanic stimulus. Further functional analyses using force production were also shown to correspond to sex differences in relative loss of muscle mass and CSA. Moreover, our functional data were supported by histomorphometric analyzes, and we highlighted differences in relative muscle loss and CSA. Specifically, female rats seem to experience a lesser muscle deconditioning during disuse than males thus emphasizing the need for more studies that will assess male and female animals concomitantly to develop tailored, effective countermeasures for all astronauts.",
+  "affiliation": "Department of Neurology, Harvard Medical School - Beth Israel Deaconess Medical Center, Boston, Massachusetts, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1598",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1598",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Wistar"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscular Atrophy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hand Strength",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sex Characteristics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle Strength",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Muscle",
+      "Spaceflight",
+      "Sex-based",
+      "Ground-Based"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.14814/phy2.15042"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8493566"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8493566?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 21,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-03-09",
+  "dateOfCreation": "2021-10-06",
+  "firstIndexDate": "2021-10-07",
+  "fullTextReceivedDate": "2021-10-11",
+  "dateOfRevision": "2025-05-30",
+  "firstPublicationDate": "2021-10-01"
+}

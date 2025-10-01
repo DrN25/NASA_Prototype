@@ -1,0 +1,208 @@
+{
+  "id": "30473943",
+  "source": "MED",
+  "pmid": "30473943",
+  "pmcid": "PMC6240453",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6240453"
+    ]
+  },
+  "doi": "10.1002/aps3.1197",
+  "title": "Comparing RNA-Seq and microarray gene expression data in two zones of the <i>Arabidopsis</i> root apex relevant to spaceflight.",
+  "authorString": "Krishnamurthy A, Ferl RJ, Paul AL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Krishnamurthy A",
+        "firstName": "Aparna",
+        "lastName": "Krishnamurthy",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences Program in Plant Molecular and Cellular Biology University of Florida Gainesville Florida 32611 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences Program in Plant Molecular and Cellular Biology University of Florida Gainesville Florida 32611 USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology University of Florida Gainesville Florida 32611 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences Program in Plant Molecular and Cellular Biology University of Florida Gainesville Florida 32611 USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "6",
+    "journalIssueId": 2753178,
+    "dateOfPublication": "2018 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-11-01",
+    "journal": {
+      "title": "Applications in plant sciences",
+      "medlineAbbreviation": "Appl Plant Sci",
+      "isoabbreviation": "Appl Plant Sci",
+      "nlmid": "101590473",
+      "essn": "2168-0450",
+      "issn": "2168-0450"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e01197",
+  "abstractText": "<h4>Premise of the study</h4>The root apex is an important region involved in environmental sensing, but comprises a very small part of the root. Obtaining root apex transcriptomes is therefore challenging when the samples are limited. The feasibility of using tiny root sections for transcriptome analysis was examined, comparing RNA sequencing (RNA-Seq) to microarrays in characterizing genes that are relevant to spaceflight.<h4>Methods</h4><i>Arabidopsis thaliana</i> Columbia ecotype (Col-0) roots were sectioned into Zone 1 (0.5 mm; root cap and meristematic zone) and Zone 2 (1.5 mm; transition, elongation, and growth-terminating zone). Differential gene expression in each was compared.<h4>Results</h4>Both microarrays and RNA-Seq proved applicable to the small samples. A total of 4180 genes were differentially expressed (with fold changes of 2 or greater) between Zone 1 and Zone 2. In addition, 771 unique genes and 19 novel transcriptionally active regions were identified by RNA-Seq that were not detected in microarrays. However, microarrays detected spaceflight-relevant genes that were missed in RNA-Seq.<h4>Discussion</h4>Single root tip subsections can be used for transcriptome analysis using either RNA-Seq or microarrays. Both RNA-Seq and microarrays provided novel information. These data suggest that techniques for dealing with small, rare samples from spaceflight can be further enhanced, and that RNA-Seq may miss some spaceflight-relevant changes in gene expression.",
+  "affiliation": "Department of Horticultural Sciences Program in Plant Molecular and Cellular Biology University of Florida Gainesville Florida 32611 USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "GA‐2013‐104",
+        "agency": "Center for the Advancement of Science in Space",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN69G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Differential expression",
+      "Microarray",
+      "Transcriptome",
+      "Root Apex",
+      "Rna‐seq"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://bsapubs.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aps3.1197"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/aps3.1197"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6240453"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6240453?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "go",
+      "refseq"
+    ]
+  },
+  "dateOfCreation": "2018-11-27",
+  "firstIndexDate": "2018-11-26",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2023-10-04",
+  "electronicPublicationDate": "2018-11-14",
+  "firstPublicationDate": "2018-11-14"
+}

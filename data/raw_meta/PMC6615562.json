@@ -1,0 +1,481 @@
+{
+  "id": "31121355",
+  "source": "MED",
+  "pmid": "31121355",
+  "pmcid": "PMC6615562",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6615562"
+    ]
+  },
+  "doi": "10.1016/j.bone.2019.05.024",
+  "title": "The Ca<sub>V</sub>1.2 L-type calcium channel regulates bone homeostasis in the middle and inner ear.",
+  "authorString": "Cao C, Oswald AB, Fabella BA, Ren Y, Rodriguiz R, Trainor G, Greenblatt MB, Hilton MJ, Pitt GS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cao C",
+        "firstName": "Chike",
+        "lastName": "Cao",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5912-5770"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cardiovascular Research Institute, Weill Cornell Medical College, 413 East 69th St., New York, NY 10021, USA. Electronic address: chc2076@med.cornell.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Oswald AB",
+        "firstName": "Aaron B",
+        "lastName": "Oswald",
+        "initials": "AB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Howard Hughes Medical Institute and Laboratory of Sensory Neuroscience, The Rockefeller University, 1230 York Avenue, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fabella BA",
+        "firstName": "Brian A",
+        "lastName": "Fabella",
+        "initials": "BA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0002-6772-9085"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Howard Hughes Medical Institute and Laboratory of Sensory Neuroscience, The Rockefeller University, 1230 York Avenue, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ren Y",
+        "firstName": "Yinshi",
+        "lastName": "Ren",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3361-6015"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Duke University School of Medicine, 450 Research Drive, Durham, NC 27710, USA; Department of Cell Biology, Duke University School of Medicine, 450 Research Drive, Durham, NC 27710, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rodriguiz R",
+        "firstName": "Ramona",
+        "lastName": "Rodriguiz",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Mouse Behavioral and Neuroendocrine Analysis Core Facility, Duke University School of Medicine, 308 Research Drive, Durham, NC 27708, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Trainor G",
+        "firstName": "George",
+        "lastName": "Trainor",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Harrington Discovery Institute, Innovation Support Center, 2103 Cornell Road, Cleveland, OH 44106, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Greenblatt MB",
+        "firstName": "Matthew B",
+        "lastName": "Greenblatt",
+        "initials": "MB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Laboratory Medicine, Weill Cornell Medical College, New York, NY 10021, USA; Research Division, Hospital for Special Surgery, New York, NY 10021, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hilton MJ",
+        "firstName": "Matthew J",
+        "lastName": "Hilton",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3165-267X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Duke University School of Medicine, 450 Research Drive, Durham, NC 27710, USA; Department of Cell Biology, Duke University School of Medicine, 450 Research Drive, Durham, NC 27710, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pitt GS",
+        "firstName": "Geoffrey S",
+        "lastName": "Pitt",
+        "initials": "GS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cardiovascular Research Institute, Weill Cornell Medical College, 413 East 69th St., New York, NY 10021, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5912-5770"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3165-267X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3361-6015"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0002-6772-9085"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "125",
+    "journalIssueId": 2829088,
+    "dateOfPublication": "2019 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-08-01",
+    "journal": {
+      "title": "Bone",
+      "medlineAbbreviation": "Bone",
+      "issn": "8756-3282",
+      "essn": "1873-2763",
+      "isoabbreviation": "Bone",
+      "nlmid": "8504048"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "160-168",
+  "abstractText": "Bone remodeling of the auditory ossicles and the otic capsule is highly restricted and tightly controlled by the osteoprotegerin (OPG)/receptor activator of nuclear factor kappa-Β ligand (RANKL)/receptor activator of nuclear factor kappa-Β (RANK) system. In these bony structures, a pathological decrease in OPG expression stimulates osteoclast differentiation and excessive resorption followed by accrual of sclerotic bone, ultimately resulting in the development of otosclerosis, a leading cause of deafness in adults. Understanding the signaling pathways involved in maintaining OPG expression in the ear would shed light on the pathophysiology of otosclerosis and other ear bone-related diseases. We and others previously demonstrated that Ca<sup>2+</sup> signaling through the L-type Ca<sub>V</sub>1.2 Ca<sup>2+</sup> channel positively regulates OPG expression and secretion in long bone osteoblasts and their precursor cells in vitro and in vivo. Whether Ca<sub>V</sub>1.2 regulates OPG expression in ear bones has not been investigated. We drove expression of a gain-of-function Ca<sub>V</sub>1.2 mutant channel (Ca<sub>V</sub>1.2<sup>TS</sup>) using Col2a1-Cre, which we found to target osteochondral/osteoblast progenitors in the auditory ossicles and the otic capsule. Col2a1-Cre;Ca<sub>V</sub>1.2<sup>TS</sup> mice displayed osteopetrosis of these bones shown by μCT 3D reconstruction, histological analysis, and lack of bone sculpting, findings similar to phenotypes seen in mice with an osteoclast defect. Consistent with those observations, we found that Col2a1-Cre;Ca<sub>V</sub>1.2<sup>TS</sup> mutant mice showed reduced osteoclasts in the otic capsule, upregulated mRNA expression of Opg and Opg/Rankl ratio, and increased mRNA expression of osteoblast differentiation marker genes in the otic capsule, suggesting both an anti-catabolic and anabolic effect of Ca<sub>V</sub>1.2<sup>TS</sup> mutant channel contributed to the observed morphological changes of the ear bones. Further, we found that Col2a1-Cre;Ca<sub>V</sub>1.2<sup>TS</sup> mice experienced hearing loss and displayed defects of body balance in behavior tests, confirming that the Ca<sub>V</sub>1.2-dependent Ca<sup>2+</sup> influx affects bone structure in the ear and consequent hearing and vestibular functions. Together, these data support our hypothesis that Ca<sup>2+</sup> influx through Ca<sub>V</sub>1.2<sup>TS</sup> promotes OPG expression from osteoblasts, thereby affecting bone modeling/remodeling in the auditory ossicles and the otic capsule. These data provide insight into potential pathological mechanisms underlying perturbed OPG expression and otosclerosis.",
+  "affiliation": "Cardiovascular Research Institute, Weill Cornell Medical College, 413 East 69th St., New York, NY 10021, USA. Electronic address: chc2076@med.cornell.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR063071",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR071722",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01HD090132",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 HL160520",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AR071722",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL113136",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "agency": "Harrington Scholar-Innovator Grant",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HD090132",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL146149",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "agency": "Harrington Discovery Institute",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ear, Middle",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ear Ossicles"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Diseases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Channels, L-Type",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Signaling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ear, Inner",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoprotegerin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Osteoclast",
+      "Otosclerosis",
+      "Osteoprotegerin",
+      "Ca(2+) Signaling",
+      "Ca(v)1.2"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "osteoprotegerin",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium Channels, L-Type",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6615562"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.05.024"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6615562"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6615562?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.05.024"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 16,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1531213",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-08-03",
+  "dateOfCreation": "2019-05-24",
+  "firstIndexDate": "2019-05-24",
+  "fullTextReceivedDate": "2020-09-09",
+  "dateOfRevision": "2024-02-02",
+  "electronicPublicationDate": "2019-05-20",
+  "firstPublicationDate": "2019-05-20",
+  "embargoDate": "2020-08-01"
+}

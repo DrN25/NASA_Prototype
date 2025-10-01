@@ -1,0 +1,422 @@
+{
+  "id": "26055450",
+  "source": "MED",
+  "pmid": "26055450",
+  "pmcid": "PMC5026643",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5026643"
+    ]
+  },
+  "doi": "10.1016/j.exger.2015.06.007",
+  "title": "Lifelong wheel running exercise and mild caloric restriction attenuate nuclear EndoG in the aging plantaris muscle.",
+  "authorString": "Kim JH, Lee Y, Kwak HB, Lawler JM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kim JH",
+        "firstName": "Jong-Hee",
+        "lastName": "Kim",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, Department of Nutrition & Food Science, Texas A&M University, United States; Department of Physical Education, Hanyang University, South Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee Y",
+        "firstName": "Yang",
+        "lastName": "Lee",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, Department of Nutrition & Food Science, Texas A&M University, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kwak HB",
+        "firstName": "Hyo-Bum",
+        "lastName": "Kwak",
+        "initials": "HB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, Department of Nutrition & Food Science, Texas A&M University, United States; Department of Kinesiology, Inha University, South Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lawler JM",
+        "firstName": "John M",
+        "lastName": "Lawler",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, Department of Nutrition & Food Science, Texas A&M University, United States. Electronic address: jml2621@email.tamu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "69",
+    "journalIssueId": 2317637,
+    "dateOfPublication": "2015 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-09-01",
+    "journal": {
+      "title": "Experimental gerontology",
+      "medlineAbbreviation": "Exp Gerontol",
+      "issn": "0531-5565",
+      "essn": "1873-6815",
+      "isoabbreviation": "Exp Gerontol",
+      "nlmid": "0047061"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "122-128",
+  "abstractText": "Apoptosis plays an important role in atrophy and sarcopenia in skeletal muscle. Recent evidence suggests that insufficient heat shock proteins (HSPs) may contribute to apoptosis and muscle wasting. In addition, long-term caloric restriction (CR) and lifelong wheel running exercise (WR) with CR provide significant protection against caspase-dependent apoptosis and sarcopenia. Caspase-independent mediators (endonuclease G: EndoG; apoptosis-inducing factor: AIF) of apoptosis are also linked to muscles wasting with disuse and aging. However, the efficacy of CR and WR with CR to attenuate caspase-independent apoptosis and preserve HSPs in aging skeletal muscle are unknown. Therefore, we tested the hypothesis that CR and WR with CR would ameliorate age-induced elevation of EndoG and AIF while protecting HSP27 and HSP70 levels in the plantaris. Male Fischer-344 rats were divided into 4 groups at 11weeks: ad libitum feeding until 6months (YAL); fed ad libitum until 24months old (OAL); 8%CR to 24months (OCR); WR+8%CR to 24months (OExCR). Nuclear EndoG levels were significantly higher in OAL (+153%) than in YAL, while CR (-38%) and WR with CR (-46%) significantly attenuated age-induced increment in nuclear EndoG. HSP27 (-63%) protein content and phosphorylation at Ser82 (-49%) were significantly lower in OAL than in YAL, while HSP27 protein content was significantly higher in OCR (+136%) and OExCR (+155%) and p-HSP27 (+254%) was significantly higher in OExCR compared with OAL, respectively. In contrast, AIF and HSP70 were unaltered by CR or WR with CR in aging muscle. These data indicate that CR and WR with CR attenuate age-associated upregulation of EndoG translocation in the nucleus, potentially involved with HSP27 signaling.",
+  "affiliation": "Redox Biology & Cell Signaling Laboratory, Department of Health and Kinesiology, Department of Nutrition & Food Science, Texas A&M University, United States; Department of Physical Education, Hanyang University, South Korea.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Hanyang University",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R03 AR054084",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "agency": "Sydney and J.L. Huffines Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR054084",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR054084",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AR62G",
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Inbred F344"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endonucleases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caspases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caloric Restriction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Physical Conditioning, Animal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Motor Activity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aging",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Running",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis Inducing Factor",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sarcopenia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PC",
+              "qualifierName": "prevention & control",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Aging",
+      "Exercise",
+      "Caloric restriction",
+      "HSP27",
+      "Wheel Running",
+      "Endog"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "apoptosis inducing factor",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Endonucleases",
+        "registryNumber": "EC 3.1.-"
+      },
+      {
+        "name": "Caspases",
+        "registryNumber": "EC 3.4.22.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.exger.2015.06.007"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5026643"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5026643?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.exger.2015.06.007"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS698195",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-05-31",
+  "dateOfCreation": "2015-06-10",
+  "firstIndexDate": "2015-06-10",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-06-06",
+  "firstPublicationDate": "2015-06-06"
+}

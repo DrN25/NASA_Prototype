@@ -1,0 +1,447 @@
+{
+  "id": "36944638",
+  "source": "MED",
+  "pmid": "36944638",
+  "pmcid": "PMC10030976",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10030976"
+    ]
+  },
+  "doi": "10.1038/s41467-023-37070-2",
+  "title": "Toward sustainable space exploration: a roadmap for harnessing the power of microorganisms.",
+  "authorString": "Santomartino R, Averesch NJH, Bhuiyan M, Cockell CS, Colangelo J, Gumulya Y, Lehner B, Lopez-Ayala I, McMahon S, Mohanty A, Santa Maria SR, Urbaniak C, Volger R, Yang J, Zea L.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Santomartino R",
+        "firstName": "Rosa",
+        "lastName": "Santomartino",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8399-7138"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK. rosa.santomartino@ed.ac.uk."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Averesch NJH",
+        "firstName": "Nils J H",
+        "lastName": "Averesch",
+        "initials": "NJH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6389-2646"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Civil & Environmental Engineering, Stanford University, Stanford, CA, USA."
+            },
+            {
+              "affiliation": "Center for Utilization of Biological Engineering in Space, Berkeley, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhuiyan M",
+        "firstName": "Marufa",
+        "lastName": "Bhuiyan",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Everest Innovation Lab, Honolulu, HI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cockell CS",
+        "firstName": "Charles S",
+        "lastName": "Cockell",
+        "initials": "CS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3662-0503"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Colangelo J",
+        "firstName": "Jesse",
+        "lastName": "Colangelo",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7299-4441"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cemvita Factory, Westminster, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gumulya Y",
+        "firstName": "Yosephine",
+        "lastName": "Gumulya",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0529-404X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre for Microbiome Research, Queensland University of Technology, Brisbane, QLD, Australia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lehner B",
+        "firstName": "Benjamin",
+        "lastName": "Lehner",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "DMEC, The Haag, Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lopez-Ayala I",
+        "firstName": "Ivanna",
+        "lastName": "Lopez-Ayala",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universidad del Valle de Guatemala, Guatemala City, Guatemala."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McMahon S",
+        "firstName": "Sean",
+        "lastName": "McMahon",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8589-2041"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mohanty A",
+        "firstName": "Anurup",
+        "lastName": "Mohanty",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6798-0435"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, 600 1st Ave, Floor 1, Seattle, WA, 98104, USA."
+            },
+            {
+              "affiliation": "Department of Biotechnology, SRM Institute of Science and Technology, Kattankulathur, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Santa Maria SR",
+        "firstName": "Sergio R",
+        "lastName": "Santa Maria",
+        "initials": "SR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1300-4329"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences, NASA Ames Research Center, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "KBR, Moffett Field, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            },
+            {
+              "affiliation": "ZIN Technologies Inc, Middleburg Heights, OH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Volger R",
+        "firstName": "Rik",
+        "lastName": "Volger",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8979-1977"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biotechnology, Delft University of Technology, Delft, The Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang J",
+        "firstName": "Jiseon",
+        "lastName": "Yang",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5393-7062"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zea L",
+        "firstName": "Luis",
+        "lastName": "Zea",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4301-9620"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, University of Colorado Boulder, Boulder, CO, USA. luis.zea@colorado.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6798-0435"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8589-2041"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8979-1977"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0529-404X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4301-9620"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5393-7062"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6389-2646"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7299-4441"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8399-7138"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1300-4329"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3662-0503"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "14",
+    "journalIssueId": 3514467,
+    "dateOfPublication": "2023 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-03-01",
+    "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555",
+      "essn": "2041-1723",
+      "issn": "2041-1723"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1391",
+  "abstractText": "Finding sustainable approaches to achieve independence from terrestrial resources is of pivotal importance for the future of space exploration. This is relevant not only to establish viable space exploration beyond low Earth-orbit, but also for ethical considerations associated with the generation of space waste and the preservation of extra-terrestrial environments. Here we propose and highlight a series of microbial biotechnologies uniquely suited to establish sustainable processes for in situ resource utilization and loop-closure. Microbial biotechnologies research and development for space sustainability will be translatable to Earth applications, tackling terrestrial environmental issues, thereby supporting the United Nations Sustainable Development Goals.",
+  "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, UK. rosa.santomartino@ed.ac.uk.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "RCUK | Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R000875/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biotechnology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Earth, Planet"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-023-37070-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10030976"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10030976?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 25,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-03-23",
+  "dateOfCreation": "2023-03-22",
+  "firstIndexDate": "2023-03-23",
+  "fullTextReceivedDate": "2023-03-23",
+  "dateOfRevision": "2023-04-18",
+  "electronicPublicationDate": "2023-03-21",
+  "firstPublicationDate": "2023-03-21"
+}

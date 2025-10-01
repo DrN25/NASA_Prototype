@@ -1,0 +1,503 @@
+{
+  "id": "20647369",
+  "source": "MED",
+  "pmid": "20647369",
+  "pmcid": "PMC2915878",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2915878"
+    ]
+  },
+  "doi": "10.1242/jcs.066589",
+  "title": "The Drosophila SUN protein Spag4 cooperates with the coiled-coil protein Yuri Gagarin to maintain association of the basal body and spermatid nucleus.",
+  "authorString": "Kracklauer MP, Wiora HM, Deery WJ, Chen X, Bolival B, Romanowicz D, Simonette RA, Fuller MT, Fischer JA, Beckingham KM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kracklauer MP",
+        "firstName": "Martin P",
+        "lastName": "Kracklauer",
+        "initials": "MP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Cell and Molecular Biology and Section of Cell and Developmental Biology, The University of Texas at Austin, Austin, TX 78712, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wiora HM",
+        "firstName": "Heather M",
+        "lastName": "Wiora",
+        "initials": "HM"
+      },
+      {
+        "fullName": "Deery WJ",
+        "firstName": "William J",
+        "lastName": "Deery",
+        "initials": "WJ"
+      },
+      {
+        "fullName": "Chen X",
+        "firstName": "Xin",
+        "lastName": "Chen",
+        "initials": "X"
+      },
+      {
+        "fullName": "Bolival B Jr",
+        "firstName": "Benjamin",
+        "lastName": "Bolival",
+        "initials": "B"
+      },
+      {
+        "fullName": "Romanowicz D",
+        "firstName": "Dwight",
+        "lastName": "Romanowicz",
+        "initials": "D"
+      },
+      {
+        "fullName": "Simonette RA",
+        "firstName": "Rebecca A",
+        "lastName": "Simonette",
+        "initials": "RA"
+      },
+      {
+        "fullName": "Fuller MT",
+        "firstName": "Margaret T",
+        "lastName": "Fuller",
+        "initials": "MT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3804-4987"
+        }
+      },
+      {
+        "fullName": "Fischer JA",
+        "firstName": "Janice A",
+        "lastName": "Fischer",
+        "initials": "JA"
+      },
+      {
+        "fullName": "Beckingham KM",
+        "firstName": "Kathleen M",
+        "lastName": "Beckingham",
+        "initials": "KM"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3804-4987"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "Pt 16",
+    "volume": "123",
+    "journalIssueId": 1751793,
+    "dateOfPublication": "2010 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-08-01",
+    "journal": {
+      "title": "Journal of cell science",
+      "medlineAbbreviation": "J Cell Sci",
+      "issn": "0021-9533",
+      "essn": "1477-9137",
+      "isoabbreviation": "J Cell Sci",
+      "nlmid": "0052457"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "2763-2772",
+  "abstractText": "Maintaining the proximity of centrosomes to nuclei is important in several cellular contexts, and LINC complexes formed by SUN and KASH proteins are crucial in this process. Here, we characterize the presumed Drosophila ortholog of the mammalian SUN protein, sperm-associated antigen 4 (Spag4, previously named Giacomo), and demonstrate that Spag4 is required for centriole and nuclear attachment during spermatogenesis. Production of spag4 mRNA is limited to the testis, and Spag4 protein shows a dynamic pattern of association with the germline nuclei, including a concentration of protein at the site of attachment of the single spermatid centriole. In the absence of Spag4, nuclei and centrioles or basal bodies (BBs) dissociate from each other after meiosis. This role of Spag4 in centriolar attachment does not involve either of the two KASH proteins of the Drosophila genome (Klarsicht and MSP-300), but does require the coiled-coil protein Yuri Gagarin. Yuri shows an identical pattern of localization at the nuclear surface to Spag4 during spermatogenesis, and epistasis studies show that the activities of Yuri and dynein-dynactin are downstream of spag4 in this centriole attachment pathway. The later defects in spermatogenesis seen for yuri and spag4 mutants are similar, suggesting they could be secondary to initial disruption of events at the nuclear surface.",
+  "affiliation": "Institute for Cell and Molecular Biology and Section of Cell and Developmental Biology, The University of Texas at Austin, Austin, TX 78712, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, U.S. Gov't, P.H.S.",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM061986",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-EY13958",
+        "agency": "NEI NIH HHS",
+        "acronym": "EY",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 EY013958",
+        "agency": "NEI NIH HHS",
+        "acronym": "EY",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spermatozoa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spermatids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Centrioles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carrier Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microtubule-Associated Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nuclear Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spermatogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fourier Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Knockout Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dyneins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dynactin Complex"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Carrier Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Nuclear Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Microtubule-Associated Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Drosophila Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Dyneins",
+        "registryNumber": "EC 3.6.4.2"
+      },
+      {
+        "name": "Dynactin Complex",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Yuri protein, Drosophila",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "abs",
+        "site": "jcs.biologists.org",
+        "url": "http://jcs.biologists.org/cgi/content/abstract/123/16/2763"
+      },
+      {
+        "availability": "Free after 6 months",
+        "availabilityCode": "F6",
+        "documentStyle": "html",
+        "site": "jcs.biologists.org",
+        "url": "http://jcs.biologists.org/cgi/content/full/123/16/2763"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1242/jcs.066589"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2915878"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1242/jcs.066589"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 51,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "INTERPRO"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2010-12-02",
+  "dateOfCreation": "2010-07-22",
+  "firstIndexDate": "2010-10-23",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2010-07-20",
+  "firstPublicationDate": "2010-07-20"
+}

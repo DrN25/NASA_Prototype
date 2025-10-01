@@ -1,0 +1,366 @@
+{
+  "id": "31445224",
+  "source": "MED",
+  "pmid": "31445224",
+  "pmcid": "PMC6813909",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6813909"
+    ]
+  },
+  "doi": "10.1016/j.bone.2019.115043",
+  "title": "Effects of ex vivo ionizing radiation on collagen structure and whole-bone mechanical properties of mouse vertebrae.",
+  "authorString": "Pendleton MM, Emerzian SR, Liu J, Tang SY, O'Connell GD, Alwood JS, Keaveny TM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Pendleton MM",
+        "firstName": "Megan M",
+        "lastName": "Pendleton",
+        "initials": "MM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Emerzian SR",
+        "firstName": "Shannon R",
+        "lastName": "Emerzian",
+        "initials": "SR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1085-4128"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu J",
+        "firstName": "Jennifer",
+        "lastName": "Liu",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tang SY",
+        "firstName": "Simon Y",
+        "lastName": "Tang",
+        "initials": "SY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5570-3921"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA; Department of Biomedical Engineering, Washington University, St. Louis, MO, USA; Department of Material Science & Mechanical Engineering, Washington University, St. Louis, MO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Connell GD",
+        "firstName": "Grace D",
+        "lastName": "O'Connell",
+        "initials": "GD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA; Department of Orthopaedic Surgery, University of California, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keaveny TM",
+        "firstName": "Tony M",
+        "lastName": "Keaveny",
+        "initials": "TM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA; Department of Bioengineering, University of California, Berkeley, CA, USA. Electronic address: tonykeaveny@berkeley.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1085-4128"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5570-3921"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "128",
+    "journalIssueId": 2873621,
+    "dateOfPublication": "2019 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-11-01",
+    "journal": {
+      "title": "Bone",
+      "medlineAbbreviation": "Bone",
+      "isoabbreviation": "Bone",
+      "nlmid": "8504048",
+      "essn": "1873-2763",
+      "issn": "8756-3282"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "115043",
+  "abstractText": "Bone can become brittle when exposed to ionizing radiation across a wide range of clinically relevant doses that span from radiotherapy (accumulative 50 Gy) to sterilization (~35,000 Gy). While irradiation-induced embrittlement has been attributed to changes in the collagen molecular structure, the relative role of collagen fragmentation versus non-enzymatic collagen crosslinking remains unclear. To better understand the effects of radiation on the bone material without cellular activity, we conducted an ex vivo x-ray radiation experiment on excised mouse lumbar vertebrae. Spinal tissue from twenty-week old, female, C57BL/6J mice were randomly assigned to a single x-ray radiation dose of either 0 (control), 50, 1000, 17,000, or 35,000 Gy. Measurements were made for collagen fragmentation, non-enzymatic collagen crosslinking, and both monotonic and cyclic-loading compressive mechanical properties. We found that the group differences for mechanical properties were more consistent with those for collagen fragmentation than for non-enzymatic collagen crosslinking. Monotonic strength at 17,000 and 35,000 Gy was lower than that of the control by 50% and 73% respectively, (p < 0.001) but at 50 and 1000 Gy was not different than the control. Consistent with those trends, collagen fragmentation only occurred at 17,000 and 35,000 Gy. By contrast, non-enzymatic collagen crosslinking was greater than control for all radiation doses (p < 0.001). All results were consistent both for monotonic and cyclic loading conditions. We conclude that the reductions in bone compressive monotonic strength and fatigue life due to ex vivo ionizing radiation are more likely caused by fragmentation of the collagen backbone than any increases in non-enzymatic collagen crosslinks.",
+  "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 AR069804",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR074441",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K01 AR069116",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Collagen",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Random Allocation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Compressive Strength",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Mechanical"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation, Ionizing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Collagen",
+      "Sterilization",
+      "Fatigue",
+      "Ionizing Radiation",
+      "Bone Strength",
+      "Bone-graft"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Collagen",
+        "registryNumber": "9007-34-5"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.115043"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6813909"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6813909?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.115043"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 24,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1538854",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-10-19",
+  "dateOfCreation": "2019-08-25",
+  "firstIndexDate": "2019-08-25",
+  "fullTextReceivedDate": "2020-11-02",
+  "dateOfRevision": "2024-07-21",
+  "electronicPublicationDate": "2019-08-21",
+  "firstPublicationDate": "2019-08-21",
+  "embargoDate": "2020-11-01"
+}

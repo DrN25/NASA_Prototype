@@ -1,0 +1,437 @@
+{
+  "id": "37494371",
+  "source": "MED",
+  "pmid": "37494371",
+  "pmcid": "PMC10370681",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10370681"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0288290",
+  "title": "Wild mouse gut microbiota limits initial tuberculosis infection in BALB/c mice.",
+  "authorString": "Xie M, Tsai CY, McAdams ZL, Oo M, Hansen M, Dougher M, Sansano A, Watson A, LoMauro K, Antilus-Sainte R, Ericsson A, Dartois V, Gengenbacher M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Xie M",
+        "firstName": "Min",
+        "lastName": "Xie",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9770-5351"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tsai CY",
+        "firstName": "Chen-Yu",
+        "lastName": "Tsai",
+        "initials": "CY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McAdams ZL",
+        "firstName": "Zachary L",
+        "lastName": "McAdams",
+        "initials": "ZL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2883-507X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Pathogenesis and Therapeutics Program, University of Missouri, Columbia, Missouri, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Oo M",
+        "firstName": "Myo",
+        "lastName": "Oo",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hansen M",
+        "firstName": "Mark",
+        "lastName": "Hansen",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0567-180X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dougher M",
+        "firstName": "Maureen",
+        "lastName": "Dougher",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sansano A",
+        "firstName": "Alexander",
+        "lastName": "Sansano",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2360-6446"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Watson A",
+        "firstName": "Anderson",
+        "lastName": "Watson",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "LoMauro K",
+        "firstName": "Katherine",
+        "lastName": "LoMauro",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Antilus-Sainte R",
+        "firstName": "Rosleine",
+        "lastName": "Antilus-Sainte",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ericsson A",
+        "firstName": "Aaron",
+        "lastName": "Ericsson",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Pathogenesis and Therapeutics Program, University of Missouri, Columbia, Missouri, United States of America."
+            },
+            {
+              "affiliation": "University of Missouri Metagenomics Center, Department of Veterinary Pathobiology, University of Missouri, Columbia, Missouri, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dartois V",
+        "firstName": "Véronique",
+        "lastName": "Dartois",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            },
+            {
+              "affiliation": "Hackensack Meridian School of Medicine, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gengenbacher M",
+        "firstName": "Martin",
+        "lastName": "Gengenbacher",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0208-5920"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America."
+            },
+            {
+              "affiliation": "Hackensack Meridian School of Medicine, Nutley, New Jersey, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0208-5920"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9770-5351"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0567-180X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2360-6446"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2883-507X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "18",
+    "journalIssueId": 3597916,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "e0288290",
+  "abstractText": "Mouse models are critical tools in tuberculosis (TB) research. Recent studies have demonstrated that the wild mouse gut microbiota promotes host fitness and improves disease resistance. Here we examine whether the wild mouse gut microbiota alters the immunopathology of TB in BALB/c mice. Conventional BALB/c mice (LabC) and mice born to germ-free BALB/c mothers reconstituted with the wild mouse gut microbiota (WildR) were used in our studies. WildR mice controlled initial TB infection better than LabC mice. The microbial gut communities of LabC mice and WildR mice had similar richness but significantly different composition prior to infection. TB reduced the gut community richness in both cohorts while differences in community composition remained indicating a general TB-induced dysbiosis. The wild mouse gut microbiota did not alter the typical lung histopathology of TB in the BALB/c model that includes unstructured immune cell infiltrates with infected foamy macrophages invading alveolar spaces. Animals of both cohorts mounted robust T cell responses in lungs and spleen with lower absolute counts of CD4 and CD8 T cells in lungs of WildR mice during acute infection, corresponding with observed differences in pathogen load. In summary, LabC mice and WildR mice showed largely overlapping TB immunopathology and pathogen kinetics, with WildR mice controlling early acute infection better than LabC mice.",
+  "affiliation": "Center for Discovery and Innovation, Hackensack Meridian Health, Nutley, New Jersey, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U19 AI111143",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U19 AI162568",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U19AI111143",
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM008396",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U19AI162568",
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lung",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred BALB C"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tuberculosis"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Latent Tuberculosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dysbiosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gastrointestinal Microbiome"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0288290&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0288290"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10370681"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10370681?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-07-28",
+  "dateOfCreation": "2023-07-26",
+  "firstIndexDate": "2023-07-26",
+  "fullTextReceivedDate": "2023-08-20",
+  "dateOfRevision": "2023-10-31",
+  "electronicPublicationDate": "2023-07-26",
+  "firstPublicationDate": "2023-07-26"
+}

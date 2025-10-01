@@ -1,0 +1,315 @@
+{
+  "id": "23051695",
+  "source": "MED",
+  "pmid": "23051695",
+  "pmcid": "PMC3554398",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3554398"
+    ]
+  },
+  "doi": "10.1038/ismej.2012.114",
+  "title": "New perspectives on viable microbial communities in low-biomass cleanroom environments.",
+  "authorString": "Vaishampayan P, Probst AJ, La Duc MT, Bargoma E, Benardini JN, Andersen GL, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vaishampayan P",
+        "firstName": "Parag",
+        "lastName": "Vaishampayan",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Probst AJ",
+        "firstName": "Alexander J",
+        "lastName": "Probst",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9392-6544"
+        }
+      },
+      {
+        "fullName": "La Duc MT",
+        "firstName": "Myron T",
+        "lastName": "La Duc",
+        "initials": "MT"
+      },
+      {
+        "fullName": "Bargoma E",
+        "firstName": "Emilee",
+        "lastName": "Bargoma",
+        "initials": "E"
+      },
+      {
+        "fullName": "Benardini JN",
+        "firstName": "James N",
+        "lastName": "Benardini",
+        "initials": "JN"
+      },
+      {
+        "fullName": "Andersen GL",
+        "firstName": "Gary L",
+        "lastName": "Andersen",
+        "initials": "GL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1618-9827"
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1618-9827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9392-6544"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "7",
+    "journalIssueId": 2002786,
+    "dateOfPublication": "2013 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-02-01",
+    "journal": {
+      "title": "The ISME journal",
+      "medlineAbbreviation": "ISME J",
+      "isoabbreviation": "ISME J",
+      "nlmid": "101301086",
+      "essn": "1751-7370",
+      "issn": "1751-7362"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "312-324",
+  "abstractText": "The advent of phylogenetic DNA microarrays and high-throughput pyrosequencing technologies has dramatically increased the resolution and accuracy of detection of distinct microbial lineages in mixed microbial assemblages. Despite an expanding array of approaches for detecting microbes in a given sample, rapid and robust means of assessing the differential viability of these cells, as a function of phylogenetic lineage, remain elusive. In this study, pre-PCR propidium monoazide (PMA) treatment was coupled with downstream pyrosequencing and PhyloChip DNA microarray analyses to better understand the frequency, diversity and distribution of viable bacteria in spacecraft assembly cleanrooms. Sample fractions not treated with PMA, which were indicative of the presence of both live and dead cells, yielded a great abundance of highly diverse bacterial pyrosequences. In contrast, only 1% to 10% of all of the pyrosequencing reads, arising from a few robust bacterial lineages, originated from sample fractions that had been pre-treated with PMA. The results of PhyloChip analyses of PMA-treated and -untreated sample fractions were in agreement with those of pyrosequencing. The viable bacterial population detected in cleanrooms devoid of spacecraft hardware was far more diverse than that observed in cleanrooms that housed mission-critical spacecraft hardware. The latter was dominated by hardy, robust organisms previously reported to survive in oligotrophic cleanroom environments. Presented here are the findings of the first ever comprehensive effort to assess the viability of cells in low-biomass environmental samples, and correlate differential viability with phylogenetic affiliation.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Azides"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Propidium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AA",
+              "qualifierName": "analogs & derivatives",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Ribosomal, 16S",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oligonucleotide Array Sequence Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polymerase Chain Reaction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environmental Microbiology"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomass"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Environment, Controlled"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Phylogeny"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbial Viability"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Bacterial",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Azides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Ribosomal, 16S",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Propidium",
+        "registryNumber": "36015-30-2"
+      },
+      {
+        "name": "propidium monoazide",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/ismej.2012.114"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3554398"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3554398?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/ismej.2012.114"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 93,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-11-14",
+  "dateOfCreation": "2012-10-12",
+  "firstIndexDate": "2012-10-12",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2012-10-11",
+  "firstPublicationDate": "2012-10-11"
+}

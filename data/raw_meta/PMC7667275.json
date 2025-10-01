@@ -1,0 +1,440 @@
+{
+  "id": "33224136",
+  "source": "MED",
+  "pmid": "33224136",
+  "pmcid": "PMC7667275",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7667275"
+    ]
+  },
+  "doi": "10.3389/fimmu.2020.564950",
+  "title": "Neutrophil-to-Lymphocyte Ratio: A Biomarker to Monitor the Immune Status of Astronauts.",
+  "authorString": "Paul AM, Mhatre SD, Cekanaviciute E, Schreurs AS, Tahimic CGT, Globus RK, Anand S, Crucian BE, Bhattacharya S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1657-3618"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mhatre SD",
+        "firstName": "Siddhita D",
+        "lastName": "Mhatre",
+        "initials": "SD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9939-780X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "COSMIAC Research Center, University of New Mexico, Albuquerque, NM, United States."
+            },
+            {
+              "affiliation": "KBR, Houston, TX, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cekanaviciute E",
+        "firstName": "Egle",
+        "lastName": "Cekanaviciute",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3306-1806"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "COSMIAC Research Center, University of New Mexico, Albuquerque, NM, United States."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anand S",
+        "firstName": "Sulekha",
+        "lastName": "Anand",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, San Jose State University, San Jose, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian BE",
+        "firstName": "Brian E",
+        "lastName": "Crucian",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Science Center, Houston, TX, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya S",
+        "firstName": "Sharmila",
+        "lastName": "Bhattacharya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9939-780X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1657-3618"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3306-1806"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2911859,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in immunology",
+      "medlineAbbreviation": "Front Immunol",
+      "isoabbreviation": "Front Immunol",
+      "nlmid": "101560960",
+      "essn": "1664-3224",
+      "issn": "1664-3224"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "564950",
+  "abstractText": "A comprehensive understanding of spaceflight factors involved in immune dysfunction and the evaluation of biomarkers to assess in-flight astronaut health are essential goals for NASA. An elevated neutrophil-to-lymphocyte ratio (NLR) is a potential biomarker candidate, as leukocyte differentials are altered during spaceflight. In the reduced gravity environment of space, rodents and astronauts displayed elevated NLR and granulocyte-to-lymphocyte ratios (GLR), respectively. To simulate microgravity using two well-established ground-based models, we cultured human whole blood-leukocytes in high-aspect rotating wall vessels (HARV-RWV) and used hindlimb unloaded (HU) mice. Both HARV-RWV simulation of leukocytes and HU-exposed mice showed elevated NLR profiles comparable to spaceflight exposed samples. To assess mechanisms involved, we found the simulated microgravity HARV-RWV model resulted in an imbalance of redox processes and activation of myeloperoxidase-producing inflammatory neutrophils, while antioxidant treatment reversed these effects. In the simulated microgravity HU model, mitochondrial catalase-transgenic mice that have reduced oxidative stress responses showed reduced neutrophil counts, NLR, and a dampened release of selective inflammatory cytokines compared to wildtype HU mice, suggesting simulated microgravity induced oxidative stress responses that triggered inflammation. In brief, both spaceflight and simulated microgravity models caused elevated NLR, indicating this as a potential biomarker for future in-flight immune health monitoring.",
+  "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Granulocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neutrophils",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Transgenic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Inflammation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Health Status"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Donors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Neutrophils",
+      "Simulated microgravity",
+      "Inflammation",
+      "Spaceflight",
+      "Oxidative Stress Response",
+      "Nlr"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://commons.erau.edu/publication/1964"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fimmu.2020.564950"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7667275"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7667275?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 39,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-05-03",
+  "dateOfCreation": "2020-11-23",
+  "firstIndexDate": "2020-11-24",
+  "fullTextReceivedDate": "2020-11-23",
+  "dateOfRevision": "2021-05-03",
+  "electronicPublicationDate": "2020-11-02",
+  "firstPublicationDate": "2020-11-02"
+}

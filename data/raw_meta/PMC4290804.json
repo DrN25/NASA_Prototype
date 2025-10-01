@@ -1,0 +1,289 @@
+{
+  "id": "25517942",
+  "source": "MED",
+  "pmid": "25517942",
+  "pmcid": "PMC4290804",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4290804"
+    ]
+  },
+  "doi": "10.1089/ast.2014.1210",
+  "title": "Spaceflight induces specific alterations in the proteomes of Arabidopsis.",
+  "authorString": "Ferl RJ, Koh J, Denison F, Paul AL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koh J",
+        "firstName": "Jin",
+        "lastName": "Koh",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5689-1530"
+        }
+      },
+      {
+        "fullName": "Denison F",
+        "firstName": "Fiona",
+        "lastName": "Denison",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0371-2014"
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5689-1530"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0371-2014"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 2243466,
+    "dateOfPublication": "2015 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "Astrobiology",
+      "medlineAbbreviation": "Astrobiology",
+      "isoabbreviation": "Astrobiology",
+      "nlmid": "101088083",
+      "essn": "1557-8070",
+      "issn": "1531-1074"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "32-56",
+  "abstractText": "Life in spaceflight demonstrates remarkable acclimation processes within the specialized habitats of vehicles subjected to the myriad of unique environmental issues associated with orbital trajectories. To examine the response processes that occur in plants in space, leaves and roots from Arabidopsis (Arabidopsis thaliana) seedlings from three GFP reporter lines that were grown from seed for 12 days on the International Space Station and preserved on orbit in RNAlater were returned to Earth and analyzed by using iTRAQ broad-scale proteomics procedures. Using stringent criteria, we identified over 1500 proteins, which included 1167 leaf proteins and 1150 root proteins we were able to accurately quantify. Quantification revealed 256 leaf proteins and 358 root proteins that showed statistically significant differential abundance in the spaceflight samples compared to ground controls, with few proteins differentially regulated in common between leaves and roots. This indicates that there are measurable proteomics responses to spaceflight and that the responses are organ-specific. These proteomics data were compared with transcriptome data from similar spaceflight samples, showing that there is a positive but limited relationship between transcriptome and proteome regulation of the overall spaceflight responses of plants. These results are discussed in terms of emergence understanding of plant responses to spaceflight particularly with regard to cell wall remodeling, as well as in the context of deriving multiple omics data sets from a single on-orbit preservation and operations approach.",
+  "affiliation": "1 Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Leaves",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Proteome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tandem Mass Spectrometry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Proteome",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2014.1210"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4290804"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4290804?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2014.1210"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 37,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PRIDE"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pxd"
+    ]
+  },
+  "dateOfCompletion": "2015-09-21",
+  "dateOfCreation": "2014-12-18",
+  "firstIndexDate": "2014-12-25",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2024-01-09",
+  "electronicPublicationDate": "2014-12-17",
+  "firstPublicationDate": "2014-12-17"
+}

@@ -1,0 +1,244 @@
+{
+  "id": "21880668",
+  "source": "MED",
+  "pmid": "21880668",
+  "pmcid": "PMC6188462",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6188462"
+    ]
+  },
+  "doi": "10.1096/fj.11-0902ufm",
+  "title": "To infinity ... and beyond! Human spaceflight and life science.",
+  "authorString": "Hughes-Fulford M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Hughes-Fulford Laboratory, Department of Research, Department of Veterans Affairs Medical Center, San Francisco, California, USA. millie.hughes-fulford@ucsf.edu"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "25",
+    "journalIssueId": 1859961,
+    "dateOfPublication": "2011 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-09-01",
+    "journal": {
+      "title": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "medlineAbbreviation": "FASEB J",
+      "isoabbreviation": "FASEB J",
+      "nlmid": "8804484",
+      "essn": "1530-6860",
+      "issn": "0892-6638"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "2858-2864",
+  "affiliation": "Hughes-Fulford Laboratory, Department of Research, Department of Veterans Affairs Medical Center, San Francisco, California, USA. millie.hughes-fulford@ucsf.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Historical Article",
+      "review-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "UH3 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoporosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "HI",
+              "qualifierName": "history",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anemia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "HI",
+              "qualifierName": "history",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fluid Shifts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States National Aeronautics and Space Administration"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "HI",
+              "qualifierName": "history",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "History, 19th Century"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "History, 20th Century"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Literature",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "HI",
+              "qualifierName": "history",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc6188462"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.11-0902ufm"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6188462"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.11-0902ufm"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 35,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2011-11-09",
+  "dateOfCreation": "2011-09-02",
+  "firstIndexDate": "2011-09-02",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-20",
+  "firstPublicationDate": "2011-09-01"
+}

@@ -1,0 +1,384 @@
+{
+  "id": "34489467",
+  "source": "MED",
+  "pmid": "34489467",
+  "pmcid": "PMC8421509",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8421509"
+    ]
+  },
+  "doi": "10.1038/s41522-021-00240-5",
+  "title": "Longitudinal characterization of multispecies microbial populations recovered from spaceflight potable water.",
+  "authorString": "Yang J, Barrila J, Mark Ott C, King O, Bruce R, McLean RJC, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Yang J",
+        "firstName": "Jiseon",
+        "lastName": "Yang",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5393-7062"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign Institute, Arizona State University, Tempe, AZ, USA. jyang41@asu.edu."
+            },
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University, Tempe, AZ, USA. jyang41@asu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barrila J",
+        "firstName": "Jennifer",
+        "lastName": "Barrila",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6597-3001"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mark Ott C",
+        "firstName": "C",
+        "lastName": "Mark Ott",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "King O",
+        "firstName": "Olivia",
+        "lastName": "King",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0005-5510-3327"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Department of Infectious Disease, Imperial College London, London, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bruce R",
+        "firstName": "Rebekah",
+        "lastName": "Bruce",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McLean RJC",
+        "firstName": "Robert J C",
+        "lastName": "McLean",
+        "initials": "RJC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0610-6143"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Texas State University, San Marcos, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "School of Life Sciences, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0610-6143"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5393-7062"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6597-3001"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0005-5510-3327"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3227586,
+    "dateOfPublication": "2021 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-09-01",
+    "journal": {
+      "title": "NPJ biofilms and microbiomes",
+      "medlineAbbreviation": "NPJ Biofilms Microbiomes",
+      "isoabbreviation": "NPJ Biofilms Microbiomes",
+      "nlmid": "101666944",
+      "essn": "2055-5008",
+      "issn": "2055-5008"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "70",
+  "abstractText": "While sequencing technologies have revolutionized our knowledge of microbial diversity, little is known about the dynamic emergent phenotypes that arise within the context of mixed-species populations, which are not fully predicted using sequencing technologies alone. The International Space Station (ISS) is an isolated, closed human habitat that can be harnessed for cross-sectional and longitudinal functional microbiome studies. Using NASA-archived microbial isolates collected from the ISS potable water system over several years, we profiled five phenotypes: antibiotic resistance, metabolism, hemolysis, and biofilm structure/composition of individual or multispecies communities, which represent characteristics that could negatively impact astronaut health and life-support systems. Data revealed a temporal dependence on interactive behaviors, suggesting possible microbial adaptation over time within the ecosystem. This study represents one of the most extensive phenotypic characterization of ISS potable water microbiota with implications for microbial risk assessments of water systems in built environments in space and on Earth.",
+  "affiliation": "Biodesign Center for Immunotherapy, Vaccines and Virotherapy, Biodesign Institute, Arizona State University, Tempe, AZ, USA. jyang41@asu.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1597",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G-2017-9852",
+        "agency": "Alfred P. Sloan Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX17AC79G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 OD023691",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biofilms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Infective Agents"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cross-Sectional Studies"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Surface Properties"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drinking Water",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Infective Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Drinking Water",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41522-021-00240-5.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41522-021-00240-5"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8421509"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8421509?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-01-06",
+  "dateOfCreation": "2021-09-07",
+  "firstIndexDate": "2021-09-08",
+  "fullTextReceivedDate": "2021-09-16",
+  "dateOfRevision": "2023-11-07",
+  "electronicPublicationDate": "2021-09-06",
+  "firstPublicationDate": "2021-09-06"
+}

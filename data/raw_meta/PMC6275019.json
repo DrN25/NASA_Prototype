@@ -1,0 +1,397 @@
+{
+  "id": "30469384",
+  "source": "MED",
+  "pmid": "30469384",
+  "pmcid": "PMC6275019",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6275019"
+    ]
+  },
+  "doi": "10.3390/ijms19113689",
+  "title": "Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells.",
+  "authorString": "Moreno-Villanueva M, Feiveson AH, Krieger S, Kay Brinda A, von Scheven G, Bürkle A, Crucian B, Wu H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Moreno-Villanueva M",
+        "firstName": "Maria",
+        "lastName": "Moreno-Villanueva",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Aeronautics and Space Administration (NASA), Johnson Space Center Houston, Houston, TX 77058, USA. maria.moreno-villanueva@uni-konstanz.de."
+            },
+            {
+              "affiliation": "Molecular Toxicology Group, Department of Biology, Box 628, University of Konstanz, 78457 Konstanz, Germany. maria.moreno-villanueva@uni-konstanz.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Feiveson AH",
+        "firstName": "Alan H",
+        "lastName": "Feiveson",
+        "initials": "AH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Aeronautics and Space Administration (NASA), Johnson Space Center Houston, Houston, TX 77058, USA. alan.h.feiveson@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Krieger S",
+        "firstName": "Stephanie",
+        "lastName": "Krieger",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, 2400 NASA Parkway, Houston, TX 77058, USA. stephanie.s.krieger@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kay Brinda A",
+        "firstName": "AnneMarie",
+        "lastName": "Kay Brinda",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of Minnesota, 312 Church Street SE, Minneapolis, MN 55455, USA. kovac149@umn.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "von Scheven G",
+        "firstName": "Gudrun",
+        "lastName": "von Scheven",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Toxicology Group, Department of Biology, Box 628, University of Konstanz, 78457 Konstanz, Germany. gudrun.vonscheven@uni-konstanz.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bürkle A",
+        "firstName": "Alexander",
+        "lastName": "Bürkle",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1069-2656"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Toxicology Group, Department of Biology, Box 628, University of Konstanz, 78457 Konstanz, Germany. alexander.buerkle@uni-konstanz.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian B",
+        "firstName": "Brian",
+        "lastName": "Crucian",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Aeronautics and Space Administration (NASA), Johnson Space Center Houston, Houston, TX 77058, USA. brian.crucian-1@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu H",
+        "firstName": "Honglu",
+        "lastName": "Wu",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Aeronautics and Space Administration (NASA), Johnson Space Center Houston, Houston, TX 77058, USA. honglu.wu-1@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1069-2656"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "19",
+    "journalIssueId": 2744457,
+    "dateOfPublication": "2018 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-11-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "E3689",
+  "abstractText": "The implementation of rotating-wall vessels (RWVs) for studying the effect of lack of gravity has attracted attention, especially in the fields of stem cells, tissue regeneration, and cancer research. Immune cells incubated in RWVs exhibit several features of immunosuppression including impaired leukocyte proliferation, cytokine responses, and antibody production. Interestingly, stress hormones influence cellular immune pathways affected by microgravity, such as cell proliferation, apoptosis, DNA repair, and T cell activation. These pathways are crucial defense mechanisms that protect the cell from toxins, pathogens, and radiation. Despite the importance of the adrenergic receptor in regulating the immune system, the effect of microgravity on the adrenergic system has been poorly studied. Thus, we elected to investigate the synergistic effects of isoproterenol (a sympathomimetic drug), radiation, and microgravity in nonstimulated immune cells. Peripheral blood mononuclear cells were treated with the sympathomimetic drug isoproterenol, exposed to 0.8 or 2 Gy γ-radiation, and incubated in RWVs. Mixed model regression analyses showed significant synergistic effects on the expression of the β2-adrenergic receptor gene (ADRB2). Radiation alone increased ADRB2 expression, and cells incubated in microgravity had more DNA strand breaks than cells incubated in normal gravity. We observed radiation-induced cytokine production only in microgravity. Prior treatment with isoproterenol clearly prevents most of the microgravity-mediated effects. RWVs may be a useful tool to provide insight into novel regulatory pathways, providing benefit not only to astronauts but also to patients suffering from immune disorders or undergoing radiotherapy.",
+  "affiliation": "National Aeronautics and Space Administration (NASA), Johnson Space Center Houston, Houston, TX 77058, USA. maria.moreno-villanueva@uni-konstanz.de.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "MO 2243-2-1",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "VRA 3-30-2015",
+        "agency": "NASA Space Biology Program",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leukocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Isoproterenol",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Adrenergic, beta-2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adrenergic beta-Agonists",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphocyte Activation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "DNA Repair"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gamma Rays"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Cytokines",
+      "Simulated microgravity",
+      "adrenergic receptor",
+      "Dna Damage Response"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Adrenergic beta-Agonists",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Adrenergic, beta-2",
+        "registryNumber": "0"
+      },
+      {
+        "name": "ADRB2 protein, human",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Isoproterenol",
+        "registryNumber": "L628TT009W"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/19/11/3689/pdf?version=1542793912"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms19113689"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6275019"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6275019?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-02-21",
+  "dateOfCreation": "2018-11-25",
+  "firstIndexDate": "2018-11-24",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2019-02-21",
+  "electronicPublicationDate": "2018-11-21",
+  "firstPublicationDate": "2018-11-21"
+}

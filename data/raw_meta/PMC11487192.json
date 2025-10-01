@@ -1,0 +1,488 @@
+{
+  "id": "39420071",
+  "source": "MED",
+  "pmid": "39420071",
+  "pmcid": "PMC11487192",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11487192"
+    ]
+  },
+  "doi": "10.1038/s42003-024-07042-3",
+  "title": "Protein kinase 2 of the giant sarcomeric protein UNC-89 regulates mitochondrial morphology and function.",
+  "authorString": "Matsunaga Y, Qadota H, Ghazal N, Lesanpezeshki L, Dorendorf T, Moody JC, Ahier A, Matheny CJ, Vanapalli SA, Zuryn S, Mayans O, Kwong JQ, Benian GM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Matsunaga Y",
+        "firstName": "Yohei",
+        "lastName": "Matsunaga",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Qadota H",
+        "firstName": "Hiroshi",
+        "lastName": "Qadota",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ghazal N",
+        "firstName": "Nasab",
+        "lastName": "Ghazal",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9298-3144"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lesanpezeshki L",
+        "firstName": "Leila",
+        "lastName": "Lesanpezeshki",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dorendorf T",
+        "firstName": "Till",
+        "lastName": "Dorendorf",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8319-8010"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Konstanz, Konstanz, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moody JC",
+        "firstName": "Jasmine C",
+        "lastName": "Moody",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ahier A",
+        "firstName": "Arnaud",
+        "lastName": "Ahier",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Clem Jones Centre for Ageing Dementia Research, Queensland Brain Institute, The University of Queensland, Brisbane, QLD, Australia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matheny CJ",
+        "firstName": "Courtney J",
+        "lastName": "Matheny",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7707-5180"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zuryn S",
+        "firstName": "Steven",
+        "lastName": "Zuryn",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3551-6790"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Clem Jones Centre for Ageing Dementia Research, Queensland Brain Institute, The University of Queensland, Brisbane, QLD, Australia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mayans O",
+        "firstName": "Olga",
+        "lastName": "Mayans",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6876-8532"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Konstanz, Konstanz, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kwong JQ",
+        "firstName": "Jennifer Q",
+        "lastName": "Kwong",
+        "initials": "JQ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9867-7658"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, Emory University, Atlanta, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benian GM",
+        "firstName": "Guy M",
+        "lastName": "Benian",
+        "initials": "GM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8236-3176"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA. pathgb@emory.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6876-8532"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7707-5180"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9298-3144"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9867-7658"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3551-6790"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8236-3176"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8319-8010"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3833437,
+    "dateOfPublication": "2024 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-10-01",
+    "journal": {
+      "title": "Communications biology",
+      "medlineAbbreviation": "Commun Biol",
+      "isoabbreviation": "Commun Biol",
+      "nlmid": "101719179",
+      "essn": "2399-3642",
+      "issn": "2399-3642"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1342",
+  "abstractText": "UNC-89 is a giant sarcomeric M-line protein required for sarcomere organization and optimal muscle function. UNC-89 contains two protein kinase domains, PK1 and PK2, separated by an elastic region. Here we show that PK2 is a canonical kinase expected to be catalytically active. C. elegans expressing UNC-89 with a lysine to alanine (KtoA) mutation to inactivate PK2 have normally organized sarcomeres and SR, and normal muscle function. PK2 KtoA mutants have fragmented mitochondria, correlated with more mitochondrially-associated DRP-1. PK2 KtoA mutants have increased ATP levels, increased glycolysis and altered levels of electron transport chain complexes. Muscle mitochondria show increased complex I and decreased complex II basal respiration, each of which cannot be uncoupled. This suggests that mutant mitochondria are already uncoupled, possibly resulting from an increased level of the uncoupling protein, UCP-4. Our results suggest signaling from sarcomeres to mitochondria, to help match energy requirements with energy production.",
+  "affiliation": "Department of Pathology, Emory University, Atlanta, GA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM144729",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL160693",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2050009",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2050009",
+        "agency": "National Science Foundation (NSF)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sarcomeres",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Unc-89 protein, C elegans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Muscle Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s42003-024-07042-3"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11487192"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11487192?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "uniprot",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2024-10-17",
+  "dateOfCreation": "2024-10-17",
+  "firstIndexDate": "2024-10-19",
+  "fullTextReceivedDate": "2024-10-31",
+  "dateOfRevision": "2024-10-20",
+  "electronicPublicationDate": "2024-10-17",
+  "firstPublicationDate": "2024-10-17"
+}

@@ -1,0 +1,258 @@
+{
+  "id": "23880584",
+  "source": "MED",
+  "pmid": "23880584",
+  "pmcid": "PMC3818365",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3818365"
+    ]
+  },
+  "doi": "10.1016/j.tcb.2013.06.005",
+  "title": "IRE1: ER stress sensor and cell fate executor.",
+  "authorString": "Chen Y, Brandizzi F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chen Y",
+        "firstName": "Yani",
+        "lastName": "Chen",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MSU-DOE Plant Research Laboratory and Department of Plant Biology, Michigan State University, 612 Wilson Rd, Room 122, East Lansing, MI 48824, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "23",
+    "journalIssueId": 2089493,
+    "dateOfPublication": "2013 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-11-01",
+    "journal": {
+      "title": "Trends in cell biology",
+      "medlineAbbreviation": "Trends Cell Biol",
+      "issn": "0962-8924",
+      "essn": "1879-3088",
+      "isoabbreviation": "Trends Cell Biol",
+      "nlmid": "9200566"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "547-555",
+  "abstractText": "Cells operate a signaling network termed the unfolded protein response (UPR) to monitor protein-folding capacity in the endoplasmic reticulum (ER). Inositol-requiring enzyme 1 (IRE1) is an ER transmembrane sensor that activates the UPR to maintain the ER and cellular function. Although mammalian IRE1 promotes cell survival, it can initiate apoptosis via decay of antiapoptotic miRNAs. Convergent and divergent IRE1 characteristics between plants and animals underscore its significance in cellular homeostasis. This review provides an updated scenario of the IRE1 signaling model, discusses emerging IRE1 sensing mechanisms, compares IRE1 features among species, and outlines exciting future directions in UPR research.",
+  "affiliation": "MSU-DOE Plant Research Laboratory and Department of Plant Biology, Michigan State University, 612 Wilson Rd, Room 122, East Lansing, MI 48824, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM101038-01",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endoplasmic Reticulum",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EN",
+              "qualifierName": "enzymology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endoribonucleases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Biological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Endoplasmic Reticulum Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Serine-Threonine Kinases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Unfolded protein response",
+      "ER stress",
+      "Cell Fate",
+      "Protein Quality Control",
+      "Ire1",
+      "Membrane Trafficking System"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Endoribonucleases",
+        "registryNumber": "EC 3.1.-"
+      },
+      {
+        "name": "ERN1 protein, human",
+        "registryNumber": "EC 2.7.11.1"
+      },
+      {
+        "name": "Protein Serine-Threonine Kinases",
+        "registryNumber": "EC 2.7.11.1"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.tcb.2013.06.005"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3818365"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3818365?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.tcb.2013.06.005"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 404,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS508396",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-06-18",
+  "dateOfCreation": "2013-07-25",
+  "firstIndexDate": "2013-07-25",
+  "fullTextReceivedDate": "2020-10-20",
+  "dateOfRevision": "2022-04-09",
+  "electronicPublicationDate": "2013-07-21",
+  "firstPublicationDate": "2013-07-21"
+}

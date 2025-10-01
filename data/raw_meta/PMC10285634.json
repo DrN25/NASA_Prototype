@@ -1,0 +1,381 @@
+{
+  "id": "37360691",
+  "source": "MED",
+  "pmid": "37360691",
+  "pmcid": "PMC10285634",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10285634"
+    ]
+  },
+  "doi": "10.1016/j.isci.2023.107047",
+  "title": "Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target.",
+  "authorString": "Baranowski RW, Braun JL, Hockey BL, Yumol JL, Geromella MS, Watson CJF, Kurgan N, Messner HN, Whitley KC, MacNeil AJ, Gauquelin-Koch G, Bertile F, Gittings W, Vandenboom R, Ward WE, Fajardo VA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Baranowski RW",
+        "firstName": "Ryan W",
+        "lastName": "Baranowski",
+        "initials": "RW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Braun JL",
+        "firstName": "Jessica L",
+        "lastName": "Braun",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hockey BL",
+        "firstName": "Briana L",
+        "lastName": "Hockey",
+        "initials": "BL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6764-0120"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yumol JL",
+        "firstName": "Jenalyn L",
+        "lastName": "Yumol",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Geromella MS",
+        "firstName": "Mia S",
+        "lastName": "Geromella",
+        "initials": "MS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Watson CJF",
+        "firstName": "Colton J F",
+        "lastName": "Watson",
+        "initials": "CJF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health Sciences, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kurgan N",
+        "firstName": "Nigel",
+        "lastName": "Kurgan",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5011-0297"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Messner HN",
+        "firstName": "Holt N",
+        "lastName": "Messner",
+        "initials": "HN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Whitley KC",
+        "firstName": "Kennedy C",
+        "lastName": "Whitley",
+        "initials": "KC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacNeil AJ",
+        "firstName": "Adam J",
+        "lastName": "MacNeil",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health Sciences, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gauquelin-Koch G",
+        "firstName": "Guillemette",
+        "lastName": "Gauquelin-Koch",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "French Space Agency, Centre National d'Etudes Spatiales (CNES), Paris, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bertile F",
+        "firstName": "Fabrice",
+        "lastName": "Bertile",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5510-4868"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Hubert Curien Pluridisciplinary Institute (IPHC), CNRS, Strasbourg University, Strasbourg, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gittings W",
+        "firstName": "William",
+        "lastName": "Gittings",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vandenboom R",
+        "firstName": "Rene",
+        "lastName": "Vandenboom",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ward WE",
+        "firstName": "Wendy E",
+        "lastName": "Ward",
+        "initials": "WE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fajardo VA",
+        "firstName": "Val A",
+        "lastName": "Fajardo",
+        "initials": "VA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5510-4868"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5011-0297"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6764-0120"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "26",
+    "journalIssueId": 3591660,
+    "dateOfPublication": "2023 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-07-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "issn": "2589-0042",
+      "essn": "2589-0042",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "107047",
+  "abstractText": "We examined the effects of ∼30 days of spaceflight on glycogen synthase kinase 3 (GSK3) content and inhibitory serine phosphorylation in murine muscle and bone samples from four separate missions (BION-M1, rodent research [RR]1, RR9, and RR18). Spaceflight reduced GSK3β content across all missions, whereas its serine phosphorylation was elevated with RR18 and BION-M1. The reduction in GSK3β was linked to the reduction in type IIA fibers commonly observed with spaceflight as these fibers are particularly enriched with GSK3. We then tested the effects of inhibiting GSK3 before this fiber type shift, and we demonstrate that muscle-specific <i>Gsk3</i> knockdown increased muscle mass, preserved muscle strength, and promoted the oxidative fiber type with Earth-based hindlimb unloading. In bone, GSK3 activation was enhanced after spaceflight; and strikingly, muscle-specific <i>Gsk3</i> deletion increased bone mineral density in response to hindlimb unloading. Thus, future studies should test the effects of GSK3 inhibition during spaceflight.",
+  "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space Medicine",
+      "Musculoskeletal Medicine"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2023.107047"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10285634"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10285634?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-06-26",
+  "firstIndexDate": "2023-06-26",
+  "fullTextReceivedDate": "2023-06-24",
+  "dateOfRevision": "2023-07-01",
+  "electronicPublicationDate": "2023-06-08",
+  "firstPublicationDate": "2023-06-08"
+}

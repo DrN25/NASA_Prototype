@@ -1,0 +1,365 @@
+{
+  "id": "28423006",
+  "source": "MED",
+  "pmid": "28423006",
+  "pmcid": "PMC5397022",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5397022"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0175943",
+  "title": "Transcriptome and proteome responses in RNAlater preserved tissue of Arabidopsis thaliana.",
+  "authorString": "Kruse CPS, Basu P, Luesse DR, Wyatt SE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kruse CPS",
+        "firstName": "Colin P S",
+        "lastName": "Kruse",
+        "initials": "CPS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7070-8889"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Basu P",
+        "firstName": "Proma",
+        "lastName": "Basu",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2723-9981"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Luesse DR",
+        "firstName": "Darron R",
+        "lastName": "Luesse",
+        "initials": "DR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Southern Illinois University Edwardsville, Edwardsville, IL, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wyatt SE",
+        "firstName": "Sarah E",
+        "lastName": "Wyatt",
+        "initials": "SE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7070-8889"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2723-9981"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "12",
+    "journalIssueId": 2543035,
+    "dateOfPublication": "2017 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e0175943",
+  "abstractText": "Tissue preservation is a minimal requirement for the success of plant RNA and protein expression studies. The standard of snap-freezing in liquid nitrogen is not always practical or possible. RNAlater, a concentrated solution of ammonium and cesium sulfates, has become a standard preservative in the absence of liquid nitrogen. Here, we demonstrate the effectiveness of RNAlater in preserving both RNA and proteins in Arabidopsis thaliana tissues for use in RNAseq and LC-MS/MS analysis of proteins. While successful in preserving plant material, a transcriptomic and proteomic response is evident. Specifically, 5770 gene transcripts, 84 soluble proteins, and 120 membrane-bound proteins were found to be differentially expressed at a log-fold change of ±1 (P ≤ 0.05). This response is mirrored in the abundance of post-translational modifications, with 23 of the 108 (21.3%) phosphorylated proteins showing altered abundance at a log-fold change of ±1 (P ≤ 0.05). While RNAlater is effective in preserving biological information, our findings warrant caution in its use for transcriptomic and proteomic experiments.",
+  "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "UL1 TR000448",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA091842",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM48G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cesium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ammonium Sulfate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Plant",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fixatives",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue Preservation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chromatography, Liquid"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Protein Processing, Post-Translational"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidation-Reduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphorylation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tandem Mass Spectrometry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "High-Throughput Nucleotide Sequencing"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Fixatives",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Plant",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cesium",
+        "registryNumber": "1KSV9V4Y4I"
+      },
+      {
+        "name": "Ammonium Sulfate",
+        "registryNumber": "SU46BAM238"
+      },
+      {
+        "name": "cesium sulfate",
+        "registryNumber": "8D6R91CS62"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0175943"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5397022"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5397022?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 32,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-04-28",
+  "dateOfCreation": "2017-04-20",
+  "firstIndexDate": "2017-04-20",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2024-09-22",
+  "electronicPublicationDate": "2017-04-19",
+  "firstPublicationDate": "2017-04-19"
+}

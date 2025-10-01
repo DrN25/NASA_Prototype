@@ -1,0 +1,218 @@
+{
+  "id": "25599862",
+  "source": "MED",
+  "pmid": "25599862",
+  "pmcid": "PMC4960141",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4960141"
+    ]
+  },
+  "doi": "10.1007/s10616-015-9843-3",
+  "title": "Establishment and characterization of DB-1: a leptin receptor-deficient murine macrophage cell line.",
+  "authorString": "Dib LH, Ortega MT, Melgarejo T, Chapes SK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dib LH",
+        "firstName": "Lea H",
+        "lastName": "Dib",
+        "initials": "LH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Human Nutrition, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA."
+            },
+            {
+              "affiliation": "Division of Biology, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ortega MT",
+        "firstName": "M Teresa",
+        "lastName": "Ortega",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Melgarejo T",
+        "firstName": "Tonatiuh",
+        "lastName": "Melgarejo",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3307-6218"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Human Nutrition, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA. skcbiol@ksu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3307-6218"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "68",
+    "journalIssueId": 2433346,
+    "dateOfPublication": "2016 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-08-01",
+    "journal": {
+      "title": "Cytotechnology",
+      "medlineAbbreviation": "Cytotechnology",
+      "issn": "0920-9069",
+      "essn": "1573-0778",
+      "isoabbreviation": "Cytotechnology",
+      "nlmid": "8807027"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "921-933",
+  "abstractText": "Metabolic and immune mediators activate many of the same signal transduction pathways. Therefore, molecules that regulate metabolism often affect immune responses. Leptin is an adipokine that exemplifies this interplay. Leptin is the body's major nutritional status sensor, but it also plays a key role in immune system regulation. To provide an in vitro tool to investigate the link between leptin and innate immunity, we immortalized and characterized a leptin receptor-deficient macrophage cell line, DB-1. The cell line was created using bone marrow cells from leptin receptor-deficient mice. Bone marrow cells were differentiated into macrophages by culturing them with recombinant mouse macrophage colony stimulating factor, and passaged when confluent for 6 months. The cells spontaneously immortalized at approximately passage 20. Cells were cloned twice by limiting dilution cloning prior to characterization. The macrophage cell line is diploid and grows at a linear rate for 4-5 days before reaching the growth plateau. The cells are MAC-2 and F4/80 positive and have phagocytic activity similar to primary macrophages from wild-type and leptin receptor-deficient mice. DB-1 cells were responsive to stimulation with interferon-γ as measured by increase in Nos2 transcript levels. In addition, DB-1 macrophages are not responsive to the chemotactic signaling of adipocyte conditioned media nor leptin when compared to primary WT macrophages. We believe that DB-1 cells provide a dependable tool to study the role of leptin or the leptin receptor in obesity-associated inflammation and immune system dysregulation.",
+  "affiliation": "Department of Human Nutrition, Kansas State University, 116 Ackert Hall, Manhattan, KS, 66506, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P20 RR017708",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR016475",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR017686",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI088070",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Macrophages",
+      "Leptin receptor",
+      "Immortal Cell Line"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s10616-015-9843-3"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4960141"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4960141?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s10616-015-9843-3"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-07-26",
+  "dateOfCreation": "2015-01-21",
+  "firstIndexDate": "2015-01-22",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-01-20",
+  "firstPublicationDate": "2015-01-20"
+}

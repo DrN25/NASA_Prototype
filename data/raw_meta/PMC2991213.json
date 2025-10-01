@@ -1,0 +1,345 @@
+{
+  "id": "20673022",
+  "source": "MED",
+  "pmid": "20673022",
+  "pmcid": "PMC2991213",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2991213"
+    ]
+  },
+  "doi": "10.1089/ten.tea.2010.0190",
+  "title": "Chondrogenesis and mineralization during in vitro culture of human mesenchymal stem cells on three-dimensional woven scaffolds.",
+  "authorString": "Abrahamsson CK, Yang F, Park H, Brunger JM, Valonen PK, Langer R, Welter JF, Caplan AI, Guilak F, Freed LE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Abrahamsson CK",
+        "firstName": "Christoffer K",
+        "lastName": "Abrahamsson",
+        "initials": "CK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7805-8179"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, Massachusetts, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang F",
+        "firstName": "Fan",
+        "lastName": "Yang",
+        "initials": "F"
+      },
+      {
+        "fullName": "Park H",
+        "firstName": "Hyoungshin",
+        "lastName": "Park",
+        "initials": "H"
+      },
+      {
+        "fullName": "Brunger JM",
+        "firstName": "Jonathan M",
+        "lastName": "Brunger",
+        "initials": "JM"
+      },
+      {
+        "fullName": "Valonen PK",
+        "firstName": "Piia K",
+        "lastName": "Valonen",
+        "initials": "PK"
+      },
+      {
+        "fullName": "Langer R",
+        "firstName": "Robert",
+        "lastName": "Langer",
+        "initials": "R"
+      },
+      {
+        "fullName": "Welter JF",
+        "firstName": "Jean F",
+        "lastName": "Welter",
+        "initials": "JF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1040-7918"
+        }
+      },
+      {
+        "fullName": "Caplan AI",
+        "firstName": "Arnold I",
+        "lastName": "Caplan",
+        "initials": "AI",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8677-6621"
+        }
+      },
+      {
+        "fullName": "Guilak F",
+        "firstName": "Farshid",
+        "lastName": "Guilak",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7380-0330"
+        }
+      },
+      {
+        "fullName": "Freed LE",
+        "firstName": "Lisa E",
+        "lastName": "Freed",
+        "initials": "LE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0720-8432"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7380-0330"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0720-8432"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1040-7918"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7805-8179"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8677-6621"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "16",
+    "journalIssueId": 1791229,
+    "dateOfPublication": "2010 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-12-01",
+    "journal": {
+      "title": "Tissue engineering. Part A",
+      "medlineAbbreviation": "Tissue Eng Part A",
+      "issn": "1937-3341",
+      "essn": "1937-335X",
+      "isoabbreviation": "Tissue Eng Part A",
+      "nlmid": "101466659"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "3709-3718",
+  "abstractText": "Human mesenchymal stem cells (hMSCs) and three-dimensional (3D) woven poly(ɛ-caprolactone) (PCL) scaffolds are promising tools for skeletal tissue engineering. We hypothesized that in vitro culture duration and medium additives can individually and interactively influence the structure, composition, mechanical, and molecular properties of engineered tissues based on hMSCs and 3D poly(ɛ-caprolactone). Bone marrow hMSCs were suspended in collagen gel, seeded on scaffolds, and cultured for 1, 21, or 45 days under chondrogenic and/or osteogenic conditions. Structure, composition, biomechanics, and gene expression were analyzed. In chondrogenic medium, cartilaginous tissue formed by day 21, and hypertrophic mineralization was observed in the newly formed extracellular matrix at the interface with underlying scaffold by day 45. Glycosaminoglycan, hydroxyproline, and calcium contents, and alkaline phosphatase activity depended on culture duration and medium additives, with significant interactive effects (all p < 0.0001). The 45-day constructs exhibited mechanical properties on the order of magnitude of native articular cartilage (aggregate, Young's, and shear moduli of 0.15, 0.12, and 0.033 MPa, respectively). Gene expression was characteristic of chondrogenesis and endochondral bone formation, with sequential regulation of Sox-9, collagen type II, aggrecan, core binding factor alpha 1 (Cbfα1)/Runx2, bone sialoprotein, bone morphogenetic protein-2, and osteocalcin. In contrast, osteogenic medium produced limited osteogenesis. Long-term culture of hMSC on 3D scaffolds resulted in chondrogenesis and regional mineralization at the interface between soft, newly formed engineered cartilage, and stiffer underlying scaffold. These findings merit consideration when developing grafts for osteochondral defect repair.",
+  "affiliation": "Harvard-MIT Division of Health Sciences and Technology, Massachusetts Institute of Technology, Cambridge, Massachusetts, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR050208",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR055042",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR055414",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR057600",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR050208",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DE016516",
+        "agency": "NIDCR NIH HHS",
+        "acronym": "DE",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesenchymal Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue Engineering",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chondrogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tissue Scaffolds"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc2991213?pdf=render"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ten.TEA.2010.0190"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2991213"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2991213?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ten.tea.2010.0190"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 59,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2011-04-07",
+  "dateOfCreation": "2010-08-03",
+  "firstIndexDate": "2010-12-28",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2010-09-06",
+  "firstPublicationDate": "2010-09-06"
+}

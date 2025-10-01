@@ -1,0 +1,331 @@
+{
+  "id": "31730829",
+  "source": "MED",
+  "pmid": "31730829",
+  "pmcid": "PMC7138367",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7138367"
+    ]
+  },
+  "doi": "10.1016/j.bone.2019.115152",
+  "title": "Multiscale effects of spaceflight on murine tendon and bone.",
+  "authorString": "Deymier AC, Schwartz AG, Lim C, Wingender B, Kotiya A, Shen H, Silva MJ, Thomopoulos S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Deymier AC",
+        "firstName": "Alix C",
+        "lastName": "Deymier",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of Connecticut, Farmington, CT, United States of America. Electronic address: deymier@uchc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schwartz AG",
+        "firstName": "Andrea G",
+        "lastName": "Schwartz",
+        "initials": "AG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lim C",
+        "firstName": "Chanteak",
+        "lastName": "Lim",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wingender B",
+        "firstName": "Brian",
+        "lastName": "Wingender",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5880-2685"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of Connecticut, Farmington, CT, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kotiya A",
+        "firstName": "Akhilesh",
+        "lastName": "Kotiya",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shen H",
+        "firstName": "Hua",
+        "lastName": "Shen",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Silva MJ",
+        "firstName": "Matthew J",
+        "lastName": "Silva",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thomopoulos S",
+        "firstName": "Stavros",
+        "lastName": "Thomopoulos",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopedic Surgery, Columbia University, New York, NY, United States of America; Department of Biomedical Engineering, Columbia University, New York, NY, United States of America. Electronic address: sat2@columbia.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5880-2685"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "131",
+    "journalIssueId": 2894565,
+    "dateOfPublication": "2020 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-02-01",
+    "journal": {
+      "title": "Bone",
+      "medlineAbbreviation": "Bone",
+      "issn": "8756-3282",
+      "essn": "1873-2763",
+      "isoabbreviation": "Bone",
+      "nlmid": "8504048"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "115152",
+  "abstractText": "Despite a wealth of data on the effects of spaceflight on tendons and bones, little is known about its effects on the interfacial tissue between these two structures, the enthesis. Mice were sent to space on three separate missions: STS-131, STS-135, and Bion-M1 to determine how spaceflight affects the composition, structure, mechanics, and gene expression of the humerus-supraspinatus and calcaneus-Achilles entheses. At the nanoscale, spaceflight resulted in decreased carbonate levels in the bone, likely due to increased remodeling, as suggested by increased expression of genes related to osteoclastogenesis (CatK, Tnfsf11) and mature osteoblasts (Col1, Osc). Tendons showed a shift in collagen fibril size towards smaller diameters that may have resulted from increased expression of genes related to collagen degradation (Mmp3, Mmp13). These nanoscale changes did not result in micro- and milliscale changes to the structure and mechanics of the enthesis. There were no changes in bone volume, trabecular structure, failure load, or stiffness with spaceflight. This lack of tissue-level change may be anatomy based, as extremities may be less sensitive to spaceflight than central locations such as vertebrae, yet results highlight that the tendon enthesis may be robust against negative effects of spaceflight.",
+  "affiliation": "Department of Biomedical Engineering, University of Connecticut, Farmington, CT, United States of America. Electronic address: deymier@uchc.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NIH R01 AR047867",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AP05G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Institute of Materials Science &amp; Engineering",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH R01-AR055580",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSBRI-RFA-13-01",
+        "agency": "National Space Biomedical Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR047867",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR055580",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 AR074992",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 EB016422",
+        "agency": "NIBIB NIH HHS",
+        "acronym": "EB",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spine"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tendons"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Matrix"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Structure",
+      "Composition",
+      "Mechanics",
+      "Spaceflight",
+      "Enthesis"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.115152"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7138367"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7138367?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bone.2019.115152"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1544144",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-06-18",
+  "dateOfCreation": "2019-11-16",
+  "firstIndexDate": "2019-11-16",
+  "fullTextReceivedDate": "2021-02-02",
+  "dateOfRevision": "2022-01-28",
+  "electronicPublicationDate": "2019-11-12",
+  "firstPublicationDate": "2019-11-12",
+  "embargoDate": "2021-02-01"
+}

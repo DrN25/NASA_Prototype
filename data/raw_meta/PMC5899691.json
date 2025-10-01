@@ -1,0 +1,402 @@
+{
+  "id": "29524209",
+  "source": "MED",
+  "pmid": "29524209",
+  "pmcid": "PMC5899691",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5899691"
+    ]
+  },
+  "doi": "10.1002/cne.24429",
+  "title": "Morphology of the utricular otolith organ in the toadfish, Opsanus tau.",
+  "authorString": "Boyle R, Ehsanian R, Mofrad A, Popova Y, Varelas J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Boyle R",
+        "firstName": "Richard",
+        "lastName": "Boyle",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9305-5024"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ehsanian R",
+        "firstName": "Reza",
+        "lastName": "Ehsanian",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mofrad A",
+        "firstName": "Alireza",
+        "lastName": "Mofrad",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Popova Y",
+        "firstName": "Yekaterina",
+        "lastName": "Popova",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Varelas J",
+        "firstName": "Joseph",
+        "lastName": "Varelas",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000."
+            },
+            {
+              "affiliation": "University of California, Santa Cruz, California, 95064."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9305-5024"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "526",
+    "journalIssueId": 2673003,
+    "dateOfPublication": "2018 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-06-01",
+    "journal": {
+      "title": "The Journal of comparative neurology",
+      "medlineAbbreviation": "J Comp Neurol",
+      "issn": "0021-9967",
+      "essn": "1096-9861",
+      "isoabbreviation": "J Comp Neurol",
+      "nlmid": "0406041"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "1571-1588",
+  "abstractText": "The utricle provides the vestibular reflex pathways with the sensory codes of inertial acceleration of self-motion and head orientation with respect to gravity to control balance and equilibrium. Here we present an anatomical description of this structure in the adult oyster toadfish and establish a morphological basis for interpretation of subsequent functional studies. Light, scanning, and transmission electron microscopy techniques were applied to visualize the sensory epithelium at varying levels of detail, its neural innervation and its synaptic organization. Scanning electron microscopy was used to visualize otolith mass and morphological polarization patterns of hair cells. Afferent nerve fibers were visualized following labeling with biocytin, and light microscope images were used to make three-dimensional (3-D) reconstructions of individual labeled afferents to identify dendritic morphology with respect to epithelial location. Transmission electron micrographs were compiled to create a serial 3-D reconstruction of a labeled afferent over a segment of its dendritic field and to examine the cell-afferent synaptic contacts. Major observations are: a well-defined striola, medial and lateral extra-striolar regions with a zonal organization of hair bundles; prominent lacinia projecting laterally; dependence of hair cell density on macular location; narrow afferent dendritic fields that follow the hair bundle polarization; synaptic specializations issued by afferents are typically directed towards a limited number of 7-13 hair cells, but larger dendritic fields in the medial extra-striola can be associated with > 20 hair cells also; and hair cell synaptic bodies can be confined to only an individual afferent or can synapse upon several afferents.",
+  "affiliation": "Vestibular Biophysics Laboratory, Ames Research Center, NASA, Moffett Field, California, 94035-1000.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "03‐OBPR‐04",
+        "agency": "Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "N-999999",
+        "agency": "Intramural NASA",
+        "acronym": "ImNASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 DC001837",
+        "agency": "NIDCD NIH HHS",
+        "acronym": "DC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 DC01837",
+        "agency": "National Institute on Deafness and Other Communication Disorders",
+        "orderIn": 0
+      },
+      {
+        "grantId": "11_Omni_2‐0002",
+        "agency": "Ames Research Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Afferent Pathways",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Presynaptic Terminals",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Saccule and Utricle",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Otolithic Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Batrachoidiformes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lysine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AA",
+              "qualifierName": "analogs & derivatives",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Imaging, Three-Dimensional"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Electron"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hair Cells, Auditory",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Scanning electron microscopy",
+      "Hair cell",
+      "Vestibular",
+      "transmission electron microscopy",
+      "Macula",
+      "Afferent",
+      "Biocytin",
+      "Rrid:ab_2336827 Vector Lab",
+      "Rrid:scr_001775 Neurolucida",
+      "Rrid:scr_014199 Adobe↓ Photoshop↓"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "biocytin",
+        "registryNumber": "G6D6147J22"
+      },
+      {
+        "name": "Lysine",
+        "registryNumber": "K3Z4F929H6"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc5899691?pdf=render"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/cne.24429"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5899691"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5899691?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/cne.24429"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS949763",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "rrid"
+    ]
+  },
+  "dateOfCompletion": "2019-06-26",
+  "dateOfCreation": "2018-03-11",
+  "firstIndexDate": "2018-03-11",
+  "fullTextReceivedDate": "2020-10-28",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2018-03-23",
+  "firstPublicationDate": "2018-03-23",
+  "embargoDate": "2019-06-15"
+}

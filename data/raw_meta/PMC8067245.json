@@ -1,0 +1,343 @@
+{
+  "id": "33801697",
+  "source": "MED",
+  "pmid": "33801697",
+  "pmcid": "PMC8067245",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8067245"
+    ]
+  },
+  "doi": "10.3390/life11040283",
+  "title": "Growth and Antifungal Resistance of the Pathogenic Yeast, <i>Candida Albicans</i>, in the Microgravity Environment of the International Space Station: An Aggregate of Multiple Flight Experiences.",
+  "authorString": "Nielsen S, White K, Preiss K, Peart D, Gianoulias K, Juel R, Sutton J, McKinney J, Bender J, Pinc G, Bergren K, Gans W, Kelley J, McQuaid M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nielsen S",
+        "firstName": "Sheila",
+        "lastName": "Nielsen",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "White K",
+        "firstName": "Kenna",
+        "lastName": "White",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1921-5928"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Preiss K",
+        "firstName": "Kyle",
+        "lastName": "Preiss",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Peart D",
+        "firstName": "Dakota",
+        "lastName": "Peart",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gianoulias K",
+        "firstName": "Kathryn",
+        "lastName": "Gianoulias",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Juel R",
+        "firstName": "Rachel",
+        "lastName": "Juel",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7724-4770"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sutton J",
+        "firstName": "James",
+        "lastName": "Sutton",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4868-7097"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McKinney J",
+        "firstName": "James",
+        "lastName": "McKinney",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bender J",
+        "firstName": "Jaclyn",
+        "lastName": "Bender",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pinc G",
+        "firstName": "Gabrielle",
+        "lastName": "Pinc",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bergren K",
+        "firstName": "Kela",
+        "lastName": "Bergren",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gans W",
+        "firstName": "Wendy",
+        "lastName": "Gans",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kelley J",
+        "firstName": "Jessica",
+        "lastName": "Kelley",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McQuaid M",
+        "firstName": "Millard",
+        "lastName": "McQuaid",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4868-7097"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7724-4770"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1921-5928"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "11",
+    "journalIssueId": 3145492,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "283",
+  "abstractText": "This report was designed to compare spaceflight-induced cellular and physiological adaptations of <i>Candida albicans</i> cultured in microgravity on the International Space Station across several payloads. <i>C. albicans</i> is a common opportunistic fungal pathogen responsible for a variety of superficial infections as well as systemic and more severe infections in humans. Cumulatively, the propensity of this organism to be widespread through the population, the ability to produce disease in immunocompromised individuals, and the tendency to respond to environmental stress with characteristics associated with increased virulence, require a better understanding of the yeast response to microgravity for spaceflight crew safety. As such, the responses of this yeast cultivated during several missions using two in-flight culture bioreactors were analyzed and compared herein. In general, <i>C. albicans</i> had a slightly shorter generation time and higher growth propensity in microgravity as compared to terrestrial controls. Rates of cell filamentation differed between bioreactors, but were low and not significantly different between flight and terrestrial controls. Viable cells were retrieved and cultured, resulting in a colony morphology that was similar between cells cultivated in flight and in terrestrial control conditions, and in contrast to that previously observed in a ground-based microgravity analog system. Of importance, yeast demonstrated an increased resistance when challenged during spaceflight with the antifungal agent, amphotericin B. Similar levels of resistance were not observed when challenged with the functionally disparate antifungal drug caspofungin. In aggregate, yeast cells cultivated in microgravity demonstrated a subset of characteristics associated with virulence. In addition, and beyond the value of the specific responses of <i>C. albicans</i> to microgravity, this report includes an analysis of biological reproducibility across flight opportunities, compares two spaceflight hardware systems, and includes a summary of general flight and payload timelines.",
+  "affiliation": "Department of Microbiology and Immunology, Montana State University, Bozeman, MT 59717, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AH29G and NNX15AB37G",
+        "agency": "Aeronautics Research Mission Directorate",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Yeast",
+      "Gap",
+      "Microgravity",
+      "ISS",
+      "Amphotericin B",
+      "Spaceflight",
+      "antifungal",
+      "Caspofungin",
+      "Fpa",
+      "Fep Bag",
+      "Space X"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/11/4/283/pdf?version=1617937398"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11040283"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8067245"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8067245?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 9,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-04-03",
+  "firstIndexDate": "2021-04-06",
+  "fullTextReceivedDate": "2021-04-29",
+  "dateOfRevision": "2021-04-28",
+  "electronicPublicationDate": "2021-03-27",
+  "firstPublicationDate": "2021-03-27"
+}

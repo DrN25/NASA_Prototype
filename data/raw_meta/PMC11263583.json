@@ -1,0 +1,557 @@
+{
+  "id": "39039045",
+  "source": "MED",
+  "pmid": "39039045",
+  "pmcid": "PMC11263583",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11263583"
+    ]
+  },
+  "doi": "10.1038/s41467-024-49423-6",
+  "title": "Protective alleles and precision healthcare in crewed spaceflight.",
+  "authorString": "Rutter LA, MacKay MJ, Cope H, Szewczyk NJ, Kim J, Overbey E, Tierney BT, Muratani M, Lamm B, Bezdan D, Paul AM, Schmidt MA, Church GM, Giacomello S, Mason CE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rutter LA",
+        "firstName": "Lindsay A",
+        "lastName": "Rutter",
+        "initials": "LA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2123-3949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Department of Genome Biology, Institute of Medicine, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "School of Chemistry, University of Glasgow, Glasgow, G12 8QQ, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay MJ",
+        "firstName": "Matthew J",
+        "lastName": "MacKay",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Nottingham, DE22 3DT, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of Nottingham, Nottingham, DE22 3DT, UK."
+            },
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute (OMNI), Heritage College of Osteopathic Medicine, Ohio University, Athens, OH, 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "JangKeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey E",
+        "firstName": "Eliah",
+        "lastName": "Overbey",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tierney BT",
+        "firstName": "Braden T",
+        "lastName": "Tierney",
+        "initials": "BT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7533-8802"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muratani M",
+        "firstName": "Masafumi",
+        "lastName": "Muratani",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0276-8000"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            },
+            {
+              "affiliation": "Department of Genome Biology, Institute of Medicine, University of Tsukuba, Ibaraki, 305-8575, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lamm B",
+        "firstName": "Ben",
+        "lastName": "Lamm",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Colossal Biosciences, 1401 Lavaca St, Unit #155 Austin, Austin, TX, 78701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bezdan D",
+        "firstName": "Daniela",
+        "lastName": "Bezdan",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1203-8239"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Medical Genetics and Applied Genomics, University of Tübingen, Tübingen, Germany."
+            },
+            {
+              "affiliation": "NGS Competence Center Tübingen (NCCT), University of Tübingen, Tübingen, Germany."
+            },
+            {
+              "affiliation": "Yuri GmbH, Meckenbeuren, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1657-3618"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Embry-Riddle Aeronautical University, Department of Human Factors and Behavioral Neurobiology, Daytona Beach, FL, 32114, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schmidt MA",
+        "firstName": "Michael A",
+        "lastName": "Schmidt",
+        "initials": "MA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sovaris Aerospace, Boulder, CO, 80302, USA. mschmidtphd@patternanalysis.org."
+            },
+            {
+              "affiliation": "Advanced Pattern Analysis & Human Performance Group, Boulder, CO, 80302, USA. mschmidtphd@patternanalysis.org."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Church GM",
+        "firstName": "George M",
+        "lastName": "Church",
+        "initials": "GM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6232-9969"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "GC Therapeutics Inc, Cambridge, MA, 02139, USA. gc@hms.harvard.edu."
+            },
+            {
+              "affiliation": "Department of Genetics, Harvard Medical School, Boston, MA, 02115, USA. gc@hms.harvard.edu."
+            },
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering, Harvard University, Cambridge, MA, 02115, USA. gc@hms.harvard.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giacomello S",
+        "firstName": "Stefania",
+        "lastName": "Giacomello",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0738-1574"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SciLifeLab, KTH Royal Institute of Technology, Stockholm, 17165, Sweden. stefania.giacomello@scilifelab.se."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, 10065, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, 10021, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10065, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "Wyss Institute for Biologically Inspired Engineering, Harvard University, Cambridge, MA, 02115, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, 10065, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6232-9969"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0276-8000"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1203-8239"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1657-3618"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7533-8802"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0738-1574"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2123-3949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3793048,
+    "dateOfPublication": "2024 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-07-01",
+    "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "issn": "2041-1723",
+      "essn": "2041-1723",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "6158",
+  "abstractText": "Common and rare alleles are now being annotated across millions of human genomes, and omics technologies are increasingly being used to develop health and treatment recommendations. However, these alleles have not yet been systematically characterized relative to aerospace medicine. Here, we review published alleles naturally found in human cohorts that have a likely protective effect, which is linked to decreased cancer risk and improved bone, muscular, and cardiovascular health. Although some technical and ethical challenges remain, research into these protective mechanisms could translate into improved nutrition, exercise, and health recommendations for crew members during deep space missions.",
+  "affiliation": "Transborder Medical Research Center, University of Tsukuba, Ibaraki, 305-8575, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 CA249054",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI151059",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 CA214274",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neoplasms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TH",
+              "qualifierName": "therapy",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aerospace Medicine"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Alleles"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome, Human"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Precision Medicine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1038/s41467-024-49423-6"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-024-49423-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11263583"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11263583?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "refsnp"
+    ]
+  },
+  "dateOfCompletion": "2024-07-22",
+  "dateOfCreation": "2024-07-22",
+  "firstIndexDate": "2024-07-24",
+  "fullTextReceivedDate": "2024-07-27",
+  "dateOfRevision": "2024-07-25",
+  "electronicPublicationDate": "2024-07-22",
+  "firstPublicationDate": "2024-07-22"
+}

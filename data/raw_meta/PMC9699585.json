@@ -1,0 +1,294 @@
+{
+  "id": "36430810",
+  "source": "MED",
+  "pmid": "36430810",
+  "pmcid": "PMC9699585",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9699585"
+    ]
+  },
+  "doi": "10.3390/ijms232214320",
+  "title": "Space Microgravity Alters Neural Stem Cell Division: Implications for Brain Cancer Research on Earth and in Space.",
+  "authorString": "Shaka S, Carpo N, Tran V, Cepeda C, Espinosa-Jeffrey A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Shaka S",
+        "firstName": "Sophia",
+        "lastName": "Shaka",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carpo N",
+        "firstName": "Nicolas",
+        "lastName": "Carpo",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tran V",
+        "firstName": "Victoria",
+        "lastName": "Tran",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cepeda C",
+        "firstName": "Carlos",
+        "lastName": "Cepeda",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8569-116X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8569-116X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "22",
+    "volume": "23",
+    "journalIssueId": 3462909,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "14320",
+  "abstractText": "Considering the imminence of long-term space travel, it is necessary to investigate the impact of space microgravity (SPC-µG) in order to determine if this environment has consequences on the astronauts' health, in particular, neural and cognitive functions. Neural stem cells (NSCs) are the basis for the regeneration of the central nervous system (CNS) cell populations and learning how weightlessness impacts NSCs in health and disease provides a critical tool for the potential mitigation of specific mechanisms leading to neurological disorders. In previous studies, we found that exposure to SPC-µG resulted in enhanced proliferation, a shortened cell cycle, and a larger cell diameter of NSCs compared to control cells. Here, we report the frequent occurrence of abnormal cell division (ACD) including incomplete cell division (ICD), where cytokinesis is not successfully completed, and multi-daughter cell division (MDCD) of NSCs following SPC-µG as well as secretome exposure compared to ground control (1G) NSCs. These findings provide new insights into the potential health implications of space travel and have far-reaching implications for understanding the mechanisms leading to the deleterious effects of long-term space travel as well as potential carcinogenic susceptibility. Knowledge of these mechanisms could help to develop preventive or corrective measures for successful long-term SPC-µG exposure.",
+  "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54HD087101-05",
+        "agency": "NIH HHS",
+        "acronym": "GF",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 HD087101",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54HD087101-05",
+        "agency": "NIH/NICHD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Brain Neoplasms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Neural Stem Cells"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Self Renewal"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brain",
+      "Abnormal cell division",
+      "Space flight",
+      "Microgravity",
+      "cytokinesis",
+      "Human Neural Stem Cells",
+      "Gravitational Research"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/23/22/14320/pdf?version=1668772975"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms232214320"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9699585"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9699585?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-11-29",
+  "dateOfCreation": "2022-11-26",
+  "firstIndexDate": "2022-11-28",
+  "fullTextReceivedDate": "2022-11-28",
+  "dateOfRevision": "2024-09-08",
+  "electronicPublicationDate": "2022-11-18",
+  "firstPublicationDate": "2022-11-18"
+}

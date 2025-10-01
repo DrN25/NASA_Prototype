@@ -1,0 +1,307 @@
+{
+  "id": "22205979",
+  "source": "MED",
+  "pmid": "22205979",
+  "pmcid": "PMC3242767",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3242767"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0028906",
+  "title": "Evaluation of microorganisms cultured from injured and repressed tissue regeneration sites in endangered giant aquatic Ozark Hellbender salamanders.",
+  "authorString": "Nickerson CA, Ott CM, Castro SL, Garcia VM, Molina TC, Briggler JT, Pitt AL, Tavano JJ, Byram JK, Barrila J, Nickerson MA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Arizona State University, School of Life Sciences, The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ott CM",
+        "firstName": "C Mark",
+        "lastName": "Ott",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3101-4806"
+        }
+      },
+      {
+        "fullName": "Castro SL",
+        "firstName": "Sarah L",
+        "lastName": "Castro",
+        "initials": "SL"
+      },
+      {
+        "fullName": "Garcia VM",
+        "firstName": "Veronica M",
+        "lastName": "Garcia",
+        "initials": "VM"
+      },
+      {
+        "fullName": "Molina TC",
+        "firstName": "Thomas C",
+        "lastName": "Molina",
+        "initials": "TC"
+      },
+      {
+        "fullName": "Briggler JT",
+        "firstName": "Jeffrey T",
+        "lastName": "Briggler",
+        "initials": "JT"
+      },
+      {
+        "fullName": "Pitt AL",
+        "firstName": "Amber L",
+        "lastName": "Pitt",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6748-4164"
+        }
+      },
+      {
+        "fullName": "Tavano JJ",
+        "firstName": "Joseph J",
+        "lastName": "Tavano",
+        "initials": "JJ"
+      },
+      {
+        "fullName": "Byram JK",
+        "firstName": "J Kelly",
+        "lastName": "Byram",
+        "initials": "JK"
+      },
+      {
+        "fullName": "Barrila J",
+        "firstName": "Jennifer",
+        "lastName": "Barrila",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6597-3001"
+        }
+      },
+      {
+        "fullName": "Nickerson MA",
+        "firstName": "Max A",
+        "lastName": "Nickerson",
+        "initials": "MA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6597-3001"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6748-4164"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "6",
+    "journalIssueId": 1885771,
+    "dateOfPublication": "2011 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "issn": "1932-6203",
+      "essn": "1932-6203",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "e28906",
+  "abstractText": "Investigation into the causes underlying the rapid, global amphibian decline provides critical insight into the effects of changing ecosystems. Hypothesized and confirmed links between amphibian declines, disease, and environmental changes are increasingly represented in published literature. However, there are few long-term amphibian studies that include data on population size, abnormality/injury rates, disease, and habitat variables to adequately assess changes through time. We cultured and identified microorganisms isolated from abnormal/injured and repressed tissue regeneration sites of the endangered Ozark Hellbender, Cryptobranchus alleganiensis bishopi, to discover potential causative agents responsible for their significant decline in health and population. This organism and our study site were chosen because the population and habitat of C. a. bishopi have been intensively studied from 1969-2009, and the abnormality/injury rate and apparent lack of regeneration were established. Although many bacterial and fungal isolates recovered were common environmental organisms, several opportunistic pathogens were identified in association with only the injured tissues of C.a. bishopi. Bacterial isolates included Aeromonas hydrophila, a known amphibian pathogen, Granulicetella adiacens, Gordonai terrae, Stenotrophomonas maltophilia, Aerococcus viridans, Streptococcus pneumoniae and a variety of Pseudomonads, including Pseudomonas aeruginosa, P. stutzeri, and P. alcaligenes. Fungal isolates included species in the genera Penicillium, Acremonium, Cladosporium, Curvularia, Fusarium, Streptomycetes, and the Class Hyphomycetes. Many of the opportunistic pathogens identified are known to form biofilms. Lack of isolation of the same organism from all wounds suggests that the etiological agent responsible for the damage to C. a. bishopi may not be a single organism. To our knowledge, this is the first study to profile the external microbial consortia cultured from a Cryptobranchid salamander. The incidence of abnormalities/injury and retarded regeneration in C. a. bishopi may have many contributing factors including disease and habitat degradation. Results from this study may provide insight into other amphibian population declines.",
+  "affiliation": "Arizona State University, School of Life Sciences, The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Tempe, Arizona, United States of America.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungi",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Media"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Techniques"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Regeneration"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Endangered Species"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caudata",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IN",
+              "qualifierName": "injuries",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Culture Media",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1371/journal.pone.0028906"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0028906"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3242767"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3242767?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 15,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2012-04-23",
+  "dateOfCreation": "2011-12-30",
+  "firstIndexDate": "2012-01-02",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2025-01-03",
+  "electronicPublicationDate": "2011-12-19",
+  "firstPublicationDate": "2011-12-19"
+}

@@ -1,0 +1,226 @@
+{
+  "id": "29773617",
+  "source": "MED",
+  "pmid": "29773617",
+  "pmcid": "PMC5958250",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5958250"
+    ]
+  },
+  "doi": "10.1128/genomea.00326-18",
+  "title": "Draft Genome Sequences of Two Fusarium oxysporum Isolates Cultured from Infected Zinnia hybrida Plants Grown on the International Space Station.",
+  "authorString": "Urbaniak C, Massa G, Hummerick M, Khodadad C, Schuerger A, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Massa G",
+        "firstName": "Gioia",
+        "lastName": "Massa",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Exploration Research and Technology Programs, NASA, Kennedy Space Center, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hummerick M",
+        "firstName": "Mary",
+        "lastName": "Hummerick",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "AECOM, Kennedy Space Center, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khodadad C",
+        "firstName": "Christina",
+        "lastName": "Khodadad",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "AECOM, Kennedy Space Center, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schuerger A",
+        "firstName": "Andrew",
+        "lastName": "Schuerger",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3781-5046"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Sciences Lab, University of Florida, Gainesville, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3781-5046"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "20",
+    "volume": "6",
+    "journalIssueId": 2685276,
+    "dateOfPublication": "2018 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-05-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "issn": "2169-8287",
+      "essn": "2169-8287",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e00326-18",
+  "abstractText": "Here, we present the whole-genome sequences of two <i>Fusarium oxysporum</i> isolates cultured from infected <i>Zinnia hybrida</i> plants that were grown onboard the International Space Station (ISS).",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "19-12829-26",
+        "agency": "Space Biology NNH12ZTT001N",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA Postdoctoral Program",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://mra.asm.org/content/ga/6/20/e00326-18.full.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.00326-18"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5958250"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5958250?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gca"
+    ]
+  },
+  "dateOfCreation": "2018-05-19",
+  "firstIndexDate": "2018-05-19",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2018-05-17",
+  "firstPublicationDate": "2018-05-17"
+}

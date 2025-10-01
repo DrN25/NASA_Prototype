@@ -1,0 +1,281 @@
+{
+  "id": "30064382",
+  "source": "MED",
+  "pmid": "30064382",
+  "pmcid": "PMC6069985",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6069985"
+    ]
+  },
+  "doi": "10.1186/s12864-018-4948-7",
+  "title": "Effects of liquid cultivation on gene expression and phenotype of C. elegans.",
+  "authorString": "Çelen İ, Doh JH, Sabanayagam CR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Çelen İ",
+        "firstName": "İrem",
+        "lastName": "Çelen",
+        "initials": "İ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, 19711, USA."
+            },
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, Newark, DE, 19711, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doh JH",
+        "firstName": "Jung H",
+        "lastName": "Doh",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, Newark, DE, 19711, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sabanayagam CR",
+        "firstName": "Chandran R",
+        "lastName": "Sabanayagam",
+        "initials": "CR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, 15 Innovation Way, Newark, DE, 19711, USA. chandran@udel.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "19",
+    "journalIssueId": 2701908,
+    "dateOfPublication": "2018 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-07-01",
+    "journal": {
+      "title": "BMC genomics",
+      "medlineAbbreviation": "BMC Genomics",
+      "issn": "1471-2164",
+      "essn": "1471-2164",
+      "isoabbreviation": "BMC Genomics",
+      "nlmid": "100965258"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "562",
+  "abstractText": "<h4>Background</h4>Liquid cultures have been commonly used in space, toxicology, and pharmacology studies of Caenorhabditis elegans. However, the knowledge about transcriptomic alterations caused by liquid cultivation remains limited. Moreover, the impact of different genotypes in rapid adaptive responses to environmental changes (e.g., liquid cultivation) is often overlooked. Here, we report the transcriptomic and phenotypic responses of laboratory N2 and the wild-isolate AB1 strains after culturing P<sub>0</sub> worms on agar plates, F<sub>1</sub> in liquid cultures, and F<sub>2</sub> back on agar plates.<h4>Results</h4>Significant variations were found in the gene expressions between the N2 and AB1 strains in response to liquid cultivation. The results demonstrated that 8-34% of the environmental change-induced transcriptional responses are transmitted to the subsequent generation. By categorizing the gene expressions for genotype, environment, and genotype-environment interactions, we identified that the genotype has a substantial impact on the adaptive responses. Functional analysis of the transcriptome showed correlation with phenotypical changes. For example, the N2 strain exhibited alterations in both phenotype and gene expressions for germline and cuticle in axenic liquid cultivation. We found transcript evidence to approximately 21% of the computationally predicted genes in C. elegans by exposing the worms to environmental changes.<h4>Conclusions</h4>The presented study reveals substantial differences between N2 and AB1 strains for transcriptomic and phenotypical responses to rapid environmental changes. Our data can provide standard controls for future studies for the liquid cultivation of C. elegans and enable the discovery of condition-specific genes.",
+  "affiliation": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, 19711, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P20 GM103446",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AR59G, NNX10AN63H, and NNX13AM08G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Media",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, RNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Developmental"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "High-Throughput Nucleotide Sequencing"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Adaptation",
+      "ncRNA",
+      "Reaction Norm",
+      "Dormant Genes"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Culture Media",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12864-018-4948-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6069985"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6069985?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2018-12-11",
+  "dateOfCreation": "2018-08-02",
+  "firstIndexDate": "2018-08-02",
+  "fullTextReceivedDate": "2020-07-14",
+  "dateOfRevision": "2024-03-29",
+  "electronicPublicationDate": "2018-07-31",
+  "firstPublicationDate": "2018-07-31"
+}

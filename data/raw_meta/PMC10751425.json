@@ -1,0 +1,383 @@
+{
+  "id": "37722921",
+  "source": "MED",
+  "pmid": "37722921",
+  "pmcid": "PMC10751425",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10751425"
+    ]
+  },
+  "doi": "10.1002/jcsm.13335",
+  "title": "Bisphosphonates attenuate age-related muscle decline in Caenorhabditis elegans.",
+  "authorString": "Slade L, Bollen SE, Bass JJ, Phillips BE, Smith K, Wilkinson DJ, Szewczyk NJ, Atherton PJ, Etheridge T.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Slade L",
+        "firstName": "Luke",
+        "lastName": "Slade",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7660-7392"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Exeter Medical School, Exeter, UK."
+            },
+            {
+              "affiliation": "Faculty of Health and Life Sciences, University of Exeter, Exeter, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bollen SE",
+        "firstName": "Shelby E",
+        "lastName": "Bollen",
+        "initials": "SE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3687-9948"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bass JJ",
+        "firstName": "Joseph J",
+        "lastName": "Bass",
+        "initials": "JJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Phillips BE",
+        "firstName": "Bethan E",
+        "lastName": "Phillips",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith K",
+        "firstName": "Kenneth",
+        "lastName": "Smith",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wilkinson DJ",
+        "firstName": "Daniel J",
+        "lastName": "Wilkinson",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute, Heritage College of Osteopathic Medicine, Athens, OH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Atherton PJ",
+        "firstName": "Philip J",
+        "lastName": "Atherton",
+        "initials": "PJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Metabolism, Ageing & Physiology (COMAP), MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research (CMAR), Unit of Injury, Recovery and Inflammation Sciences (IRIS), School of Medicine, University of Nottingham, Derby, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Etheridge T",
+        "firstName": "Timothy",
+        "lastName": "Etheridge",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Health and Life Sciences, University of Exeter, Exeter, UK."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7660-7392"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3687-9948"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "14",
+    "journalIssueId": 3685908,
+    "dateOfPublication": "2023 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-12-01",
+    "journal": {
+      "title": "Journal of cachexia, sarcopenia and muscle",
+      "medlineAbbreviation": "J Cachexia Sarcopenia Muscle",
+      "issn": "2190-5991",
+      "essn": "2190-6009",
+      "isoabbreviation": "J Cachexia Sarcopenia Muscle",
+      "nlmid": "101552883"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "2613-2622",
+  "abstractText": "<h4>Background</h4>Age-related muscle decline (sarcopenia) associates with numerous health risk factors and poor quality of life. Drugs that counter sarcopenia without harmful side effects are lacking, and repurposing existing pharmaceuticals could expedite realistic clinical options. Recent studies suggest bisphosphonates promote muscle health; however, the efficacy of bisphosphonates as an anti-sarcopenic therapy is currently unclear.<h4>Methods</h4>Using Caenorhabditis elegans as a sarcopenia model, we treated animals with 100 nM, 1, 10, 100 and 500 μM zoledronic acid (ZA) and assessed lifespan and healthspan (movement rates) using a microfluidic chip device. The effects of ZA on sarcopenia were examined using GFP-tagged myofibres or mitochondria at days 0, 4 and 6 post-adulthood. Mechanisms of ZA-mediated healthspan extension were determined using combined ZA and targeted RNAi gene knockdown across the life-course.<h4>Results</h4>We found 100 nM and 1 μM ZA increased lifespan (P < 0.001) and healthspan [954 ± 53 (100 nM) and 963 ± 48 (1 μM) vs. 834 ± 59% (untreated) population activity AUC, P < 0.05]. 10 μM ZA shortened lifespan (P < 0.0001) but not healthspan (758.9 ± 37 vs. 834 ± 59, P > 0.05), whereas 100 and 500 μM ZA were larval lethal. ZA (1 μM) significantly improved myofibrillar structure on days 4 and 6 post-adulthood (83 and 71% well-organized myofibres, respectively, vs. 56 and 34% controls, P < 0.0001) and increased well-networked mitochondria at day 6 (47 vs. 16% in controls, P < 0.01). Genes required for ZA-mediated healthspan extension included fdps-1/FDPS-1 (278 ± 9 vs. 894 ± 17% population activity AUC in knockdown + 1 μM ZA vs. untreated controls, respectively, P < 0.0001), daf-16/FOXO (680 ± 16 vs. 894 ± 17%, P < 0.01) and agxt-2/BAIBA (531 ± 23 vs. 552 ± 8%, P > 0.05). Life/healthspan was extended through knockdown of igdb-1/FNDC5 (635 ± 10 vs. 523 ± 10% population activity AUC in gene knockdown vs. untreated controls, P < 0.01) and sir-2.3/SIRT-4 (586 ± 10 vs. 523 ± 10%, P < 0.05), with no synergistic improvements in ZA co-treatment vs. knockdown alone [651 ± 12 vs. 635 ± 10% (igdb-1/FNDC5) and 583 ± 9 vs. 586 ± 10% (sir-2.3/SIRT-4), both P > 0.05]. Conversely, let-756/FGF21 and sir-2.2/SIRT-4 were dispensable for ZA-induced healthspan [630 ± 6 vs. 523 ± 10% population activity AUC in knockdown + 1 μM ZA vs. untreated controls, P < 0.01 (let-756/FGF21) and 568 ± 9 vs. 523 ± 10%, P < 0.05 (sir-2.2/SIRT-4)].<h4>Conclusions</h4>Despite lacking an endoskeleton, ZA delays Caenorhabditis elegans sarcopenia, which translates to improved neuromuscular function across the life course. Bisphosphonates might, therefore, be an immediately exploitable anti-sarcopenia therapy.",
+  "affiliation": "University of Exeter Medical School, Exeter, UK.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NSSC22K0250",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "PI‐19‐0985",
+        "agency": "United Mitochondrial Disease Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MR/P021220/1",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSSC22K0278",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSSC22K0250",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSSC22K0278",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscles"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Diphosphonates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Quality of Life"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sarcopenia"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Muscle",
+      "Lifespan",
+      "Zoledronic Acid",
+      "Healthspan",
+      "Sarcopenia"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Diphosphonates",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jcsm.13335"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jcsm.13335"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10751425"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10751425?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-12-28",
+  "dateOfCreation": "2023-09-18",
+  "firstIndexDate": "2023-09-19",
+  "fullTextReceivedDate": "2024-01-03",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2023-09-18",
+  "firstPublicationDate": "2023-09-18"
+}

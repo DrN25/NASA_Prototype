@@ -1,0 +1,510 @@
+{
+  "id": "33750813",
+  "source": "MED",
+  "pmid": "33750813",
+  "pmcid": "PMC7943786",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7943786"
+    ]
+  },
+  "doi": "10.1038/s41526-021-00136-w",
+  "title": "Evaluating the effect of spaceflight on the host-pathogen interaction between human intestinal epithelial cells and Salmonella Typhimurium.",
+  "authorString": "Barrila J, Sarker SF, Hansmeier N, Yang S, Buss K, Briones N, Park J, Davis RR, Forsyth RJ, Ott CM, Sato K, Kosnik C, Yang A, Shimoda C, Rayl N, Ly D, Landenberger A, Wilson SD, Yamazaki N, Steel J, Montano C, Halden RU, Cannon T, Castro-Wallace SL, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Barrila J",
+        "firstName": "Jennifer",
+        "lastName": "Barrila",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6597-3001"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Biodesign Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sarker SF",
+        "firstName": "Shameema F",
+        "lastName": "Sarker",
+        "initials": "SF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hansmeier N",
+        "firstName": "Nicole",
+        "lastName": "Hansmeier",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Swette Center for Environmental Biotechnology, The Biodesign Institute, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Luther College at University of Regina, Department of Biology, Regina, Saskatchewan, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang S",
+        "firstName": "Shanshan",
+        "lastName": "Yang",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Buss K",
+        "firstName": "Kristina",
+        "lastName": "Buss",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4665-3881"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Briones N",
+        "firstName": "Natalia",
+        "lastName": "Briones",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Integrated Cancer Genomics Division, The Translational Genomics Research Institute, Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Park J",
+        "firstName": "Jin",
+        "lastName": "Park",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Davis RR",
+        "firstName": "Richard R",
+        "lastName": "Davis",
+        "initials": "RR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Arizona State University, Tempe, AZ, USA."
+            },
+            {
+              "affiliation": "Biodesign Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Forsyth RJ",
+        "firstName": "Rebecca J",
+        "lastName": "Forsyth",
+        "initials": "RJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ott CM",
+        "firstName": "C Mark",
+        "lastName": "Ott",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3101-4806"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sato K",
+        "firstName": "Kevin",
+        "lastName": "Sato",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kosnik C",
+        "firstName": "Cristine",
+        "lastName": "Kosnik",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Tissue Genesis, Inc, Honolulu, HI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang A",
+        "firstName": "Anthony",
+        "lastName": "Yang",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Tissue Genesis, Inc, Honolulu, HI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shimoda C",
+        "firstName": "Cheryl",
+        "lastName": "Shimoda",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Tissue Genesis, Inc, Honolulu, HI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rayl N",
+        "firstName": "Nicole",
+        "lastName": "Rayl",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "NASA Headquarters, Washington, D.C., USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ly D",
+        "firstName": "Diana",
+        "lastName": "Ly",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Mountain View, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Landenberger A",
+        "firstName": "Aaron",
+        "lastName": "Landenberger",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "DoD Space Test Program, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wilson SD",
+        "firstName": "Stephanie D",
+        "lastName": "Wilson",
+        "initials": "SD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Astronaut Office, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yamazaki N",
+        "firstName": "Naoko",
+        "lastName": "Yamazaki",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biomedical Research Office, Human Space Technology and Astronauts Department, Japan Aerospace Exploration Agency (JAXA), Tokyo, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steel J",
+        "firstName": "Jason",
+        "lastName": "Steel",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Montano C",
+        "firstName": "Camila",
+        "lastName": "Montano",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Bioscience, Knowledge Enterprise, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Halden RU",
+        "firstName": "Rolf U",
+        "lastName": "Halden",
+        "initials": "RU",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Environmental Health Engineering, School of Sustainable Engineering and the Built Environment, Arizona State University, Tempe, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cannon T",
+        "firstName": "Tom",
+        "lastName": "Cannon",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Tissue Genesis, Inc, Honolulu, HI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Castro-Wallace SL",
+        "firstName": "Sarah L",
+        "lastName": "Castro-Wallace",
+        "initials": "SL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomedical Research and Environmental Sciences Division, NASA Johnson Space Center, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9804-9739"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Arizona State University, Tempe, AZ, USA. Cheryl.Nickerson@asu.edu."
+            },
+            {
+              "affiliation": "Biodesign Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, AZ, USA. Cheryl.Nickerson@asu.edu."
+            },
+            {
+              "affiliation": "School of Life Sciences, Arizona State University, Tempe, AZ, USA. Cheryl.Nickerson@asu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6597-3001"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9804-9739"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4665-3881"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3128190,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "9",
+  "abstractText": "Spaceflight uniquely alters the physiology of both human cells and microbial pathogens, stimulating cellular and molecular changes directly relevant to infectious disease. However, the influence of this environment on host-pathogen interactions remains poorly understood. Here we report our results from the STL-IMMUNE study flown aboard Space Shuttle mission STS-131, which investigated multi-omic responses (transcriptomic, proteomic) of human intestinal epithelial cells to infection with Salmonella Typhimurium when both host and pathogen were simultaneously exposed to spaceflight. To our knowledge, this was the first in-flight infection and dual RNA-seq analysis using human cells.",
+  "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Arizona State University, Tempe, AZ, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K1478",
+        "agency": "NASA | Kennedy Space Center (KSC, Inc.)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AH40G",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1478",
+        "agency": "NASA | Kennedy Space Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-021-00136-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7943786"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7943786?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-03-22",
+  "firstIndexDate": "2021-03-23",
+  "fullTextReceivedDate": "2021-03-30",
+  "dateOfRevision": "2023-01-29",
+  "electronicPublicationDate": "2021-03-09",
+  "firstPublicationDate": "2021-03-09"
+}

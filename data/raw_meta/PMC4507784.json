@@ -1,0 +1,438 @@
+{
+  "id": "26136267",
+  "source": "MED",
+  "pmid": "26136267",
+  "pmcid": "PMC4507784",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4507784"
+    ]
+  },
+  "doi": "10.1093/jxb/erv316",
+  "title": "Brassinazole resistant 1 (BZR1)-dependent brassinosteroid signalling pathway leads to ectopic activation of quiescent cell division and suppresses columella stem cell differentiation.",
+  "authorString": "Lee HS, Kim Y, Pham G, Kim JW, Song JH, Lee Y, Hwang YS, Roux SJ, Kim SH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lee HS",
+        "firstName": "Hak-Soo",
+        "lastName": "Lee",
+        "initials": "HS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim Y",
+        "firstName": "Yoon",
+        "lastName": "Kim",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pham G",
+        "firstName": "Giang",
+        "lastName": "Pham",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim JW",
+        "firstName": "Ju Won",
+        "lastName": "Kim",
+        "initials": "JW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Song JH",
+        "firstName": "Ji-Hye",
+        "lastName": "Song",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee Y",
+        "firstName": "Yew",
+        "lastName": "Lee",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea Department of Life Science, Hanyang University, Seoul, 133-791, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hwang YS",
+        "firstName": "Yong-Sic",
+        "lastName": "Hwang",
+        "initials": "YS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9064-8681"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioscience and Biotechnology, Konkuk University, Seoul 143-701, Republic of Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roux SJ",
+        "firstName": "Stanley J",
+        "lastName": "Roux",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences, University of Texas, Austin, TX 78712, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim SH",
+        "firstName": "Soo-Hwan",
+        "lastName": "Kim",
+        "initials": "SH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea soohwan@yonsei.ac.kr."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9004-9163"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9064-8681"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "15",
+    "volume": "66",
+    "journalIssueId": 2306054,
+    "dateOfPublication": "2015 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-08-01",
+    "journal": {
+      "title": "Journal of experimental botany",
+      "medlineAbbreviation": "J Exp Bot",
+      "issn": "0022-0957",
+      "essn": "1460-2431",
+      "isoabbreviation": "J Exp Bot",
+      "nlmid": "9882906"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "4835-4849",
+  "abstractText": "Previous publications have shown that BRI1 EMS suppressor 1 (BES1), a positive regulator of the brassinosteroid (BR) signalling pathway, enhances cell divisions in the quiescent centre (QC) and stimulates columella stem cell differentiation. Here, it is demonstrated that BZR1, a BES1 homologue, also promotes cell divisions in the QC, but it suppresses columella stem cell differentiation, opposite to the action of BES1. In addition, BR and its BZR1-mediated signalling pathway are shown to alter the expression/subcellular distribution of pin-formed (PINs), which may result in changes in auxin movement. BR promotes intense nuclear accumulation of BZR1 in the root tip area, and the binding of BZR1 to the promoters of several root development-regulating genes, modulating their expression in the root stem cell niche area. These BZR1-mediated signalling cascades may account for both the ectopic activation of QC cell divisions as well as the suppression of the columella stem cell differentiation. They could also inhibit auxin-dependent distal stem cell differentiation by antagonizing the auxin/WOX5-dependent pathway. In conclusion, BZR1-/BES1-mediated BR signalling pathways show differential effects on the maintenance of root apical meristem activities: they stimulate ectopic QC division while they show opposite effects on the differentiation of distal columella stem cells in a BR concentration- and BZR1-/BES1-dependent manner.",
+  "affiliation": "Division of Biological Science and Technology, Yonsei University, Wonju, 220-710, Republic of Korea.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Indoleacetic Acids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Triazoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Growth Regulators",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA-Binding Proteins"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nuclear Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Down-Regulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brassinosteroids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brassinosteroid",
+      "auxin",
+      "Bzr1",
+      "Root Apical Meristem",
+      "Pins",
+      "Root Development.",
+      "Columella Stem Cell",
+      "Quiescent Centre (Qc)"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "BZR1 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Indoleacetic Acids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Plant Growth Regulators",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Triazoles",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Nuclear Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "DNA-Binding Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Brassinosteroids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "brassinazole",
+        "registryNumber": "N9XRW3TF90"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/jxb/erv316"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4507784"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4507784?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 36,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-05-24",
+  "dateOfCreation": "2015-07-03",
+  "firstIndexDate": "2015-07-04",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2022-04-10",
+  "electronicPublicationDate": "2015-07-01",
+  "firstPublicationDate": "2015-07-01"
+}

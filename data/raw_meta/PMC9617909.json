@@ -1,0 +1,274 @@
+{
+  "id": "36309570",
+  "source": "MED",
+  "pmid": "36309570",
+  "pmcid": "PMC9617909",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9617909"
+    ]
+  },
+  "doi": "10.1038/s41598-022-22691-2",
+  "title": "High-gradient magnetic fields and starch metabolism: results from a space experiment.",
+  "authorString": "Hasenstein KH, Park MR, John SP, Ajala C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hasenstein KH",
+        "firstName": "K H",
+        "lastName": "Hasenstein",
+        "initials": "KH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, 70504-43602, USA. hasenstein@louisiana.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Park MR",
+        "firstName": "M R",
+        "lastName": "Park",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, 70504-43602, USA."
+            },
+            {
+              "affiliation": "Central Area Crop Breeding Div., National Institute of Crop Science, Suwon, 16429, Gyeonggi-do, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "John SP",
+        "firstName": "S P",
+        "lastName": "John",
+        "initials": "SP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, 70504-43602, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ajala C",
+        "firstName": "C",
+        "lastName": "Ajala",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, 70504-43602, USA."
+            },
+            {
+              "affiliation": "Cemvita Factory, 9350 Kirby Drive, Suite 100, Houston, TX, 77054, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "12",
+    "journalIssueId": 3432052,
+    "dateOfPublication": "2022 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-10-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "18256",
+  "abstractText": "Directing plant growth in weightlessness requires understanding the processes that establish plant orientation and how to manipulate them. Both gravi- and phototropism determine directional growth and previous experiments showed that high gradient magnetic fields (HGMF) can induce curvature in roots and shoots. Experiments with Brassica rapa verified that that gravitropism-like induction of curvature is possible in space and that the HGMF-responsive organelles are amyloplasts. We assessed the effect of space and HGMF based on 16 genes and compared their transcription with static growth and clinorotation. Amyloplasts size in root tips increased under weightlessness but decreased under clinorotation but not in response to magnetic fields. Amyloplast size changes were correlated with reduced amylase transcription in space samples and enhanced transcription after clinorotation. Mechanostimulation and weightlessness have opposite effects on the size of amyloplasts. The data show that plants perceive weightlessness, and that their metabolism adjusts to microgravity and mechanostimulation. Thus, clinorotation as surrogate for space research may lead to incorrect interpretations.",
+  "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, 70504-43602, USA. hasenstein@louisiana.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX10AP91G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plastids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Starch",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gravitropism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rotation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Magnetic Fields"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Starch",
+        "registryNumber": "9005-25-8"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-022-22691-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9617909"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9617909?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-11-01",
+  "dateOfCreation": "2022-10-30",
+  "firstIndexDate": "2022-10-30",
+  "fullTextReceivedDate": "2022-11-01",
+  "dateOfRevision": "2024-09-06",
+  "electronicPublicationDate": "2022-10-29",
+  "firstPublicationDate": "2022-10-29"
+}

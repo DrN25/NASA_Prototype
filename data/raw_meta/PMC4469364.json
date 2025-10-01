@@ -1,0 +1,267 @@
+{
+  "id": "25981775",
+  "source": "MED",
+  "pmid": "25981775",
+  "pmcid": "PMC4469364",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4469364"
+    ]
+  },
+  "doi": "10.1007/978-1-4939-2697-8_13",
+  "title": "Expressing and characterizing mechanosensitive channels in Xenopus oocytes.",
+  "authorString": "Maksaev G, Haswell ES.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Maksaev G",
+        "firstName": "Grigory",
+        "lastName": "Maksaev",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Washington University in Saint Louis, One Brookings Drive, Mail Code 1137, Saint Louis, MO, 63130, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haswell ES",
+        "firstName": "Elizabeth S",
+        "lastName": "Haswell",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4246-065X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4246-065X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "1309",
+    "journalIssueId": 2285452,
+    "dateOfPublication": "2015 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "Methods in molecular biology (Clifton, N.J.)",
+      "medlineAbbreviation": "Methods Mol Biol",
+      "isoabbreviation": "Methods Mol Biol",
+      "nlmid": "9214969",
+      "essn": "1940-6029",
+      "issn": "1064-3745"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "151-169",
+  "abstractText": "The oocytes of the African clawed frog (Xenopus laevis) comprise one of the most widely used membrane protein expression systems. While frequently used for studies of transporters and ion channels, the application of this system to the study of mechanosensitive ion channels has been overlooked, perhaps due to a relative abundance of native expression systems. Recent advances, however, have illustrated the advantages of the oocyte system for studying plant and bacterial mechanosensitive channels. Here we describe in detail the methods used for heterologous expression and characterization of bacterial and plant mechanosensitive channels in Xenopus oocytes.",
+  "affiliation": "Department of Biology, Washington University in Saint Louis, One Brookings Drive, Mail Code 1137, Saint Louis, MO, 63130, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, American Recovery and Reinvestment Act",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2R01GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Xenopus laevis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mechanotransduction, Cellular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Developmental"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Membrane Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/978-1-4939-2697-8_13"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4469364"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4469364?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/978-1-4939-2697-8_13"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS697458",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-02-04",
+  "dateOfCreation": "2015-05-19",
+  "firstIndexDate": "2015-05-20",
+  "fullTextReceivedDate": "2020-10-26",
+  "dateOfRevision": "2024-03-23",
+  "firstPublicationDate": "2015-01-01"
+}

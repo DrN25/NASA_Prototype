@@ -1,0 +1,280 @@
+{
+  "id": "35982413",
+  "source": "MED",
+  "pmid": "35982413",
+  "pmcid": "PMC9389742",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9389742"
+    ]
+  },
+  "doi": "10.1186/s12866-022-02614-x",
+  "title": "Modeled microgravity alters apoptotic gene expression and caspase activity in the squid-vibrio symbiosis.",
+  "authorString": "Vroom MM, Troncoso-Garcia A, Duscher AA, Foster JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vroom MM",
+        "firstName": "Madeline M",
+        "lastName": "Vroom",
+        "initials": "MM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7560-359X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL, 32953, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Troncoso-Garcia A",
+        "firstName": "Angel",
+        "lastName": "Troncoso-Garcia",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL, 32953, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Duscher AA",
+        "firstName": "Alexandrea A",
+        "lastName": "Duscher",
+        "initials": "AA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL, 32953, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foster JS",
+        "firstName": "Jamie S",
+        "lastName": "Foster",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8603-4006"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL, 32953, USA. jfoster@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8603-4006"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7560-359X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "22",
+    "journalIssueId": 3398544,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "BMC microbiology",
+      "medlineAbbreviation": "BMC Microbiol",
+      "isoabbreviation": "BMC Microbiol",
+      "nlmid": "100966981",
+      "essn": "1471-2180",
+      "issn": "1471-2180"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "202",
+  "abstractText": "<h4>Background</h4>Spaceflight is a novel and profoundly stressful environment for life. One aspect of spaceflight, microgravity, has been shown to perturb animal physiology thereby posing numerous health risks, including dysregulation of normal developmental pathways. Microgravity can also negatively impact the interactions between animals and their microbiomes. However, the effects of microgravity on developmental processes influenced by beneficial microbes, such as apoptosis, remains poorly understood. Here, the binary mutualism between the bobtail squid, Euprymna scolopes, and the gram-negative bacterium, Vibrio fischeri, was studied under modeled microgravity conditions to elucidate how this unique stressor alters apoptotic cell death induced by beneficial microbes.<h4>Results</h4>Analysis of the host genome and transcriptome revealed a complex network of apoptosis genes affiliated with extrinsic/receptor-mediated and intrinsic/stress-induced apoptosis. Expression of apoptosis genes under modeled microgravity conditions occurred earlier and at high levels compared to gravity controls, in particular the expression of genes encoding initiator and executioner caspases. Functional assays of these apoptotic proteases revealed heightened activity under modeled microgravity; however, these increases could be mitigated using caspase inhibitors.<h4>Conclusions</h4>The outcomes of this study indicated that modeled microgravity alters the expression of both extrinsic and intrinsic apoptosis gene expression and that this process is mediated in part by caspases. Modeled microgravity-associated increases of caspase activity can be pharmacologically inhibited suggesting that perturbations to the normal apoptosis signaling cascade can be mitigated, which may have broader implications for maintaining animal-microbial homeostasis in spaceflight.",
+  "affiliation": "Department of Microbiology and Cell Science, Space Life Science Lab, University of Florida, Merritt Island, FL, 32953, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "FLA-MCS-006063",
+        "agency": "U.S. Department of Agriculture",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1465",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Florida Space Grant Consortium",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Vibrio"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caspases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Symbiosis"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Decapodiformes"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aliivibrio fischeri",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Apoptosis",
+      "Symbiosis",
+      "Microgravity",
+      "Caspases"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Caspases",
+        "registryNumber": "EC 3.4.22.-"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://bmcmicrobiol.biomedcentral.com/counter/pdf/10.1186/s12866-022-02614-x"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12866-022-02614-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9389742"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9389742?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-08-22",
+  "dateOfCreation": "2022-08-18",
+  "firstIndexDate": "2022-08-22",
+  "fullTextReceivedDate": "2022-08-22",
+  "dateOfRevision": "2022-09-06",
+  "electronicPublicationDate": "2022-08-18",
+  "firstPublicationDate": "2022-08-18"
+}

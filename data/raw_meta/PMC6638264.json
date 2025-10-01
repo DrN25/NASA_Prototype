@@ -1,0 +1,391 @@
+{
+  "id": "27392542",
+  "source": "MED",
+  "pmid": "27392542",
+  "pmcid": "PMC6638264",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6638264"
+    ]
+  },
+  "doi": "10.1111/mpp.12458",
+  "title": "Apyrase inhibitors enhance the ability of diverse fungicides to inhibit the growth of different plant-pathogenic fungi.",
+  "authorString": "Kumar Tripathy M, Weeraratne G, Clark G, Roux SJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kumar Tripathy M",
+        "firstName": "Manas",
+        "lastName": "Kumar Tripathy",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 78712, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weeraratne G",
+        "firstName": "Gayani",
+        "lastName": "Weeraratne",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6031-5990"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 78712, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clark G",
+        "firstName": "Greg",
+        "lastName": "Clark",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 78712, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roux SJ",
+        "firstName": "Stanley J",
+        "lastName": "Roux",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 78712, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6031-5990"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8044-5696"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "18",
+    "journalIssueId": 2583539,
+    "dateOfPublication": "2017 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-09-01",
+    "journal": {
+      "title": "Molecular plant pathology",
+      "medlineAbbreviation": "Mol Plant Pathol",
+      "isoabbreviation": "Mol Plant Pathol",
+      "nlmid": "100954969",
+      "essn": "1364-3703",
+      "issn": "1464-6722"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "1012-1023",
+  "abstractText": "A previous study has demonstrated that the treatment of Arabidopsis plants with chemical inhibitors of apyrase enzymes increases their sensitivity to herbicides. In this study, we found that the addition of the same or related apyrase inhibitors could potentiate the ability of different fungicides to inhibit the growth of five different pathogenic fungi in plate growth assays. The growth of all five fungi was partially inhibited by three commonly used fungicides: copper octanoate, myclobutanil and propiconazole. However, when these fungicides were individually tested in combination with any one of four different apyrase inhibitors (AI.1, AI.10, AI.13 or AI.15), their potency to inhibit the growth of five fungal pathogens was increased significantly relative to their application alone. The apyrase inhibitors were most effective in potentiating the ability of copper octanoate to inhibit fungal growth, and least effective in combination with propiconazole. Among the five pathogens assayed, that most sensitive to the fungicide-potentiating effects of the inhibitors was Sclerotinia sclerotiorum. Overall, among the 60 treatment combinations tested (five pathogens, four apyrase inhibitors, three fungicides), the addition of apyrase inhibitors increased significantly the sensitivity of fungi to the fungicide treatments in 53 of the combinations. Consistent with their predicted mode of action, inhibitors AI.1, AI.10 and AI.13 each increased the level of propiconazole retained in one of the fungi, suggesting that they could partially block the ability of efflux transporters to remove propiconazole from these fungi.",
+  "affiliation": "Department of Molecular Biosciences, University of Texas at Austin, Austin, TX, 78712, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "IOS‐1027514",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Space",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungi",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "EN",
+              "qualifierName": "enzymology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Triazoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apyrase",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AI",
+              "qualifierName": "antagonists & inhibitors",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adenosine Triphosphate",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AA",
+              "qualifierName": "analogs & derivatives",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Enzyme Inhibitors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Media"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungicides, Industrial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phylogeny"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Plant pathogens",
+      "propiconazole",
+      "Abc Transporters",
+      "myclobutanil",
+      "Copper Octanoate"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "adenosine 5'-O-(3-thiotriphosphate)",
+        "registryNumber": "35094-46-3"
+      },
+      {
+        "name": "Culture Media",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Triazoles",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Enzyme Inhibitors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Apyrase",
+        "registryNumber": "EC 3.6.1.5"
+      },
+      {
+        "name": "Fungicides, Industrial",
+        "registryNumber": "0"
+      },
+      {
+        "name": "propiconazole",
+        "registryNumber": "142KW8TBSR"
+      },
+      {
+        "name": "Adenosine Triphosphate",
+        "registryNumber": "8L70Q75FXE"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/mpp.12458"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6638264"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6638264?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1111/mpp.12458"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2018-01-15",
+  "dateOfCreation": "2016-07-10",
+  "firstIndexDate": "2016-07-10",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-02-25",
+  "electronicPublicationDate": "2016-09-15",
+  "firstPublicationDate": "2016-09-15"
+}

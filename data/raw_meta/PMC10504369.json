@@ -1,0 +1,253 @@
+{
+  "id": "37714858",
+  "source": "MED",
+  "pmid": "37714858",
+  "pmcid": "PMC10504369",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10504369"
+    ]
+  },
+  "doi": "10.1038/s41526-023-00303-1",
+  "title": "Impacts of radiation exposure, hindlimb unloading, and recovery on murine skeletal muscle cell telomere length.",
+  "authorString": "Tichy ED, Lee JH, Li G, Estep KN, Brad Johnson F, Mourkioti F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tichy ED",
+        "firstName": "Elisia D",
+        "lastName": "Tichy",
+        "initials": "ED",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2918-8110"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee JH",
+        "firstName": "Ji-Hyung",
+        "lastName": "Lee",
+        "initials": "JH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6201-0739"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li G",
+        "firstName": "Grant",
+        "lastName": "Li",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Estep KN",
+        "firstName": "Katrina N",
+        "lastName": "Estep",
+        "initials": "KN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Laboratory Medicine, Institute on Aging, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brad Johnson F",
+        "firstName": "F",
+        "lastName": "Brad Johnson",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Laboratory Medicine, Institute on Aging, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mourkioti F",
+        "firstName": "Foteini",
+        "lastName": "Mourkioti",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7119-6640"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA. fmour@pennmedicine.upenn.edu."
+            },
+            {
+              "affiliation": "Department of Cell and Developmental Biology, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA. fmour@pennmedicine.upenn.edu."
+            },
+            {
+              "affiliation": "Penn Institute for Regenerative Medicine, Musculoskeletal Program, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA. fmour@pennmedicine.upenn.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6201-0739"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2918-8110"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7119-6640"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 3629332,
+    "dateOfPublication": "2023 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-09-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "76",
+  "abstractText": "Astronauts are exposed to harsh conditions, including cosmic radiation and microgravity. Spaceflight elongates human telomeres in peripheral blood, which shorten upon return to Earth and approach baseline levels during postflight recovery. Astronauts also encounter muscle atrophy, losing up to 20% loss of muscle mass on spaceflights. Telomere length changes in muscle cells of astronauts remain unexplored. This study investigates telomere alterations in grounded mice experiencing radiation exposure and muscle atrophy, via a hindlimb unloading spaceflight mimicking model. We find telomere lengthening is present in muscle stem cells and in myofiber nuclei, but not in muscle-resident endothelial cells. We further assessed telomere length in the model following hindlimb unloading recovery. We find that telomere length failed to return to baseline values. Our results suggest a role for telomeres in muscle acclimatization, which is relevant for the well-being of astronauts in space, and upon their return to Earth.",
+  "affiliation": "Department of Orthopaedic Surgery, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, 19104, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01HL146662",
+        "agency": "U.S. Department of Health &amp; Human Services | NIH | National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR075914",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1602",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 AR069619",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL148821",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL146662",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-023-00303-1"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10504369"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10504369?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-09-15",
+  "firstIndexDate": "2023-09-17",
+  "fullTextReceivedDate": "2023-09-18",
+  "dateOfRevision": "2024-11-23",
+  "electronicPublicationDate": "2023-09-15",
+  "firstPublicationDate": "2023-09-15"
+}

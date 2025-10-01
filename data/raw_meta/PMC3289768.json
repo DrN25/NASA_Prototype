@@ -1,0 +1,364 @@
+{
+  "id": "22206349",
+  "source": "MED",
+  "pmid": "22206349",
+  "pmcid": "PMC3289768",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3289768"
+    ]
+  },
+  "doi": "10.1021/nn203703j",
+  "title": "Three routes to modulate the pore size of the MscL channel/nanovalve.",
+  "authorString": "Yang LM, Wray R, Parker J, Wilson D, Duran RS, Blount P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Yang LM",
+        "firstName": "Li-Min",
+        "lastName": "Yang",
+        "initials": "LM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, University of Texas Medical Center at Dallas, Dallas, Texas, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wray R",
+        "firstName": "Robin",
+        "lastName": "Wray",
+        "initials": "R"
+      },
+      {
+        "fullName": "Parker J",
+        "firstName": "Juandell",
+        "lastName": "Parker",
+        "initials": "J"
+      },
+      {
+        "fullName": "Wilson D",
+        "firstName": "Danyell",
+        "lastName": "Wilson",
+        "initials": "D"
+      },
+      {
+        "fullName": "Duran RS",
+        "firstName": "Randolph S",
+        "lastName": "Duran",
+        "initials": "RS"
+      },
+      {
+        "fullName": "Blount P",
+        "firstName": "Paul",
+        "lastName": "Blount",
+        "initials": "P"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "6",
+    "journalIssueId": 1908790,
+    "dateOfPublication": "2012 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-02-01",
+    "journal": {
+      "title": "ACS nano",
+      "medlineAbbreviation": "ACS Nano",
+      "issn": "1936-0851",
+      "essn": "1936-086X",
+      "isoabbreviation": "ACS Nano",
+      "nlmid": "101313589"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "1134-1141",
+  "abstractText": "MscL is a bacterial mechanosensitive channel that protects cells from lysis upon acute decrease in external osmotic environment. It is one of the best characterized mechanosensors known, thus serving as a paradigm of how such molecules sense and respond to stimuli. In addition, the fact that it can be genetically modified, expressed, isolated, and manipulated has led to its proposed use as a triggered nanovalve for various functions including sensors within microelectronic array chips, as well as vesicular-based targeted drug release. X-ray crystallography reveals a homopentameric complex with each subunit containing two transmembrane α-helices (TM1 and TM2) and a single carboxyl terminal α-helix arranging within the complex to form a 5-fold cytoplasmic bundle (CB), whose function and stability remain unclear. In this study, we show three routes that throttle the open channel conductance. When the linker between the TM2 and CB domain is shortened by deletions or constrained by either cross-linking or heavy metal coordination, the conductance of the channel is reduced; in the later two cases, even reversibly. While they have implications for the stability of the CB, these data also provide routes for engineering MscL sensors that are more versatile for potential nanotech devices.",
+  "affiliation": "Department of Physiology, University of Texas Medical Center at Dallas, Dallas, Texas, United States.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "GM61028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytoplasm",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metals, Heavy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Engineering",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channel Gating"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Binding Sites"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Amino Acid Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Structure, Secondary"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nanotechnology",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Porosity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Molecular"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "MscL protein, E coli",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Escherichia coli Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Metals, Heavy",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3289768"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1021/nn203703j"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3289768"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3289768?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1021/nn203703j"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 28,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS347401",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2012-06-19",
+  "dateOfCreation": "2011-12-31",
+  "firstIndexDate": "2012-01-02",
+  "fullTextReceivedDate": "2020-10-22",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2012-01-06",
+  "firstPublicationDate": "2012-01-06"
+}

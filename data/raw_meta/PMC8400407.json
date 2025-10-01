@@ -1,0 +1,217 @@
+{
+  "id": "34440593",
+  "source": "MED",
+  "pmid": "34440593",
+  "pmcid": "PMC8400407",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8400407"
+    ]
+  },
+  "doi": "10.3390/life11080849",
+  "title": "Evaluating Ocular Response in the Retina and Optic Nerve Head after Single and Fractionated High-Energy Protons.",
+  "authorString": "Mao XW, Stanbouly S, Jones T, Nelson G.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao-Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stanbouly S",
+        "firstName": "Seta",
+        "lastName": "Stanbouly",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jones T",
+        "firstName": "Tamako",
+        "lastName": "Jones",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelson G",
+        "firstName": "Gregory",
+        "lastName": "Nelson",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 92350, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "11",
+    "journalIssueId": 3223588,
+    "dateOfPublication": "2021 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-08-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "849",
+  "abstractText": "There are serious concerns about possible late radiation damage to ocular tissue from prolonged space radiation exposure, and occupational and medical procedures. This study aimed to investigate the effects of whole-body high-energy proton exposure at a single dose on apoptosis, oxidative stress, and blood-retina barrier (BRB) integrity in the retina and optic nerve head (ONH) region and to compare these radiation-induced effects with those produced by fractionated dose. Six-month-old C57BL/6 male mice were either sham irradiated or received whole-body high energy proton irradiation at an acute single dose of 0.5 Gy or 12 equal dose fractions for a total dose of 0.5 Gy over twenty-five days. At four months following irradiation, mice were euthanized and ocular tissues were collected for histochemical analysis. Significant increases in the number of apoptotic cells were documented in the mouse retinas and ONHs that received proton radiation with a single or fractionated dose (<i>p</i> < 0.05). Immunochemical analysis revealed enhanced immunoreactivity for oxidative biomarker, 4-hydroxynonenal (4-HNE) in the retina and ONH following single or fractionated protons with more pronounced changes observed with a single dose of 0.5 Gy. BRB integrity was also evaluated with biomarkers of aquaporin-4 (AQP-4), a water channel protein, a tight junction (TJ) protein, Zonula occludens-1 (ZO-1), and an adhesion molecule, the platelet endothelial cell adhesion molecule-1 (PECAM-1). A significantly increased expression of AQP-4 was observed in the retina following a single dose exposure compared to controls. There was also a significant increase in the expression of PECAM-1 and a decrease in the expression of ZO-1 in the retina. These changes give a strong indication of disturbance to BRB integrity in the retina. Interestingly, there was very limited immunoreactivity of AQP-4 and ZO-1 seen in the ONH region, pointing to possible lack of BRB properties as previously reported. Our data demonstrated that exposure to proton radiation of 0.5 Gy induced oxidative stress-associated apoptosis in the retina and ONH, and changes in BRB integrity in the retina. Our study also revealed the differences in BRB biomarker distribution between these two regions. In response to radiation insults, the cellular response in the retina and ONH may be differentially regulated in acute or hyperfractionated dose schedules.",
+  "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University School of Medicine and Medical Center, Loma Linda, CA 92350, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB41G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0310",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0785",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB41G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0785",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0310",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Apoptosis",
+      "Oxidative stress",
+      "Space radiation",
+      "Protons",
+      "Optic Nerve Head",
+      "Blood-retinal Barrier",
+      "Mouse Retina",
+      "Fractionation Dose"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/11/8/849/pdf?version=1629369426"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11080849"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8400407"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8400407?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-08-27",
+  "firstIndexDate": "2021-08-28",
+  "fullTextReceivedDate": "2021-08-30",
+  "dateOfRevision": "2021-08-31",
+  "electronicPublicationDate": "2021-08-19",
+  "firstPublicationDate": "2021-08-19"
+}

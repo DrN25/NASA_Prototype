@@ -1,0 +1,390 @@
+{
+  "id": "24169547",
+  "source": "MED",
+  "pmid": "24169547",
+  "pmcid": "PMC3868799",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3868799"
+    ]
+  },
+  "doi": "10.1210/en.2013-1607",
+  "title": "Bone marrow leptin signaling mediates obesity-associated adipose tissue inflammation in male mice.",
+  "authorString": "Dib LH, Ortega MT, Fleming SD, Chapes SK, Melgarejo T.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dib LH",
+        "firstName": "Lea H",
+        "lastName": "Dib",
+        "initials": "LH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5889-4738"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Human Nutrition (L.H.D., T.M.) and Division of Biology (M.T.O., S.D.F., S.K.C.), Kansas State University, Manhattan, Kansas 66506."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ortega MT",
+        "firstName": "M Teresa",
+        "lastName": "Ortega",
+        "initials": "MT"
+      },
+      {
+        "fullName": "Fleming SD",
+        "firstName": "Sherry D",
+        "lastName": "Fleming",
+        "initials": "SD"
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK"
+      },
+      {
+        "fullName": "Melgarejo T",
+        "firstName": "Tonatiuh",
+        "lastName": "Melgarejo",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3307-6218"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5889-4738"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3307-6218"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "155",
+    "journalIssueId": 2108688,
+    "dateOfPublication": "2014 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "Endocrinology",
+      "medlineAbbreviation": "Endocrinology",
+      "isoabbreviation": "Endocrinology",
+      "nlmid": "0375040",
+      "essn": "1945-7170",
+      "issn": "0013-7227"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "40-46",
+  "abstractText": "Obesity is characterized by an increased recruitment of proinflammatory macrophages to the adipose tissue (AT), leading to systemic inflammation and metabolic disease. The pathogenesis of this AT inflammation, however, remains to be elucidated. The circulating adipokine leptin is increased in obesity and is involved in immune cell function and activation. In the present study, we investigated the role of leptin in the induction of obesity-associated inflammation. We generated radiation chimeric C57BL/6J mice reconstituted with either leptin receptor-deficient (db/db) or wild-type (WT) bone marrow and challenged them with a high-fat diet (HFD) for 16 weeks. Mice reconstituted with db/db bone marrow (WT/db), had significantly lower body weight and adiposity compared with mice with WT bone marrow (WT/WT). Gonadal AT in WT/db mice displayed a 2-fold lower expression of the inflammatory genes Tnfa, Il6, and Ccl2. In addition, gonadal fat of WT/db mice contained significantly fewer crown-like structures compared with WT/WT mice, and most of their AT macrophages expressed macrophage galactose-type C type lectin 1 (MGL1) and were C-C chemokine receptor type 2 (CCR2)-negative, indicative of an anti-inflammatory phenotype. Moreover, WT/db mice exhibited greater insulin sensitivity compared with WT/WT mice. These data show that disrupted leptin signaling in bone marrow-derived cells attenuates the proinflammatory conditions that mediate many of the metabolic complications that characterize obesity. Our findings establish a novel mechanism involved in the regulation of obesity-associated systemic inflammation and support the hypothesis that leptin is a proinflammatory cytokine.",
+  "affiliation": "Department of Human Nutrition (L.H.D., T.M.) and Division of Biology (M.T.O., S.D.F., S.K.C.), Kansas State University, Manhattan, Kansas 66506.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Research Support, Non-U.S. Gov't",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AI088070",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AI088070",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RR17708",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI061691",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AI061691",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR017686",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR016475",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 RR017708",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adipose Tissue",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Macrophages",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Inflammation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunohistochemistry"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Composition"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animal Feed"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Receptors, Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Diet, High-Fat"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Receptors, Leptin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1210/en.2013-1607"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3868799"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1210/en.2013-1607"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "24364586",
+        "source": "MED",
+        "reference": "Endocrinology. 2014 Jan;155(1):12-4. doi: 10.1210/en.2013-2027",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 42,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-02-24",
+  "dateOfCreation": "2013-10-31",
+  "firstIndexDate": "2013-10-31",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-12-20",
+  "firstPublicationDate": "2013-12-20"
+}

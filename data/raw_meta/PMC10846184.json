@@ -1,0 +1,546 @@
+{
+  "id": "38230938",
+  "source": "MED",
+  "pmid": "38230938",
+  "pmcid": "PMC10846184",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10846184"
+    ]
+  },
+  "doi": "10.1128/spectrum.01144-23",
+  "title": "Metabolic model predictions enable targeted microbiome manipulation through precision prebiotics.",
+  "authorString": "Marinos G, Hamerich IK, Debray R, Obeng N, Petersen C, Taubenheim J, Zimmermann J, Blackburn D, Samuel BS, Dierking K, Franke A, Laudes M, Waschina S, Schulenburg H, Kaleta C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Marinos G",
+        "firstName": "Georgios",
+        "lastName": "Marinos",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6443-7696"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Medical Systems Biology, University Hospital Schleswig-Holstein Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hamerich IK",
+        "firstName": "Inga K",
+        "lastName": "Hamerich",
+        "initials": "IK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3451-4574"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Debray R",
+        "firstName": "Reena",
+        "lastName": "Debray",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8130-4871"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Integrative Biology, University of California, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Obeng N",
+        "firstName": "Nancy",
+        "lastName": "Obeng",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9639-2130"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Petersen C",
+        "firstName": "Carola",
+        "lastName": "Petersen",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2164-6789"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taubenheim J",
+        "firstName": "Jan",
+        "lastName": "Taubenheim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7283-1768"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Medical Systems Biology, University Hospital Schleswig-Holstein Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zimmermann J",
+        "firstName": "Johannes",
+        "lastName": "Zimmermann",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5041-1954"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Medical Systems Biology, University Hospital Schleswig-Holstein Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            },
+            {
+              "affiliation": "Max-Planck Institute for Evolutionary Biology, Ploen, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blackburn D",
+        "firstName": "Dana",
+        "lastName": "Blackburn",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5153-3366"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Alkek Center for Metagenomics and Microbiome Research, Baylor College of Medicine, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Samuel BS",
+        "firstName": "Buck S",
+        "lastName": "Samuel",
+        "initials": "BS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4347-3997"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Alkek Center for Metagenomics and Microbiome Research, Baylor College of Medicine, Houston, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dierking K",
+        "firstName": "Katja",
+        "lastName": "Dierking",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5129-346X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Franke A",
+        "firstName": "Andre",
+        "lastName": "Franke",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1530-5811"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Clinical Molecular Biology, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Laudes M",
+        "firstName": "Matthias",
+        "lastName": "Laudes",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7846-955X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Diabetes and Clinical Metabolic Research, University Hospital Schleswig-Holstein Campus Kiel, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Waschina S",
+        "firstName": "Silvio",
+        "lastName": "Waschina",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6290-3593"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nutriinformatics, Institute for Human Nutrition and Food Science, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schulenburg H",
+        "firstName": "Hinrich",
+        "lastName": "Schulenburg",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1413-913X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Evolutionary Ecology and Genetics, Zoological Institute, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            },
+            {
+              "affiliation": "Max-Planck Institute for Evolutionary Biology, Ploen, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kaleta C",
+        "firstName": "Christoph",
+        "lastName": "Kaleta",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8004-9514"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Group Medical Systems Biology, University Hospital Schleswig-Holstein Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5153-3366"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7283-1768"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8004-9514"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8130-4871"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9639-2130"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1413-913X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2164-6789"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3451-4574"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4347-3997"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5041-1954"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5129-346X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6290-3593"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6443-7696"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7846-955X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1530-5811"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "12",
+    "journalIssueId": 3709694,
+    "dateOfPublication": "2024 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-02-01",
+    "journal": {
+      "title": "Microbiology spectrum",
+      "medlineAbbreviation": "Microbiol Spectr",
+      "isoabbreviation": "Microbiol Spectr",
+      "nlmid": "101634614",
+      "essn": "2165-0497",
+      "issn": "2165-0497"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "e0114423",
+  "abstractText": "While numerous health-beneficial interactions between host and microbiota have been identified, there is still a lack of targeted approaches for modulating these interactions. Thus, we here identify precision prebiotics that specifically modulate the abundance of a microbiome member species of interest. In the first step, we show that defining precision prebiotics by compounds that are only taken up by the target species but no other species in a community is usually not possible due to overlapping metabolic niches. Subsequently, we use metabolic modeling to identify precision prebiotics for a two-member <i>Caenorhabditis elegans</i> microbiome community comprising the immune-protective target species <i>Pseudomonas lurida</i> MYb11 and the persistent colonizer <i>Ochrobactrum vermis</i> MYb71. We experimentally confirm four of the predicted precision prebiotics, L-serine, L-threonine, D-mannitol, and γ-aminobutyric acid, to specifically increase the abundance of MYb11. L-serine was further assessed <i>in vivo</i>, leading to an increase in MYb11 abundance also in the worm host. Overall, our findings demonstrate that metabolic modeling is an effective tool for the design of precision prebiotics as an important cornerstone for future microbiome-targeted therapies.IMPORTANCEWhile various mechanisms through which the microbiome influences disease processes in the host have been identified, there are still only few approaches that allow for targeted manipulation of microbiome composition as a first step toward microbiome-based therapies. Here, we propose the concept of precision prebiotics that allow to boost the abundance of already resident health-beneficial microbial species in a microbiome. We present a constraint-based modeling pipeline to predict precision prebiotics for a minimal microbial community in the worm <i>Caenorhabditis elegans</i> comprising the host-beneficial <i>Pseudomonas lurida</i> MYb11 and the persistent colonizer <i>Ochrobactrum vermis</i> MYb71 with the aim to boost the growth of MYb11. Experimentally testing four of the predicted precision prebiotics, we confirm that they are specifically able to increase the abundance of MYb11 <i>in vitro</i> and <i>in vivo</i>. These results demonstrate that constraint-based modeling could be an important tool for the development of targeted microbiome-based therapies against human diseases.",
+  "affiliation": "Research Group Medical Systems Biology, University Hospital Schleswig-Holstein Campus Kiel, Kiel University, Kiel, Schleswig-Holstein, Germany.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "CRC1182",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "EXC2167",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DP2 DK116645",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "FOR5042",
+        "agency": "Deutsche Forschungsgemeinschaft",
+        "orderIn": 0
+      },
+      {
+        "grantId": "01ZX2202A",
+        "agency": "Bundesministerium für Bildung und Forschung",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Pseudomonas"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Serine"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Prebiotics"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Serine",
+      "Caenorhabditis elegans",
+      "Nutritional Supplements",
+      "Flux Balance Analysis",
+      "Genome-scale Metabolic Models",
+      "Ochrobactrum Vermis Myb71",
+      "Pseudomonas Lurida Myb11"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Prebiotics",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Serine",
+        "registryNumber": "452VLY9402"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/spectrum.01144-23"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10846184"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10846184?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "36824941",
+        "source": "MED",
+        "reference": "bioRxiv. 2023 Feb 18:2023.02.17.528811. doi: 10.1101/2023.02.17.528811",
+        "type": "Update of",
+        "orderIn": 1
+      },
+      {
+        "id": "PPR618451",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-02-08",
+  "dateOfCreation": "2024-01-17",
+  "firstIndexDate": "2024-01-18",
+  "fullTextReceivedDate": "2024-02-08",
+  "dateOfRevision": "2024-10-27",
+  "electronicPublicationDate": "2024-01-17",
+  "firstPublicationDate": "2024-01-17"
+}

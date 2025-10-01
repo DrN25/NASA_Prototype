@@ -1,0 +1,518 @@
+{
+  "id": "24706854",
+  "source": "MED",
+  "pmid": "24706854",
+  "pmcid": "PMC4035928",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4035928"
+    ]
+  },
+  "doi": "10.1073/pnas.1319955111",
+  "title": "Salt stress-induced Ca2+ waves are associated with rapid, long-distance root-to-shoot signaling in plants.",
+  "authorString": "Choi WG, Toyota M, Kim SH, Hilleary R, Gilroy S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Choi WG",
+        "firstName": "Won-Gyu",
+        "lastName": "Choi",
+        "initials": "WG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI 53706."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toyota M",
+        "firstName": "Masatsugu",
+        "lastName": "Toyota",
+        "initials": "M"
+      },
+      {
+        "fullName": "Kim SH",
+        "firstName": "Su-Hwa",
+        "lastName": "Kim",
+        "initials": "SH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3008-4562"
+        }
+      },
+      {
+        "fullName": "Hilleary R",
+        "firstName": "Richard",
+        "lastName": "Hilleary",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7129-805X"
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7129-805X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3008-4562"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "recommended_reviews"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "111",
+    "journalIssueId": 2154097,
+    "dateOfPublication": "2014 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-04-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "6497-6502",
+  "abstractText": "Their sessile lifestyle means that plants have to be exquisitely sensitive to their environment, integrating many signals to appropriate developmental and physiological responses. Stimuli ranging from wounding and pathogen attack to the distribution of water and nutrients in the soil are frequently presented in a localized manner but responses are often elicited throughout the plant. Such systemic signaling is thought to operate through the redistribution of a host of chemical regulators including peptides, RNAs, ions, metabolites, and hormones. However, there are hints of a much more rapid communication network that has been proposed to involve signals ranging from action and system potentials to reactive oxygen species. We now show that plants also possess a rapid stress signaling system based on Ca(2+) waves that propagate through the plant at rates of up to ∼ 400 µm/s. In the case of local salt stress to the Arabidopsis thaliana root, Ca(2+) wave propagation is channeled through the cortex and endodermal cell layers and this movement is dependent on the vacuolar ion channel TPC1. We also provide evidence that the Ca(2+) wave/TPC1 system likely elicits systemic molecular responses in target organs and may contribute to whole-plant stress tolerance. These results suggest that, although plants do not have a nervous system, they do possess a sensory network that uses ion fluxes moving through defined cell types to rapidly transmit information between distant sites within the organism.",
+  "affiliation": "Department of Botany, University of Wisconsin, Madison, WI 53706.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytoplasm",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vacuoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Shoots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Meristem",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sodium Chloride",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Channels"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Messenger",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Channel Blockers",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Signaling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genes, Plant",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Yellow Cameleon",
+      "Ca2+ Signaling",
+      "Two Pore Channel 1"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "RNA, Messenger",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium Channel Blockers",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "TPC1 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      },
+      {
+        "name": "Sodium Chloride",
+        "registryNumber": "451W47IQ8X"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1319955111"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4035928"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4035928?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1319955111"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "24737890",
+        "source": "MED",
+        "reference": "Proc Natl Acad Sci U S A. 2014 Apr 29;111(17):6126-7. doi: 10.1073/pnas.1404895111",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 411,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-06-24",
+  "dateOfCreation": "2014-04-08",
+  "firstIndexDate": "2014-04-08",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2022-03-10",
+  "electronicPublicationDate": "2014-03-24",
+  "firstPublicationDate": "2014-03-24"
+}

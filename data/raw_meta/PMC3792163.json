@@ -1,0 +1,171 @@
+{
+  "id": "24116253",
+  "source": "MED",
+  "pmid": "24116253",
+  "pmcid": "PMC3792163",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3792163"
+    ]
+  },
+  "doi": "10.1371/annotation/e66bdc4e-2409-4582-b163-7bc182db275e",
+  "title": "Correction: Changes in Mouse Thymus and Spleen after Return from the STS-135 Mission in Space.",
+  "authorString": "Gridley DS, Mao XW, Stodieck LS, Ferguson VL, Bateman TA, Moldovan M, Cunningham CE, Jones TA, Slater JM, Pecaut MJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gridley DS",
+        "firstName": "Daila S",
+        "lastName": "Gridley",
+        "initials": "DS"
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW"
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS"
+      },
+      {
+        "fullName": "Ferguson VL",
+        "firstName": "Virginia L",
+        "lastName": "Ferguson",
+        "initials": "VL"
+      },
+      {
+        "fullName": "Bateman TA",
+        "firstName": "Ted A",
+        "lastName": "Bateman",
+        "initials": "TA"
+      },
+      {
+        "fullName": "Moldovan M",
+        "firstName": "Maria",
+        "lastName": "Moldovan",
+        "initials": "M"
+      },
+      {
+        "fullName": "Cunningham CE",
+        "firstName": "Christopher E",
+        "lastName": "Cunningham",
+        "initials": "CE"
+      },
+      {
+        "fullName": "Jones TA",
+        "firstName": "Tamako A",
+        "lastName": "Jones",
+        "initials": "TA"
+      },
+      {
+        "fullName": "Slater JM",
+        "firstName": "Jerry M",
+        "lastName": "Slater",
+        "initials": "JM"
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "8",
+    "journalIssueId": 2073810,
+    "dateOfPublication": "2013 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2013",
+  "abstractText": "[This corrects the article on p. e75097 in vol. 8.].",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/annotation/e66bdc4e-2409-4582-b163-7bc182db275e"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3792163"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "24069384",
+        "source": "MED",
+        "reference": "PLoS One. 2013 Sep 19;8(9):e75097. doi: 10.1371/journal.pone.0075097",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 3,
+  "hasData": "N",
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2013-10-12",
+  "firstIndexDate": "2014-01-18",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-09-27",
+  "firstPublicationDate": "2013-09-27"
+}

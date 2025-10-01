@@ -1,0 +1,235 @@
+{
+  "id": "28408692",
+  "source": "MED",
+  "pmid": "28408692",
+  "pmcid": "PMC5391430",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5391430"
+    ]
+  },
+  "doi": "10.1128/genomea.01602-16",
+  "title": "Draft Genome Sequences of Several Fungal Strains Selected for Exposure to Microgravity at the International Space Station.",
+  "authorString": "Singh NK, Blachowicz A, Romsdahl J, Wang C, Torok T, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blachowicz A",
+        "firstName": "Adriana",
+        "lastName": "Blachowicz",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            },
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Romsdahl J",
+        "firstName": "Jillian",
+        "lastName": "Romsdahl",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang C",
+        "firstName": "Clay",
+        "lastName": "Wang",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, California, USA."
+            },
+            {
+              "affiliation": "Department of Chemistry, Dornsife College of Letters, Arts and Sciences, University of Southern California, Los Angeles, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torok T",
+        "firstName": "Tamas",
+        "lastName": "Torok",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Berkeley National Laboratory, Berkeley, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "15",
+    "volume": "5",
+    "journalIssueId": 2547698,
+    "dateOfPublication": "2017 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-04-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808",
+      "essn": "2169-8287",
+      "issn": "2169-8287"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e01602-16",
+  "abstractText": "The whole-genome sequences of eight fungal strains that were selected for exposure to microgravity at the International Space Station are presented here. These baseline sequences will help to understand the observed production of novel bioactive compounds.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "DOE | LDRD | Lawrence Berkeley National Laboratory",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Southern California",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA | Jet Propulsion Laboratory",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.01602-16"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5391430"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5391430?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 17,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "UNIPROT"
+    ]
+  },
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-04-15",
+  "firstIndexDate": "2017-04-14",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2017-04-13",
+  "firstPublicationDate": "2017-04-13"
+}

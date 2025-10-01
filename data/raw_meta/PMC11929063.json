@@ -1,0 +1,265 @@
+{
+  "id": "40123744",
+  "source": "MED",
+  "pmid": "40123744",
+  "pmcid": "PMC11929063",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11929063"
+    ]
+  },
+  "doi": "10.1016/j.omtm.2025.101424",
+  "title": "Preclinical development of TAK-754, a high-performance AAV8-based vector expressing coagulation factor VIII.",
+  "authorString": "Lengler J, Weiller M, Horling F, Mayrhofer J, Schuster M, Falkner FG, Gil-Farina I, Klugmann M, Scheiflinger F, Hoellriegl W, Rottensteiner H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lengler J",
+        "firstName": "Johannes",
+        "lastName": "Lengler",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weiller M",
+        "firstName": "Markus",
+        "lastName": "Weiller",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Horling F",
+        "firstName": "Franziska",
+        "lastName": "Horling",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mayrhofer J",
+        "firstName": "Josef",
+        "lastName": "Mayrhofer",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schuster M",
+        "firstName": "Maria",
+        "lastName": "Schuster",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Falkner FG",
+        "firstName": "Falko G",
+        "lastName": "Falkner",
+        "initials": "FG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gil-Farina I",
+        "firstName": "Irene",
+        "lastName": "Gil-Farina",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noscendo, 72770 Kusterdingen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Klugmann M",
+        "firstName": "Matthias",
+        "lastName": "Klugmann",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scheiflinger F",
+        "firstName": "Friedrich",
+        "lastName": "Scheiflinger",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoellriegl W",
+        "firstName": "Werner",
+        "lastName": "Hoellriegl",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rottensteiner H",
+        "firstName": "Hanspeter",
+        "lastName": "Rottensteiner",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "33",
+    "journalIssueId": 3880960,
+    "dateOfPublication": "2025 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-03-01",
+    "journal": {
+      "title": "Molecular therapy. Methods & clinical development",
+      "medlineAbbreviation": "Mol Ther Methods Clin Dev",
+      "issn": "2329-0501",
+      "essn": "2329-0501",
+      "isoabbreviation": "Mol Ther Methods Clin Dev",
+      "nlmid": "101624857"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "101424",
+  "abstractText": "This report concerns the preclinical development of TAK-754, an AAV8-based human factor VIII (FVIII) vector designed to deliver a codon-optimized and CpG-depleted B domain-deleted <i>F8</i> transgene under the control of a liver-specific promoter for gene therapy in patients with hemophilia A. A dose-dependent increase in plasma FVIII activity was detected in FVIII knockout mice at a dose of 1.0 × 10<sup>12</sup> TAK-754 capsid particles (CP)/kg or higher. This increase was shown to be in accordance with a dose-dependent decrease in blood loss in a hemostatic efficacy assay. TAK-754 (3.1 × 10<sup>12</sup> CP/kg) mediated long-term and stable FVIII expression in immunologically tolerant transgenic human FVIII mice. Toxicology and biodistribution assessments with a single administration of TAK-754 ranging between 1.9 × 10<sup>12</sup> and 5.0 × 10<sup>13</sup> CP/kg were conducted in male C57BL/6J mice. The highest TAK-754 dose occurred without TAK-754-related adverse clinical signs. Biodistribution profiling showed predominant detection in the liver with a low occurrence of vector DNA in other tissues. Integration site analysis revealed minimal vector integration, with no observations of clonal outgrowth or preferred integrations in genes previously implicated in hepatocellular carcinoma formation within the observation period. These preclinical studies demonstrate a good safety and efficacy profile for TAK-754.",
+  "affiliation": "Baxalta Innovations GmbH, a Member of the Takeda Group of Companies, 1221 Vienna, Austria.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Gene therapy",
+      "Safety",
+      "Adeno-associated virus",
+      "AAV",
+      "biodistribution",
+      "Hemophilia A",
+      "Fviii",
+      "Vector Integration",
+      "Vector Immunogenicity"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.omtm.2025.101424"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11929063"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11929063?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "nct"
+    ]
+  },
+  "dateOfCreation": "2025-03-24",
+  "firstIndexDate": "2025-03-26",
+  "fullTextReceivedDate": "2025-03-26",
+  "dateOfRevision": "2025-03-25",
+  "electronicPublicationDate": "2025-01-28",
+  "firstPublicationDate": "2025-01-28"
+}

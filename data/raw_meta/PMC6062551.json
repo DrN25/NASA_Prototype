@@ -1,0 +1,257 @@
+{
+  "id": "30062101",
+  "source": "MED",
+  "pmid": "30062101",
+  "pmcid": "PMC6062551",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6062551"
+    ]
+  },
+  "doi": "10.1038/s41526-018-0048-x",
+  "title": "Cardiovascular progenitor cells cultured aboard the International Space Station exhibit altered developmental and functional properties.",
+  "authorString": "Baio J, Martinez AF, Silva I, Hoehn CV, Countryman S, Bailey L, Hasaniya N, Pecaut MJ, Kearns-Jonker M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Baio J",
+        "firstName": "Jonathan",
+        "lastName": "Baio",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Martinez AF",
+        "firstName": "Aida F",
+        "lastName": "Martinez",
+        "initials": "AF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Silva I",
+        "firstName": "Ivan",
+        "lastName": "Silva",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoehn CV",
+        "firstName": "Carla V",
+        "lastName": "Hoehn",
+        "initials": "CV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2BioServe Space Technologies, University of Colorado Boulder, Boulder, CO USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Countryman S",
+        "firstName": "Stephanie",
+        "lastName": "Countryman",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2BioServe Space Technologies, University of Colorado Boulder, Boulder, CO USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bailey L",
+        "firstName": "Leonard",
+        "lastName": "Bailey",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Department of Cardiovascular and Thoracic Surgery, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hasaniya N",
+        "firstName": "Nahidh",
+        "lastName": "Hasaniya",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Department of Cardiovascular and Thoracic Surgery, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "4Division of Biomedical Engineering Sciences, Department of Basic Sciences, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kearns-Jonker M",
+        "firstName": "Mary",
+        "lastName": "Kearns-Jonker",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8989-3698"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8989-3698"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "4",
+    "journalIssueId": 2642493,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "13",
+  "abstractText": "The heart and its cellular components are profoundly altered by missions to space and injury on Earth. Further research, however, is needed to characterize and address the molecular substrates of such changes. For this reason, neonatal and adult human cardiovascular progenitor cells (CPCs) were cultured aboard the International Space Station. Upon return to Earth, we measured changes in the expression of microRNAs and of genes related to mechanotransduction, cardiogenesis, cell cycling, DNA repair, and paracrine signaling. We additionally assessed endothelial-like tube formation, cell cycling, and migratory capacity of CPCs. Changes in microRNA expression were predicted to target extracellular matrix interactions and Hippo signaling in both neonatal and adult CPCs. Genes related to mechanotransduction (<i>YAP1, RHOA</i>) were downregulated, while the expression of cytoskeletal genes (<i>VIM</i>, <i>NES</i>, <i>DES</i>, <i>LMNB2</i>, <i>LMNA</i>), non-canonical Wnt ligands (<i>WNT5A</i>, <i>WNT9A</i>), and Wnt/calcium signaling molecules (<i>PLCG1</i>, <i>PRKCA</i>) was significantly elevated in neonatal CPCs. Increased mesendodermal gene expression along with decreased expression of mesodermal derivative markers (<i>TNNT2</i>, <i>VWF</i>, and <i>RUNX2</i>), reduced readiness to form endothelial-like tubes, and elevated expression of Bmp and Tbx genes, were observed in neonatal CPCs. Both neonatal and adult CPCs exhibited increased expression of DNA repair genes and paracrine factors, which was supported by enhanced migration. While spaceflight affects cytoskeletal organization and migration in neonatal and adult CPCs, only neonatal CPCs experienced increased expression of early developmental markers and an enhanced proliferative potential. Efforts to recapitulate the effects of spaceflight on Earth by regulating processes described herein may be a promising avenue for cardiac repair.",
+  "affiliation": "1Department of Pathology and Human Anatomy, Loma Linda University, Loma Linda, CA USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1038/s41526-018-0048-x"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-018-0048-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6062551"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6062551?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCreation": "2018-08-01",
+  "firstIndexDate": "2018-08-01",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2018-07-26",
+  "firstPublicationDate": "2018-07-26"
+}

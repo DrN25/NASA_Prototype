@@ -1,0 +1,196 @@
+{
+  "id": "25006354",
+  "source": "MED",
+  "pmid": "25006354",
+  "pmcid": "PMC4085587",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4085587"
+    ]
+  },
+  "doi": "10.2174/1874285801408010051",
+  "title": "Conservation of the Low-shear Modeled Microgravity Response in Enterobacteriaceae and Analysis of the trp Genes in this Response.",
+  "authorString": "Soni A, O'Sullivan L, Quick LN, Ott CM, Nickerson CA, Wilson JW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Soni A",
+        "firstName": "Anjali",
+        "lastName": "Soni",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 19085 ; Virginia Commonwealth University, School of Dentistry, Richmond, VA23298."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Sullivan L",
+        "firstName": "Laura",
+        "lastName": "O'Sullivan",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 19085 ; University of Pennsylvania,School of Veterinary Medicine, Philadelphia, PA 19104."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Quick LN",
+        "firstName": "Laura N",
+        "lastName": "Quick",
+        "initials": "LN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 19085 ; Children's Hospital of Philadelphia, Philadelphia, PA 19104."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ott CM",
+        "firstName": "C Mark",
+        "lastName": "Ott",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3101-4806"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA/Johnson Space Center, Habitability and Environmental Factors Division, Houston, TX77058."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Arizona State University, Biodesign Institute, Center for Infectious Diseases and Vaccinology, Tempe, AZ85281."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wilson JW",
+        "firstName": "James W",
+        "lastName": "Wilson",
+        "initials": "JW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 19085."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "8",
+    "journalIssueId": 2139306,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "The open microbiology journal",
+      "medlineAbbreviation": "Open Microbiol J",
+      "isoabbreviation": "Open Microbiol J",
+      "nlmid": "101480482",
+      "essn": "1874-2858",
+      "issn": "1874-2858"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "51-58",
+  "abstractText": "Low fluid shear force, including that encountered in microgravity models, induces bacterial responses, but the range of bacteria capable of responding to this signal remains poorly characterized. We systematically analyzed a range of Gram negative Enterobacteriaceae for conservation of the low-shear modeled microgravity (LSMMG) response using phenotypic assays, qPCR, and targeted mutations. Our results indicate LSMMG response conservation across Enterobacteriacae with potential variance in up- or down-regulation of a given response depending on genus. Based on the data, we analyzed the role of the trp operon genes and the TrpR regulator in the LSMMG response using targeted mutations in these genes in S. Typhimurium and E. coli. We found no alteration of the LSMMG response compared to WT in these mutant strains under the conditions tested here. To our knowledge, this study is first-of-kind for Citrobacter, Enterobacter, and Serratia, presents novel data for Escherichia, and provides the first analysis of trp genes in LSMMG responses. This impacts our understanding of how LSMMG affects bacteria and our ability to modify bacteria with this condition in the future.",
+  "affiliation": "Villanova University, Biology Department, 800 Lancaster Avenue, Villanova, PA 19085 ; Virginia Commonwealth University, School of Dentistry, Richmond, VA23298.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Enterobacteriaceae",
+      "Environmental Response",
+      "Rotating Wall Vessel",
+      "Low Shear Modeled Microgravity",
+      "Salmonella Typhimurium."
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.2174/1874285801408010051"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4085587"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4085587?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-07-09",
+  "dateOfCreation": "2014-07-10",
+  "firstIndexDate": "2014-07-09",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-06-13",
+  "firstPublicationDate": "2014-06-13"
+}

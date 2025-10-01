@@ -1,0 +1,396 @@
+{
+  "id": "25962111",
+  "source": "MED",
+  "pmid": "25962111",
+  "pmcid": "PMC4427280",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4427280"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0126846",
+  "title": "Recellularization of decellularized lung scaffolds is enhanced by dynamic suspension culture.",
+  "authorString": "Crabbé A, Liu Y, Sarker SF, Bonenfant NR, Barrila J, Borg ZD, Lee JJ, Weiss DJ, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Crabbé A",
+        "firstName": "Aurélie",
+        "lastName": "Crabbé",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3084-4418"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu Y",
+        "firstName": "Yulong",
+        "lastName": "Liu",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0775-9258"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sarker SF",
+        "firstName": "Shameema F",
+        "lastName": "Sarker",
+        "initials": "SF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bonenfant NR",
+        "firstName": "Nicholas R",
+        "lastName": "Bonenfant",
+        "initials": "NR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of Vermont College of Medicine, Burlington, Vermont, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barrila J",
+        "firstName": "Jennifer",
+        "lastName": "Barrila",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6597-3001"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Borg ZD",
+        "firstName": "Zachary D",
+        "lastName": "Borg",
+        "initials": "ZD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of Vermont College of Medicine, Burlington, Vermont, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee JJ",
+        "firstName": "James J",
+        "lastName": "Lee",
+        "initials": "JJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Pulmonary Medicine, Department of Biochemistry and Molecular Biology, Mayo Clinic Arizona, Scottsdale, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weiss DJ",
+        "firstName": "Daniel J",
+        "lastName": "Weiss",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of Vermont College of Medicine, Burlington, Vermont, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America; School of Life Sciences, Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6597-3001"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0775-9258"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3084-4418"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "10",
+    "journalIssueId": 2374481,
+    "dateOfPublication": "2015 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "e0126846",
+  "abstractText": "Strategies are needed to improve repopulation of decellularized lung scaffolds with stromal and functional epithelial cells. We demonstrate that decellularized mouse lungs recellularized in a dynamic low fluid shear suspension bioreactor, termed the rotating wall vessel (RWV), contained more cells with decreased apoptosis, increased proliferation and enhanced levels of total RNA compared to static recellularization conditions. These results were observed with two relevant mouse cell types: bone marrow-derived mesenchymal stromal (stem) cells (MSCs) and alveolar type II cells (C10). In addition, MSCs cultured in decellularized lungs under static but not bioreactor conditions formed multilayered aggregates. Gene expression and immunohistochemical analyses suggested differentiation of MSCs into collagen I-producing fibroblast-like cells in the bioreactor, indicating enhanced potential for remodeling of the decellularized scaffold matrix. In conclusion, dynamic suspension culture is promising for enhancing repopulation of decellularized lungs, and could contribute to remodeling the extracellular matrix of the scaffolds with subsequent effects on differentiation and functionality of inoculated cells.",
+  "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, Tempe, Arizona, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 HL108689",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RC4HL106625",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21HL094611",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21HL108689",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RC4 HL106625",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 GM103532",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 HL094611",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lung",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesenchymal Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bioreactors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Regeneration"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Proliferation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Tissue Scaffolds"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Batch Cell Culture Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Alveolar Epithelial Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0126846"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4427280"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4427280?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 42,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-02-02",
+  "dateOfCreation": "2015-05-12",
+  "firstIndexDate": "2015-05-12",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-12-02",
+  "electronicPublicationDate": "2015-05-11",
+  "firstPublicationDate": "2015-05-11"
+}

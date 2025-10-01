@@ -1,0 +1,263 @@
+{
+  "id": "21206750",
+  "source": "MED",
+  "pmid": "21206750",
+  "pmcid": "PMC3012082",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3012082"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0015750",
+  "title": "Analysis of interactions of Salmonella type three secretion mutants with 3-D intestinal epithelial cells.",
+  "authorString": "Radtke AL, Wilson JW, Sarker S, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Radtke AL",
+        "firstName": "Andrea L",
+        "lastName": "Radtke",
+        "initials": "AL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Life Sciences, Center for Infectious Diseases and Vaccinology, The Biodesign Institute at Arizona State University, Tempe, Arizona, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wilson JW",
+        "firstName": "James W",
+        "lastName": "Wilson",
+        "initials": "JW"
+      },
+      {
+        "fullName": "Sarker S",
+        "firstName": "Shameema",
+        "lastName": "Sarker",
+        "initials": "S"
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "5",
+    "journalIssueId": 2469093,
+    "dateOfPublication": "2010 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-12-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "e15750",
+  "abstractText": "The prevailing paradigm of Salmonella enteropathogenesis based on monolayers asserts that Salmonella pathogenicity island-1 Type Three Secretion System (SPI-1 T3SS) is required for bacterial invasion into intestinal epithelium. However, little is known about the role of SPI-1 in mediating gastrointestinal disease in humans. Recently, SPI-1 deficient nontyphoidal Salmonella strains were isolated from infected humans and animals, indicating that SPI-1 is not required to cause enteropathogenesis and demonstrating the need for more in vivo-like models. Here, we utilized a previously characterized 3-D organotypic model of human intestinal epithelium to elucidate the role of all characterized Salmonella enterica T3SSs. Similar to in vivo reports, the Salmonella SPI-1 T3SS was not required to invade 3-D intestinal cells. Additionally, Salmonella strains carrying single (SPI-1 or SPI-2), double (SPI-1/2) and complete T3SS knockout (SPI-1/SPI-2: flhDC) also invaded 3-D intestinal cells to wildtype levels. Invasion of wildtype and TTSS mutants was a Salmonella active process, whereas non-invasive bacterial strains, bacterial size beads, and heat-killed Salmonella did not invade 3-D cells. Wildtype and T3SS mutants did not preferentially target different cell types identified within the 3-D intestinal aggregates, including M-cells/M-like cells, enterocytes, or Paneth cells. Moreover, each T3SS was necessary for substantial intracellular bacterial replication within 3-D cells. Collectively, these results indicate that T3SSs are dispensable for Salmonella invasion into highly differentiated 3-D models of human intestinal epithelial cells, but are required for intracellular bacterial growth, paralleling in vivo infection observations and demonstrating the utility of these models in predicting in vivo-like pathogenic mechanisms.",
+  "affiliation": "School of Life Sciences, Center for Infectious Diseases and Vaccinology, The Biodesign Institute at Arizona State University, Tempe, Arizona, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 MH080702",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21MH080702",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intestinal Mucosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Knockout"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salmonella enterica",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salmonella Infections",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Imaging, Three-Dimensional"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Confocal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Bacterial"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mutation"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0015750&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0015750"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3012082"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3012082?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 45,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2011-07-05",
+  "dateOfCreation": "2011-01-06",
+  "firstIndexDate": "2011-01-06",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-12-29",
+  "firstPublicationDate": "2010-12-29"
+}

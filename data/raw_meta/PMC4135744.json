@@ -1,0 +1,301 @@
+{
+  "id": "24878601",
+  "source": "MED",
+  "pmid": "24878601",
+  "pmcid": "PMC4135744",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4135744"
+    ]
+  },
+  "doi": "10.1128/aem.00885-14",
+  "title": "Exposure of Bacillus subtilis to low pressure (5 kilopascals) induces several global regulons, including those involved in the SigB-mediated general stress response.",
+  "authorString": "Waters SM, Waters SM, Robles-Martínez JA, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Waters SM",
+        "firstName": "Samantha M",
+        "lastName": "Waters",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4597-6624"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Waters SM",
+        "firstName": "Samantha M",
+        "lastName": "Waters",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0059-8260"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Robles-Martínez JA",
+        "firstName": "José A",
+        "lastName": "Robles-Martínez",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island, Florida, USA WLN@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0059-8260"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4597-6624"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "16",
+    "volume": "80",
+    "journalIssueId": 2183216,
+    "dateOfPublication": "2014 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-08-01",
+    "journal": {
+      "title": "Applied and environmental microbiology",
+      "medlineAbbreviation": "Appl Environ Microbiol",
+      "isoabbreviation": "Appl Environ Microbiol",
+      "nlmid": "7605801",
+      "essn": "1098-5336",
+      "issn": "0099-2240"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "4788-4794",
+  "abstractText": "Studies of how microorganisms respond to pressure have been limited mostly to the extreme high pressures of the deep sea (i.e., the piezosphere). In contrast, despite the fact that the growth of most bacteria is inhibited at pressures below ∼2.5 kPa, little is known of microbial responses to low pressure (LP). To study the global LP response, we performed transcription microarrays on Bacillus subtilis cells grown under normal atmospheric pressure (∼101 kPa) and a nearly inhibitory LP (5 kPa), equivalent to the pressure found at an altitude of ∼20 km. Microarray analysis revealed altered levels of 363 transcripts belonging to several global regulons (AbrB, CcpA, CodY, Fur, IolR, ResD, Rok, SigH, Spo0A). Notably, the highest number of upregulated genes, 86, belonged to the SigB-mediated general stress response (GSR) regulon. Upregulation of the GSR by LP was confirmed by monitoring the expression of the SigB-dependent ctc-lacZ reporter fusion. Measuring transcriptome changes resulting from exposure of bacterial cells to LP reveals insights into cellular processes that may respond to LP exposure.",
+  "affiliation": "Department of Microbiology and Cell Science, University of Florida, Merritt Island, Florida, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacillus subtilis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacterial Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sigma Factor",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Bacterial"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Operon"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Regulon"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "SigB protein, Bacteria",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Bacterial Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Sigma Factor",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AEM.00885-14"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4135744"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4135744?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aem.00885-14"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 11,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2015-08-06",
+  "dateOfCreation": "2014-06-01",
+  "firstIndexDate": "2014-06-01",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-05-30",
+  "firstPublicationDate": "2014-05-30"
+}

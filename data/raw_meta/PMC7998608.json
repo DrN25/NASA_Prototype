@@ -1,0 +1,311 @@
+{
+  "id": "33806638",
+  "source": "MED",
+  "pmid": "33806638",
+  "pmcid": "PMC7998608",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7998608"
+    ]
+  },
+  "doi": "10.3390/cells10030560",
+  "title": "Selective Proliferation of Highly Functional Adipose-Derived Stem Cells in Microgravity Culture with Stirred Microspheres.",
+  "authorString": "Mashiko T, Kanayama K, Saito N, Shirado T, Asahi R, Mori M, Yoshimura K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mashiko T",
+        "firstName": "Takanobu",
+        "lastName": "Mashiko",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            },
+            {
+              "affiliation": "Department of Plastic Surgery, Toranomon Hospital 2-2-2, Toranomon, Minato-Ku, Tokyo 105-8470, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kanayama K",
+        "firstName": "Koji",
+        "lastName": "Kanayama",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9287-7648"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saito N",
+        "firstName": "Natsumi",
+        "lastName": "Saito",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2646-0924"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirado T",
+        "firstName": "Takako",
+        "lastName": "Shirado",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Asahi R",
+        "firstName": "Rintaro",
+        "lastName": "Asahi",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mori M",
+        "firstName": "Masanori",
+        "lastName": "Mori",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yoshimura K",
+        "firstName": "Kotaro",
+        "lastName": "Yoshimura",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7152-5475"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2646-0924"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7152-5475"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9287-7648"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "10",
+    "journalIssueId": 3140459,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "Cells",
+      "medlineAbbreviation": "Cells",
+      "isoabbreviation": "Cells",
+      "nlmid": "101600052",
+      "essn": "2073-4409",
+      "issn": "2073-4409"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "560",
+  "abstractText": "Therapeutic effects of adult stem-cell transplantations are limited by poor cell-retention in target organs, and a reduced potential for optimal cell differentiation compared to embryonic stem cells. However, contemporary studies have indicated heterogeneity within adult stem-cell pools, and a novel culturing technique may address these limitations by selecting those for cell proliferation which are highly functional. Here, we report the preservation of stemness in human adipose-derived stem cells (hASCs) by using microgravity conditions combined with microspheres in a stirred suspension. The cells were bound to microspheres (100-300 μm) and cultured using a wave-stirring shaker. One-week cultures using polystyrene and collagen microspheres increased the proportions of SSEA-3(+) hASCs 4.4- and 4.3-fold (2.7- and 2.9-fold increases in their numbers), respectively, compared to normal culture conditions. These cultured hASCs expressed higher levels of pluripotent markers (OCT4, SOX2, NANOG, MYC, and KLF), and had improved abilities for proliferation, colony formation, network formation, and multiple-mesenchymal differentiation. We believe that this novel culturing method may further enhance regenerative therapies using hASCs.",
+  "affiliation": "Department of Plastic Surgery, Jichi Medical University 3311-1, Yakushiji, Shimotsuke-Shi, Tochigi 329-0498, Japan.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "Grant-in-Aid for Scientific Research (B) (#18H02963)",
+        "agency": "Ministry of Health, Labour and Welfare",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adipose Tissue",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microspheres"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Differentiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Proliferation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Embryonic Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Healthy Volunteers"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Adipose-derived Stem Cell",
+      "Polystyrene Microsphere",
+      "Collagen Microsphere",
+      "Microgravity Culture",
+      "Multilineage-Differentiating Stress-Enduring Cell"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/cells10030560"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7998608"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7998608?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-11-19",
+  "dateOfCreation": "2021-04-03",
+  "firstIndexDate": "2021-04-06",
+  "fullTextReceivedDate": "2021-03-29",
+  "dateOfRevision": "2021-11-19",
+  "electronicPublicationDate": "2021-03-04",
+  "firstPublicationDate": "2021-03-04"
+}

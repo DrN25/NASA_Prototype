@@ -1,0 +1,155 @@
+{
+  "id": "25370197",
+  "source": "MED",
+  "pmid": "25370197",
+  "pmcid": "PMC4187166",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4187166"
+    ]
+  },
+  "doi": "10.3390/life4020250",
+  "title": "Host-microbe interactions in microgravity: assessment and implications.",
+  "authorString": "Foster JS, Wheeler RM, Pamphile R.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Foster JS",
+        "firstName": "Jamie S",
+        "lastName": "Foster",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8603-4006"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Science Lab, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA. jfoster@ufl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wheeler RM",
+        "firstName": "Raymond M",
+        "lastName": "Wheeler",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kennedy Space Center, FL 32899, USA. raymond.m.wheeler@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pamphile R",
+        "firstName": "Regine",
+        "lastName": "Pamphile",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Life Science Lab, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA. reginep116@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8603-4006"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "4",
+    "journalIssueId": 2768350,
+    "dateOfPublication": "2014 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-05-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "250-266",
+  "abstractText": "Spaceflight imposes several unique stresses on biological life that together can have a profound impact on the homeostasis between eukaryotes and their associated microbes. One such stressor, microgravity, has been shown to alter host-microbe interactions at the genetic and physiological levels. Recent sequencing of the microbiomes associated with plants and animals have shown that these interactions are essential for maintaining host health through the regulation of several metabolic and immune responses. Disruptions to various environmental parameters or community characteristics may impact the resiliency of the microbiome, thus potentially driving host-microbe associations towards disease. In this review, we discuss our current understanding of host-microbe interactions in microgravity and assess the impact of this unique environmental stress on the normal physiological and genetic responses of both pathogenic and mutualistic associations. As humans move beyond our biosphere and undergo longer duration space flights, it will be essential to more fully understand microbial fitness in microgravity conditions in order to maintain a healthy homeostasis between humans, plants and their respective microbiomes.",
+  "affiliation": "Space Life Science Lab, University of Florida, 505 Odyssey Way, Merritt Island, FL 32953, USA. jfoster@ufl.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life4020250"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4187166"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4187166?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 20,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-11-05",
+  "dateOfCreation": "2014-11-06",
+  "firstIndexDate": "2014-11-12",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2024-03-21",
+  "electronicPublicationDate": "2014-05-26",
+  "firstPublicationDate": "2014-05-26"
+}

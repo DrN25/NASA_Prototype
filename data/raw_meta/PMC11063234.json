@@ -1,0 +1,313 @@
+{
+  "id": "38699144",
+  "source": "MED",
+  "pmid": "38699144",
+  "pmcid": "PMC11063234",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11063234"
+    ]
+  },
+  "doi": "10.3389/fphys.2024.1248276",
+  "title": "Proteomic and phosphoproteomic characterization of cardiovascular tissues after long term exposure to simulated space radiation.",
+  "authorString": "Kidane YH, Lee FH, Smith MF, Wang C, Mirza JB, Sharma S, Lobo AA, Dewan KC, Chen J, Diaz TE, Pla MM, Foster MW, Bowles DE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kidane YH",
+        "firstName": "Yared H",
+        "lastName": "Kidane",
+        "initials": "YH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Pediatric Bone Biology and Translational Research, Scottish Rite for Children, Dallas, TX, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee FH",
+        "firstName": "Franklin H",
+        "lastName": "Lee",
+        "initials": "FH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith MF",
+        "firstName": "Matthew F",
+        "lastName": "Smith",
+        "initials": "MF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang C",
+        "firstName": "Chunbo",
+        "lastName": "Wang",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mirza JB",
+        "firstName": "Jacqueline Barbera",
+        "lastName": "Mirza",
+        "initials": "JB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Dr. Kiran C. Patel College of Allopathic Medicine, Nova Southeastern University, Fort Lauderdale, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sharma S",
+        "firstName": "Saachi",
+        "lastName": "Sharma",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Stanton College Preparatory School, Jacksonville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lobo AA",
+        "firstName": "Alejandro A",
+        "lastName": "Lobo",
+        "initials": "AA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dewan KC",
+        "firstName": "Krish C",
+        "lastName": "Dewan",
+        "initials": "KC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen J",
+        "firstName": "Jengwei",
+        "lastName": "Chen",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            },
+            {
+              "affiliation": "Department of Surgery, National Taiwan University Hospital, Taipei, Taiwan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Diaz TE",
+        "firstName": "Thomas E",
+        "lastName": "Diaz",
+        "initials": "TE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0006-8877-2209"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Eshelman School of Pharmacy, Chapel Hill, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pla MM",
+        "firstName": "Michelle Mendiola",
+        "lastName": "Pla",
+        "initials": "MM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foster MW",
+        "firstName": "Matthew W",
+        "lastName": "Foster",
+        "initials": "MW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Duke Proteomics and Metabolomics Core Facility, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bowles DE",
+        "firstName": "Dawn E",
+        "lastName": "Bowles",
+        "initials": "DE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, Duke University Medical Center, Durham, NC, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0009-0006-8877-2209"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "15",
+    "journalIssueId": 3703727,
+    "dateOfPublication": "2024 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Frontiers in physiology",
+      "medlineAbbreviation": "Front Physiol",
+      "issn": "1664-042X",
+      "essn": "1664-042X",
+      "isoabbreviation": "Front Physiol",
+      "nlmid": "101549006"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1248276",
+  "abstractText": "<b>Introduction:</b> It may take decades to develop cardiovascular dysfunction following exposure to high doses of ionizing radiation from medical therapy or from nuclear accidents. Since astronauts may be exposed continually to a complex space radiation environment unlike that experienced on Earth, it is unresolved whether there is a risk to cardiovascular health during long-term space exploration missions. Previously, we have described that mice exposed to a single dose of simplified Galactic Cosmic Ray (GCR<sub>5-ion</sub>) develop cardiovascular dysfunction by 12 months post-radiation. <b>Methods:</b> To investigate the biological basis of this dysfunction, here we performed a quantitative mass spectrometry-based proteomics analysis of heart tissue (proteome and phosphoproteome) and plasma (proteome only) from these mice at 8 months post-radiation. <b>Results:</b> Differentially expressed proteins (DEPs) for irradiated versus sham irradiated samples (fold-change ≥1.2 and an adjusted <i>p</i>-value of ≤0.05) were identified for each proteomics data set. For the heart proteome, there were 87 significant DEPs (11 upregulated and 76 downregulated); for the heart phosphoproteome, there were 60 significant differentially phosphorylated peptides (17 upregulated and 43 downregulated); and for the plasma proteome, there was only one upregulated protein. A Gene Set Enrichment Analysis (GSEA) technique that assesses canonical pathways from BIOCARTA, KEGG, PID, REACTOME, and WikiPathways revealed significant perturbation in pathways in each data set. For the heart proteome, 166 pathways were significantly altered (36 upregulated and 130 downregulated); for the plasma proteome, there were 73 pathways significantly altered (25 upregulated and 48 downregulated); and for the phosphoproteome, there were 223 pathways significantly affected at 0.1 adjusted <i>p</i>-value cutoff. Pathways related to inflammation were the most highly perturbed in the heart and plasma. In line with sustained inflammation, neutrophil extracellular traps (NETs) were demonstrated to be increased in GCR<sub>5-ion</sub> irradiated hearts at 12-month post irradiation. NETs play a fundamental role in combating bacterial pathogens, modulating inflammatory responses, inflicting damage on healthy tissues, and escalating vascular thrombosis. <b>Discussion:</b> These findings suggest that a single exposure to GCR<sub>5-ion</sub> results in long-lasting changes in the proteome and that these proteomic changes can potentiate acute and chronic health issues for astronauts, such as what we have previously described with late cardiac dysfunction in these mice.",
+  "affiliation": "Center for Pediatric Bone Biology and Translational Research, Scottish Rite for Children, Dallas, TX, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "T32 HL007101",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mass spectrometry",
+      "Proteomics",
+      "Cardiovascular disease",
+      "Space radiation",
+      "Ionizing Radiation",
+      "Phosphoproteomics",
+      "Galactic Cosmic Ray",
+      "Cardiovascular Degeneration"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fphys.2024.1248276"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11063234"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11063234?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "uniprot"
+    ]
+  },
+  "dateOfCreation": "2024-05-03",
+  "firstIndexDate": "2024-05-03",
+  "fullTextReceivedDate": "2024-05-07",
+  "dateOfRevision": "2025-01-08",
+  "electronicPublicationDate": "2024-04-18",
+  "firstPublicationDate": "2024-04-18"
+}

@@ -1,0 +1,426 @@
+{
+  "id": "32348348",
+  "source": "MED",
+  "pmid": "32348348",
+  "pmcid": "PMC7190111",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7190111"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0231838",
+  "title": "Crewmember microbiome may influence microbial composition of ISS habitable surfaces.",
+  "authorString": "Avila-Herrera A, Thissen J, Urbaniak C, Be NA, Smith DJ, Karouia F, Mehta S, Venkateswaran K, Jaing C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Avila-Herrera A",
+        "firstName": "Aram",
+        "lastName": "Avila-Herrera",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Computating Directorate, Lawrence Livermore National Laboratory, Livermore, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thissen J",
+        "firstName": "James",
+        "lastName": "Thissen",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4693-5886"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, Pasadena, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Be NA",
+        "firstName": "Nicholas A",
+        "lastName": "Be",
+        "initials": "NA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith DJ",
+        "firstName": "David J",
+        "lastName": "Smith",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, NASA Ames Research Center, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mehta S",
+        "firstName": "Satish",
+        "lastName": "Mehta",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microbiology Lab, Wyle Laboratories, NASA Johnson Space Center, Houston, Texas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, NASA Jet Propulsion Laboratory, Pasadena, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9933-3005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore National Laboratory, Livermore, California, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9933-3005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4693-5886"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "15",
+    "journalIssueId": 2930551,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "e0231838",
+  "abstractText": "The International Space Station (ISS) is a complex built environment physically isolated from Earth. Assessing the interplay between the microbial community of the ISS and its crew is important for preventing biomedical and structural complications for long term human spaceflight missions. In this study, we describe one crewmember's microbial profile from body swabs of mouth, nose, ear, skin and saliva that were collected at eight different time points pre-, during and post-flight. Additionally, environmental surface samples from eight different habitable locations in the ISS were collected from two flights. Environmental samples from one flight were collected by the crewmember and samples from the next flight were collected after the crewmember departed. The microbial composition in both environment and crewmember samples was measured using shotgun metagenomic sequencing and processed using the Livermore Metagenomics Analysis Toolkit. Ordination of sample to sample distances showed that of the eight crew body sites analyzed, skin, nostril, and ear samples are more similar in microbial composition to the ISS surfaces than mouth and saliva samples; and that the microbial composition of the crewmember's skin samples are more closely related to the ISS surface samples collected by the crewmember on the same flight than ISS surface samples collected by other crewmembers on different flights. In these collections, species alpha diversity in saliva samples appears to decrease during flight and rebound after returning to Earth. This is the first study to compare the ISS microbiome to a crewmember's microbiome via shotgun metagenomic sequencing. We observed that the microbiome of the surfaces inside the ISS resemble those of the crew's skin. These data support future crew and ISS microbial surveillance efforts and the design of preventive measures to maintain crew habitat onboard spacecraft destined for long term space travel.",
+  "affiliation": "Computating Directorate, Lawrence Livermore National Laboratory, Livermore, California, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K0113",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "47-700062",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Ames Research Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Saliva",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Skin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Ecological Systems, Closed"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environmental Monitoring",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Bacterial",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0231838&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0231838"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7190111"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7190111?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 57,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2020-07-15",
+  "dateOfCreation": "2020-04-30",
+  "firstIndexDate": "2020-05-05",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-07-15",
+  "electronicPublicationDate": "2020-04-29",
+  "firstPublicationDate": "2020-04-29"
+}

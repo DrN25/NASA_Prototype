@@ -1,0 +1,250 @@
+{
+  "id": "36294919",
+  "source": "MED",
+  "pmid": "36294919",
+  "pmcid": "PMC9605285",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9605285"
+    ]
+  },
+  "doi": "10.3390/life12101484",
+  "title": "Red Light Enhances Plant Adaptation to Spaceflight and Mars <i>g</i>-Levels.",
+  "authorString": "Medina FJ, Manzano A, Herranz R, Kiss JZ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Medina FJ",
+        "firstName": "Francisco-Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0866-7710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas-CSIC, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Manzano A",
+        "firstName": "Aránzazu",
+        "lastName": "Manzano",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0150-0803"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas-CSIC, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas-CSIC, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1326-127X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Greensboro, Greensboro, NC 27402-6170, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0150-0803"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0866-7710"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1326-127X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "12",
+    "journalIssueId": 3445580,
+    "dateOfPublication": "2022 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-09-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1484",
+  "abstractText": "Understanding how plants respond and adapt to extraterrestrial conditions is essential for space exploration initiatives. Deleterious effects of the space environment on plant development have been reported, such as the unbalance of cell growth and proliferation in the root meristem, or gene expression reprogramming. However, plants are capable of surviving and completing the seed-to-seed life cycle under microgravity. A key research challenge is to identify environmental cues, such as light, which could compensate the negative effects of microgravity. Understanding the crosstalk between light and gravity sensing in space was the major objective of the NASA-ESA Seedling Growth series of spaceflight experiments (2013-2018). Different <i>g</i>-levels were used, with special attention to micro-<i>g</i>, Mars-<i>g</i>, and Earth-<i>g</i>. In spaceflight seedlings illuminated for 4 days with a white light photoperiod and then photostimulated with red light for 2 days, transcriptomic studies showed, first, that red light partially reverted the gene reprogramming induced by microgravity, and that the combination of microgravity and photoactivation was not recognized by seedlings as stressful. Two mutant lines of the nucleolar protein nucleolin exhibited differential requirements in response to red light photoactivation. This observation opens the way to directed-mutagenesis strategies in crop design to be used in space colonization. Further transcriptomic studies at different <i>g</i>-levels showed elevated plastid and mitochondrial genome expression in microgravity, associated with disturbed nucleus-organelle communication, and the upregulation of genes encoding auxin and cytokinin hormonal pathways. At the Mars <i>g</i>-level, genes of hormone pathways related to stress response were activated, together with some transcription factors specifically related to acclimation, suggesting that seedlings grown in partial-<i>g</i> are able to acclimate by modulating genome expression in routes related to space-environment-associated stress.",
+  "affiliation": "Centro de Investigaciones Biológicas Margarita Salas-CSIC, 28040 Madrid, Spain.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "#80NSSC17K0546",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#RTI2018-099309-B-I00",
+        "agency": "Spanish National Agency for Research of the Spanish Government",
+        "orderIn": 0
+      },
+      {
+        "agency": "ESA-CORA-GBF Program",
+        "orderIn": 0
+      },
+      {
+        "agency": "EU-ERDF",
+        "orderIn": 0
+      },
+      {
+        "agency": "ESA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#ESP2015-64323-R",
+        "agency": "Spanish National Agency for Research of the Spanish Government",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#ESP2015-64323-R",
+        "agency": "Agencia Estatal de Investigación, Spain",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#RTI2018-099309-B-I00",
+        "agency": "Agencia Estatal de Investigación, Spain",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Light",
+      "Plant growth",
+      "Microgravity",
+      "root meristem",
+      "Spaceflight",
+      "Transcriptomics"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/12/10/1484/pdf?version=1666486479"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12101484"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9605285"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9605285?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-10-27",
+  "firstIndexDate": "2022-10-28",
+  "fullTextReceivedDate": "2022-10-29",
+  "dateOfRevision": "2022-10-30",
+  "electronicPublicationDate": "2022-09-24",
+  "firstPublicationDate": "2022-09-24"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "24285647",
+  "source": "MED",
+  "pmid": "24285647",
+  "pmcid": "PMC3869332",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3869332"
+    ]
+  },
+  "doi": "10.1128/genomea.00985-13",
+  "title": "Complete Genome Sequence of Carnobacterium gilichinskyi Strain WN1359T (DSM 27470T).",
+  "authorString": "Leonard MT, Panayotova N, Farmerie WG, Triplett EW, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Leonard MT",
+        "firstName": "Michael T",
+        "lastName": "Leonard",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Cell Science, University of Florida, Gainesville, Florida, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Panayotova N",
+        "firstName": "Nedka",
+        "lastName": "Panayotova",
+        "initials": "N"
+      },
+      {
+        "fullName": "Farmerie WG",
+        "firstName": "William G",
+        "lastName": "Farmerie",
+        "initials": "WG"
+      },
+      {
+        "fullName": "Triplett EW",
+        "firstName": "Eric W",
+        "lastName": "Triplett",
+        "initials": "EW"
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "1",
+    "journalIssueId": 2472959,
+    "dateOfPublication": "2013 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-11-01",
+    "journal": {
+      "title": "Genome announcements",
+      "medlineAbbreviation": "Genome Announc",
+      "issn": "2169-8287",
+      "essn": "2169-8287",
+      "isoabbreviation": "Genome Announc",
+      "nlmid": "101595808"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "e00985-13",
+  "abstractText": "We report the complete genome sequence of Carnobacterium gilichinskyi strain WN1359, previously isolated from Siberian permafrost and capable of growth under cold (0°C), anoxic, CO2-dominated, low-pressure (0.7-kPa) conditions in a simulation of the Mars atmosphere.",
+  "affiliation": "Department of Microbiology & Cell Science, University of Florida, Gainesville, Florida, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "S10 RR027416",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/genomeA.00985-13"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3869332"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3869332?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2013-11-28",
+  "dateOfCreation": "2013-11-29",
+  "firstIndexDate": "2013-11-30",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-11-27",
+  "firstPublicationDate": "2013-11-27"
+}

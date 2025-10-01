@@ -1,0 +1,485 @@
+{
+  "id": "28889977",
+  "source": "MED",
+  "pmid": "28889977",
+  "pmcid": "PMC5659752",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5659752"
+    ]
+  },
+  "doi": "10.1016/j.cub.2017.08.019",
+  "title": "Novel Organelles with Elements of Bacterial and Eukaryotic Secretion Systems Weaponize Parasites of Drosophila.",
+  "authorString": "Heavner ME, Ramroop J, Gueguen G, Ramrattan G, Dolios G, Scarpati M, Kwiat J, Bhattacharya S, Wang R, Singh S, Govind S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Heavner ME",
+        "firstName": "Mary Ellen",
+        "lastName": "Heavner",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4625-4228"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramroop J",
+        "firstName": "Johnny",
+        "lastName": "Ramroop",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gueguen G",
+        "firstName": "Gwenaelle",
+        "lastName": "Gueguen",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramrattan G",
+        "firstName": "Girish",
+        "lastName": "Ramrattan",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biological Sciences, Hunter College, Park Avenue, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dolios G",
+        "firstName": "Georgia",
+        "lastName": "Dolios",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0008-2746-6317"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, Madison Avenue, New York, NY 10029, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scarpati M",
+        "firstName": "Michael",
+        "lastName": "Scarpati",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA; Biology, Brooklyn College, Bedford Avenue, Brooklyn, NY 11210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kwiat J",
+        "firstName": "Jonathan",
+        "lastName": "Kwiat",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology, Brooklyn College, Bedford Avenue, Brooklyn, NY 11210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya S",
+        "firstName": "Sharmila",
+        "lastName": "Bhattacharya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Research Branch, NASA Ames Research Center, Moffett Boulevard, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang R",
+        "firstName": "Rong",
+        "lastName": "Wang",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai, Madison Avenue, New York, NY 10029, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh S",
+        "firstName": "Shaneen",
+        "lastName": "Singh",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA; PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA; Biology, Brooklyn College, Bedford Avenue, Brooklyn, NY 11210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA; PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA. Electronic address: sgovind@ccny.cuny.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4625-4228"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0008-2746-6317"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "27",
+    "journalIssueId": 2601142,
+    "dateOfPublication": "2017 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-09-01",
+    "journal": {
+      "title": "Current biology : CB",
+      "medlineAbbreviation": "Curr Biol",
+      "isoabbreviation": "Curr Biol",
+      "nlmid": "9107782",
+      "essn": "1879-0445",
+      "issn": "0960-9822"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "2869-2877.e6",
+  "abstractText": "The evolutionary success of parasitoid wasps, a highly diverse group of insects widely used in biocontrol, depends on a variety of life history strategies in conflict with those of their hosts [1]. Drosophila melanogaster is a natural host of parasitic wasps of the genus Leptopilina. Attack by L. boulardi (Lb), a specialist wasp to flies of the melanogaster group, activates NF-κB-mediated humoral and cellular immunity. Inflammatory blood cells mobilize and encapsulate Lb eggs and embryos [2-5]. L. heterotoma (Lh), a generalist wasp, kills larval blood cells and actively suppresses immune responses. Spiked virus-like particles (VLPs) in wasp venom have clearly been linked to wasps' successful parasitism of Drosophila [6], but the composition of VLPs and their biotic nature have remained mysterious. Our proteomics studies reveal that VLPs lack viral coat proteins but possess a pharmacopoeia of (1) the eukaryotic vesicular transport system, (2) immunity, and (3) previously unknown proteins. These novel proteins distinguish Lh from Lb VLPs; notably, some proteins specific to Lh VLPs possess sequence similarities with bacterial secretion system proteins. Structure-informed analyses of an abundant Lh VLP surface and spike-tip protein, p40, reveal similarities to the needle-tip invasin proteins SipD and IpaD of Gram-negative bacterial type-3 secretion systems that breach immune barriers and deliver virulence factors into mammalian cells. Our studies suggest that Lh VLPs represent a new class of extracellular organelles and share pathways for protein delivery with both eukaryotic microvesicles and bacterial surface secretion systems. Given their mixed prokaryotic and eukaryotic properties, we propose the term mixed-strategy extracellular vesicle (MSEV) to replace VLP.",
+  "affiliation": "Biology, The City College of New York, Convent Avenue, New York, NY 10031, USA; PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "G12 MD007603",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOS-1121817",
+        "agency": "NSF",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1F31GM111052-01A1",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F31 GM111052",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G12MD007603-30",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB42G",
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organelles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Wasps",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Larva",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PS",
+              "qualifierName": "parasitology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Host-Parasite Interactions",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Terminology as Topic"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Drosophila",
+      "Venom",
+      "Proteomics",
+      "virus-like particles",
+      "parasitoid wasps",
+      "immune suppression",
+      "hemocytes",
+      "Secretion Systems",
+      "T3 Secretion System",
+      "Mixed-strategy Extracellular Vesicles"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "http://www.cell.com/article/S096098221731028X/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cub.2017.08.019"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5659752"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5659752?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cub.2017.08.019"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 29,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PRIDE"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS899633",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "pfam",
+      "go",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2018-07-24",
+  "dateOfCreation": "2017-09-12",
+  "firstIndexDate": "2017-09-11",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2020-03-06",
+  "electronicPublicationDate": "2017-09-07",
+  "firstPublicationDate": "2017-09-07",
+  "embargoDate": "2018-09-25"
+}

@@ -1,0 +1,234 @@
+{
+  "id": "33665238",
+  "source": "MED",
+  "pmid": "33665238",
+  "pmcid": "PMC7907224",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7907224"
+    ]
+  },
+  "doi": "10.1016/j.bonr.2021.100755",
+  "title": "Effects of spaceflight on cancellous and cortical bone in proximal femur in growing rats.",
+  "authorString": "Gamboa A, Branscum AJ, Olson DA, Sattgast LH, Iwaniec UT, Turner RT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gamboa A",
+        "firstName": "Amanda",
+        "lastName": "Gamboa",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sattgast LH",
+        "firstName": "Lara H",
+        "lastName": "Sattgast",
+        "initials": "LH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8724-753X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8724-753X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3080414,
+    "dateOfPublication": "2021 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-06-01",
+    "journal": {
+      "title": "Bone reports",
+      "medlineAbbreviation": "Bone Rep",
+      "isoabbreviation": "Bone Rep",
+      "nlmid": "101646176",
+      "essn": "2352-1872",
+      "issn": "2352-1872"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "100755",
+  "abstractText": "Mechanical loading of the skeleton during normal weight bearing plays an important role in bone accrual and turnover balance. We recently evaluated bone microarchitecture in the femoral head in 5.6-week-old male Sprague Dawley rats subjected to a 4-day spaceflight aboard STS-41. Compared to weight bearing ground controls, cancellous bone volume fraction was dramatically lower in animals subjected to microgravity. The effects of spaceflight on the rat skeleton are potentially influenced by factors such as age, duration of flight, strain and sex. To test the generalizability of our initial observation, we evaluated archived proximal femora from two additional spaceflight missions: a 10-day mission (STS-57) with 7.5-week-old male Fisher 344 rats, and a 14-day mission (STS-62) with 12-week-old ovariectomized (ovx) female Fisher 344 rats. Cancellous microarchitecture and cortical thickness were assessed using x-ray microtomography/microcomputed tomography. In male rats, cancellous bone volume fraction (bone volume/tissue volume) was lower in flight animals compared to flight controls, but differences were not significant compared to baseline. In ovx female rats, cancellous bone volume fraction was lower in flight animals compared to flight controls and baseline, indicating net bone loss. Cortical thickness did not differ among groups in either experiment. In summary, findings from three separate studies support the conclusion that spaceflight results in cancellous osteopenia in femoral head of growing rats.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR 97331, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0430",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0430",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL15G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Rat",
+      "Spaceflight",
+      "Proximal Femur",
+      "Bone Microarchitecture",
+      "Bone Volume/tissue Volume",
+      "X-Ray Microtomography/Micro-Computed Tomography"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.bonr.2021.100755"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bonr.2021.100755"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7907224"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7907224?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 3,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-03-05",
+  "firstIndexDate": "2021-03-06",
+  "fullTextReceivedDate": "2021-03-05",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2021-02-14",
+  "firstPublicationDate": "2021-02-14"
+}

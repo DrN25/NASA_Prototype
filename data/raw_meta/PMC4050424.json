@@ -1,0 +1,279 @@
+{
+  "id": "23099650",
+  "source": "MED",
+  "pmid": "23099650",
+  "pmcid": "PMC4050424",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4050424"
+    ]
+  },
+  "doi": "10.1096/fj.12-218503",
+  "title": "Effects of spaceflight and ground recovery on mesenteric artery and vein constrictor properties in mice.",
+  "authorString": "Behnke BJ, Stabley JN, McCullough DJ, Davis RT, Dominguez JM, Muller-Delp JM, Delp MD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Bradley J",
+        "lastName": "Behnke",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, FL 32611-8205, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        }
+      },
+      {
+        "fullName": "McCullough DJ",
+        "firstName": "Danielle J",
+        "lastName": "McCullough",
+        "initials": "DJ"
+      },
+      {
+        "fullName": "Davis RT 3rd",
+        "firstName": "Robert T",
+        "lastName": "Davis",
+        "initials": "RT"
+      },
+      {
+        "fullName": "Dominguez JM 2nd",
+        "firstName": "James M",
+        "lastName": "Dominguez",
+        "initials": "JM"
+      },
+      {
+        "fullName": "Muller-Delp JM",
+        "firstName": "Judy M",
+        "lastName": "Muller-Delp",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5322-0611"
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5322-0611"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "27",
+    "journalIssueId": 1996538,
+    "dateOfPublication": "2013 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "medlineAbbreviation": "FASEB J",
+      "issn": "0892-6638",
+      "essn": "1530-6860",
+      "isoabbreviation": "FASEB J",
+      "nlmid": "8804484"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "399-409",
+  "abstractText": "Following exposure to microgravity, there is a reduced ability of astronauts to augment peripheral vascular resistance, often resulting in orthostatic hypotension. The purpose of this study was to test the hypothesis that mesenteric arteries and veins will exhibit diminished vasoconstrictor responses after spaceflight. Mesenteric arteries and veins from female mice flown on the Space Transportation System (STS)-131 (n=11), STS-133 (n=6), and STS-135 (n=3) shuttle missions and respective ground-based control mice (n=30) were isolated for in vitro experimentation. Vasoconstrictor responses were evoked in arteries via norepinephrine (NE), potassium chloride (KCl), and caffeine, and in veins through NE across a range of intraluminal pressures (2-12 cmH(2)O). Vasoconstriction to NE was also determined in mesenteric arteries at 1, 5, and 7 d postlanding. In arteries, maximal constriction to NE, KCl, and caffeine were reduced immediately following spaceflight and 1 d postflight. Spaceflight also reduced arterial ryanodine receptor-3 mRNA levels. In mesenteric veins, there was diminished constriction to NE after flight. The results indicate that the impaired vasoconstriction following spaceflight occurs through the ryanodine receptor-mediated intracellular Ca(2+) release mechanism. Such vascular changes in astronauts could compromise the maintenance of arterial pressure during orthostatic stress.",
+  "affiliation": "Department of Applied Physiology and Kinesiology, University of Florida, Gainesville, FL 32611-8205, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AG-31317",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AP06G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AG‐31317",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R36 AG036816",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX08AQ62G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesenteric Arteries",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesenteric Veins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Adaptation, Physiological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Vasoconstriction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.12-218503"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4050424"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.12-218503"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 31,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-03-07",
+  "dateOfCreation": "2012-10-27",
+  "firstIndexDate": "2012-10-27",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2012-10-25",
+  "firstPublicationDate": "2012-10-25"
+}

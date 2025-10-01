@@ -1,0 +1,493 @@
+{
+  "id": "35449136",
+  "source": "MED",
+  "pmid": "35449136",
+  "pmcid": "PMC9023564",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9023564"
+    ]
+  },
+  "doi": "10.1038/s41467-022-29694-7",
+  "title": "Emergence of novel cephalopod gene regulation and expression through large-scale genome reorganization.",
+  "authorString": "Schmidbaur H, Kawaguchi A, Clarence T, Fu X, Hoang OP, Zimmermann B, Ritschard EA, Weissenbacher A, Foster JS, Nyholm SV, Bates PA, Albertin CB, Tanaka E, Simakov O.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Schmidbaur H",
+        "firstName": "Hannah",
+        "lastName": "Schmidbaur",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0099-7491"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kawaguchi A",
+        "firstName": "Akane",
+        "lastName": "Kawaguchi",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Molecular Pathology, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clarence T",
+        "firstName": "Tereza",
+        "lastName": "Clarence",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0099-2797"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fu X",
+        "firstName": "Xiao",
+        "lastName": "Fu",
+        "initials": "X",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8611-891X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoang OP",
+        "firstName": "Oi Pui",
+        "lastName": "Hoang",
+        "initials": "OP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zimmermann B",
+        "firstName": "Bob",
+        "lastName": "Zimmermann",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2354-0408"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ritschard EA",
+        "firstName": "Elena A",
+        "lastName": "Ritschard",
+        "initials": "EA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria."
+            },
+            {
+              "affiliation": "Department of Biology and Evolution of Marine Organisms, Stazione Zoologica Anton Dohrn, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weissenbacher A",
+        "firstName": "Anton",
+        "lastName": "Weissenbacher",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Vienna Zoo, Maxingstraße 13b, 1130, Vienna, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foster JS",
+        "firstName": "Jamie S",
+        "lastName": "Foster",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8603-4006"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Space Life Science Lab, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nyholm SV",
+        "firstName": "Spencer V",
+        "lastName": "Nyholm",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5597-1945"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bates PA",
+        "firstName": "Paul A",
+        "lastName": "Bates",
+        "initials": "PA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0621-0925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biomolecular Modelling Laboratory, The Francis Crick Institute, London, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Albertin CB",
+        "firstName": "Caroline B",
+        "lastName": "Albertin",
+        "initials": "CB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0933-7665"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bell Center for Regenerative Biology and Tissue Engineering, Marine Biological Laboratory, Woods Hole, MA, USA. calbertin@mbl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tanaka E",
+        "firstName": "Elly",
+        "lastName": "Tanaka",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4240-2158"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Molecular Pathology, Vienna, Austria. elly.tanaka@imp.ac.at."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simakov O",
+        "firstName": "Oleg",
+        "lastName": "Simakov",
+        "initials": "O",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3585-4511"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria. oleg.simakov@univie.ac.at."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5597-1945"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8603-4006"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0099-2797"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0099-7491"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3585-4511"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8611-891X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0621-0925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0933-7665"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2354-0408"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4240-2158"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "13",
+    "journalIssueId": 3335910,
+    "dateOfPublication": "2022 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-04-01",
+    "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555",
+      "essn": "2041-1723",
+      "issn": "2041-1723"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "2172",
+  "abstractText": "Coleoid cephalopods (squid, cuttlefish, octopus) have the largest nervous system among invertebrates that together with many lineage-specific morphological traits enables complex behaviors. The genomic basis underlying these innovations remains unknown. Using comparative and functional genomics in the model squid Euprymna scolopes, we reveal the unique genomic, topological, and regulatory organization of cephalopod genomes. We show that coleoid cephalopod genomes have been extensively restructured compared to other animals, leading to the emergence of hundreds of tightly linked and evolutionary unique gene clusters (microsyntenies). Such novel microsyntenies correspond to topological compartments with a distinct regulatory structure and contribute to complex expression patterns. In particular, we identify a set of microsyntenies associated with cephalopod innovations (MACIs) broadly enriched in cephalopod nervous system expression. We posit that the emergence of MACIs was instrumental to cephalopod nervous system evolution and propose that microsyntenic profiling will be central to understanding cephalopod innovations.",
+  "affiliation": "Department of Neurosciences and Developmental Biology, University of Vienna, Vienna, Austria.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "FC0001003",
+        "agency": "Cancer Research UK",
+        "acronym": "CRUK_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "FC001003",
+        "agency": "Wellcome Trust",
+        "acronym": "WT_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "10316",
+        "agency": "The Francis Crick Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "FC001003 ",
+        "agency": "Medical Research Council",
+        "acronym": "MRC_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "FC001003 ",
+        "agency": "Wellcome Trust",
+        "acronym": "WT_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P 30686",
+        "agency": "Austrian Science Fund FWF",
+        "acronym": "FWF_",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Invertebrates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cephalopoda",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Decapodiformes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41467-022-29694-7.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-022-29694-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9023564"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9023564?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-04-25",
+  "dateOfCreation": "2022-04-22",
+  "firstIndexDate": "2022-04-23",
+  "fullTextReceivedDate": "2022-04-30",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2022-04-21",
+  "firstPublicationDate": "2022-04-21"
+}

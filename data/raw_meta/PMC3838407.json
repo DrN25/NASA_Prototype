@@ -1,0 +1,169 @@
+{
+  "id": "24396537",
+  "source": "MED",
+  "pmid": "24396537",
+  "pmcid": "PMC3838407",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3838407"
+    ]
+  },
+  "doi": "10.1063/1.4829777",
+  "title": "Microfluidics-enabled method to identify modes of Caenorhabditis elegans paralysis in four anthelmintics.",
+  "authorString": "Lycke R, Parashar A, Pandey S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lycke R",
+        "firstName": "Roy",
+        "lastName": "Lycke",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Biological Sciences & Biomedical Engineering, Purdue University, West Lafayette, Indiana 47907, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Parashar A",
+        "firstName": "Archana",
+        "lastName": "Parashar",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0007-7073-114X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical & Computer Engineering, Iowa State University, Ames, Iowa 50011, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pandey S",
+        "firstName": "Santosh",
+        "lastName": "Pandey",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4577-8567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical & Computer Engineering, Iowa State University, Ames, Iowa 50011, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4577-8567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0007-7073-114X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "7",
+    "journalIssueId": 2106926,
+    "dateOfPublication": "2013 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "Biomicrofluidics",
+      "medlineAbbreviation": "Biomicrofluidics",
+      "issn": "1932-1058",
+      "essn": "1932-1058",
+      "isoabbreviation": "Biomicrofluidics",
+      "nlmid": "101293825"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "64103",
+  "abstractText": "The discovery of new drugs is often propelled by the increasing resistance of parasites to existing drugs and the availability of better technology platforms. The area of microfluidics has provided devices for faster screening of compounds, controlled sampling/sorting of whole animals, and automated behavioral pattern recognition. In most microfluidic devices, drug effects on small animals (e.g., Caenorhabditis elegans) are quantified by an end-point, dose response curve representing a single parameter (such as worm velocity or stroke frequency). Here, we present a multi-parameter extraction method to characterize modes of paralysis in C. elegans over an extended time period. A microfluidic device with real-time imaging is used to expose C. elegans to four anthelmintic drugs (i.e., pyrantel, levamisole, tribendimidine, and methyridine). We quantified worm behavior with parameters such as curls per second, types of paralyzation, mode frequency, and number/duration of active/immobilization periods. Each drug was chosen at EC75 where 75% of the worm population is responsive to the drug. At equipotent concentrations, we observed differences in the manner with which worms paralyzed in drug environments. Our study highlights the need for assaying drug effects on small animal models with multiple parameters quantified at regular time points over an extended period to adequately capture the resistance and adaptability in chemical environments.",
+  "affiliation": "Departments of Biological Sciences & Biomedical Engineering, Purdue University, West Lafayette, Indiana 47907, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1063/1.4829777"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3838407"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3838407?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1063/1.4829777"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-01-07",
+  "dateOfCreation": "2014-01-08",
+  "firstIndexDate": "2014-01-08",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-11-06",
+  "firstPublicationDate": "2013-11-06"
+}

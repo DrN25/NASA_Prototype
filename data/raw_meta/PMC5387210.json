@@ -1,0 +1,396 @@
+{
+  "id": "28399805",
+  "source": "MED",
+  "pmid": "28399805",
+  "pmcid": "PMC5387210",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5387210"
+    ]
+  },
+  "doi": "10.1186/s12870-017-1024-4",
+  "title": "TNO1, a TGN-localized SNARE-interacting protein, modulates root skewing in Arabidopsis thaliana.",
+  "authorString": "Roy R, Bassham DC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Roy R",
+        "firstName": "Rahul",
+        "lastName": "Roy",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2241-2976"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Development and Cell Biology, 1035B Roy J Carver Co-Lab, 1111 WOI Rd, Iowa State University, Ames, IA, 50011, USA."
+            },
+            {
+              "affiliation": "Interdepartmental Genetics Program, Iowa State University, Ames, IA, USA."
+            },
+            {
+              "affiliation": "Current Address: Department of Plant and Microbial Biology, University of Minnesota, Twin Cities, MN 55108, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bassham DC",
+        "firstName": "Diane C",
+        "lastName": "Bassham",
+        "initials": "DC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7411-9360"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Development and Cell Biology, 1035B Roy J Carver Co-Lab, 1111 WOI Rd, Iowa State University, Ames, IA, 50011, USA. bassham@iastate.edu."
+            },
+            {
+              "affiliation": "Interdepartmental Genetics Program, Iowa State University, Ames, IA, USA. bassham@iastate.edu."
+            },
+            {
+              "affiliation": "Plant Sciences Institute, Iowa State University, Ames, IA, USA. bassham@iastate.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7411-9360"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2241-2976"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "17",
+    "journalIssueId": 2544036,
+    "dateOfPublication": "2017 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-04-01",
+    "journal": {
+      "title": "BMC plant biology",
+      "medlineAbbreviation": "BMC Plant Biol",
+      "issn": "1471-2229",
+      "essn": "1471-2229",
+      "isoabbreviation": "BMC Plant Biol",
+      "nlmid": "100967807"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "73",
+  "abstractText": "<h4>Background</h4>The movement of plant roots within the soil is key to their ability to interact with the environment and maximize anchorage and nutrient acquisition. Directional growth of roots occurs by a combination of sensing external cues, hormonal signaling and cytoskeletal changes in the root cells. Roots growing on slanted, impenetrable growth medium display a characteristic waving and skewing, and mutants with deviations in these phenotypes assist in identifying genes required for root movement. Our study identifies a role for a trans-Golgi network-localized protein in root skewing.<h4>Results</h4>We found that Arabidopsis thaliana TNO1 (TGN-localized SYP41-interacting protein), a putative tethering factor localized at the trans-Golgi network, affects root skewing. tno1 knockout mutants display enhanced root skewing and epidermal cell file rotation. Skewing of tno1 roots increases upon microtubule stabilization, but is insensitive to microtubule destabilization. Microtubule destabilization leads to severe defects in cell morphology in tno1 seedlings. Microtubule array orientation is unaffected in the mutant roots, suggesting that the increase in cell file rotation is independent of the orientation of microtubule arrays.<h4>Conclusions</h4>We conclude that TNO1 modulates root skewing in a mechanism that is dependent on microtubules but is not linked to disruption of the orientation of microtubule arrays. In addition, TNO1 is required for maintenance of cell morphology in mature regions of roots and the base of hypocotyls. The TGN-localized SNARE machinery might therefore be important for appropriate epidermal cell file rotation and cell expansion during root growth.",
+  "affiliation": "Department of Genetics, Development and Cell Biology, 1035B Roy J Carver Co-Lab, 1111 WOI Rd, Iowa State University, Ames, IA, 50011, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX09AK78G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microtubules",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "trans-Golgi Network",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants, Genetically Modified"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Epidermis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Benzamides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vesicular Transport Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "SNARE Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microtubules",
+      "Trans-golgi Network",
+      "Tethering Factor",
+      "Root Movement",
+      "Cell File Rotation"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Benzamides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Vesicular Transport Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "SNARE Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "TGN-localized SYP41-interacting protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "pronamide",
+        "registryNumber": "2EZ95375S0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12870-017-1024-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5387210"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5387210?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "UNIPROT"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-10-10",
+  "dateOfCreation": "2017-04-13",
+  "firstIndexDate": "2017-04-12",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2017-04-11",
+  "firstPublicationDate": "2017-04-11"
+}

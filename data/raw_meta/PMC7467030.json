@@ -1,0 +1,446 @@
+{
+  "id": "33254543",
+  "source": "MED",
+  "pmid": "33254543",
+  "pmcid": "PMC7467030",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7467030"
+    ]
+  },
+  "doi": "10.1016/j.mehy.2020.110237",
+  "title": "Hypotheses about sub-optimal hydration in the weeks before coronavirus disease (COVID-19) as a risk factor for dying from COVID-19.",
+  "authorString": "Stookey JD, Allu PKR, Chabas D, Pearce D, Lang F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Stookey JD",
+        "firstName": "Jodi D",
+        "lastName": "Stookey",
+        "initials": "JD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Hydration Science Lab, College of Health Solutions, Arizona State University, Phoenix, AZ, USA. Electronic address: Jodi.Stookey@asu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allu PKR",
+        "firstName": "Prasanna K R",
+        "lastName": "Allu",
+        "initials": "PKR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Section on Integrative Physiology and Metabolism, Joslin Diabetes Center, Harvard Medical School, Boston, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chabas D",
+        "firstName": "Dorothee",
+        "lastName": "Chabas",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Neuroesthetics, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pearce D",
+        "firstName": "David",
+        "lastName": "Pearce",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, University of California, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lang F",
+        "firstName": "Florian",
+        "lastName": "Lang",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Eberhard Karls University, Tubingen 72074, Germany."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "144",
+    "journalIssueId": 2964958,
+    "dateOfPublication": "2020 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-11-01",
+    "journal": {
+      "title": "Medical hypotheses",
+      "medlineAbbreviation": "Med Hypotheses",
+      "isoabbreviation": "Med Hypotheses",
+      "nlmid": "7505668",
+      "essn": "1532-2777",
+      "issn": "0306-9877"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "110237",
+  "abstractText": "To address urgent need for strategies to limit mortality from coronavirus disease 2019 (COVID-19), this review describes experimental, clinical and epidemiological evidence that suggests that chronic sub-optimal hydration in the weeks before infection might increase risk of COVID-19 mortality in multiple ways. Sub-optimal hydration is associated with key risk factors for COVID-19 mortality, including older age, male sex, race-ethnicity and chronic disease. Chronic hypertonicity, total body water deficit and/or hypovolemia cause multiple intracellular and/or physiologic adaptations that preferentially retain body water and favor positive total body water balance when challenged by infection. Via effects on serum/glucocorticoid-regulated kinase 1 (SGK1) signaling, aldosterone, tumor necrosis factor-alpha (TNF-alpha), vascular endothelial growth factor (VEGF), aquaporin 5 (AQP5) and/or Na<sup>+</sup>/K<sup>+</sup>-ATPase, chronic sub-optimal hydration in the weeks before exposure to COVID-19 may conceivably result in: greater abundance of angiotensin converting enzyme 2 (ACE2) receptors in the lung, which increases likelihood of COVID-19 infection, lung epithelial cells which are pre-set for exaggerated immune response, increased capacity for capillary leakage of fluid into the airway space, and/or reduced capacity for both passive and active transport of fluid out of the airways. The hypothesized hydration effects suggest hypotheses regarding strategies for COVID-19 risk reduction, such as public health recommendations to increase intake of drinking water, hydration screening alongside COVID-19 testing, and treatment tailored to the pre-infection hydration condition. Hydration may link risk factors and pathways in a unified mechanism for COVID-19 mortality. Attention to hydration holds potential to reduce COVID-19 mortality and disparities via at least 5 pathways simultaneously.",
+  "affiliation": "Hydration Science Lab, College of Health Solutions, Arizona State University, Phoenix, AZ, USA. Electronic address: Jodi.Stookey@asu.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 DK056695",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lung",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Saliva",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Water"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immune System"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dehydration",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CO",
+              "qualifierName": "complications",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Predisposition to Disease"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tumor Necrosis Factor-alpha",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immediate-Early Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mass Screening"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Risk Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Renin-Angiotensin System"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drinking"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osmolar Concentration"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Theoretical"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aquaporin 5",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "COVID-19",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CO",
+              "qualifierName": "complications",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "MO",
+              "qualifierName": "mortality",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Angiotensin-Converting Enzyme 2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Serine-Threonine Kinases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mortality",
+      "VEGF",
+      "Hypertonicity",
+      "Sgk1",
+      "Aqp5",
+      "Covid-19",
+      "Ace2 Receptors",
+      "Drinking Water Intervention",
+      "Saliva Osmolality",
+      "Chronic Hydration"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "aquaporin 5",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Tumor Necrosis Factor-alpha",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Immediate-Early Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "AQP5 protein, human",
+        "registryNumber": "0"
+      },
+      {
+        "name": "serum-glucocorticoid regulated kinase",
+        "registryNumber": "EC 2.7.11.1"
+      },
+      {
+        "name": "ACE2 protein, human",
+        "registryNumber": "EC 3.4.17.23"
+      },
+      {
+        "name": "Angiotensin-Converting Enzyme 2",
+        "registryNumber": "EC 3.4.17.23"
+      },
+      {
+        "name": "Protein Serine-Threonine Kinases",
+        "registryNumber": "EC 2.7.11.1"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/50x9b9fx"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.mehy.2020.110237"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7467030"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7467030?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "refsnp"
+    ]
+  },
+  "dateOfCompletion": "2021-01-04",
+  "dateOfCreation": "2020-12-01",
+  "firstIndexDate": "2020-12-01",
+  "fullTextReceivedDate": "2020-09-05",
+  "dateOfRevision": "2023-02-02",
+  "electronicPublicationDate": "2020-09-02",
+  "firstPublicationDate": "2020-09-02"
+}

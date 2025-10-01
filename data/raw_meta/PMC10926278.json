@@ -1,0 +1,108 @@
+{
+  "id": "38465711",
+  "source": "MED",
+  "pmid": "38465711",
+  "pmcid": "PMC10926278",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10926278"
+    ]
+  },
+  "doi": "10.14814/phy2.15978",
+  "title": "Correction to \"Adaptation to full weight-bearing following disuse in rats: The impact of biological sex on musculoskeletal recovery\".",
+  "journalInfo": {
+    "issue": "5",
+    "volume": "12",
+    "journalIssueId": 3730882,
+    "dateOfPublication": "2024 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-03-01",
+    "journal": {
+      "title": "Physiological reports",
+      "medlineAbbreviation": "Physiol Rep",
+      "isoabbreviation": "Physiol Rep",
+      "nlmid": "101607800",
+      "essn": "2051-817X",
+      "issn": "2051-817X"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "e15978",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.14814/phy2.15978"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10926278"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10926278?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "38383049",
+        "source": "MED",
+        "reference": "Physiol Rep. 2024 Feb;12(4):e15938. doi: 10.14814/phy2.15938",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-03-11",
+  "firstIndexDate": "2024-03-11",
+  "fullTextReceivedDate": "2024-03-13",
+  "dateOfRevision": "2024-03-13",
+  "firstPublicationDate": "2024-03-01"
+}

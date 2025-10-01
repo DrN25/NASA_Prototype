@@ -1,0 +1,396 @@
+{
+  "id": "21269510",
+  "source": "MED",
+  "pmid": "21269510",
+  "pmcid": "PMC3040128",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3040128"
+    ]
+  },
+  "doi": "10.1186/1471-2229-11-25",
+  "title": "AtRabD2b and AtRabD2c have overlapping functions in pollen development and pollen tube growth.",
+  "authorString": "Peng J, Ilarslan H, Wurtele ES, Bassham DC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Peng J",
+        "firstName": "Jianling",
+        "lastName": "Peng",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Development and Cell Biology, Iowa State University, Ames, IA 50010, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ilarslan H",
+        "firstName": "Hilal",
+        "lastName": "Ilarslan",
+        "initials": "H"
+      },
+      {
+        "fullName": "Wurtele ES",
+        "firstName": "Eve Syrkin",
+        "lastName": "Wurtele",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1552-9495"
+        }
+      },
+      {
+        "fullName": "Bassham DC",
+        "firstName": "Diane C",
+        "lastName": "Bassham",
+        "initials": "DC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7411-9360"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7411-9360"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1552-9495"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2469199,
+    "dateOfPublication": "2011 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-01-01",
+    "journal": {
+      "title": "BMC plant biology",
+      "medlineAbbreviation": "BMC Plant Biol",
+      "issn": "1471-2229",
+      "essn": "1471-2229",
+      "isoabbreviation": "BMC Plant Biol",
+      "nlmid": "100967807"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "25",
+  "abstractText": "<h4>Background</h4>Rab GTPases are important regulators of endomembrane trafficking, regulating exocytosis, endocytosis and membrane recycling. Many Rab-like proteins exist in plants, but only a subset have been functionally characterized.<h4>Results</h4>Here we report that AtRabD2b and AtRabD2c play important roles in pollen development, germination and tube elongation. AtrabD2b and AtrabD2c single mutants have no obvious morphological changes compared with wild-type plants across a variety of growth conditions. An AtrabD2b/2c double mutant is also indistinguishable from wild-type plants during vegetative growth; however its siliques are shorter than those in wild-type plants. Compared with wild-type plants, AtrabD2b/2c mutants produce deformed pollen with swollen and branched pollen tube tips. The shorter siliques in the AtrabD2b/2c double mutant were found to be primarily due to the pollen defects. AtRabD2b and AtRabD2c have different but overlapping expression patterns, and they are both highly expressed in pollen. Both AtRabD2b and AtRabD2c protein localize to Golgi bodies.<h4>Conclusions</h4>These findings support a partially redundant role for AtRabD2b and AtRabD2c in vesicle trafficking during pollen tube growth that cannot be fulfilled by the remaining AtRabD family members.",
+  "affiliation": "Department of Genetics, Development and Cell Biology, Iowa State University, Ames, IA 50010, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Golgi Apparatus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Subcellular Fractions",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seeds",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "rab GTP-Binding Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glucuronidase"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Confocal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Complementation Test"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Computational Biology"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Transport"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fertilization"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pollen Tube",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Glucuronidase",
+        "registryNumber": "EC 3.2.1.31"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Rab-D2 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "rab GTP-Binding Proteins",
+        "registryNumber": "EC 3.6.5.2"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://bmcplantbiol.biomedcentral.com/counter/pdf/10.1186/1471-2229-11-25"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "BioMedCentral",
+        "url": "http://www.biomedcentral.com/content/pdf/1471-2229-11-25.pdf"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "abs",
+        "site": "BioMedCentral",
+        "url": "http://www.biomedcentral.com/1471-2229/11/25/abstract"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "BioMedCentral",
+        "url": "http://www.biomedcentral.com/1471-2229/11/25"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/1471-2229-11-25"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3040128"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3040128?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 32,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2011-04-25",
+  "dateOfCreation": "2011-01-29",
+  "firstIndexDate": "2011-01-29",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2022-04-08",
+  "electronicPublicationDate": "2011-01-26",
+  "firstPublicationDate": "2011-01-26"
+}

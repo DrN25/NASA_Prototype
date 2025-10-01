@@ -1,0 +1,345 @@
+{
+  "id": "24744382",
+  "source": "MED",
+  "pmid": "24744382",
+  "pmcid": "PMC4152162",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4152162"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.01174.2013",
+  "title": "The effect of spaceflight on mouse olfactory bulb volume, neurogenesis, and cell death indicates the protective effect of novel environment.",
+  "authorString": "Latchney SE, Rivera PD, Mao XW, Ferguson VL, Bateman TA, Stodieck LS, Nelson GA, Eisch AJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Latchney SE",
+        "firstName": "Sarah E",
+        "lastName": "Latchney",
+        "initials": "SE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4070-1165"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, University of Texas Southwestern Medical Center, Dallas, Texas;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rivera PD",
+        "firstName": "Phillip D",
+        "lastName": "Rivera",
+        "initials": "PD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7620-6094"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, University of Texas Southwestern Medical Center, Dallas, Texas;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao W",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University and Medical Center, Loma Linda, California;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferguson VL",
+        "firstName": "Virginia L",
+        "lastName": "Ferguson",
+        "initials": "VL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of Colorado at Boulder, Boulder, Colorado; and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bateman TA",
+        "firstName": "Ted A",
+        "lastName": "Bateman",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of North Carolina, Chapel Hill, North Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Aerospace Engineering Sciences, University of Colorado at Boulder, Boulder, Colorado;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelson GA",
+        "firstName": "Gregory A",
+        "lastName": "Nelson",
+        "initials": "GA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Radiation Research, Loma Linda University and Medical Center, Loma Linda, California;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Eisch AJ",
+        "firstName": "Amelia J",
+        "lastName": "Eisch",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6476-5385"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, University of Texas Southwestern Medical Center, Dallas, Texas; amelia.eisch@utsouthwestern.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6476-5385"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4070-1165"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7620-6094"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "116",
+    "journalIssueId": 2171161,
+    "dateOfPublication": "2014 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-06-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536",
+      "essn": "1522-1601",
+      "issn": "8750-7587"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "1593-1604",
+  "abstractText": "Space missions necessitate physiological and psychological adaptations to environmental factors not present on Earth, some of which present significant risks for the central nervous system (CNS) of crewmembers. One CNS region of interest is the adult olfactory bulb (OB), as OB structure and function are sensitive to environmental- and experience-induced regulation. It is currently unknown how the OB is altered by spaceflight. In this study, we evaluated OB volume and neurogenesis in mice shortly after a 13-day flight on Space Shuttle Atlantis [Space Transport System (STS)-135] relative to two groups of control mice maintained on Earth. Mice housed on Earth in animal enclosure modules that mimicked the conditions onboard STS-135 (AEM-Ground mice) had greater OB volume relative to mice maintained in standard housing on Earth (Vivarium mice), particularly in the granule (GCL) and glomerular (GL) cell layers. AEM-Ground mice also had more OB neuroblasts and fewer apoptotic cells relative to Vivarium mice. However, the AEM-induced increase in OB volume and neurogenesis was not seen in STS-135 mice (AEM-Flight mice), suggesting that spaceflight may have negated the positive effects of the AEM. In fact, when OB volume of AEM-Flight mice was considered, there was a greater density of apoptotic cells relative to AEM-Ground mice. Our findings suggest that factors present during spaceflight have opposing effects on OB size and neurogenesis, and provide insight into potential strategies to preserve OB structure and function during future space missions.",
+  "affiliation": "Department of Psychiatry, University of Texas Southwestern Medical Center, Dallas, Texas;",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR059221",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DA-016765",
+        "agency": "NIDA NIH HHS",
+        "acronym": "DA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Olfactory Bulb",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environment"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Death",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neurogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Environmental enrichment",
+      "Activated caspase-3",
+      "Doublecortin",
+      "Neuroblasts",
+      "Low Earth Orbit"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.01174.2013"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4152162"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.01174.2013"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 16,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-02-09",
+  "dateOfCreation": "2014-04-19",
+  "firstIndexDate": "2014-04-19",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-04-17",
+  "firstPublicationDate": "2014-04-17"
+}

@@ -1,0 +1,300 @@
+{
+  "id": "37568226",
+  "source": "MED",
+  "pmid": "37568226",
+  "pmcid": "PMC10422843",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10422843"
+    ]
+  },
+  "doi": "10.1186/s43008-023-00119-4",
+  "title": "Genomic characterization and radiation tolerance of Naganishia kalamii sp. nov. and Cystobasidium onofrii sp. nov. from Mars 2020 mission assembly facilities.",
+  "authorString": "Leo P, de Melo Texeira M, Chander AM, Singh NK, Simpson AC, Yurkov A, Karouia F, Stajich JE, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Leo P",
+        "firstName": "Patrick",
+        "lastName": "Leo",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3422-4833"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental Sciences, Informatics and Statistics, University Ca' Foscari of Venice, Via Torino 155, 30172, Mestre, Italy."
+            },
+            {
+              "affiliation": "Department of Ecological and Biological Sciences, University of Tuscia, Largo dell'università snc, 01100, Viterbo, Italy."
+            },
+            {
+              "affiliation": "NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "de Melo Texeira M",
+        "firstName": "Marcus",
+        "lastName": "de Melo Texeira",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Pathogen and Microbiome Institute, Northern Arizona University, Flagstaff, AZ, 86011, USA."
+            },
+            {
+              "affiliation": "Núcleo de Medicina Tropical, Faculdade de Medicina, Universidade de Brasília, Brasília, 70910-900, Brazil."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chander AM",
+        "firstName": "Atul M",
+        "lastName": "Chander",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, California Institute of Technology, M/S 245-104, 4800 Oak Grove Dr., Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Simpson AC",
+        "firstName": "Anna C",
+        "lastName": "Simpson",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, California Institute of Technology, M/S 245-103, 4800 Oak Grove Dr., Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yurkov A",
+        "firstName": "Andrey",
+        "lastName": "Yurkov",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Leibniz Institute DSMZ-German Collection of Microorganisms and Cell Cultures, Brunswick, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research Center, PO BOX 1 MS 239/4, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Space Research Within Reach, San Francisco, CA, 941110, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stajich JE",
+        "firstName": "Jason E",
+        "lastName": "Stajich",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Plant Pathology, University of CA-Riverside, Riverside, CA, 92521, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics and the WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10021, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8724-8177"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA-Jet Propulsion Laboratory, Biotechnology and Planetary Protection Group, California Institute of Technology, M/S 245-104, 4800 Oak Grove Dr., Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3422-4833"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8724-8177"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "14",
+    "journalIssueId": 3614087,
+    "dateOfPublication": "2023 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-08-01",
+    "journal": {
+      "title": "IMA fungus",
+      "medlineAbbreviation": "IMA Fungus",
+      "issn": "2210-6340",
+      "essn": "2210-6359",
+      "isoabbreviation": "IMA Fungus",
+      "nlmid": "101557546"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "15",
+  "abstractText": "During the construction and assembly of the Mars 2020 mission components at two different NASA cleanrooms, several fungal strains were isolated. Based on their colony morphology, two strains that showed yeast-like appearance were further characterized for their phylogenetic position. The species-level classification of these two novel strains, using traditional colony and cell morphology methods combined with the phylogenetic reconstructions using multi-locus sequence analysis (MLSA) based on several gene loci (ITS, LSU, SSU, RPB1, RPB2, CYTB and TEF1), and whole genome sequencing (WGS) was carried out. This polyphasic taxonomic approach supported the conclusion that the two basidiomycetous yeasts belong to hitherto undescribed species. The strain FJI-L2-BK-P3<sup>T</sup>, isolated from the Jet Propulsion Laboratory Spacecraft Assembly Facility, was placed in the Naganishia albida clade (Filobasidiales, Tremellomycetes), but is genetically and physiologically different from other members of the clade. Another yeast strain FKI-L6-BK-PAB1<sup>T</sup>, isolated from the Kennedy Space Center Payload Hazardous and Servicing Facility, was placed in the genus Cystobasidium (Cystobasidiales, Cystobasidiomycetes) and is distantly related to C. benthicum. Here we propose two novel species with the type strains, Naganishia kalamii sp. nov. (FJI-L2-BK-P3<sup>T</sup> = NRRL 64466 = DSM 115730) and Cystobasidium onofrii sp. nov. (FKI-L6-BK-PAB1<sup>T</sup> = NRRL 64426 = DSM 114625). The phylogenetic analyses revealed that single gene phylogenies (ITS or LSU) were not conclusive, and MLSA and WGS-based phylogenies were more advantageous for species discrimination in the two genera. The genomic analysis predicted proteins associated with dehydration and desiccation stress-response and the presence of genes that are directly related to osmotolerance and psychrotolerance in both novel yeasts described. Cells of these two newly-described yeasts were exposed to UV-C radiation and compared with N. onofrii, an extremophilic UV-C resistant cold-adapted Alpine yeast. Both novel species were UV resistant, emphasizing the need for collecting and characterizing extremotolerant microbes, including yeasts, to improve microbial reduction techniques used in NASA planetary protection programs.",
+  "affiliation": "Department of Environmental Sciences, Informatics and Statistics, University Ca' Foscari of Venice, Via Torino 155, 30172, Mestre, Italy.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "18-PPR18-0011",
+        "agency": "NNH18ZDA001N-PPR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Extremophiles",
+      "Uv Resistance",
+      "2 New Species",
+      "Mars 2020 Mission",
+      "Cystobasidium Onofrii",
+      "Nasa Cleanrooms",
+      "Naganishia Kalamii"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s43008-023-00119-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10422843"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10422843?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "pfam",
+      "interpro"
+    ]
+  },
+  "dateOfCreation": "2023-08-11",
+  "firstIndexDate": "2023-08-14",
+  "fullTextReceivedDate": "2023-08-21",
+  "dateOfRevision": "2023-11-23",
+  "electronicPublicationDate": "2023-08-11",
+  "firstPublicationDate": "2023-08-11"
+}

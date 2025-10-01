@@ -1,0 +1,178 @@
+{
+  "id": "28649626",
+  "source": "MED",
+  "pmid": "28649626",
+  "pmcid": "PMC5460135",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5460135"
+    ]
+  },
+  "doi": "10.1038/s41526-016-0006-4",
+  "title": "Investigation of simulated microgravity effects on <i>Streptococcus mutans</i> physiology and global gene expression.",
+  "authorString": "Orsini SS, Lewis AM, Rice KC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Orsini SS",
+        "firstName": "Silvia S",
+        "lastName": "Orsini",
+        "initials": "SS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32611-0700 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lewis AM",
+        "firstName": "April M",
+        "lastName": "Lewis",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32611-0700 USA."
+            },
+            {
+              "affiliation": "Brammer Bio, Alachua, Florida, 32615 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rice KC",
+        "firstName": "Kelly C",
+        "lastName": "Rice",
+        "initials": "KC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1335-4409"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32611-0700 USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1335-4409"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "3",
+    "journalIssueId": 2570793,
+    "dateOfPublication": "2017 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "4",
+  "abstractText": "Astronauts have been previously shown to exhibit decreased salivary lysozyme and increased dental calculus and gingival inflammation in response to space flight, host factors that could contribute to oral diseases such as caries and periodontitis. However, the specific physiological response of caries-causing bacteria such as <i>Streptococcus mutans</i> to space flight and/or ground-based simulated microgravity has not been extensively investigated. In this study, high aspect ratio vessel <i>S. mutans</i> simulated microgravity and normal gravity cultures were assessed for changes in metabolite and transcriptome profiles, H<sub>2</sub>O<sub>2</sub> resistance, and competence in sucrose-containing biofilm media. Stationary phase <i>S. mutans</i> simulated microgravity cultures displayed increased killing by H<sub>2</sub>O<sub>2</sub> compared to normal gravity control cultures, but competence was not affected. RNA-seq analysis revealed that expression of 153 genes was up-regulated ≥2-fold and 94 genes down-regulated ≥2-fold during simulated microgravity high aspect ratio vessel growth. These included a number of genes located on extrachromosomal elements, as well as genes involved in carbohydrate metabolism, translation, and stress responses. Collectively, these results suggest that growth under microgravity analog conditions promotes changes in <i>S. mutans</i> gene expression and physiology that may translate to an altered cariogenic potential of this organism during space flight missions.",
+  "affiliation": "Department of Microbiology and Cell Science, Institute of Food and Agricultural Sciences, University of Florida, Gainesville, FL 32611-0700 USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AI118999",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-016-0006-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5460135"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5460135?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 28,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "refseq"
+    ]
+  },
+  "dateOfCreation": "2017-06-27",
+  "firstIndexDate": "2017-06-26",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2017-01-12",
+  "firstPublicationDate": "2017-01-12"
+}

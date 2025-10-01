@@ -1,0 +1,357 @@
+{
+  "id": "34113365",
+  "source": "MED",
+  "pmid": "34113365",
+  "pmcid": "PMC8185232",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8185232"
+    ]
+  },
+  "doi": "10.3389/fpls.2021.664250",
+  "title": "New Insights Into Lignification via Network and Multi-Omics Analyses of Arogenate Dehydratase Knock-Out Mutants in <i>Arabidopsis thaliana</i>.",
+  "authorString": "Hixson KK, Marques JV, Wendler JP, McDermott JE, Weitz KK, Clauss TR, Monroe ME, Moore RJ, Brown J, Lipton MS, Bell CJ, Paša-Tolić L, Davin LB, Lewis NG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hixson KK",
+        "firstName": "Kim K",
+        "lastName": "Hixson",
+        "initials": "KK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3915-7040"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States."
+            },
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Marques JV",
+        "firstName": "Joaquim V",
+        "lastName": "Marques",
+        "initials": "JV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wendler JP",
+        "firstName": "Jason P",
+        "lastName": "Wendler",
+        "initials": "JP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDermott JE",
+        "firstName": "Jason E",
+        "lastName": "McDermott",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2961-2572"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weitz KK",
+        "firstName": "Karl K",
+        "lastName": "Weitz",
+        "initials": "KK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Clauss TR",
+        "firstName": "Therese R",
+        "lastName": "Clauss",
+        "initials": "TR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Monroe ME",
+        "firstName": "Matthew E",
+        "lastName": "Monroe",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moore RJ",
+        "firstName": "Ronald J",
+        "lastName": "Moore",
+        "initials": "RJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brown J",
+        "firstName": "Joseph",
+        "lastName": "Brown",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lipton MS",
+        "firstName": "Mary S",
+        "lastName": "Lipton",
+        "initials": "MS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States."
+            },
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bell CJ",
+        "firstName": "Callum J",
+        "lastName": "Bell",
+        "initials": "CJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Center for Genome Resources, Santa Fe, NM, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paša-Tolić L",
+        "firstName": "Ljiljana",
+        "lastName": "Paša-Tolić",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Earth and Biological Sciences Directorate, Pacific Northwest National Laboratory, Richland, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Davin LB",
+        "firstName": "Laurence B",
+        "lastName": "Davin",
+        "initials": "LB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3248-6485"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lewis NG",
+        "firstName": "Norman G",
+        "lastName": "Lewis",
+        "initials": "NG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9853-5457"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3248-6485"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2961-2572"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3915-7040"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "12",
+    "journalIssueId": 3109446,
+    "dateOfPublication": "2021 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "664250",
+  "abstractText": "Multiple <i>Arabidopsis</i> arogenate dehydratase (<i>ADT</i>) knock-out (KO) mutants, with phenotypes having variable lignin levels (up to <i>circa</i> 70% reduction), were studied to investigate how differential reductions in ADTs perturb its overall plant systems biology. Integrated \"omics\" analyses (metabolome, transcriptome, and proteome) of wild type (WT), single and multiple <i>ADT</i> KO lines were conducted. Transcriptome and proteome data were collapsed into gene ortholog (GO) data, with this allowing for enzymatic reaction and metabolome cross-comparisons to uncover dominant or likely metabolic biosynthesis reactions affected. Network analysis of enzymes-highly correlated to stem lignin levels-deduced the involvement of novel putative lignin related proteins or processes. These included those associated with ribosomes, the spliceosome, mRNA transport, aminoacyl tRNA biosynthesis, and phosphorylation. While prior work helped explain lignin biosynthesis regulation at the transcriptional level, our data here provide support for a new hypothesis that there are additional post-transcriptional and translational level processes that need to be considered. These findings are anticipated to lead to development of more accurate depictions of lignin/phenylpropanoid biosynthesis models <i>in situ</i>, with new protein targets identified for further biochemical analysis and/or plant bioengineering. Additionally, using KEGG defined functional categorization of proteomics and transcriptomics analyses, we detected significant changes to glucosinolate, α-linolenic acid, nitrogen, carotenoid, aromatic amino acid, phenylpropanoid, and photosynthesis-related metabolic pathways in <i>ADT</i> KO mutants. Metabolomics results also revealed that putative carotenoid and galactolipid levels were generally increased in amount, whereas many glucosinolates and phenylpropanoids (including flavonoids and lignans) were decreased in the KO mutants.",
+  "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM008336",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Lignin",
+      "Arabidopsis",
+      "Network Analysis",
+      "Multi-omics",
+      "Arogenate Dehydratases",
+      "Ribocode"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2021.664250/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2021.664250"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8185232"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8185232?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-06-11",
+  "firstIndexDate": "2021-06-12",
+  "fullTextReceivedDate": "2021-06-10",
+  "dateOfRevision": "2022-09-10",
+  "electronicPublicationDate": "2021-05-25",
+  "firstPublicationDate": "2021-05-25"
+}

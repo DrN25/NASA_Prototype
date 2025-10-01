@@ -1,0 +1,264 @@
+{
+  "id": "36336375",
+  "source": "MED",
+  "pmid": "36336375",
+  "pmcid": "PMC9832585",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9832585"
+    ]
+  },
+  "doi": "10.1016/j.lssr.2022.06.004",
+  "title": "Inter-agency perspective: Translating advances in biomarker discovery and medical countermeasures development between terrestrial and space radiation environments.",
+  "authorString": "DiCarlo AL, Carnell LS, Rios CI, Prasanna PG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "DiCarlo AL",
+        "firstName": "Andrea L",
+        "lastName": "DiCarlo",
+        "initials": "AL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation and Nuclear Countermeasures Program (RNCP), National Institute of Allergy and Infectious Diseases (NIAID), National Institutes of Health (NIH), 5601 Fishers Lane, Rockville, MD, 20852 United States of America. Electronic address: cohena@niaid.nih.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carnell LS",
+        "firstName": "Lisa S",
+        "lastName": "Carnell",
+        "initials": "LS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biological and Physical Sciences Division, National Aeronautics and Space Administration (NASA), 300 E Street SW, Washington, DC, 20546 United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rios CI",
+        "firstName": "Carmen I",
+        "lastName": "Rios",
+        "initials": "CI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation and Nuclear Countermeasures Program (RNCP), National Institute of Allergy and Infectious Diseases (NIAID), National Institutes of Health (NIH), 5601 Fishers Lane, Rockville, MD, 20852 United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Prasanna PG",
+        "firstName": "Pataje G",
+        "lastName": "Prasanna",
+        "initials": "PG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8386-926X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiation Research Program (RRP), National Cancer Institute (NCI), National Institutes of Health (NIH), 9609 Medical Center Drive, Bethesda, MD, 20892 United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8113-0015"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8386-926X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "35",
+    "journalIssueId": 3452942,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "Life sciences in space research",
+      "medlineAbbreviation": "Life Sci Space Res (Amst)",
+      "isoabbreviation": "Life Sci Space Res (Amst)",
+      "nlmid": "101632373",
+      "essn": "2214-5532",
+      "issn": "2214-5524"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "9-19",
+  "abstractText": "Over the past 20+ years, the U.S. Government has made significant strides in establishing research funding and initiating a portfolio consisting of subject matter experts on radiation-induced biological effects in normal tissues. Research supported by the National Cancer Institute (NCI) provided much of the early findings on identifying cellular pathways involved in radiation injuries, due to the need to push the boundaries to kill tumor cells while minimizing damage to intervening normal tissues. By protecting normal tissue surrounding the tumors, physicians can deliver a higher radiation dose to tumors and reduce adverse effects related to the treatment. Initially relying on this critical NCI research, the National Institute of Allergy and Infectious Diseases (NIAID), first tasked with developing radiation medical countermeasures in 2004, has provided bridge funding to move basic research toward advanced development and translation. The goal of the NIAID program is to fund approaches that can one day be employed to protect civilian populations during a radiological or nuclear incident. In addition, with the reality of long-term space flights and the possibility of radiation exposures to both acute, high-intensity, and chronic lower-dose levels, the National Aeronautics and Space Administration (NASA) has identified requirements to discover and develop radioprotectors and mitigators to protect their astronauts during space missions. In sustained partnership with sister agencies, these three organizations must continue to leverage funding and findings in their overlapping research areas to accelerate biomarker identification and product development to help safeguard these different and yet undeniably similar human populations - cancer patients, public citizens, and astronauts.",
+  "affiliation": "Radiation and Nuclear Countermeasures Program (RNCP), National Institute of Allergy and Infectious Diseases (NIAID), National Institutes of Health (NIH), 5601 Fishers Lane, Rockville, MD, 20852 United States of America. Electronic address: cohena@niaid.nih.gov.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Institute of Allergy and Infectious Diseases",
+        "orderIn": 0
+      },
+      {
+        "agency": "Biological and Physical Sciences Division",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Cancer Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Z99 AI999999",
+        "agency": "Intramural NIH HHS",
+        "acronym": "ImNIH",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation Injuries",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PC",
+              "qualifierName": "prevention & control",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "United States"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "National Institute of Allergy and Infectious Diseases (U.S.)"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Medical Countermeasures"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Cancer",
+      "Space",
+      "Chronic",
+      "Biomarkers",
+      "Medical Countermeasures"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.lssr.2022.06.004"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.lssr.2022.06.004"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9832585"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9832585?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1859904",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "nct"
+    ]
+  },
+  "dateOfCompletion": "2022-11-08",
+  "dateOfCreation": "2022-11-06",
+  "firstIndexDate": "2022-11-07",
+  "fullTextReceivedDate": "2023-01-13",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2022-06-14",
+  "firstPublicationDate": "2022-06-14"
+}

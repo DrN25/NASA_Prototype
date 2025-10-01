@@ -1,0 +1,530 @@
+{
+  "id": "32443669",
+  "source": "MED",
+  "pmid": "32443669",
+  "pmcid": "PMC7285199",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7285199"
+    ]
+  },
+  "doi": "10.3390/nu12051482",
+  "title": "Tart Cherry Increases Lifespan in <i>Caenorhabditis elegans</i> by Altering Metabolic Signaling Pathways.",
+  "authorString": "Jayarathne S, Ramalingam L, Edwards H, Vanapalli SA, Moustaid-Moussa N.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Jayarathne S",
+        "firstName": "Shasika",
+        "lastName": "Jayarathne",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutritional Sciences, Obesity Research Institute, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramalingam L",
+        "firstName": "Latha",
+        "lastName": "Ramalingam",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4856-7327"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutritional Sciences, Obesity Research Institute, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Edwards H",
+        "firstName": "Hunter",
+        "lastName": "Edwards",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6036-1949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Texas Tech University, Lubbock, TX 79409, USA."
+            },
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moustaid-Moussa N",
+        "firstName": "Naima",
+        "lastName": "Moustaid-Moussa",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7508-8030"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Nutritional Sciences, Obesity Research Institute, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6036-1949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4856-7327"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7508-8030"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "12",
+    "journalIssueId": 2951455,
+    "dateOfPublication": "2020 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-05-01",
+    "journal": {
+      "title": "Nutrients",
+      "medlineAbbreviation": "Nutrients",
+      "isoabbreviation": "Nutrients",
+      "nlmid": "101521595",
+      "essn": "2072-6643",
+      "issn": "2072-6643"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E1482",
+  "abstractText": "Aging and healthspan are determined by both environmental and genetic factors. The insulin/insulin-like growth factor-1(IGF-1) pathway is a key mediator of aging in <i>Caenorhabditis elegans</i> and mammals. Specifically, DAF-2 signaling, an ortholog of human IGF, controls DAF-16/FOXO transcription factor, a master regulator of metabolism and longevity. Moreover, mitochondrial dysfunction and oxidative stress are both linked to aging. We propose that daily supplementation of tart cherry extract (TCE), rich in anthocyanins with antioxidant properties may exert dual benefits for mitochondrial function and oxidative stress, resulting in beneficial effects on aging in <i>C. elegans</i>. We found that TCE supplementation at 6 μg or 12 μg/mL, increased (<i>p</i> < 0.05) the mean lifespan of wild type N2 worms, respectively, when compared to untreated control worms. Consistent with these findings, TCE upregulated (<i>p</i> < 0.05) expression of longevity-related genes such as <i>daf-16</i> and <i>aak-2</i> (but not <i>daf-2</i> or <i>akt-1</i> genes) and genes related to oxidative stress such as <i>sod-2</i>. Further, we showed that TCE supplementation increased spare respiration in N2 worms. However, TCE did not change the mean lifespan of <i>daf-16</i> and <i>aak-2</i> mutant worms. In conclusion, our findings indicate that TCE confers healthspan benefits in <i>C. elegans</i> through enhanced mitochondrial function and reduced oxidative stress, mainly via the DAF-16 pathway.",
+  "affiliation": "Department of Nutritional Sciences, Obesity Research Institute, Texas Tech University, Lubbock, TX 79409, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2018-07980",
+        "agency": "U.S. Department of Agriculture",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2014-07216",
+        "agency": "U.S. Department of Agriculture",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fruit",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anthocyanins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Insulin-Like Growth Factor I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Extracts",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aging",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Longevity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Forkhead Transcription Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metabolic Networks and Pathways",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "AMP-Activated Protein Kinases"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prunus avium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Serine-Threonine Kinases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Aging",
+      "Oxidative stress",
+      "Lifespan",
+      "C. Elegans",
+      "Daf-16",
+      "Tart Cherry"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "daf-16 protein, C elegans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Plant Extracts",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Anthocyanins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Insulin-Like Growth Factor I",
+        "registryNumber": "67763-96-6"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "forkhead transcription factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "AMP-activated protein kinases",
+        "registryNumber": "EC 2.7.11.31"
+      },
+      {
+        "name": "AAK-2 protein, C elegans",
+        "registryNumber": "EC 2.7.11.31"
+      },
+      {
+        "name": "Protein Serine-Threonine Kinases",
+        "registryNumber": "EC 2.7.11.1"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2072-6643/12/5/1482/pdf?version=1589959978"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/nu12051482"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7285199"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7285199?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 15,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-02-16",
+  "dateOfCreation": "2020-05-24",
+  "firstIndexDate": "2020-05-23",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2024-03-28",
+  "electronicPublicationDate": "2020-05-20",
+  "firstPublicationDate": "2020-05-20"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "30740592",
+  "source": "MED",
+  "pmid": "30740592",
+  "pmcid": "PMC6366624",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6366624"
+    ]
+  },
+  "title": "A comparison of unamplified and massively multiplexed PCR amplification for murine antibody repertoire sequencing.",
+  "authorString": "Rettig TA, Pecaut MJ, Chapes SK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rettig TA",
+        "firstName": "Trisha A",
+        "lastName": "Rettig",
+        "initials": "TA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, KS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Research, Loma Linda University, Loma Linda, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chapes SK",
+        "firstName": "Stephen K",
+        "lastName": "Chapes",
+        "initials": "SK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biology, Kansas State University, Manhattan, KS, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "1",
+    "journalIssueId": 2781274,
+    "dateOfPublication": "2019 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "FASEB bioAdvances",
+      "medlineAbbreviation": "FASEB Bioadv",
+      "issn": "2573-9832",
+      "essn": "2573-9832",
+      "isoabbreviation": "FASEB Bioadv",
+      "nlmid": "101733210"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "6-17",
+  "abstractText": "Sequencing antibody repertoires has steadily become cheaper and easier. Sequencing methods usually rely on some form of amplification, often a massively multiplexed PCR prior to sequencing. To eliminate potential biases and create a data set that could be used for other studies, our lab compared unamplified sequencing results from the splenic heavy-chain repertoire in the mouse to those processed through two commercial applications. We also compared the use of mRNA vs total RNA, reverse transcriptase, and primer usage for cDNA synthesis and submission. The use of mRNA for cDNA synthesis resulted in higher read counts but reverse transcriptase and primer usage had no statistical effects on read count. Although most of the amplified data sets contained more antibody reads than the unamplified data set, we detected more unique V-gene segments in the unamplified data set. Although unique CDR3 detection was much lower in the unamplified data set, RNASeq detected 98% of the high frequency CDR3s. We have shown that unamplified profiling of the antibody repertoire is possible, detects more V-gene segments, and detects high frequency clones in the repertoire.",
+  "affiliation": "Division of Biology, Kansas State University, Manhattan, KS, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB45G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103418",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AN34G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mouse",
+      "Heavy Chain",
+      "Immunoglobulin Genes",
+      "High Throughput Sequencing",
+      "Repseq"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6366624"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6366624?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS987236",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-02-12",
+  "firstIndexDate": "2019-02-11",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2018-08-30",
+  "firstPublicationDate": "2018-08-30",
+  "embargoDate": "2020-01-01"
+}

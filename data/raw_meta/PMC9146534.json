@@ -1,0 +1,282 @@
+{
+  "id": "35630155",
+  "source": "MED",
+  "pmid": "35630155",
+  "pmcid": "PMC9146534",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9146534"
+    ]
+  },
+  "doi": "10.3390/mi13050688",
+  "title": "Three-Dimensional Kidney-on-a-Chip Assessment of Contrast-Induced Kidney Injury: Osmolality and Viscosity.",
+  "authorString": "Kim K, Jeong B, Lee YM, Son HE, Ryu JY, Park S, Jeong JC, Chin HJ, Kim S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kim K",
+        "firstName": "Kipyo",
+        "lastName": "Kim",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Nephrology and Hypertension, Department of Internal Medicine, Inha University College of Medicine, Incheon 22332, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jeong B",
+        "firstName": "Beomgyun",
+        "lastName": "Jeong",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Research Center for Materials Analysis, Korea Basic Science Institute, Daejeon 34133, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee YM",
+        "firstName": "Yun-Mi",
+        "lastName": "Lee",
+        "initials": "YM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Son HE",
+        "firstName": "Hyung-Eun",
+        "lastName": "Son",
+        "initials": "HE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ryu JY",
+        "firstName": "Ji-Young",
+        "lastName": "Ryu",
+        "initials": "JY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Park S",
+        "firstName": "Seokwoo",
+        "lastName": "Park",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            },
+            {
+              "affiliation": "Department of Biomedical Sciences, Seoul National University College of Medicine, Seoul 03080, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jeong JC",
+        "firstName": "Jong Cheol",
+        "lastName": "Jeong",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin HJ",
+        "firstName": "Ho Jun",
+        "lastName": "Chin",
+        "initials": "HJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            },
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University College of Medicine, Seoul 03080, Korea."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim S",
+        "firstName": "Sejoong",
+        "lastName": "Kim",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7238-9962"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University Bundang Hospital, Seongnam 13620, Korea."
+            },
+            {
+              "affiliation": "Department of Internal Medicine, Seoul National University College of Medicine, Seoul 03080, Korea."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7238-9962"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "13",
+    "journalIssueId": 3364906,
+    "dateOfPublication": "2022 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-04-01",
+    "journal": {
+      "title": "Micromachines",
+      "medlineAbbreviation": "Micromachines (Basel)",
+      "isoabbreviation": "Micromachines (Basel)",
+      "nlmid": "101640903",
+      "essn": "2072-666X",
+      "issn": "2072-666X"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "688",
+  "abstractText": "Increased viscosity of concentrated contrast media (CM) in the renal tubules can perturb renal hemodynamics and have a detrimental effect on tubular epithelial cells. However, the effects of viscosity on contrast-induced nephropathy (CIN) remain poorly understood. Conventional in vitro culture studies do not reflect the rheological properties of CM. Therefore, we investigated the effects of CM viscosity on renal tubules using a kidney-on-a-chip and two different types of CM. Renal proximal tubule epithelial cells (RPTEC) were cultured in a three-dimensional microfluidic culture platform under bidirectional fluid shear stress. We treated the RPTEC with two types of CM: low- (LOCM, iopromide) and iso-osmolar contrast media (IOCM, iodixanol). Renal tubular cell injury induced by LOCM and IOCM was examined under different iodine concentrations (50-250 mgI/mL) and shear-stress conditions. LOCM showed a significant dose-dependent cytotoxic effect, which was significantly higher than that of IOCM under static and low-to-moderate shear stress conditions. However, high shear-stress resulted in reduced cell viability in IOCM; no difference between IOCM and LOCM was found under high shear-stress conditions. The cytotoxic effects were pronounced at a mean shear stress of 1 dyn/cm<sup>2</sup> or higher. The high viscosity of IOCM slowed the fluid flow rate and augmented fluid shear-stress. We suggest an alternative in vitro model of CIN using the three-dimensional kidney-on-a-chip. Our results indicate a vital role of viscosity-induced nephrotoxicity under high shear-stress conditions, contrary to the findings of conventional in vitro studies.",
+  "affiliation": "Division of Nephrology and Hypertension, Department of Internal Medicine, Inha University College of Medicine, Incheon 22332, Korea.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "20008413",
+        "agency": "Ministry of Trade, Industry and Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "20008413",
+        "agency": "Technology Innovation Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2019R1A2C1085411",
+        "agency": "National Research Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2019R1A2C1085411",
+        "agency": "National Research Foundation of Korea",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Chong Kun Dang 2018",
+        "agency": "Korean Society of Nephrology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "13-2018-003",
+        "agency": "SNUBH Research Fund",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Contrast Media",
+      "Acute Kidney Injury",
+      "Contrast-induced Nephropathy",
+      "Kidney-on-a-chip"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/mi13050688"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9146534"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9146534?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-05-28",
+  "firstIndexDate": "2022-05-29",
+  "fullTextReceivedDate": "2022-05-30",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2022-04-28",
+  "firstPublicationDate": "2022-04-28"
+}

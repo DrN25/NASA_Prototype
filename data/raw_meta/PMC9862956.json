@@ -1,0 +1,184 @@
+{
+  "id": "36676149",
+  "source": "MED",
+  "pmid": "36676149",
+  "pmcid": "PMC9862956",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9862956"
+    ]
+  },
+  "doi": "10.3390/life13010200",
+  "title": "A Compact Imaging Platform for Conducting <i>C. elegans</i> Phenotypic Assays on Earth and in Spaceflight.",
+  "authorString": "Anupom T, Vanapalli SA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Anupom T",
+        "firstName": "Taslim",
+        "lastName": "Anupom",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8944-9004"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Electrical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6036-1949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6036-1949"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8944-9004"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "13",
+    "journalIssueId": 3493380,
+    "dateOfPublication": "2023 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "200",
+  "abstractText": "The model organism <i>Caenorhabditis elegans</i> is used in a variety of applications ranging from fundamental biological studies, to drug screening, to disease modeling, and to space-biology investigations. These applications rely on conducting whole-organism phenotypic assays involving animal behavior and locomotion. In this study, we report a 3D printed compact imaging platform (CIP) that is integrated with a smart-device camera for the whole-organism phenotyping of <i>C. elegans</i>. The CIP has no external optical elements and does not require mechanical focusing, simplifying the optical configuration. The small footprint of the system powered with a standard USB provides capabilities ranging from plug-and-play, to parallel operation, and to housing it in incubators for temperature control. We demonstrate on Earth the compatibility of the CIP with different <i>C. elegans</i> substrates, including agar plates, liquid droplets on glass slides and microfluidic chips. We validate the system with behavioral and thrashing assays and show that the phenotypic readouts are in good agreement with the literature data. We conduct a pilot study with mutants and show that the phenotypic data collected from the CIP distinguishes these mutants. Finally, we discuss how the simplicity and versatility offered by CIP makes it amenable to future <i>C. elegans</i> investigations on the International Space Station, where science experiments are constrained by system size, payload weight and crew time. Overall, the compactness, portability and ease-of-use makes the CIP desirable for research and educational outreach applications on Earth and in space.",
+  "affiliation": "Electrical Engineering, Texas Tech University, Lubbock, TX 79409, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH Office of Research Infrastructure Programs",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Phenotyping",
+      "Microfluidics",
+      "C. Elegans",
+      "Spaceflight Imaging"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/13/1/200/pdf?version=1673331145"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life13010200"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9862956"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9862956?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-01-21",
+  "firstIndexDate": "2023-01-23",
+  "fullTextReceivedDate": "2023-01-24",
+  "dateOfRevision": "2023-08-16",
+  "electronicPublicationDate": "2023-01-10",
+  "firstPublicationDate": "2023-01-10"
+}

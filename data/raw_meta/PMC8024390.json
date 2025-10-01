@@ -1,0 +1,422 @@
+{
+  "id": "29088549",
+  "source": "MED",
+  "pmid": "29088549",
+  "pmcid": "PMC8024390",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8024390"
+    ]
+  },
+  "doi": "10.1089/ast.2016.1538",
+  "title": "ARG1 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight.",
+  "authorString": "Zupanska AK, Schultz ER, Yao J, Sng NJ, Zhou M, Callaham JB, Ferl RJ, Paul AL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zupanska AK",
+        "firstName": "Agata K",
+        "lastName": "Zupanska",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schultz ER",
+        "firstName": "Eric R",
+        "lastName": "Schultz",
+        "initials": "ER",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yao J",
+        "firstName": "JiQiang",
+        "lastName": "Yao",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2 Interdisciplinary Center for Biotechnology Research, University of Florida , Gainesville, Florida."
+            },
+            {
+              "affiliation": "3 Present address: Moffitt Cancer Center, Tampa, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sng NJ",
+        "firstName": "Natasha J",
+        "lastName": "Sng",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhou M",
+        "firstName": "Mingqi",
+        "lastName": "Zhou",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4605-5467"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Callaham JB",
+        "firstName": "Jordan B",
+        "lastName": "Callaham",
+        "initials": "JB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5220-1790"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            },
+            {
+              "affiliation": "2 Interdisciplinary Center for Biotechnology Research, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7083-5925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4605-5467"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5220-1790"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "17",
+    "journalIssueId": 2618828,
+    "dateOfPublication": "2017 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-11-01",
+    "journal": {
+      "title": "Astrobiology",
+      "medlineAbbreviation": "Astrobiology",
+      "issn": "1531-1074",
+      "essn": "1557-8070",
+      "isoabbreviation": "Astrobiology",
+      "nlmid": "101088083"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "1077-1111",
+  "abstractText": "Scientific access to spaceflight and especially the International Space Station has revealed that physiological adaptation to spaceflight is accompanied or enabled by changes in gene expression that significantly alter the transcriptome of cells in spaceflight. A wide range of experiments have shown that plant physiological adaptation to spaceflight involves gene expression changes that alter cell wall and other metabolisms. However, while transcriptome profiling aptly illuminates changes in gene expression that accompany spaceflight adaptation, mutation analysis is required to illuminate key elements required for that adaptation. Here we report how transcriptome profiling was used to gain insight into the spaceflight adaptation role of Altered response to gravity 1 (Arg1), a gene known to affect gravity responses in plants on Earth. The study compared expression profiles of cultured lines of Arabidopsis thaliana derived from wild-type (WT) cultivar Col-0 to profiles from a knock-out line deficient in the gene encoding ARG1 (ARG1 KO), both on the ground and in space. The cell lines were launched on SpaceX CRS-2 as part of the Cellular Expression Logic (CEL) experiment of the BRIC-17 spaceflight mission. The cultured cell lines were grown within 60 mm Petri plates in Petri Dish Fixation Units (PDFUs) that were housed within the Biological Research In Canisters (BRIC) hardware. Spaceflight samples were fixed on orbit. Differentially expressed genes were identified between the two environments (spaceflight and comparable ground controls) and the two genotypes (WT and ARG1 KO). Each genotype engaged unique genes during physiological adaptation to the spaceflight environment, with little overlap. Most of the genes altered in expression in spaceflight in WT cells were found to be Arg1-dependent, suggesting a major role for that gene in the physiological adaptation of undifferentiated cells to spaceflight. Key Words: ARG1-Spaceflight-Gene expression-Physiological adaptation-BRIC. Astrobiology 17, 1077-1111.",
+  "affiliation": "1 Horticultural Science Department, Program in Plant Molecular and Cellular Biology, University of Florida , Gainesville, Florida.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 CA076292",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants, Genetically Modified"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Culture Techniques",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Knockout Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "ARG1 protein, Arabidopsis",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2016.1538"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8024390"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8024390?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ast.2016.1538"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "go"
+    ]
+  },
+  "dateOfCompletion": "2018-09-07",
+  "dateOfCreation": "2017-11-01",
+  "firstIndexDate": "2017-11-01",
+  "fullTextReceivedDate": "2021-04-09",
+  "dateOfRevision": "2021-04-08",
+  "electronicPublicationDate": "2017-10-31",
+  "firstPublicationDate": "2017-10-31"
+}

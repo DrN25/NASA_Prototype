@@ -1,0 +1,463 @@
+{
+  "id": "40233938",
+  "source": "MED",
+  "pmid": "40233938",
+  "pmcid": "PMC11999716",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11999716"
+    ]
+  },
+  "doi": "10.1093/jambio/lxaf076",
+  "title": "Metagenomic interrogation of urban Superfund site reveals antimicrobial resistance reservoir and bioremediation potential.",
+  "authorString": "Kolokotronis SO, Bhattacharya C, Panja R, Quate I, Seibert M, Jorgensen E, Mason CE, Hénaff EM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kolokotronis SO",
+        "firstName": "Sergios-Orestis",
+        "lastName": "Kolokotronis",
+        "initials": "SO",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3309-8465"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Epidemiology and Biostatistics, Medicine, and Cell Biology, SUNY Downstate Health Sciences University, 450 Clarkson Ave, Brooklyn, NY, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya C",
+        "firstName": "Chandrima",
+        "lastName": "Bhattacharya",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2991-8491"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, 1300 York Avenue 0021, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Panja R",
+        "firstName": "Rupobrata",
+        "lastName": "Panja",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Computational and Integrative Biology, Rutgers University, 201 S Broadway Camden, NJ 08103, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Quate I",
+        "firstName": "Ian",
+        "lastName": "Quate",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Fruit Studio, 352 Depot Street, Suite 250, Asheville, NC 28801, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Seibert M",
+        "firstName": "Matthew",
+        "lastName": "Seibert",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Architecture, University of Virginia, Campbell Hall, PO Box 400122, Charlottesville, VA 22904, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jorgensen E",
+        "firstName": "Ellen",
+        "lastName": "Jorgensen",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotech without Borders, 43-01 21st St Suite 319, Long Island City, NY 11101, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, 1300 York Avenue 0021, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hénaff EM",
+        "firstName": "Elizabeth M",
+        "lastName": "Hénaff",
+        "initials": "EM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7906-9681"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NYU Tandon School of Engineering, Integrated Design and Media, Center for Urban Science and Progress, Chemical and Biomolecular Engineering, 370 Jay Street, Brooklyn, NY 11201, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7906-9681"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2991-8491"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3309-8465"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "136",
+    "journalIssueId": 3920740,
+    "dateOfPublication": "2025 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-04-01",
+    "journal": {
+      "title": "Journal of applied microbiology",
+      "medlineAbbreviation": "J Appl Microbiol",
+      "isoabbreviation": "J Appl Microbiol",
+      "nlmid": "9706280",
+      "essn": "1365-2672",
+      "issn": "1364-5072"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "lxaf076",
+  "abstractText": "<h4>Aims</h4>We investigate the bioremediation potential of the microbiome of the Gowanus Canal, a contaminated waterway in Brooklyn, NY, USA, designated a Superfund site by the US Environmental Protection Agency due to high concentrations of contaminants, including polychlorinated biphenyls, petrochemicals, and heavy metals.<h4>Methods and results</h4>We present a metagenomic analysis of the Gowanus Canal sediment, consisting of a longitudinal study of surface sediment and a depth-based study of sediment core samples. We demonstrate that the resident microbiome includes 455 species, including extremophiles across a range of saltwater and freshwater species, which collectively encode 64 metabolic pathways related to organic contaminant degradation and 1171 genes related to heavy metal utilization and detoxification. Furthermore, our genetic screening reveals an environmental reservoir of antimicrobial resistance markers falling within 8 different classes of resistance, as well as de-novo characterization of 2319 biosynthetic gene clusters and diverse groups of secondary metabolites with biomining potential.<h4>Conclusion</h4>The microbiome of the Gowanus Canal is a biotechnological resource of novel metabolic functions that could aid in efforts for bioremediation, AMR reservoir mapping, and heavy metal mitigation.",
+  "affiliation": "Departments of Epidemiology and Biostatistics, Medicine, and Cell Biology, SUNY Downstate Health Sciences University, 450 Clarkson Ave, Brooklyn, NY, United States.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC24K0728",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC24K0728",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI151059",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21EB031466",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI125416",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH125246",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21AI129851",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01DA053941",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1754995",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01AI125416",
+        "agency": "NIH HHS",
+        "acronym": "NH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1758800",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01MH125246",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metals, Heavy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polychlorinated Biphenyls",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Water Pollutants, Chemical",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Drug Resistance, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Geologic Sediments",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MI",
+              "qualifierName": "microbiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biodegradation, Environmental"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenomics"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bioremediation",
+      "Antimicrobial resistance",
+      "Metagenomics",
+      "Biomining",
+      "Environmental Contamination",
+      "Epa Superfund"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Water Pollutants, Chemical",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Metals, Heavy",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Polychlorinated Biphenyls",
+        "registryNumber": "DFC2HB4I0K"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/jambio/lxaf076"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11999716"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11999716?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-15",
+  "dateOfCreation": "2025-04-15",
+  "firstIndexDate": "2025-04-17",
+  "fullTextReceivedDate": "2025-04-24",
+  "dateOfRevision": "2025-04-20",
+  "firstPublicationDate": "2025-04-01"
+}

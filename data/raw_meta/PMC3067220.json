@@ -1,0 +1,558 @@
+{
+  "id": "21169425",
+  "source": "MED",
+  "pmid": "21169425",
+  "pmcid": "PMC3067220",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3067220"
+    ]
+  },
+  "doi": "10.1128/aem.01582-10",
+  "title": "Transcriptional and proteomic responses of Pseudomonas aeruginosa PAO1 to spaceflight conditions involve Hfq regulation and reveal a role for oxygen.",
+  "authorString": "Crabbé A, Schurr MJ, Monsieurs P, Morici L, Schurr J, Wilson JW, Ott CM, Tsaprailis G, Pierson DL, Stefanyshyn-Piper H, Nickerson CA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Crabbé A",
+        "firstName": "Aurélie",
+        "lastName": "Crabbé",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3084-4418"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, 1001 S. McAllister Avenue, Tempe, AZ 85287, UDA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schurr MJ",
+        "firstName": "Michael J",
+        "lastName": "Schurr",
+        "initials": "MJ"
+      },
+      {
+        "fullName": "Monsieurs P",
+        "firstName": "Pieter",
+        "lastName": "Monsieurs",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2214-6652"
+        }
+      },
+      {
+        "fullName": "Morici L",
+        "firstName": "Lisa",
+        "lastName": "Morici",
+        "initials": "L"
+      },
+      {
+        "fullName": "Schurr J",
+        "firstName": "Jill",
+        "lastName": "Schurr",
+        "initials": "J"
+      },
+      {
+        "fullName": "Wilson JW",
+        "firstName": "James W",
+        "lastName": "Wilson",
+        "initials": "JW"
+      },
+      {
+        "fullName": "Ott CM",
+        "firstName": "C Mark",
+        "lastName": "Ott",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3101-4806"
+        }
+      },
+      {
+        "fullName": "Tsaprailis G",
+        "firstName": "George",
+        "lastName": "Tsaprailis",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1239-2358"
+        }
+      },
+      {
+        "fullName": "Pierson DL",
+        "firstName": "Duane L",
+        "lastName": "Pierson",
+        "initials": "DL"
+      },
+      {
+        "fullName": "Stefanyshyn-Piper H",
+        "firstName": "Heidi",
+        "lastName": "Stefanyshyn-Piper",
+        "initials": "H"
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1239-2358"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2214-6652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2585-0477"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3084-4418"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "77",
+    "journalIssueId": 1806515,
+    "dateOfPublication": "2011 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-02-01",
+    "journal": {
+      "title": "Applied and environmental microbiology",
+      "medlineAbbreviation": "Appl Environ Microbiol",
+      "isoabbreviation": "Appl Environ Microbiol",
+      "nlmid": "7605801",
+      "essn": "1098-5336",
+      "issn": "0099-2240"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "1221-1230",
+  "abstractText": "Assessing bacterial behavior in microgravity is important for risk assessment and prevention of infectious diseases during spaceflight missions. Furthermore, this research field allows the unveiling of novel connections between low-fluid-shear regions encountered by pathogens during their natural infection process and bacterial virulence. This study is the first to characterize the spaceflight-induced global transcriptional and proteomic responses of Pseudomonas aeruginosa, an opportunistic pathogen that is present in the space habitat. P. aeruginosa responded to spaceflight conditions through differential regulation of 167 genes and 28 proteins, with Hfq as a global transcriptional regulator. Since Hfq was also differentially regulated in spaceflight-grown Salmonella enterica serovar Typhimurium, Hfq represents the first spaceflight-induced regulator acting across bacterial species. The major P. aeruginosa virulence-related genes induced in spaceflight were the lecA and lecB lectin genes and the gene for rhamnosyltransferase (rhlA), which is involved in rhamnolipid production. The transcriptional response of spaceflight-grown P. aeruginosa was compared with our previous data for this organism grown in microgravity analogue conditions using the rotating wall vessel (RWV) bioreactor. Interesting similarities were observed, including, among others, similarities with regard to Hfq regulation and oxygen metabolism. While RWV-grown P. aeruginosa mainly induced genes involved in microaerophilic metabolism, P. aeruginosa cultured in spaceflight presumably adopted an anaerobic mode of growth, in which denitrification was most prominent. Whether the observed changes in pathogenesis-related gene expression in response to spaceflight culture could lead to an alteration of virulence in P. aeruginosa remains to be determined and will be important for infectious disease risk assessment and prevention, both during spaceflight missions and for the general public.",
+  "affiliation": "The Biodesign Institute, Center for Infectious Diseases and Vaccinology, Arizona State University, 1001 S. McAllister Avenue, Tempe, AZ 85287, UDA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "CA023074",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA023074",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ES06694",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 ES006694",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas aeruginosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PY",
+              "qualifierName": "pathogenicity",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salmonella enterica",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salmonella typhimurium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxygen",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hexosyltransferases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacterial Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adhesins, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Host Factor 1 Protein",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lectins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virulence Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ecological Systems, Closed"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virulence",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcription, Genetic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Bacterial"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genes, Bacterial"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Sequence Data"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Denitrification"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "rhamnosyltransferase 1",
+        "registryNumber": "EC 2.4.1.-"
+      },
+      {
+        "name": "LecA protein, bacteria",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Lectins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Hexosyltransferases",
+        "registryNumber": "EC 2.4.1.-"
+      },
+      {
+        "name": "Bacterial Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Virulence Factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Host Factor 1 Protein",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Adhesins, Bacterial",
+        "registryNumber": "0"
+      },
+      {
+        "name": "LecB protein, Pseudomonas aeruginosa",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Oxygen",
+        "registryNumber": "S88TT14065"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3067220"
+      },
+      {
+        "availability": "Free after 4 months",
+        "availabilityCode": "F4",
+        "documentStyle": "pdf",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/reprint/77/4/1221"
+      },
+      {
+        "availability": "Free after 4 months",
+        "availabilityCode": "F4",
+        "documentStyle": "html",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/content/full/77/4/1221"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "abs",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/content/abstract/77/4/1221"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AEM.01582-10"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3067220"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3067220?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aem.01582-10"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 96,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "ARXPR",
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2011-08-22",
+  "dateOfCreation": "2010-12-21",
+  "firstIndexDate": "2011-01-06",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-12-17",
+  "firstPublicationDate": "2010-12-17"
+}

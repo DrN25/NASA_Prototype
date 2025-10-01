@@ -1,0 +1,346 @@
+{
+  "id": "30342287",
+  "source": "MED",
+  "pmid": "30342287",
+  "pmcid": "PMC6343501",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6343501"
+    ]
+  },
+  "doi": "10.1016/j.actbio.2018.10.024",
+  "title": "The multiscale structural and mechanical effects of mouse supraspinatus muscle unloading on the mature enthesis.",
+  "authorString": "Deymier AC, Schwartz AG, Cai Z, Daulton TL, Pasteris JD, Genin GM, Thomopoulos S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Deymier AC",
+        "firstName": "Alix C",
+        "lastName": "Deymier",
+        "initials": "AC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5187-4427"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, University of Connecticut, Farmington, CT, USA. Electronic address: deymier@uchc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schwartz AG",
+        "firstName": "Andrea G",
+        "lastName": "Schwartz",
+        "initials": "AG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, Washington University, St. Louis, MO, USA. Electronic address: annie.gitomer@wustl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cai Z",
+        "firstName": "Zhounghou",
+        "lastName": "Cai",
+        "initials": "Z",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Advanced Photon Source, Argonne National Lab, Argonne, IL, USA. Electronic address: cai@aps.anl.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Daulton TL",
+        "firstName": "Tyrone L",
+        "lastName": "Daulton",
+        "initials": "TL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physics, Washington University, St. Louis, MO, USA; Institute of Materials Science and Engineering, Washington University, St. Louis, MO, USA. Electronic address: tdaulton@wustl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pasteris JD",
+        "firstName": "Jill D",
+        "lastName": "Pasteris",
+        "initials": "JD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Earth and Planetary Science, Washington University, St. Louis, MO, USA. Electronic address: pasteris@wustl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Genin GM",
+        "firstName": "Guy M",
+        "lastName": "Genin",
+        "initials": "GM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3612-4729"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering and Materials Science, Washington University, St. Louis, MO, USA. Electronic address: genin@wustl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Thomopoulos S",
+        "firstName": "Stavros",
+        "lastName": "Thomopoulos",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopedic Surgery, Columbia University, New York, NY, USA; Department of Biomedical Engineering, Columbia University, New York, NY, USA. Electronic address: sat2@columbia.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5187-4427"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3612-4729"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "83",
+    "journalIssueId": 2758863,
+    "dateOfPublication": "2019 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "Acta biomaterialia",
+      "medlineAbbreviation": "Acta Biomater",
+      "issn": "1742-7061",
+      "essn": "1878-7568",
+      "isoabbreviation": "Acta Biomater",
+      "nlmid": "101233144"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "302-313",
+  "abstractText": "The musculoskeletal system is sensitive to its loading environment; this is of particular concern under conditions such as disuse, paralysis, and extended-duration space flight. Although structural and mechanical changes to tendon and bone following paralysis and disuse are well understood, there is a pressing need to understand how this unloading affects the bone-tendon interface (enthesis); the location most prone to tears and injury. We therefore elucidated these effects of unloading in the entheses of adult mice shoulders that were paralyzed for 21 days by treatment with botulinum toxin A. Unloading significantly increased the extent of mechanical failure and was associated with structural changes across hierarchical scales. At the millimeter scale, unloading caused bone loss. At the micrometer scale, unloading decreased bioapatite crystal size and crystallographic alignment in the enthesis. At the nanometer scale, unloading induced compositional changes that stiffened the bioapatite/collagen composite tissue. Mathematical modeling and mechanical testing indicated that these factors combined to increase local elevations of stress while decreasing the ability of the tissue to absorb energy prior to failure, thereby increasing injury risk. These first observations of the multiscale effects of unloading on the adult enthesis provide new insight into the hierarchical features of structure and composition that endow the enthesis with increased resistance to failure. STATEMENT OF SIGNIFICANCE: The musculoskeletal system is sensitive to its loading environment; this is of particular concern under conditions such as disuse, paralysis, and extended-duration space flight. Although changes to tendon and bone following paralysis are understood, there is a pressing need to clarify how unloading affects the bone-tendon interface (enthesis), which is the location most prone to tears and injury. We elucidated the effects of enthesis unloading in adult mice shoulders showing, for the first time, that unloading significantly increased the risk and extent of mechanical failure and was associated with structural changes across hierarchical scales. These observations provide new insight into the hierarchical features of structure and composition that endow the enthesis with resilience. This knowledge can be used to develop more targeted treatments to improve mobility and function.",
+  "affiliation": "Department of Biomedical Engineering, University of Connecticut, Farmington, CT, USA. Electronic address: deymier@uchc.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR057836",
+        "agency": "National Institute of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSBRI-RFA-13-01",
+        "agency": "National Space Biomedical Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 AR060719",
+        "agency": "National Institute of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR057836",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 AR060719",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR055580",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "agency": "Institute of Materials Science &amp; Engineering",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 EB016422",
+        "agency": "National Institute of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 EB016422",
+        "agency": "NIBIB NIH HHS",
+        "acronym": "EB",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rotator Cuff",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tendons",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Models, Biological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Structure",
+      "Biomechanics",
+      "Paralysis",
+      "Shoulder",
+      "Rotator Cuff",
+      "Enthesis",
+      "Unloading"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.actbio.2018.10.024"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6343501"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6343501?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.actbio.2018.10.024"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1510799",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-01-29",
+  "dateOfCreation": "2018-10-21",
+  "firstIndexDate": "2018-10-21",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2020-03-09",
+  "electronicPublicationDate": "2018-10-17",
+  "firstPublicationDate": "2018-10-17",
+  "embargoDate": "2020-01-01"
+}

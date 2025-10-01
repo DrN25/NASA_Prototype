@@ -1,0 +1,295 @@
+{
+  "id": "21151884",
+  "source": "MED",
+  "pmid": "21151884",
+  "pmcid": "PMC2998437",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2998437"
+    ]
+  },
+  "doi": "10.1371/journal.pbio.1000555",
+  "title": "S. aureus MscL is a pentamer in vivo but of variable stoichiometries in vitro: implications for detergent-solubilized membrane proteins.",
+  "authorString": "Dorwart MR, Wray R, Brautigam CA, Jiang Y, Blount P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Dorwart MR",
+        "firstName": "Michael R",
+        "lastName": "Dorwart",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, University of Texas Southwestern Medical Center at Dallas, Texas, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wray R",
+        "firstName": "Robin",
+        "lastName": "Wray",
+        "initials": "R"
+      },
+      {
+        "fullName": "Brautigam CA",
+        "firstName": "Chad A",
+        "lastName": "Brautigam",
+        "initials": "CA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6563-1338"
+        }
+      },
+      {
+        "fullName": "Jiang Y",
+        "firstName": "Youxing",
+        "lastName": "Jiang",
+        "initials": "Y"
+      },
+      {
+        "fullName": "Blount P",
+        "firstName": "Paul",
+        "lastName": "Blount",
+        "initials": "P"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6563-1338"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data",
+      "wikipedia",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "8",
+    "journalIssueId": 1790102,
+    "dateOfPublication": "2010 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-12-01",
+    "journal": {
+      "title": "PLoS biology",
+      "medlineAbbreviation": "PLoS Biol",
+      "isoabbreviation": "PLoS Biol",
+      "nlmid": "101183755",
+      "essn": "1545-7885",
+      "issn": "1544-9173"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "e1000555",
+  "abstractText": "While the bacterial mechanosensitive channel of large conductance (MscL) is the best studied biological mechanosensor and serves as a paradigm for how a protein can sense and respond to membrane tension, the simple matter of its oligomeric state has led to debate, with models ranging from tetramers to hexamers. Indeed, two different oligomeric states of the bacterial mechanosensitive channel MscL have been resolved by X-ray crystallography: The M. tuberculosis channel (MtMscL) is a pentamer, while the S. aureus protein (SaMscL) forms a tetramer. Because several studies suggest that, like MtMscL, the E. coli MscL (EcoMscL) is a pentamer, we re-investigated the oligomeric state of SaMscL. To determine the structural organization of MscL in the cell membrane we developed a disulfide-trapping approach. Surprisingly, we found that virtually all SaMscL channels in vivo are pentameric, indicating this as the physiologically relevant and functional oligomeric state. Complementing our in vivo results, we purified SaMscL and assessed its oligomeric state using three independent approaches (sedimentation equilibrium centrifugation, crosslinking, and light scattering) and established that SaMscL is a pentamer when solubilized in Triton X-100 and C(8)E(5) detergents. However, performing similar experiments on SaMscL solubilized in LDAO, the detergent used in the crystallographic study, confirmed the tetrameric oligomerization resolved by X-ray crystallography. We further demonstrate that this stoichiometric shift is reversible by conventional detergent exchange experiments. Our results firmly establish the pentameric organization of SaMscL in vivo. Furthermore they demonstrate that detergents can alter the subunit stoichiometry of membrane protein complexes in vitro; thus, in vivo assays are necessary to firmly establish a membrane protein's true functionally relevant oligomeric state.",
+  "affiliation": "Department of Physiology, University of Texas Southwestern Medical Center at Dallas, Texas, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "GM079179",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM61028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM079179",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Staphylococcus aureus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacterial Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Detergents"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Crystallography, X-Ray"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Solubility"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Multimerization"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Membrane Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Detergents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Bacterial Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pbio.1000555"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2998437"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2998437?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 50,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "INTACT",
+      "UNIPROT"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2011-03-24",
+  "dateOfCreation": "2010-12-15",
+  "firstIndexDate": "2010-12-28",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-12-07",
+  "firstPublicationDate": "2010-12-07"
+}

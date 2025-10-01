@@ -1,0 +1,338 @@
+{
+  "id": "23165526",
+  "source": "MED",
+  "pmid": "23165526",
+  "pmcid": "PMC4118556",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4118556"
+    ]
+  },
+  "doi": "10.1002/jbmr.1814",
+  "title": "Partial reductions in mechanical loading yield proportional changes in bone density, bone architecture, and muscle mass.",
+  "authorString": "Ellman R, Spatz J, Cloutier A, Palme R, Christiansen BA, Bouxsein ML.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ellman R",
+        "firstName": "Rachel",
+        "lastName": "Ellman",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Harvard-Massachusetts Institute of Technology Division of Health Sciences and Technology, Cambridge, MA, USA. rellman@bidmc.harvard.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spatz J",
+        "firstName": "Jordan",
+        "lastName": "Spatz",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6732-7353"
+        }
+      },
+      {
+        "fullName": "Cloutier A",
+        "firstName": "Alison",
+        "lastName": "Cloutier",
+        "initials": "A"
+      },
+      {
+        "fullName": "Palme R",
+        "firstName": "Rupert",
+        "lastName": "Palme",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9466-3662"
+        }
+      },
+      {
+        "fullName": "Christiansen BA",
+        "firstName": "Blaine A",
+        "lastName": "Christiansen",
+        "initials": "BA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0105-6458"
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9466-3662"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0105-6458"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6732-7353"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "28",
+    "journalIssueId": 2021242,
+    "dateOfPublication": "2013 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-04-01",
+    "journal": {
+      "title": "Journal of bone and mineral research : the official journal of the American Society for Bone and Mineral Research",
+      "medlineAbbreviation": "J Bone Miner Res",
+      "isoabbreviation": "J Bone Miner Res",
+      "nlmid": "8610640",
+      "essn": "1523-4681",
+      "issn": "0884-0431"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "875-885",
+  "abstractText": "Although the musculoskeletal system is known to be sensitive to changes in its mechanical environment, the relationship between functional adaptation and below-normal mechanical stimuli is not well defined. We investigated bone and muscle adaptation to a range of reduced loading using the partial weight suspension (PWS) system, in which a two-point harness is used to offload a tunable amount of body weight while maintaining quadrupedal locomotion. Skeletally mature female C57Bl/6 mice were exposed to partial weight bearing at 20%, 40%, 70%, or 100% of body weight for 21 days. A hindlimb unloaded (HLU) group was included for comparison in addition to age-matched controls in normal housing. Gait kinematics was measured across the full range of weight bearing, and some minor alterations in gait from PWS were identified. With PWS, bone and muscle changes were generally proportional to the degree of unloading. Specifically, total body and hindlimb bone mineral density, calf muscle mass, trabecular bone volume of the distal femur, and cortical area of the femur midshaft were all linearly related to the degree of unloading. Even a load reduction to 70% of normal weight bearing was associated with significant bone deterioration and muscle atrophy. Weight bearing at 20% did not lead to better bone outcomes than HLU despite less muscle atrophy and presumably greater mechanical stimulus, requiring further investigation. These data confirm that the PWS model is highly effective in applying controllable, reduced, long-term loading that produces predictable, discrete adaptive changes in muscle and bone of the hindlimb.",
+  "affiliation": "Harvard-Massachusetts Institute of Technology Division of Health Sciences and Technology, Cambridge, MA, USA. rellman@bidmc.harvard.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 AR057522",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 RR017868",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Femur",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Feces",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred BALB C"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Corticosterone",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gait"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bone Density"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomechanical Phenomena"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Corticosterone",
+        "registryNumber": "W980KJ009P"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jbmr.1814"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4118556"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4118556?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/jbmr.1814"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 57,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS604860",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-03-28",
+  "dateOfCreation": "2012-11-21",
+  "firstIndexDate": "2012-11-21",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2022-03-31",
+  "firstPublicationDate": "2013-04-01"
+}

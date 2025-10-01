@@ -1,0 +1,219 @@
+{
+  "id": "30109261",
+  "source": "MED",
+  "pmid": "30109261",
+  "pmcid": "PMC6081456",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6081456"
+    ]
+  },
+  "doi": "10.1038/s41526-018-0050-3",
+  "title": "Acceleration profiles and processing methods for parabolic flight.",
+  "authorString": "Carr CE, Bryan NC, Saboda KN, Bhattaru SA, Ruvkun G, Zuber MT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Carr CE",
+        "firstName": "Christopher E",
+        "lastName": "Carr",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7946-5622"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA USA."
+            },
+            {
+              "affiliation": "2Department of Molecular Biology, Massachusetts General Hospital, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bryan NC",
+        "firstName": "Noelle C",
+        "lastName": "Bryan",
+        "initials": "NC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saboda KN",
+        "firstName": "Kendall N",
+        "lastName": "Saboda",
+        "initials": "KN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattaru SA",
+        "firstName": "Srinivasa A",
+        "lastName": "Bhattaru",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Department of Aeronautics and Astronautics, Massachusetts Institute of Technology, Cambridge, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ruvkun G",
+        "firstName": "Gary",
+        "lastName": "Ruvkun",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Molecular Biology, Massachusetts General Hospital, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zuber MT",
+        "firstName": "Maria T",
+        "lastName": "Zuber",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7946-5622"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "4",
+    "journalIssueId": 2642493,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "14",
+  "abstractText": "Parabolic flights provide cost-effective, time-limited access to \"weightless\" or reduced gravity conditions, facilitating research and validation activities that complement infrequent and costly access to space. Although parabolic flights have been conducted for decades, reference acceleration profiles and processing methods are not widely available. Here we present a solution for collecting, analyzing, and classifying the altered gravity environments experienced during parabolic flights, which we validated during a Boeing 727-200F flight with 20 parabolas. All data and analysis code are freely available. Our solution can be integrated with diverse experimental designs, does not depend upon accelerometer orientation, and allows unsupervised classification of all phases of flight, providing a consistent and open-source approach to quantifying gravito-inertial accelerations (GIA), or <i>g</i> levels. As academic, governmental, and commercial use of space advances, data availability and validated processing methods will enable better planning, execution, and analysis of parabolic flight experiments, and thus facilitate future space activities.",
+  "affiliation": "1Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology, Cambridge, MA USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC17K0688",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      },
+      {
+        "agency": "MIT Media Lab Space Exploration Initiative",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AF85G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0688",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-018-0050-3"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6081456"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6081456?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 11,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-08-16",
+  "firstIndexDate": "2018-08-15",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2018-08-07",
+  "firstPublicationDate": "2018-08-07"
+}

@@ -1,0 +1,312 @@
+{
+  "id": "36499021",
+  "source": "MED",
+  "pmid": "36499021",
+  "pmcid": "PMC9737020",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9737020"
+    ]
+  },
+  "doi": "10.3390/ijms232314694",
+  "title": "A New Role of NAP1L1 in Megakaryocytes and Human Platelets.",
+  "authorString": "Freitag M, Schwertz H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Freitag M",
+        "firstName": "Martin",
+        "lastName": "Freitag",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2649-5710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cardiac Surgery, Heart Center Leipzig-University Hospital, 04289 Leipzig, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schwertz H",
+        "firstName": "Hansjörg",
+        "lastName": "Schwertz",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0597-8206"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular Medicine Program, University of Utah, Salt Lake City, UT 84112, USA."
+            },
+            {
+              "affiliation": "Division of Occupational Medicine, University of Utah, Salt Lake City, UT 84112, USA."
+            },
+            {
+              "affiliation": "Occupational Medicine at Billings Clinic Bozeman, Bozeman, MT 59715, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0597-8206"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2649-5710"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "23",
+    "volume": "23",
+    "journalIssueId": 3472102,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "14694",
+  "abstractText": "Platelets (PLTs) are anucleate and considered incapable of nuclear functions. Contrastingly, nuclear proteins were detected in human PLTs. For most of these proteins, it is unclear if nuclear or alternatively assigned functions are performed, a question we wanted to address for nuclear assembly protein 1like 1 (NAP1L1). Using a wide array of molecular methods, including RNAseq, co-IP, overexpression and functional assays, we explored expression pattern and functionality of NAP1L1 in PLTs, and CD34<sup>+</sup>-derived megakaryocytes (MKs). NAP1L1 is expressed in PLTs and MKs. Co-IP experiments revealed that dihydrolipolylysine-residue acetyltransferase (DLAT encoded protein PDC-E2, ODP2) dynamically interacts with NAP1L1. PDC-E2 is part of the mitochondrial pyruvate-dehydrogenase (PDH) multi-enzyme complex, playing a crucial role in maintaining cellular respiration, and promoting ATP-synthesis via the respiratory chain. Since altered mitochondrial function is a hallmark of infectious syndromes, we analyzed PDH activity in PLTs from septic patients demonstrating increased activity, paralleling NAP1L1 expression levels. MKs PDH activity decreased following an LPS-challenge. Furthermore, overexpression of NAP1L1 significantly altered the ability of MKs to form proplatelet extensions, diminishing thrombopoiesis. These results indicate that NAP1L1 performs in other than nucleosome-assembly functions in PTLs and MKs, binding a key mitochondrial protein as a potential chaperone, and gatekeeper, influencing PDH activity and thrombopoiesis.",
+  "affiliation": "Department of Cardiac Surgery, Heart Center Leipzig-University Hospital, 04289 Leipzig, Germany.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC22K0255",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC22K0255",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Lichtenberg-Professor",
+        "agency": "Volkswagen Foundation",
+        "orderIn": 0
+      },
+      {
+        "agency": "Volkswagen Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MF_HJ-FVMM-FVCM-2014_06051",
+        "agency": "Molecular Medicine at the University of Greifswald",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Platelets",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Megakaryocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Nuclear Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antigens, CD34",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Thrombopoiesis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nucleosome Assembly Protein 1",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Sepsis",
+      "Overexpression",
+      "co-immunoprecipitation",
+      "Megakaryocytes",
+      "Platelets",
+      "protein interactions",
+      "PDC-E2",
+      "Nap1l1",
+      "Dlat",
+      "Odp2"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Nuclear Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antigens, CD34",
+        "registryNumber": "0"
+      },
+      {
+        "name": "nucleosome assembly protein 1",
+        "registryNumber": "0"
+      },
+      {
+        "name": "NAP1L1 protein, human",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/23/23/14694/pdf?version=1669297608"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms232314694"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9737020"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9737020?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-12-16",
+  "dateOfCreation": "2022-12-11",
+  "firstIndexDate": "2022-12-11",
+  "fullTextReceivedDate": "2022-12-12",
+  "dateOfRevision": "2022-12-22",
+  "electronicPublicationDate": "2022-11-24",
+  "firstPublicationDate": "2022-11-24"
+}

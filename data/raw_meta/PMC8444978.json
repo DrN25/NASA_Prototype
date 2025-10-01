@@ -1,0 +1,306 @@
+{
+  "id": "34528817",
+  "source": "MED",
+  "pmid": "34528817",
+  "pmcid": "PMC8444978",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8444978"
+    ]
+  },
+  "doi": "10.1128/mra.00751-21",
+  "title": "Draft Genome Sequences of Fungi Isolated from the International Space Station during the Microbial Tracking-2 Experiment.",
+  "authorString": "Simpson AC, Urbaniak C, Bateh JR, Singh NK, Wood JM, Debieu M, O'Hara NB, Houbraken J, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Simpson AC",
+        "firstName": "Anna C",
+        "lastName": "Simpson",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bateh JR",
+        "firstName": "John R",
+        "lastName": "Bateh",
+        "initials": "JR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0847-4695"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Debieu M",
+        "firstName": "Marilyne",
+        "lastName": "Debieu",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotia, New York, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Hara NB",
+        "firstName": "Niamh B",
+        "lastName": "O'Hara",
+        "initials": "NB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4294-2779"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotia, New York, New York, USA."
+            },
+            {
+              "affiliation": "Department of Cell Biology, College of Medicine, SUNY Downstate Health Sciences University, Brooklyn, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Houbraken J",
+        "firstName": "Jos",
+        "lastName": "Houbraken",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4893-4438"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Westerdijk Fungal Biodiversity Institute, Utrecht, the Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, New York, USA."
+            },
+            {
+              "affiliation": "WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0847-4695"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4294-2779"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4893-4438"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "37",
+    "volume": "10",
+    "journalIssueId": 3235214,
+    "dateOfPublication": "2021 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-09-01",
+    "journal": {
+      "title": "Microbiology resource announcements",
+      "medlineAbbreviation": "Microbiol Resour Announc",
+      "isoabbreviation": "Microbiol Resour Announc",
+      "nlmid": "101728794",
+      "essn": "2576-098X",
+      "issn": "2576-098X"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "e0075121",
+  "abstractText": "As part of the Microbial Tracking-2 study, 94 fungal strains were isolated from surfaces on the International Space Station, and whole-genome sequences were assembled. Characterization of these draft genomes will allow evaluation of microgravity adaption, risks to human health and spacecraft functioning, and biotechnological applications of fungi.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K0113",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NM0018D0004",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NM0018D0004",
+        "agency": "NASA | Ames Research Center (ARC)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0113",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/MRA.00751-21"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8444978"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8444978?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2021-09-16",
+  "firstIndexDate": "2021-09-17",
+  "fullTextReceivedDate": "2021-09-29",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2021-09-16",
+  "firstPublicationDate": "2021-09-16"
+}

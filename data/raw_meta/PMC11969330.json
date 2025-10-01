@@ -1,0 +1,234 @@
+{
+  "id": "40181784",
+  "source": "MED",
+  "pmid": "40181784",
+  "pmcid": "PMC11969330",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11969330"
+    ]
+  },
+  "doi": "10.1039/d4lc01090f",
+  "title": "&lt;i&gt;In situ&lt;/i&gt; monitoring of barrier function on-chip &lt;i&gt;via&lt;/i&gt; automated, non-invasive luminescence sensing.",
+  "authorString": "Schellberg BG, Koppes AN, Koppes RA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Schellberg BG",
+        "firstName": "Bryan G",
+        "lastName": "Schellberg",
+        "initials": "BG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8405-429X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Northeastern University, Boston, Massachusetts, USA. a.koppes@northeastern.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koppes AN",
+        "firstName": "Abigail N",
+        "lastName": "Koppes",
+        "initials": "AN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0433-9290"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Northeastern University, Boston, Massachusetts, USA. a.koppes@northeastern.edu."
+            },
+            {
+              "affiliation": "Department of Bioengineering, Northeastern University, Boston, Massachusetts, USA."
+            },
+            {
+              "affiliation": "Department of Biology, Northeastern University, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koppes RA",
+        "firstName": "Ryan A",
+        "lastName": "Koppes",
+        "initials": "RA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3376-6358"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Northeastern University, Boston, Massachusetts, USA. a.koppes@northeastern.edu."
+            },
+            {
+              "affiliation": "Department of Bioengineering, Northeastern University, Boston, Massachusetts, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8405-429X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3376-6358"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0433-9290"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "14",
+    "volume": "25",
+    "journalIssueId": 3974526,
+    "dateOfPublication": "2025 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-07-01",
+    "journal": {
+      "title": "Lab on a chip",
+      "medlineAbbreviation": "Lab Chip",
+      "isoabbreviation": "Lab Chip",
+      "nlmid": "101128948",
+      "essn": "1473-0189",
+      "issn": "1473-0197"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "3430-3443",
+  "abstractText": "Over the past 30 years, organs-on-a-chip (OOCs) have emerged as a robust alternative to address the technological challenges associated with current <i>in vitro</i> and <i>in vivo</i> options. Although OOCs offer improved bio-relevance and controlled complexity, broad adoption has remained limited. Most approaches to characterize on-chip structure and function require human intervention, limiting device translation and feasibility. Here, we introduce a new fiber optic-based sensing platform that enables automated, temporal luminescence sensing on-chip, validated for real-time readout of epithelial and endothelial barrier function under cytokine-induced inflammation. Our platform, capable of at least 1 μM resolution, tracked paracellular transport <i>in situ</i> for 9 days of culture under perfusion on-chip. These results offer an alternative sensing approach for continuous, non-invasive luminescence monitoring in OOCs.",
+  "affiliation": "Department of Chemical Engineering, Northeastern University, Boston, Massachusetts, USA. a.koppes@northeastern.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80ARC023CA005",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R35GM142741",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R35 GM142741",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Luminescent Measurements",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Automation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lab-On-A-Chip Devices"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/d4lc01090f"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11969330"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-07-08",
+  "dateOfCreation": "2025-04-04",
+  "firstIndexDate": "2025-04-07",
+  "fullTextReceivedDate": "2025-04-07",
+  "dateOfRevision": "2025-07-08",
+  "electronicPublicationDate": "2025-07-08",
+  "firstPublicationDate": "2025-07-08"
+}

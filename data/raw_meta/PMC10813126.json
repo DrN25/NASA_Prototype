@@ -1,0 +1,164 @@
+{
+  "id": "38247888",
+  "source": "MED",
+  "pmid": "38247888",
+  "pmcid": "PMC10813126",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10813126"
+    ]
+  },
+  "doi": "10.3390/bioengineering11010011",
+  "title": "Metabolomic Profiling of the Secretome from Human Neural Stem Cells Flown into Space.",
+  "authorString": "Biancotti JC, Espinosa-Jeffrey A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Biancotti JC",
+        "firstName": "Juan Carlos",
+        "lastName": "Biancotti",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery/Pediatric Surgery, School of Medicine, Johns Hopkins University, Baltimore, MD 21205, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, IDDRC, Semel Institute, University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "11",
+    "journalIssueId": 3700653,
+    "dateOfPublication": "2023 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-12-01",
+    "journal": {
+      "title": "Bioengineering (Basel, Switzerland)",
+      "medlineAbbreviation": "Bioengineering (Basel)",
+      "issn": "2306-5354",
+      "essn": "2306-5354",
+      "isoabbreviation": "Bioengineering (Basel)",
+      "nlmid": "101676056"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "11",
+  "abstractText": "The change in gravitational force has a significant effect on biological tissues and the entire organism. As with any alteration in the environment, microgravity (µG) produces modifications in the system inducing adaptation to the new condition. In this study, we analyzed the effect of µG on neural stem cells (NSCs) following a space flight to the International Space Station (ISS). After 3 days in space, analysis of the metabolome in culture medium revealed increased glycolysis with augmented pyruvate and glycerate levels, and activated catabolism of branched-chain amino acids (BCAA) and glutamine. NSCs flown into space (SPC-NSCs) also showed increased synthesis of NADH and formation of polyamine spermidine when compared to ground controls (GC-NSCs). Overall, the space environment appears to increase energy demands in response to the µG setting.",
+  "affiliation": "Department of Surgery/Pediatric Surgery, School of Medicine, Johns Hopkins University, Baltimore, MD 21205, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U54HD087101-05",
+        "agency": "NIH/NICHD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 HD087101",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Cell metabolism",
+      "Microgravity",
+      "Neural stem cells",
+      "Metabolomics",
+      "Spaceflight",
+      "Secretome"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/bioengineering11010011"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10813126"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10813126?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "rrid"
+    ]
+  },
+  "dateOfCreation": "2024-01-22",
+  "firstIndexDate": "2024-01-22",
+  "fullTextReceivedDate": "2024-01-29",
+  "dateOfRevision": "2024-10-23",
+  "electronicPublicationDate": "2023-12-22",
+  "firstPublicationDate": "2023-12-22"
+}

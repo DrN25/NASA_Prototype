@@ -1,0 +1,342 @@
+{
+  "id": "22874845",
+  "source": "MED",
+  "pmid": "22874845",
+  "pmcid": "PMC3508904",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3508904"
+    ]
+  },
+  "doi": "10.4161/chan.20756",
+  "title": "The dynamics of protein-protein interactions between domains of MscL at the cytoplasmic-lipid interface.",
+  "authorString": "Iscla I, Wray R, Blount P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Iscla I",
+        "firstName": "Irene",
+        "lastName": "Iscla",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8936-430X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, UT Southwestern Medical Center at Dallas, Dallas, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wray R",
+        "firstName": "Robin",
+        "lastName": "Wray",
+        "initials": "R"
+      },
+      {
+        "fullName": "Blount P",
+        "firstName": "Paul",
+        "lastName": "Blount",
+        "initials": "P"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8936-430X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "6",
+    "journalIssueId": 1997277,
+    "dateOfPublication": "2012 Jul-Aug",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-07-01",
+    "journal": {
+      "title": "Channels (Austin, Tex.)",
+      "medlineAbbreviation": "Channels (Austin)",
+      "issn": "1933-6950",
+      "essn": "1933-6969",
+      "isoabbreviation": "Channels (Austin)",
+      "nlmid": "101321614"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "255-261",
+  "abstractText": "The bacterial mechanosensitive channel of large conductance, MscL, is one of the best characterized mechanosensitive channels serving as a paradigm for how proteins can sense and transduce mechanical forces. The physiological role of MscL is that of an emergency release valve that opens a large pore upon a sudden drop in the osmolarity of the environment. A crystal structure of a closed state of MscL shows it as a homopentamer, with each subunit consisting of two transmembrane domains (TM). There is consensus that the TM helices move in an iris like manner tilting in the plane of the membrane while gating. An N-terminal amphipathic helix that lies along the cytoplasmic membrane (S1), and the portion of TM2 near the cytoplasmic interface (TM2(ci)), are relatively close in the crystal structure, yet predicted to be dynamic upon gating. Here we determine how these two regions interact in the channel complex, and study how these interactions change as the channel opens. We have screened 143 double-cysteine mutants of E. coli MscL for their efficiency in disulfide bridging and generated a map of protein-protein interactions between these two regions. Interesting candidates have been further studied by patch clamp and show differences in channel activity under different redox potentials; the results suggest a model for the dynamics of these two domains during MscL gating.",
+  "affiliation": "Department of Physiology, UT Southwestern Medical Center at Dallas, Dallas, TX, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R03 AI080807",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM61028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AI080807",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disulfides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Escherichia coli Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Crystallography, X-Ray"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Patch-Clamp Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mutagenesis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Structure, Secondary"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Structure, Tertiary"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidation-Reduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Molecular"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Electrophysiological Phenomena"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Interaction Maps"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "MscL protein, E coli",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Disulfides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Escherichia coli Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.tandfonline.com/doi/pdf/10.4161/chan.20756?needAccess=true"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.4161/chan.20756"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3508904"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3508904?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.4161/chan.20756"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-04-23",
+  "dateOfCreation": "2012-08-10",
+  "firstIndexDate": "2012-08-11",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2012-07-01",
+  "firstPublicationDate": "2012-07-01"
+}

@@ -1,0 +1,329 @@
+{
+  "id": "38092777",
+  "source": "MED",
+  "pmid": "38092777",
+  "pmcid": "PMC10719374",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10719374"
+    ]
+  },
+  "doi": "10.1038/s41526-023-00337-5",
+  "title": "Explainable machine learning identifies multi-omics signatures of muscle response to spaceflight in mice.",
+  "authorString": "Li K, Desai R, Scott RT, Steele JR, Machado M, Demharter S, Hoarfrost A, Braun JL, Fajardo VA, Sanders LM, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Li K",
+        "firstName": "Kevin",
+        "lastName": "Li",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0005-4990-0071"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "NASA Space Life Sciences Training Program, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Desai R",
+        "firstName": "Riya",
+        "lastName": "Desai",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Letters and Science, University of California at Davis, Davis, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0654-5661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steele JR",
+        "firstName": "Joel Ricky",
+        "lastName": "Steele",
+        "initials": "JR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3070-9761"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Monash Proteomics and Metabolomics Platform, Monash Biomedicine Discovery Institute, Monash University, Clayton, VIC, 3800, Australia."
+            },
+            {
+              "affiliation": "Blue Marble Space, Seattle, WA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Machado M",
+        "firstName": "Meera",
+        "lastName": "Machado",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Abzu ApS, Copenhagen, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Demharter S",
+        "firstName": "Samuel",
+        "lastName": "Demharter",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7352-3994"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Abzu ApS, Copenhagen, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoarfrost A",
+        "firstName": "Adrienne",
+        "lastName": "Hoarfrost",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1006-9661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Marine Sciences, University of Georgia, Athens, GA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Braun JL",
+        "firstName": "Jessica L",
+        "lastName": "Braun",
+        "initials": "JL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9196-0757"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Centre for Bone and Muscle Health, Brock University, St. Catharines, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fajardo VA",
+        "firstName": "Val A",
+        "lastName": "Fajardo",
+        "initials": "VA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4500-3347"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Centre for Bone and Muscle Health, Brock University, St. Catharines, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sanders LM",
+        "firstName": "Lauren M",
+        "lastName": "Sanders",
+        "initials": "LM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. lauren.m.sanders@nasa.gov."
+            },
+            {
+              "affiliation": "Blue Marble Space, Seattle, WA, USA. lauren.m.sanders@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. sylvain.v.costes@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7352-3994"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3070-9761"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9196-0757"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0654-5661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1006-9661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4500-3347"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0005-4990-0071"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 3672527,
+    "dateOfPublication": "2023 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-12-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "90",
+  "abstractText": "The adverse effects of microgravity exposure on mammalian physiology during spaceflight necessitate a deep understanding of the underlying mechanisms to develop effective countermeasures. One such concern is muscle atrophy, which is partly attributed to the dysregulation of calcium levels due to abnormalities in SERCA pump functioning. To identify potential biomarkers for this condition, multi-omics data and physiological data available on the NASA Open Science Data Repository (osdr.nasa.gov) were used, and machine learning methods were employed. Specifically, we used multi-omics (transcriptomic, proteomic, and DNA methylation) data and calcium reuptake data collected from C57BL/6 J mouse soleus and tibialis anterior tissues during several 30+ day-long missions on the international space station. The QLattice symbolic regression algorithm was introduced to generate highly explainable models that predict either experimental conditions or calcium reuptake levels based on multi-omics features. The list of candidate models established by QLattice was used to identify key features contributing to the predictive capability of these models, with Acyp1 and Rps7 proteins found to be the most predictive biomarkers related to the resilience of the tibialis anterior muscle in space. These findings could serve as targets for future interventions aiming to reduce the extent of muscle atrophy during space travel.",
+  "affiliation": "KBR, Moffett Field, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-023-00337-5"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10719374"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10719374?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-12-13",
+  "firstIndexDate": "2023-12-22",
+  "fullTextReceivedDate": "2023-12-16",
+  "dateOfRevision": "2023-12-16",
+  "electronicPublicationDate": "2023-12-13",
+  "firstPublicationDate": "2023-12-13"
+}

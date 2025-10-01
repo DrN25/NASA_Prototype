@@ -1,0 +1,330 @@
+{
+  "id": "30753230",
+  "source": "MED",
+  "pmid": "30753230",
+  "pmcid": "PMC6372189",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6372189"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0211897",
+  "title": "A combined computational strategy of sequence and structural analysis predicts the existence of a functional eicosanoid pathway in Drosophila melanogaster.",
+  "authorString": "Scarpati M, Qi Y, Govind S, Govind S, Singh S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Scarpati M",
+        "firstName": "Michael",
+        "lastName": "Scarpati",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Brooklyn College of the City University of New York, Brooklyn, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biology, Graduate Center of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Qi Y",
+        "firstName": "Yan",
+        "lastName": "Qi",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Brooklyn College of the City University of New York, Brooklyn, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biology, Graduate Center of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5273-9101"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PhD program in Biology, Graduate Center of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biochemistry, Graduate Center of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "The City College of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PhD program in Biology, Graduate Center of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biochemistry, Graduate Center of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "The City College of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh S",
+        "firstName": "Shaneen",
+        "lastName": "Singh",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4003-5756"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Brooklyn College of the City University of New York, Brooklyn, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biology, Graduate Center of the City University of New York, New York, New York, United States of America."
+            },
+            {
+              "affiliation": "PhD program in Biochemistry, Graduate Center of the City University of New York, New York, New York, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4003-5756"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5273-9101"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "14",
+    "journalIssueId": 2776759,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "e0211897",
+  "abstractText": "This study reports on a putative eicosanoid biosynthesis pathway in Drosophila melanogaster and challenges the currently held view that mechanistic routes to synthesize eicosanoid or eicosanoid-like biolipids do not exist in insects, since to date, putative fly homologs of most mammalian enzymes have not been identified. Here we use systematic and comprehensive bioinformatics approaches to identify most of the mammalian eicosanoid synthesis enzymes. Sensitive sequence analysis techniques identified candidate Drosophila enzymes that share low global sequence identities with their human counterparts. Twenty Drosophila candidates were selected based upon (a) sequence identity with human enzymes of the cyclooxygenase and lipoxygenase branches, (b) similar domain architecture and structural conservation of the catalytic domain, and (c) presence of potentially equivalent functional residues. Evaluation of full-length structural models for these 20 top-scoring Drosophila candidates revealed a surprising degree of conservation in their overall folds and potential analogs for functional residues in all 20 enzymes. Although we were unable to identify any suitable candidate for lipoxygenase enzymes, we report structural homology models of three fly cyclooxygenases. Our findings predict that the D. melanogaster genome likely codes for one or more pathways for eicosanoid or eicosanoid-like biolipid synthesis. Our study suggests that classical and/or novel eicosanoids mediators must regulate biological functions in insects-predictions that can be tested with the power of Drosophila genetics. Such experimental analysis of eicosanoid biology in a simple model organism will have high relevance to human development and health.",
+  "affiliation": "Brooklyn College of the City University of New York, Brooklyn, New York, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Eicosanoids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prostaglandin-Endoperoxide Synthases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Genome, Insect"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Drosophila Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Eicosanoids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Prostaglandin-Endoperoxide Synthases",
+        "registryNumber": "EC 1.14.99.1"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0211897&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0211897"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6372189"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6372189?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pfam",
+      "interpro",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2019-11-05",
+  "dateOfCreation": "2019-02-13",
+  "firstIndexDate": "2019-02-14",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2020-03-09",
+  "electronicPublicationDate": "2019-02-12",
+  "firstPublicationDate": "2019-02-12"
+}

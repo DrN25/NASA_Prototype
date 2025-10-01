@@ -1,0 +1,345 @@
+{
+  "id": "38261932",
+  "source": "MED",
+  "pmid": "38261932",
+  "pmcid": "PMC10797188",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10797188"
+    ]
+  },
+  "doi": "10.1016/j.isci.2023.108759",
+  "title": "<i>Drosophila</i> parasitoids go to space: Unexpected effects of spaceflight on hosts and their parasitoids.",
+  "authorString": "Chou J, Ramroop JR, Saravia-Butler AM, Wey B, Lera MP, Torres ML, Heavner ME, Iyer J, Mhatre SD, Bhattacharya S, Govind S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chou J",
+        "firstName": "Jennifer",
+        "lastName": "Chou",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramroop JR",
+        "firstName": "Johnny R",
+        "lastName": "Ramroop",
+        "initials": "JR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler AM",
+        "firstName": "Amanda M",
+        "lastName": "Saravia-Butler",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7505-2743"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wey B",
+        "firstName": "Brian",
+        "lastName": "Wey",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lera MP",
+        "firstName": "Matthew P",
+        "lastName": "Lera",
+        "initials": "MP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torres ML",
+        "firstName": "Medaya L",
+        "lastName": "Torres",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Bionetics, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Heavner ME",
+        "firstName": "Mary Ellen",
+        "lastName": "Heavner",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iyer J",
+        "firstName": "Janani",
+        "lastName": "Iyer",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mhatre SD",
+        "firstName": "Siddhita D",
+        "lastName": "Mhatre",
+        "initials": "SD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya S",
+        "firstName": "Sharmila",
+        "lastName": "Bhattacharya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, 365 Fifth Avenue, New York, NY 10016, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7505-2743"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "27",
+    "journalIssueId": 3683311,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "issn": "2589-0042",
+      "essn": "2589-0042",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "108759",
+  "abstractText": "While fruit flies (<i>Drosophila melanogaster</i>) and humans exhibit immune system dysfunction in space, studies examining their immune systems' interactions with natural parasites in space are lacking. <i>Drosophila</i> parasitoid wasps modify blood cell function to suppress host immunity. In this study, naive and parasitized ground and space flies from a tumor-free control and a blood tumor-bearing mutant strain were examined. Inflammation-related genes were activated in space in both fly strains. Whereas control flies did not develop tumors, tumor burden increased in the space-returned tumor-bearing mutants. Surprisingly, control flies were more sensitive to spaceflight than mutant flies; many of their essential genes were downregulated. Parasitoids appeared more resilient than fly hosts, and spaceflight did not significantly impact wasp survival or the expression of their virulence genes. Previously undocumented mutant wasps with novel wing color and wing shape were isolated post-flight and will be invaluable for host-parasite studies on Earth.",
+  "affiliation": "Biology Department, The City College of New York, 160 Convent Avenue, New York, NY 10031, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2022235",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F31 GM111052",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "63816-00 51",
+        "agency": "Professional Staff Congress and City University of New York",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB42G",
+        "agency": "NASA Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "66619-00 54",
+        "agency": "Professional Staff Congress and City University of New York",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1121817",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1F31GM111052-01A1",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Entomology",
+      "Biological sciences",
+      "Parasitology"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2023.108759"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10797188"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10797188?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-01-23",
+  "firstIndexDate": "2024-01-24",
+  "fullTextReceivedDate": "2024-01-22",
+  "dateOfRevision": "2024-02-10",
+  "electronicPublicationDate": "2023-12-16",
+  "firstPublicationDate": "2023-12-16"
+}

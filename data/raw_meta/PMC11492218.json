@@ -1,0 +1,361 @@
+{
+  "id": "39418011",
+  "source": "MED",
+  "pmid": "39418011",
+  "pmcid": "PMC11492218",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11492218"
+    ]
+  },
+  "doi": "10.1177/19160216241288811",
+  "title": "The Effect of Different Concentrations of Epinephrine in Otoendoscopic Surgery on Surgical Field Clarity: A Double-Blind, Randomized Study.",
+  "authorString": "Shu W, Jin T, Shi J, Li J, Wang Z.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Shu W",
+        "firstName": "Wenying",
+        "lastName": "Shu",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology Head and Neck Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Ear Institute, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Shanghai Key Laboratory of Translational Medicine on Ear and Nose diseases, Shanghai, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jin T",
+        "firstName": "Tingting",
+        "lastName": "Jin",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology Head and Neck Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Ear Institute, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Shanghai Key Laboratory of Translational Medicine on Ear and Nose diseases, Shanghai, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shi J",
+        "firstName": "Jinya",
+        "lastName": "Shi",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology Head and Neck Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Ear Institute, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Department of Anesthesiology, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li J",
+        "firstName": "Jingjie",
+        "lastName": "Li",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anesthesiology, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang Z",
+        "firstName": "Zhaoyan",
+        "lastName": "Wang",
+        "initials": "Z",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0977-0920"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology Head and Neck Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Ear Institute, Shanghai Jiao Tong University School of Medicine, Shanghai, China."
+            },
+            {
+              "affiliation": "Shanghai Key Laboratory of Translational Medicine on Ear and Nose diseases, Shanghai, China."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0977-0920"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "53",
+    "journalIssueId": 3787900,
+    "dateOfPublication": "2024 Jan-Dec",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Journal of otolaryngology - head & neck surgery = Le Journal d'oto-rhino-laryngologie et de chirurgie cervico-faciale",
+      "medlineAbbreviation": "J Otolaryngol Head Neck Surg",
+      "issn": "1916-0208",
+      "essn": "1916-0216",
+      "isoabbreviation": "J Otolaryngol Head Neck Surg",
+      "nlmid": "101479544"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "19160216241288811",
+  "abstractText": "<h4>Importance</h4>At present, there is no consensus on the concentration of epinephrine/physiological saline for subcutaneous injection into external auditory canal (EAC) under general anesthesia in otoendoscopic surgery. A randomized controlled trial (RCT) research is needed to provide reference, as this concentration can provide satisfactory surgical field clarity while maintaining patients' hemodynamic stability.<h4>Objective</h4>Comparison of the effect of subcutaneous injection of different concentrations of epinephrine/physiological saline into EAC under general anesthesia in otoendoscopic surgery on surgical field clarity and hemodynamics.<h4>Design</h4>This double-blind, RCT study was about the effect of topical epinephrine injection in otoendoscopic surgery.<h4>Setting</h4>This study was conducted at a single institution.<h4>Participants</h4>This study included 168 patients conformed to the inclusion criteria.<h4>Intervention</h4>Patients were randomized to receive different concentrations of epinephrine/physiological saline injection (1:5000, 1:10,000, 1:20,000, or 1:40,000) into the junction of bone and cartilage at posterior wall of EAC during surgery.<h4>Main outcome measures</h4>Surgical field clarity was assessed with surgical field clarity grading scale and tympanic membrane flap flipping time. Hemodynamic changes were monitored by clinical parameters of blood pressure, heart rate, and ST segment of ECG.<h4>Results</h4>There were no statistically-significant differences in surgical field clarity grade (<i>P</i> = .577) and tympanic membrane flap flipping time (<i>P</i> = .490) among 4 concentration groups. Epinephrine injection did cause an increase in hemodynamic parameters when compared with baseline (<i>P</i> < .05). Compared with the relatively-lower concentration groups (1:20,000 and 1:40,000), the relatively-higher concentration groups (1:5000 and 1:10,000) had more significant and long-lasting effect until 30 minutes after injection.<h4>Conclusions and relevance</h4>Four concentration groups of topical epinephrine injection in otoendoscopic surgery have the same effect on surgical field clarity. For the stability of patients' hemodynamics, we would prefer to recommend the use of concentrations with minimal impact on hemodynamics, ranging from 1:20,000 to 1:40,000.<h4>Trial registration</h4>Clinical Trial Registry-China: ChiCTRI1800016647.",
+  "affiliation": "Department of Otolaryngology Head and Neck Surgery, Shanghai Ninth People's Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Randomized Controlled Trial",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "Grant No. SHDC12020105 to Zhaoyan Wang",
+        "agency": "Shanghai Shen Kang Hospital Development Center",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ear Canal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "SU",
+              "qualifierName": "surgery",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Epinephrine",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasoconstrictor Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endoscopy"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anesthesia, General",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Injections, Subcutaneous"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Double-Blind Method"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Drug"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hemodynamics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Young Adult"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Epinephrine",
+      "Hemodynamics",
+      "Surgery",
+      "Otoendoscopic",
+      "Surgical Field Clarity"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Vasoconstrictor Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Epinephrine",
+        "registryNumber": "YKH834O4BH"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1177/19160216241288811"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1177/19160216241288811"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11492218"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11492218?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-10-17",
+  "dateOfCreation": "2024-10-17",
+  "firstIndexDate": "2024-10-18",
+  "fullTextReceivedDate": "2024-10-31",
+  "dateOfRevision": "2024-11-13",
+  "firstPublicationDate": "2024-01-01"
+}

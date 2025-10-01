@@ -1,0 +1,225 @@
+{
+  "id": "34993644",
+  "source": "MED",
+  "pmid": "34993644",
+  "pmcid": "PMC8739323",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8739323"
+    ]
+  },
+  "doi": "10.1007/s00792-021-01253-w",
+  "title": "The smallest space miners: principles of space biomining.",
+  "authorString": "Santomartino R, Zea L, Cockell CS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Santomartino R",
+        "firstName": "Rosa",
+        "lastName": "Santomartino",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, EH9 3FD, UK. rosa.santomartino@ed.ac.uk."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zea L",
+        "firstName": "Luis",
+        "lastName": "Zea",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, University of Colorado Boulder, Boulder, CO, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cockell CS",
+        "firstName": "Charles S",
+        "lastName": "Cockell",
+        "initials": "CS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, EH9 3FD, UK."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "26",
+    "journalIssueId": 3290244,
+    "dateOfPublication": "2022 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-01-01",
+    "journal": {
+      "title": "Extremophiles : life under extreme conditions",
+      "medlineAbbreviation": "Extremophiles",
+      "isoabbreviation": "Extremophiles",
+      "nlmid": "9706854",
+      "essn": "1433-4909",
+      "issn": "1431-0651"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "7",
+  "abstractText": "As we aim to expand human presence in space, we need to find viable approaches to achieve independence from terrestrial resources. Space biomining of the Moon, Mars and asteroids has been indicated as one of the promising approaches to achieve in-situ resource utilization by the main space agencies. Structural and expensive metals, essential mineral nutrients, water, oxygen and volatiles could be potentially extracted from extraterrestrial regolith and rocks using microbial-based biotechnologies. The use of bioleaching microorganisms could also be applied to space bioremediation, recycling of waste and to reinforce regenerative life support systems. However, the science around space biomining is still young. Relevant differences between terrestrial and extraterrestrial conditions exist, including the rock types and ores available for mining, and a direct application of established terrestrial biomining techniques may not be a possibility. It is, therefore, necessary to invest in terrestrial and space-based research of specific methods for space applications to learn the effects of space conditions on biomining and bioremediation, expand our knowledge on organotrophic and community-based bioleaching mechanisms, as well as on anaerobic biomining, and investigate the use of synthetic biology to overcome limitations posed by the space environments.",
+  "affiliation": "UK Centre for Astrobiology, School of Physics and Astronomy, University of Edinburgh, Edinburgh, EH9 3FD, UK. rosa.santomartino@ed.ac.uk.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K1486",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R000875/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1486",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/R000875/1",
+        "agency": "UK Research and Innovation",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Colorado Boulder’s Research Innovation Office (RIO) Seed Grant funding",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1",
+        "agency": "Science and Technology Facilities Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "ST/V000586/1.",
+        "agency": "UK Research and Innovation",
+        "orderIn": 0
+      },
+      {
+        "agency": "BioServe Space Technologies",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Biotechnology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mining"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biodegradation, Environmental"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bioremediation",
+      "Blss",
+      "Space Microbiology",
+      "Isru",
+      "Space Bioleaching",
+      "Space Biomining",
+      "Space Sustainability"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00792-021-01253-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8739323"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8739323?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 17,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-01-10",
+  "dateOfCreation": "2022-01-07",
+  "firstIndexDate": "2022-01-08",
+  "fullTextReceivedDate": "2022-01-22",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2022-01-06",
+  "firstPublicationDate": "2022-01-06"
+}

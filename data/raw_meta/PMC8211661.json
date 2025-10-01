@@ -1,0 +1,288 @@
+{
+  "id": "34140518",
+  "source": "MED",
+  "pmid": "34140518",
+  "pmcid": "PMC8211661",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8211661"
+    ]
+  },
+  "doi": "10.1038/s41526-021-00151-x",
+  "title": "Evaluating the lettuce metatranscriptome with MinION sequencing for future spaceflight food production applications.",
+  "authorString": "Haveman NJ, Khodadad CLM, Dixit AR, Louyakis AS, Massa GD, Venkateswaran K, Foster JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Haveman NJ",
+        "firstName": "Natasha J",
+        "lastName": "Haveman",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7083-5925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Space Life Science Lab, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khodadad CLM",
+        "firstName": "Christina L M",
+        "lastName": "Khodadad",
+        "initials": "CLM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0435-2292"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Amentum Services, Inc., LASSO, Kennedy Space Center, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dixit AR",
+        "firstName": "Anirudha R",
+        "lastName": "Dixit",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Amentum Services, Inc., LASSO, Kennedy Space Center, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Louyakis AS",
+        "firstName": "Artemis S",
+        "lastName": "Louyakis",
+        "initials": "AS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4893-258X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Cell Biology, University of Connecticut, Storrs, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Massa GD",
+        "firstName": "Gioia D",
+        "lastName": "Massa",
+        "initials": "GD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0694-3208"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Crop Production Team, Kennedy Space Center, Merritt Island, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foster JS",
+        "firstName": "Jamie S",
+        "lastName": "Foster",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8603-4006"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Space Life Science Lab, Merritt Island, FL, USA. jfoster@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7083-5925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8603-4006"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0694-3208"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0435-2292"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4893-258X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3179184,
+    "dateOfPublication": "2021 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-06-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "22",
+  "abstractText": "Healthy plants are vital for successful, long-duration missions in space, as they provide the crew with life support, food production, and psychological benefits. The microorganisms that associate with plant tissues play a critical role in improving plant health and production. To that end, we developed a methodology to investigate the transcriptional activities of the microbiome of red romaine lettuce, a key salad crop that was grown under International Space Station (ISS)-like conditions. Microbial transcripts enriched from host-microbe total RNA were sequenced using the Oxford Nanopore MinION sequencing platform. Results show that this enrichment approach was highly reproducible and could be an effective approach for the on-site detection of microbial transcriptional activity. Our results demonstrate the feasibility of using metatranscriptomics of enriched microbial RNA as a potential method for on-site monitoring of the transcriptional activity of crop microbiomes, thereby helping to facilitate and maintain plant health for on-orbit space food production.",
+  "affiliation": "Department of Microbiology and Cell Science, University of Florida, Space Life Science Lab, Merritt Island, FL, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0520",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0520",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0520",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-021-00151-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8211661"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8211661?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gca"
+    ]
+  },
+  "dateOfCreation": "2021-06-18",
+  "firstIndexDate": "2021-06-19",
+  "fullTextReceivedDate": "2021-07-03",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2021-06-17",
+  "firstPublicationDate": "2021-06-17"
+}

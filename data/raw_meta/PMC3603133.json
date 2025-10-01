@@ -1,0 +1,417 @@
+{
+  "id": "23511048",
+  "source": "MED",
+  "pmid": "23511048",
+  "pmcid": "PMC3603133",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3603133"
+    ]
+  },
+  "doi": "10.1038/srep01494",
+  "title": "Effects of gravitational mechanical unloading in endothelial cells: association between caveolins, inflammation and adhesion molecules.",
+  "authorString": "Grenon SM, Jeanne M, Aguado-Zuniga J, Conte MS, Hughes-Fulford M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Grenon SM",
+        "firstName": "S Marlene",
+        "lastName": "Grenon",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Surgery, University of California, San Francisco, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jeanne M",
+        "firstName": "Marion",
+        "lastName": "Jeanne",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7334-3061"
+        }
+      },
+      {
+        "fullName": "Aguado-Zuniga J",
+        "firstName": "Jesus",
+        "lastName": "Aguado-Zuniga",
+        "initials": "J"
+      },
+      {
+        "fullName": "Conte MS",
+        "firstName": "Michael S",
+        "lastName": "Conte",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9119-192X"
+        }
+      },
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7334-3061"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9119-192X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "journalInfo": {
+    "volume": "3",
+    "journalIssueId": 1997220,
+    "dateOfPublication": "2013 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "1494",
+  "abstractText": "Mechanical forces including gravity affect endothelial cell (ECs) function, and have been implicated in vascular disease as well as physiologic changes associated with low gravity environments. The goal of this study was to investigate the impact of gravitational mechanical unloading on ECs phenotype as determined by patterns of gene expression. Human umbilical vascular endothelial cells were exposed to 1-gravity environment or mechanical unloading (MU) for 24 hours, with or without periods of mechanical loading (ML). MU led to a significant decrease in gene expression of several adhesion molecules and pro-inflammatory cytokines. On the contrary, eNOS, Caveolin-1 and -2 expression were significantly increased with MU. There was a decrease in the length and width of the cells with MU. Addition of ML during the MU period was sufficient to reverse the changes triggered by MU. Our results suggest that gravitational loading could dramatically affect vascular endothelial cell function.",
+  "affiliation": "Department of Surgery, University of California, San Francisco, San Francisco, California, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "KL2RR024130",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "KL2 RR024130",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH2 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH3 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH2AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aorta",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytoskeleton",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Inflammation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nitrites",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "NG-Nitroarginine Methyl Ester",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Adhesion Molecules",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caveolins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fluorescent Antibody Technique"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Stress, Mechanical"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gravitation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Biological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nitric Oxide Synthase Type III",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Human Umbilical Vein Endothelial Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EN",
+              "qualifierName": "enzymology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomechanical Phenomena"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Nitrites",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cell Adhesion Molecules",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caveolins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Nitric Oxide Synthase Type III",
+        "registryNumber": "EC 1.14.13.39"
+      },
+      {
+        "name": "NG-Nitroarginine Methyl Ester",
+        "registryNumber": "V55S2QJN2X"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/3cj9w3c0"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/srep01494"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3603133"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3603133?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 38,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-04-28",
+  "dateOfCreation": "2013-03-21",
+  "firstIndexDate": "2013-03-21",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-21",
+  "firstPublicationDate": "2013-01-01"
+}

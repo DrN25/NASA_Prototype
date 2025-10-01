@@ -1,0 +1,396 @@
+{
+  "id": "40136666",
+  "source": "MED",
+  "pmid": "40136666",
+  "pmcid": "PMC11941215",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11941215"
+    ]
+  },
+  "doi": "10.3390/cells14060417",
+  "title": "Effects of Space Flight on Inflammasome Activation in the Brain of Mice.",
+  "authorString": "Roy U, Hadad R, Rodriguez AA, Saju A, Roy D, Gil M, Keane RW, Scott RT, Mao XW, de Rivero Vaccari JP.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Roy U",
+        "firstName": "Upal",
+        "lastName": "Roy",
+        "initials": "U",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0325-567X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Biomedical Science, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hadad R",
+        "firstName": "Roey",
+        "lastName": "Hadad",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0001-1900-4496"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cellular Physiology and Molecular Biophysics, University of Miami Miller School of Medicine, Miami, FL 33136, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rodriguez AA",
+        "firstName": "Angel A",
+        "lastName": "Rodriguez",
+        "initials": "AA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Biomedical Science, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saju A",
+        "firstName": "Alen",
+        "lastName": "Saju",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Biomedical Science, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Roy D",
+        "firstName": "Deepa",
+        "lastName": "Roy",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Biomedical Science, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gil M",
+        "firstName": "Mario",
+        "lastName": "Gil",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychological Science and School of Medicine Institute of Neuroscience, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keane RW",
+        "firstName": "Robert W",
+        "lastName": "Keane",
+        "initials": "RW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4068-9511"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cellular Physiology and Molecular Biophysics, University of Miami Miller School of Medicine, Miami, FL 33136, USA."
+            },
+            {
+              "affiliation": "Department of Neurological Surgery and the Miami Project to Cure Paralysis, University of Miami Miller School of Medicine, Miami, FL 33136, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0654-5661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao W",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University, Loma Linda, CA 92354, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "de Rivero Vaccari JP",
+        "firstName": "Juan Pablo",
+        "lastName": "de Rivero Vaccari",
+        "initials": "JP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5460-8834"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cellular Physiology and Molecular Biophysics, University of Miami Miller School of Medicine, Miami, FL 33136, USA."
+            },
+            {
+              "affiliation": "Department of Neurological Surgery and the Miami Project to Cure Paralysis, University of Miami Miller School of Medicine, Miami, FL 33136, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0325-567X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5460-8834"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0654-5661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4068-9511"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0001-1900-4496"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "14",
+    "journalIssueId": 3919010,
+    "dateOfPublication": "2025 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-03-01",
+    "journal": {
+      "title": "Cells",
+      "medlineAbbreviation": "Cells",
+      "isoabbreviation": "Cells",
+      "nlmid": "101600052",
+      "essn": "2073-4409",
+      "issn": "2073-4409"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "417",
+  "abstractText": "Space flight exposes astronauts to stressors that alter the immune response, rendering them vulnerable to infections and diseases. In this study, we aimed to determine the levels of inflammasome activation in the brains of mice that were housed in the International Space Station (ISS) for 37 days. C57BL/6 mice were launched to the ISS as part of NASA's Rodent Research 1 Mission on SpaceX-4 CRS-4 Dragon cargo spacecraft from 21 September 2014 to 25 October 2014. Dissected mouse brains from that mission were analyzed by immunoblotting of inflammasome signaling proteins and Electrochemiluminescence Immunoassay (ECLIA) for inflammatory cytokine levels. Our data indicate decreased inflammasome activation in the brains of mice that were housed in the ISS for 37 days when compared to the brains of mice that were maintained on the ground, and in mice corresponding to the baseline group that were sacrificed at the time of launching of SpaceX-4. Moreover, we did not detect any significant changes in the expression levels of the pro-inflammatory cytokines TNF-α, IL-2, IFN-γ, IL-5, IL-6, IL-12p70 and IL-10 between the ground control and the flight groups. Together, these studies suggest that spaceflight results in a decrease in the levels of innate immune signaling molecules that govern inflammasome signaling in the brain of mice.",
+  "affiliation": "Department of Health and Biomedical Science, University of Texas Rio Grande Valley, Brownsville, TX 78539, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 AG059305",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "no number",
+        "agency": "MUREP",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Inflammasomes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Inflammation",
+      "innate immunity",
+      "Inflammasome",
+      "International Space Station",
+      "Rr-1"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Inflammasomes",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/cells14060417"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11941215"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11941215?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-03-26",
+  "dateOfCreation": "2025-03-26",
+  "firstIndexDate": "2025-03-26",
+  "fullTextReceivedDate": "2025-03-31",
+  "dateOfRevision": "2025-07-21",
+  "electronicPublicationDate": "2025-03-12",
+  "firstPublicationDate": "2025-03-12"
+}

@@ -1,0 +1,460 @@
+{
+  "id": "24990938",
+  "source": "MED",
+  "pmid": "24990938",
+  "pmcid": "PMC4161659",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4161659"
+    ]
+  },
+  "doi": "10.1530/joe-14-0224",
+  "title": "Morbid obesity attenuates the skeletal abnormalities associated with leptin deficiency in mice.",
+  "authorString": "Turner RT, Philbrick KA, Wong CP, Olson DA, Branscum AJ, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "Kenneth A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA urszula.iwaniec@oregonstate.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "223",
+    "journalIssueId": 2200449,
+    "dateOfPublication": "2014 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-10-01",
+    "journal": {
+      "title": "The Journal of endocrinology",
+      "medlineAbbreviation": "J Endocrinol",
+      "issn": "0022-0795",
+      "essn": "1479-6805",
+      "isoabbreviation": "J Endocrinol",
+      "nlmid": "0375363"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "M1-15",
+  "abstractText": "Leptin-deficient ob/ob mice are morbidly obese and exhibit low total bone mass and mild osteopetrosis. In order to disassociate the skeletal effects of leptin deficiency from those associated with morbid obesity, we evaluated bone mass, architecture, gene expression, and indices of bone turnover in WT mice, ob/ob mice allowed to feed ad libitum (ob/ob), and ob/ob mice pair-fed equivalent to WT mice (pair-fed ob/ob). Mice were maintained at 32 °C (thermoneutral) from 6 to 18 weeks of age to minimize differences in resting energy expenditure. ob/ob mice were heavier, had more abdominal white adipose tissue (WAT), and were hyperglycemic compared with WT mice. Femur length, bone mineral content (BMC) and bone mineral density, and midshaft femur cortical thickness were lower in ob/ob mice than in WT mice. Cancellous bone volume (BV) fraction was higher but indices of bone formation and resorption were lower in ob/ob mice compared with WT mice; reduced bone resorption in ob/ob mice resulted in pathological retention of calcified cartilage. Pair-fed ob/ob mice were lighter and had lower WAT, uterine weight, and serum glucose than ob/ob mice. Similarly, femoral length, BMC, and cortical thickness were lower in pair-fed ob/ob mice compared with ob/ob mice, as were indices of cancellous bone formation and resorption. In contrast, bone marrow adiposity, calcified cartilage, and cancellous BV fraction were higher at one or more cancellous sites in pair-fed ob/ob mice compared with ob/ob mice. These findings indicate that the skeletal abnormalities caused by leptin deficiency are markedly attenuated in morbidly obese ob/ob mice.",
+  "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA Skeletal Biology LaboratorySchool of Biological and Population Health SciencesCenter for Healthy Aging ResearchBiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AB",
+              "qualifierName": "abnormalities",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tibia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AB",
+              "qualifierName": "abnormalities",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Obese"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity, Morbid",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Collagen Type I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DF",
+              "qualifierName": "deficiency",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Glucose",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Peptides",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteocalcin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oligonucleotide Array Sequence Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Analysis of Variance"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reverse Transcriptase Polymerase Chain Reaction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Eating",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adipose Tissue, White",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Obesity",
+      "Histomorphometry",
+      "Microcomputed Tomography",
+      "Dual-energy Absorptiometry"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "collagen type I trimeric cross-linked peptide",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Blood Glucose",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Peptides",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Osteocalcin",
+        "registryNumber": "104982-03-8"
+      },
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Collagen Type I",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/JOE-14-0224"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4161659"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4161659?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/joe-14-0224"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 32,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS611414",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-11-21",
+  "dateOfCreation": "2014-07-04",
+  "firstIndexDate": "2014-07-04",
+  "fullTextReceivedDate": "2020-10-23",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-07-02",
+  "firstPublicationDate": "2014-07-02"
+}

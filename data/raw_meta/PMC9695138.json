@@ -1,0 +1,175 @@
+{
+  "id": "36362962",
+  "source": "MED",
+  "pmid": "36362962",
+  "pmcid": "PMC9695138",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9695138"
+    ]
+  },
+  "doi": "10.3390/life12111809",
+  "title": "Lipid Rafts and Plant Gravisensitivity.",
+  "authorString": "Kordyum EL, Artemenko OA, Hasenstein KH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kordyum EL",
+        "firstName": "Elizabeth L",
+        "lastName": "Kordyum",
+        "initials": "EL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell Biology and Anatomy, Institute of Botany NASU, Tereschenkivska Str. 2, 01601 Kyiv, Ukraine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Artemenko OA",
+        "firstName": "Olga A",
+        "lastName": "Artemenko",
+        "initials": "OA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7544-7996"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell Biology and Anatomy, Institute of Botany NASU, Tereschenkivska Str. 2, 01601 Kyiv, Ukraine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hasenstein KH",
+        "firstName": "Karl H",
+        "lastName": "Hasenstein",
+        "initials": "KH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4653-1678"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA 70504-3602, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7544-7996"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4653-1678"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "11",
+    "volume": "12",
+    "journalIssueId": 3455928,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444",
+      "essn": "2075-1729",
+      "issn": "2075-1729"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1809",
+  "abstractText": "The necessity to include plants as a component of a Bioregenerative Life Support System leads to investigations to optimize plant growth facilities as well as a better understanding of the plant cell membrane and its numerous activities in the signaling, transport, and sensing of gravity, drought, and other stressors. The cell membrane participates in numerous processes, including endo- and exocytosis and cell division, and is involved in the response to external stimuli. Variable but stabilized microdomains form in membranes that include specific lipids and proteins that became known as (detergent-resistant) membrane microdomains, or lipid rafts with various subclassifications. The composition, especially the sterol-dependent recruitment of specific proteins affects endo- and exo-membrane domains as well as plasmodesmata. The enhanced saturated fatty acid content in lipid rafts after clinorotation suggests increased rigidity and reduced membrane permeability as a primary response to abiotic and mechanical stress. These results can also be obtained with lipid-sensitive stains. The linkage of the CM to the cytoskeleton via rafts is part of the complex interactions between lipid microdomains, mechanosensitive ion channels, and the organization of the cytoskeleton. These intricately linked structures and functions provide multiple future research directions to elucidate the role of lipid rafts in physiological processes.",
+  "affiliation": "Department of Cell Biology and Anatomy, Institute of Botany NASU, Tereschenkivska Str. 2, 01601 Kyiv, Ukraine.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC17K0344",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Sterols",
+      "Cell membrane",
+      "microdomains",
+      "Clinorotation"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12111809"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9695138"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9695138?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 1,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-11-11",
+  "firstIndexDate": "2022-11-12",
+  "fullTextReceivedDate": "2022-11-28",
+  "dateOfRevision": "2022-11-28",
+  "electronicPublicationDate": "2022-11-07",
+  "firstPublicationDate": "2022-11-07"
+}

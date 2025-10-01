@@ -1,0 +1,315 @@
+{
+  "id": "32887481",
+  "source": "MED",
+  "pmid": "32887481",
+  "pmcid": "PMC7503278",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7503278"
+    ]
+  },
+  "doi": "10.3390/ijms21176385",
+  "title": "Cell Type-Specific Imaging of Calcium Signaling in <i>Arabidopsis thaliana</i> Seedling Roots Using GCaMP3.",
+  "authorString": "Krogman W, Sparks JA, Blancaflor EB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Krogman W",
+        "firstName": "William",
+        "lastName": "Krogman",
+        "initials": "W",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0376-2003"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sparks JA",
+        "firstName": "J Alan",
+        "lastName": "Sparks",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blancaflor EB",
+        "firstName": "Elison B",
+        "lastName": "Blancaflor",
+        "initials": "EB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6115-9670"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6115-9670"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0376-2003"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "21",
+    "journalIssueId": 3006405,
+    "dateOfPublication": "2020 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-09-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E6385",
+  "abstractText": "Cytoplasmic calcium ([Ca<sup>2+</sup>]<sub>cyt</sub>) is a well-characterized second messenger in eukaryotic cells. An elevation in [Ca<sup>2+</sup>]<sub>cyt</sub> levels is one of the earliest responses in plant cells after exposure to a range of environmental stimuli. Advances in understanding the role of [Ca<sup>2+</sup>]<sub>cyt</sub> in plant development has been facilitated by the use of genetically-encoded reporters such as GCaMP. Most of these studies have relied on promoters such as <i>Cauliflower Mosaic Virus</i> (<i>35S</i>) and <i>Ubiquitin10</i> (<i>UBQ10</i>) to drive expression of <i>GCaMP</i> in all cell/tissue types. Plant organs such as roots consist of various cell types that likely exhibit unique [Ca<sup>2+</sup>]<sub>cyt</sub> responses to exogenous and endogenous signals. However, few studies have addressed this question. Here, we introduce a set of <i>Arabidopsis thaliana</i> lines expressing <i>GCaMP3</i> in five root cell types including the columella, endodermis, cortex, epidermis, and trichoblasts. We found similarities and differences in the [Ca<sup>2+</sup>]<sub>cyt</sub> signature among these root cell types when exposed to adenosine tri-phosphate (ATP), glutamate, aluminum, and salt, which are known to trigger [Ca<sup>2+</sup>]<sub>cyt</sub> increases in root cells. These cell type-targeted GCaMP3 lines provide a new resource that should enable more in depth studies that address how a particular environmental stimulus is linked to specific root developmental pathways via [Ca<sup>2+</sup>]<sub>cyt</sub>.",
+  "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, OK 73401, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K1462 and 80NSSC19KO129",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1462 and 80NSSC19KO129",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Luminescent Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Calcium Signaling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Imaging"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Gcamp3",
+      "Calcium Response",
+      "[Ca2+]cyt",
+      "Cell Type Specificity"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Luminescent Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms21176385"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7503278"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7503278?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 12,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-03-25",
+  "dateOfCreation": "2020-09-05",
+  "firstIndexDate": "2020-09-05",
+  "fullTextReceivedDate": "2020-09-28",
+  "dateOfRevision": "2021-03-25",
+  "electronicPublicationDate": "2020-09-02",
+  "firstPublicationDate": "2020-09-02"
+}

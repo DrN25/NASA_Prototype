@@ -1,0 +1,596 @@
+{
+  "id": "34502375",
+  "source": "MED",
+  "pmid": "34502375",
+  "pmcid": "PMC8430797",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8430797"
+    ]
+  },
+  "doi": "10.3390/ijms22179470",
+  "title": "Mammalian and Invertebrate Models as Complementary Tools for Gaining Mechanistic Insight on Muscle Responses to Spaceflight.",
+  "authorString": "Cahill T, Cope H, Bass JJ, Overbey EG, Gilbert R, da Silveira WA, Paul AM, Mishra T, Herranz R, Reinsch SS, Costes SV, Hardiman G, Szewczyk NJ, Tahimic CGT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cahill T",
+        "firstName": "Thomas",
+        "lastName": "Cahill",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast BT9 5DL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cope H",
+        "firstName": "Henry",
+        "lastName": "Cope",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4984-0567"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Nottingham Biomedical Research Centre (BRC), School of Computer Science, University of Nottingham, Nottingham NG7 2QL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bass JJ",
+        "firstName": "Joseph J",
+        "lastName": "Bass",
+        "initials": "JJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8236-681X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research and National Institute for Health Research (NIHR), Nottingham Biomedical Research Centre (BRC), University of Nottingham, Nottingham NG7 2QL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey EG",
+        "firstName": "Eliah G",
+        "lastName": "Overbey",
+        "initials": "EG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genome Sciences, University of Washington, Seattle, WA 98195, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilbert R",
+        "firstName": "Rachel",
+        "lastName": "Gilbert",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1380-8012"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD 21046, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian Abraham",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6370-2884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast BT9 5DL, UK."
+            },
+            {
+              "affiliation": "Department of Biological Sciences, School of Life Sciences and Education, Staffordshire University, Stoke-on-Trent ST4 2DF, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Department of Human Factors and Behavioral Neurobiology, Embry-Riddle Aeronautical University, Daytona Beach, FL 32114, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mishra T",
+        "firstName": "Tejaswini",
+        "lastName": "Mishra",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Stanford University School of Medicine, Palo Alto, CA 94305, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas-CSIC, Ramiro de Maeztu 9, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch SS",
+        "firstName": "Sigrid S",
+        "lastName": "Reinsch",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hardiman G",
+        "firstName": "Gary",
+        "lastName": "Hardiman",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4558-0400"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast BT9 5DL, UK."
+            },
+            {
+              "affiliation": "Department of Medicine, Medical University of South Carolina, Charleston, SC 29425, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MRC-Versus Arthritis Centre for Musculoskeletal Ageing Research and National Institute for Health Research (NIHR), Nottingham Biomedical Research Centre (BRC), University of Nottingham, Nottingham NG7 2QL, UK."
+            },
+            {
+              "affiliation": "Department of Biomedical Sciences, Heritage College of Osteopathic Medicine, Ohio University, Athens, OH 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL 32224, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6370-2884"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1380-8012"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4984-0567"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8236-681X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4558-0400"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "22",
+    "journalIssueId": 3231257,
+    "dateOfPublication": "2021 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-08-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "9470",
+  "abstractText": "Bioinformatics approaches have proven useful in understanding biological responses to spaceflight. Spaceflight experiments remain resource intensive and rare. One outstanding issue is how to maximize scientific output from a limited number of omics datasets from traditional animal models including nematodes, fruitfly, and rodents. The utility of omics data from invertebrate models in anticipating mammalian responses to spaceflight has not been fully explored. Hence, we performed comparative analyses of transcriptomes of soleus and extensor digitorum longus (EDL) in mice that underwent 37 days of spaceflight. Results indicate shared stress responses and altered circadian rhythm. EDL showed more robust growth signals and <i>Pde2a</i> downregulation, possibly underlying its resistance to atrophy versus soleus. Spaceflight and hindlimb unloading mice shared differential regulation of proliferation, circadian, and neuronal signaling. Shared gene regulation in muscles of humans on bedrest and space flown rodents suggest targets for mitigating muscle atrophy in space and on Earth. Spaceflight responses of <i>C. elegans</i> were more similar to EDL. Discrete life stages of <i>D. melanogaster</i> have distinct utility in anticipating EDL and soleus responses. In summary, spaceflight leads to shared and discrete molecular responses between muscle types and invertebrate models may augment mechanistic knowledge gained from rodent spaceflight and ground-based studies.",
+  "affiliation": "School of Biological Sciences & Institute for Global Food Security, Queens University Belfast, Belfast BT9 5DL, UK.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "ST/S006338/1",
+        "agency": "UK Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/S002863/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2274208",
+        "agency": "Engineering and Physical Sciences Research Council",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscular Atrophy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extraterrestrial Environment"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Circadian Rhythm",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Databases, Genetic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Muscle",
+      "Animal Models",
+      "Spaceflight",
+      "Transcriptomics",
+      "Hindlimb Unloading",
+      "Cross-species Comparison",
+      "Bedrest"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms22179470"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8430797"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8430797?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 17,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "go"
+    ]
+  },
+  "dateOfCompletion": "2021-11-01",
+  "dateOfCreation": "2021-09-10",
+  "firstIndexDate": "2021-09-12",
+  "fullTextReceivedDate": "2021-09-15",
+  "dateOfRevision": "2021-11-01",
+  "electronicPublicationDate": "2021-08-31",
+  "firstPublicationDate": "2021-08-31"
+}

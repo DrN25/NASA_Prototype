@@ -1,0 +1,245 @@
+{
+  "id": "38172193",
+  "source": "MED",
+  "pmid": "38172193",
+  "pmcid": "PMC10764921",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10764921"
+    ]
+  },
+  "doi": "10.1038/s41598-023-49680-3",
+  "title": "Effects of altered gravity on growth and morphology in Wolffia globosa implications for bioregenerative life support systems and space-based agriculture.",
+  "authorString": "Romano LE, van Loon JJWA, Izzo LG, Iovane M, Aronne G.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Romano LE",
+        "firstName": "Leone Ermes",
+        "lastName": "Romano",
+        "initials": "LE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2858-7814"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy. leoneermes.romano@unina.it."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Loon JJWA",
+        "firstName": "Jack J W A",
+        "lastName": "van Loon",
+        "initials": "JJWA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department Oral and Maxillofacial Surgery/Pathology, Amsterdam Movement Sciences and Amsterdam Bone Center (ABC), Amsterdam University Medical Center Location VUmc and Academic Center for Dentistry Amsterdam (ACTA), Amsterdam, The Netherlands."
+            },
+            {
+              "affiliation": "TEC-MMG-LIS Lab, European Space Agency (ESA) Technology Center (ESTEC), Noordwijk, The Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Izzo LG",
+        "firstName": "Luigi Gennaro",
+        "lastName": "Izzo",
+        "initials": "LG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iovane M",
+        "firstName": "Maurizio",
+        "lastName": "Iovane",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aronne G",
+        "firstName": "Giovanna",
+        "lastName": "Aronne",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2858-7814"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "14",
+    "journalIssueId": 3689431,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "410",
+  "abstractText": "Understanding the response of plants to varied gravitational conditions is vital for developing effective food production in space bioregenerative life support systems. This study examines the impact of altered gravity conditions on the growth and morphological responses of Wolffia globosa (commonly known as \"water lentils\" or \"duckweed\"), assessing its potential as a space crop. Although an experiment testing the effect of simulated microgravity on Wolffia globosa has been previously conducted, for the first time, we investigated the effect of multiple gravity levels on the growth and morphological traits of Wolffia globosa plants. The plant responses to simulated microgravity, simulated partial gravity (Moon), and hypergravity environments were evaluated using random positioning machines and the large-diameter centrifuge. As hypothesized, we observed a slight reaction to different gravitational levels in the growth and morphological traits of Wolffia globosa. The relative growth rates (RGR) of plants subjected to simulated microgravity and partial gravity were reduced when compared to those in other gravity levels. The morphological analysis revealed differences in plant dimensions and frond length-to-width ratios under diverse gravity conditions. Our findings showed that Wolffia globosa is responsive to gravitational changes, with its growth and morphological adaptations being slightly influenced by varying gravitational environments. As for other crop species, growth was reduced by the microgravity conditions; however, RGR remained substantial at 0.33 a day. In conclusion, this study underscores the potential of Wolffia globosa as a space crop and its adaptability to diverse gravitational conditions, contributing to the development of sustainable food production and bioregenerative life support systems for future space exploration missions.",
+  "affiliation": "Department of Agricultural Sciences, University of Naples Federico II, Portici, Italy. leoneermes.romano@unina.it.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "ESA Contract No. 4000133778/21/NL/CBi",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#4000136280/21/NL/KML/rk",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plants"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Life Support Systems"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gravity, Altered"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Agriculture"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-023-49680-3"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10764921"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10764921?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR713125",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-01-05",
+  "dateOfCreation": "2024-01-03",
+  "firstIndexDate": "2024-01-05",
+  "fullTextReceivedDate": "2024-01-06",
+  "dateOfRevision": "2024-01-08",
+  "electronicPublicationDate": "2024-01-03",
+  "firstPublicationDate": "2024-01-03"
+}

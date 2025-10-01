@@ -1,0 +1,252 @@
+{
+  "id": "36678491",
+  "source": "MED",
+  "pmid": "36678491",
+  "pmcid": "PMC9865768",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9865768"
+    ]
+  },
+  "doi": "10.3390/pathogens12010143",
+  "title": "In Silico Analysis of a <i>Drosophila</i> Parasitoid Venom Peptide Reveals Prevalence of the Cation-Polar-Cation Clip Motif in Knottin Proteins.",
+  "authorString": "Arguelles J, Lee J, Cardenas LV, Govind S, Singh S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Arguelles J",
+        "firstName": "Joseph",
+        "lastName": "Arguelles",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7145-1912"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee J",
+        "firstName": "Jenny",
+        "lastName": "Lee",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4784-1694"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cardenas LV",
+        "firstName": "Lady V",
+        "lastName": "Cardenas",
+        "initials": "LV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9333-7280"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, The City College of New York, New York, NY 10031, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Govind S",
+        "firstName": "Shubha",
+        "lastName": "Govind",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6436-639X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, The City College of New York, New York, NY 10031, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, New York, NY 10016, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York, New York, NY 10016, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh S",
+        "firstName": "Shaneen",
+        "lastName": "Singh",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4003-5756"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biochemistry, The Graduate Center of the City University of New York, New York, NY 10016, USA."
+            },
+            {
+              "affiliation": "PhD Program in Biology, The Graduate Center of the City University of New York, New York, NY 10016, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4003-5756"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6436-639X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7145-1912"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9333-7280"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4784-1694"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "12",
+    "journalIssueId": 3493396,
+    "dateOfPublication": "2023 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Pathogens (Basel, Switzerland)",
+      "medlineAbbreviation": "Pathogens",
+      "issn": "2076-0817",
+      "essn": "2076-0817",
+      "isoabbreviation": "Pathogens",
+      "nlmid": "101596317"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "143",
+  "abstractText": "As generalist parasitoid wasps, <i>Leptopilina heterotoma</i> are highly successful on many species of fruit flies of the genus <i>Drosophila</i>. The parasitoids produce specialized multi-strategy extracellular vesicle (EV)-like structures in their venom. Proteomic analysis identified several immunity-associated proteins, including the knottin peptide, LhKNOT, containing the structurally conserved inhibitor cysteine knot (ICK) fold, which is present in proteins from diverse taxa. Our structural and docking analysis of LhKNOT's 36-residue core knottin fold revealed that in addition to the knottin motif itself, it also possesses a Cation-Polar-Cation (CPC) clip. The CPC clip motif is thought to facilitate antimicrobial activity in heparin-binding proteins. Surprisingly, a majority of ICKs tested also possess the CPC clip motif, including 75 bona fide plant and arthropod knottin proteins that share high sequence and/or structural similarity with LhKNOT. Like LhKNOT and these other 75 knottin proteins, even the <i>Drosophila</i> Drosomycin antifungal peptide, a canonical target gene of the fly's Toll-NF-kappa B immune pathway, contains this CPC clip motif. Together, our results suggest a possible defensive function for the parasitoid LhKNOT. The prevalence of the CPC clip motif, intrinsic to the cysteine knot within the knottin proteins examined here, suggests that the resultant 3D topology is important for their biochemical functions. The CPC clip is likely a highly conserved structural motif found in many diverse proteins with reported heparin binding capacity, including amyloid proteins. Knottins are targets for therapeutic drug development, and insights into their structure-function relationships will advance novel drug design.",
+  "affiliation": "Department of Biology, Brooklyn College, Brooklyn, NY 11210, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Drosophila",
+      "Antimicrobial peptide",
+      "Host–parasite",
+      "Leptopilina",
+      "Miniproteins",
+      "Heparin-binding Motif",
+      "Cysteine Knot",
+      "Cation–polar–cation Clip",
+      "Knottin Fold"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2076-0817/12/1/143/pdf?version=1674009787"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/pathogens12010143"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9865768"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9865768?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "gca",
+      "pdb"
+    ]
+  },
+  "dateOfCreation": "2023-01-21",
+  "firstIndexDate": "2023-01-23",
+  "fullTextReceivedDate": "2023-01-24",
+  "dateOfRevision": "2023-02-02",
+  "electronicPublicationDate": "2023-01-14",
+  "firstPublicationDate": "2023-01-14"
+}

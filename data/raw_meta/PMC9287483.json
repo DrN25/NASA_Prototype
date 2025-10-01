@@ -1,0 +1,175 @@
+{
+  "id": "35856037",
+  "source": "MED",
+  "pmid": "35856037",
+  "pmcid": "PMC9287483",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9287483"
+    ]
+  },
+  "doi": "10.1016/j.isci.2022.104687",
+  "title": "Recent transcriptomic studies to elucidate the plant adaptive response to spaceflight and to simulated space environments.",
+  "authorString": "Manzano A, Carnero-Diaz E, Herranz R, Medina FJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Manzano A",
+        "firstName": "Aránzazu",
+        "lastName": "Manzano",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PCNPμG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de Investigaciones Biológicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carnero-Diaz E",
+        "firstName": "Eugénie",
+        "lastName": "Carnero-Diaz",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institut Systématique, Evolution, Biodiversité (ISYEB), Muséum National d'Histoire Naturelle, Sorbonne Université, CNRS, EPHE, UA, Paris, 75005, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PCNPμG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de Investigaciones Biológicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Medina FJ",
+        "firstName": "F Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "PCNPμG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de Investigaciones Biológicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 Madrid, Spain."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "25",
+    "journalIssueId": 3391783,
+    "dateOfPublication": "2022 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-08-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "issn": "2589-0042",
+      "essn": "2589-0042",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "104687",
+  "abstractText": "Discovering the adaptation mechanisms of plants to the space environment is essential for supporting human space exploration. Transcriptomic analyses allow the identification of adaptation response pathways by detecting changes in gene expression at the global genome level caused by the main factors of the space environment, namely altered gravity and cosmic radiation. This article reviews transcriptomic studies carried out from plants grown in spaceflights and in different ground-based microgravity simulators. Despite differences in plant growth conditions, these studies have shown that cell wall remodeling, oxidative stress, defense response, and photosynthesis are common altered processes in plants grown under spaceflight conditions. European scientists have significantly contributed to the acquisition of this knowledge, e.g., by showing the role of red light in the adaptation response of plants (EMCS experiments) and the mechanisms of cellular response and adaptation mostly affecting cell cycle regulation, using cell cultures in microgravity simulators.",
+  "affiliation": "PCNPμG Lab (Plant Cell Nucleolus, Proliferation and Microgravity), Centro de Investigaciones Biológicas Margarita Salas - CSIC, Ramiro de Maeztu 9, 28040 Madrid, Spain.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Plant Biology",
+      "Omics",
+      "Space Sciences",
+      "Microgravity Sciences"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2022.104687"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9287483"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9287483?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 17,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-07-20",
+  "firstIndexDate": "2022-07-21",
+  "fullTextReceivedDate": "2022-07-19",
+  "dateOfRevision": "2022-07-21",
+  "electronicPublicationDate": "2022-06-30",
+  "firstPublicationDate": "2022-06-30"
+}

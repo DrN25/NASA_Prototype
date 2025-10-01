@@ -1,0 +1,326 @@
+{
+  "id": "24192060",
+  "source": "MED",
+  "pmid": "24192060",
+  "pmcid": "PMC4228280",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4228280"
+    ]
+  },
+  "doi": "10.1186/1471-2180-13-241",
+  "title": "Effect of spaceflight on Pseudomonas aeruginosa final cell density is modulated by nutrient and oxygen availability.",
+  "authorString": "Kim W, Tengra FK, Shong J, Marchand N, Chan HK, Young Z, Pangule RC, Parra M, Dordick JS, Plawsky JL, Collins CH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kim W",
+        "firstName": "Wooseong",
+        "lastName": "Kim",
+        "initials": "W",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4597-8374"
+        }
+      },
+      {
+        "fullName": "Tengra FK",
+        "firstName": "Farah K",
+        "lastName": "Tengra",
+        "initials": "FK"
+      },
+      {
+        "fullName": "Shong J",
+        "firstName": "Jasmine",
+        "lastName": "Shong",
+        "initials": "J"
+      },
+      {
+        "fullName": "Marchand N",
+        "firstName": "Nicholas",
+        "lastName": "Marchand",
+        "initials": "N"
+      },
+      {
+        "fullName": "Chan HK",
+        "firstName": "Hon Kit",
+        "lastName": "Chan",
+        "initials": "HK"
+      },
+      {
+        "fullName": "Young Z",
+        "firstName": "Zachary",
+        "lastName": "Young",
+        "initials": "Z"
+      },
+      {
+        "fullName": "Pangule RC",
+        "firstName": "Ravindra C",
+        "lastName": "Pangule",
+        "initials": "RC"
+      },
+      {
+        "fullName": "Parra M",
+        "firstName": "Macarena",
+        "lastName": "Parra",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5897-3057"
+        }
+      },
+      {
+        "fullName": "Dordick JS",
+        "firstName": "Jonathan S",
+        "lastName": "Dordick",
+        "initials": "JS"
+      },
+      {
+        "fullName": "Plawsky JL",
+        "firstName": "Joel L",
+        "lastName": "Plawsky",
+        "initials": "JL"
+      },
+      {
+        "fullName": "Collins CH",
+        "firstName": "Cynthia H",
+        "lastName": "Collins",
+        "initials": "CH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1647-860X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical & Biological Engineering, Rensselaer Polytechnic Institute, Troy, NY 12180, USA. ccollins@rpi.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5897-3057"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4597-8374"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1647-860X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "13",
+    "journalIssueId": 2472941,
+    "dateOfPublication": "2013 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-11-01",
+    "journal": {
+      "title": "BMC microbiology",
+      "medlineAbbreviation": "BMC Microbiol",
+      "isoabbreviation": "BMC Microbiol",
+      "nlmid": "100966981",
+      "essn": "1471-2180",
+      "issn": "1471-2180"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "241",
+  "abstractText": "<h4>Background</h4>Abundant populations of bacteria have been observed on Mir and the International Space Station. While some experiments have shown that bacteria cultured during spaceflight exhibit a range of potentially troublesome characteristics, including increases in growth, antibiotic resistance and virulence, other studies have shown minimal differences when cells were cultured during spaceflight or on Earth. Although the final cell density of bacteria grown during spaceflight has been reported for several species, we are not yet able to predict how different microorganisms will respond to the microgravity environment. In order to build our understanding of how spaceflight affects bacterial final cell densities, additional studies are needed to determine whether the observed differences are due to varied methods, experimental conditions, or organism specific responses.<h4>Results</h4>Here, we have explored how phosphate concentration, carbon source, oxygen availability, and motility affect the growth of Pseudomonas aeruginosa in modified artificial urine media during spaceflight. We observed that P. aeruginosa grown during spaceflight exhibited increased final cell density relative to normal gravity controls when low concentrations of phosphate in the media were combined with decreased oxygen availability. In contrast, when the availability of either phosphate or oxygen was increased, no difference in final cell density was observed between spaceflight and normal gravity. Because motility has been suggested to affect how microbes respond to microgravity, we compared the growth of wild-type P. aeruginosa to a ΔmotABCD mutant deficient in swimming motility. However, the final cell densities observed with the motility mutant were consistent with those observed with wild type for all conditions tested.<h4>Conclusions</h4>These results indicate that differences in bacterial final cell densities observed between spaceflight and normal gravity are due to an interplay between microgravity conditions and the availability of substrates essential for growth. Further, our results suggest that microbes grown under nutrient-limiting conditions are likely to reach higher cell densities under microgravity conditions than they would on Earth. Considering that the majority of bacteria inhabiting spacecrafts and space stations are likely to live under nutrient limitations, our findings highlight the need to explore the impact microgravity and other aspects of the spaceflight environment have on microbial growth and physiology.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas aeruginosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbon",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxygen",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Media",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Locomotion"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bacterial Load"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Phosphates",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Culture Media",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Carbon",
+        "registryNumber": "7440-44-0"
+      },
+      {
+        "name": "Oxygen",
+        "registryNumber": "S88TT14065"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/1471-2180-13-241"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4228280"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4228280?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 42,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-07-16",
+  "dateOfCreation": "2013-11-07",
+  "firstIndexDate": "2013-11-07",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-11-06",
+  "firstPublicationDate": "2013-11-06"
+}

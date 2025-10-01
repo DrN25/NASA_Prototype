@@ -1,0 +1,323 @@
+{
+  "id": "40155631",
+  "source": "MED",
+  "pmid": "40155631",
+  "pmcid": "PMC11953390",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11953390"
+    ]
+  },
+  "doi": "10.1038/s41598-025-94761-0",
+  "title": "Identification of therapeutic targets for chronic kidney disease through Mendelian randomization analysis of druggable genes.",
+  "authorString": "Liang RS, Su JQ, Wu XQ, Wang Q, Cai YM, Su HY, Tang JX, Yao CW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Liang RS",
+        "firstName": "Run-Sen",
+        "lastName": "Liang",
+        "initials": "RS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Su JQ",
+        "firstName": "Jin-Qi",
+        "lastName": "Su",
+        "initials": "JQ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu XQ",
+        "firstName": "Xiang-Qi",
+        "lastName": "Wu",
+        "initials": "XQ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang Q",
+        "firstName": "Qi",
+        "lastName": "Wang",
+        "initials": "Q",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cai YM",
+        "firstName": "Yong-Mei",
+        "lastName": "Cai",
+        "initials": "YM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Su HY",
+        "firstName": "Hong-Yong",
+        "lastName": "Su",
+        "initials": "HY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tang JX",
+        "firstName": "Ji-Xin",
+        "lastName": "Tang",
+        "initials": "JX",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China. tangjixin@gdmu.edu.cn."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yao CW",
+        "firstName": "Cui-Wei",
+        "lastName": "Yao",
+        "initials": "CW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China. yaocuiwei@gdmu.edu.cn."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3906907,
+    "dateOfPublication": "2025 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-03-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288",
+      "essn": "2045-2322",
+      "issn": "2045-2322"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "10779",
+  "abstractText": "Chronic Kidney Disease (CKD) is a multifaceted and gradually advancing condition characterized by a complex pathogenesis. The current therapeutic options for CKD remain limited in efficacy. Consequently, the identification and exploration of novel drug targets for CKD are of paramount importance. We identified cis-expression quantitative trait loci (cis-eQTLs) with potential as drug targets from the eQTLGen Consortium database to serve as the exposure. For the outcome, we utilized a genome-wide association study (GWAS) of chronic kidney disease (CKD) from the FinnGen database, which comprised a case group of 11,265 individuals and a control group of 436,208 individuals. MR analysis was employed to investigate druggable genes closely associated with CKD. Subsequently, Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment analyses were conducted to elucidate the functional roles of these significant genes. Finally, a colocalization analysis was conducted to determine the likelihood that a cis-eQTL for a druggable gene and CKD share a causal variant. The expression of 12 genes was found to be significantly associated with CKD risk, with a false discovery rate (FDR) of less than 0.05. GO and KEGG enrichment analyses indicated that these genes are primarily involved in the regulation of MAP kinase activity, regulation of protein serine/threonine kinase activity, Gap junction, Platelet activation and Oxytocin signaling pathway. The colocalization analysis results suggested that CKD and the TUBB gene may share a causal variant, with a posterior probability (PP.H4) exceeding 80% (TUBB: 97.27%). Compelling statistical evidence indicates that TUBB represents the most promising pharmacological target for the treatment of CKD. This study not only identifies potential therapeutic targets but also offers valuable insights for future drug development in the context of CKD.",
+  "affiliation": "Guangdong Provincial Key Laboratory of Autophagy and Major Chronic Non-communicable Diseases, Key Laboratory of Prevention and Management of Chronic Kidney Diseases of Zhanjiang City, Institute of Nephrology, Affiliated Hospital of Guangdong Medical University, Zhanjiang, Guangdong, China.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2023A1515012187, 2024A1515030281",
+        "agency": "The Natural Science Foundation of Guangdong Province",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2021A05083",
+        "agency": "Zhanjiang City Science and Technology Development Special Funds Competitive Allocation Project",
+        "orderIn": 0
+      },
+      {
+        "grantId": "10403Z20180001",
+        "agency": "National Clinical Key Specialty Construction Project (Institute of Nephrology, Affiliated Hospital of Guangdong Medical University), The Affiliated Hospital of Guangdong Medical University funded the research of high-level talents",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Predisposition to Disease"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Polymorphism, Single Nucleotide"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Quantitative Trait Loci",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Databases, Genetic"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Renal Insufficiency, Chronic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DT",
+              "qualifierName": "drug therapy",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome-Wide Association Study"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mendelian Randomization Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Ontology"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Chronic Kidney Disease",
+      "Mendelian Randomization Analysis",
+      "Tubb",
+      "Druggable Genes"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1038/s41598-025-94761-0"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-025-94761-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11953390"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11953390?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR929767",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-05-14",
+  "dateOfCreation": "2025-03-29",
+  "firstIndexDate": "2025-04-01",
+  "fullTextReceivedDate": "2025-04-01",
+  "dateOfRevision": "2025-05-14",
+  "electronicPublicationDate": "2025-03-28",
+  "firstPublicationDate": "2025-03-28"
+}

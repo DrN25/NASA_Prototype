@@ -1,0 +1,385 @@
+{
+  "id": "21103921",
+  "source": "MED",
+  "pmid": "21103921",
+  "pmcid": "PMC3002170",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3002170"
+    ]
+  },
+  "doi": "10.1007/s10552-010-9684-5",
+  "title": "Nutritional supplements, COX-2 and IGF-1 expression in men on active surveillance for prostate cancer.",
+  "authorString": "Chan JM, Weinberg V, Magbanua MJ, Sosa E, Simko J, Shinohara K, Federman S, Mattie M, Hughes-Fulford M, Haqq C, Carroll PR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chan JM",
+        "firstName": "June M",
+        "lastName": "Chan",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7620-569X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Urology, University of California-San Francisco, 1450 3rd Street, San Francisco, CA 94158-9001, USA. june.chan@ucsf.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Weinberg V",
+        "firstName": "Vivian",
+        "lastName": "Weinberg",
+        "initials": "V"
+      },
+      {
+        "fullName": "Magbanua MJ",
+        "firstName": "Mark J",
+        "lastName": "Magbanua",
+        "initials": "MJ"
+      },
+      {
+        "fullName": "Sosa E",
+        "firstName": "Eduardo",
+        "lastName": "Sosa",
+        "initials": "E"
+      },
+      {
+        "fullName": "Simko J",
+        "firstName": "Jeffry",
+        "lastName": "Simko",
+        "initials": "J"
+      },
+      {
+        "fullName": "Shinohara K",
+        "firstName": "Katsuto",
+        "lastName": "Shinohara",
+        "initials": "K"
+      },
+      {
+        "fullName": "Federman S",
+        "firstName": "Scot",
+        "lastName": "Federman",
+        "initials": "S"
+      },
+      {
+        "fullName": "Mattie M",
+        "firstName": "Mike",
+        "lastName": "Mattie",
+        "initials": "M"
+      },
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        }
+      },
+      {
+        "fullName": "Haqq C",
+        "firstName": "Christopher",
+        "lastName": "Haqq",
+        "initials": "C"
+      },
+      {
+        "fullName": "Carroll PR",
+        "firstName": "Peter R",
+        "lastName": "Carroll",
+        "initials": "PR"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7620-569X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "22",
+    "journalIssueId": 1792726,
+    "dateOfPublication": "2011 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-01-01",
+    "journal": {
+      "title": "Cancer causes & control : CCC",
+      "medlineAbbreviation": "Cancer Causes Control",
+      "issn": "0957-5243",
+      "essn": "1573-7225",
+      "isoabbreviation": "Cancer Causes Control",
+      "nlmid": "9100846"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "141-150",
+  "abstractText": "<h4>Background</h4>Nutritional factors are associated with reduced risk of prostate cancer progression, yet mechanisms remain unclear. We examined the effects of lycopene and fish oil supplements versus placebo on the normal prostate microenvironment, among men pursuing active surveillance for low-burden prostate cancer. We hypothesized that lycopene or fish oil supplements would down-regulate insulin-like growth factor-1 (IGF-1) and cyclooxygenase 2 (COX-2) gene expression, respectively, reflecting putative proliferation (IGF-1) and inflammatory (COX-2) pathways relevant to carcinogenesis.<h4>Methods</h4>We conducted a 3-month randomized, double-blinded, clinical trial comparing prostate tissue gene expression profiles (assessed by qRT-PCR) among men with favorable-risk prostate cancer receiving either 30 mg/day lycopene, 3 g/day fish oil (including 1,098 mg eicosapentaenoic and 549 mg docosahexaenoic fatty acids) or placebo.<h4>Results</h4>Among 69 men (22 assigned to lycopene, 21 to fish, and 26 to placebo), there was no difference in the change from baseline to the 3 months in IGF-1 expression level between the placebo and lycopene arms (p = 0.93) nor in COX-2 expression between the placebo and fish arms (p = 0.99).<h4>Conclusion</h4>Compared to placebo, 3-month intervention with lycopene or fish oil did not significantly change IGF-1 and COX-2 gene expression in the normal prostate microenvironment in men with low-burden prostate cancer. Further analysis of global gene expression profiles may shed light on the bioactivity and relevance of these nutrients in prostate cancer.",
+  "affiliation": "Department of Urology, University of California-San Francisco, 1450 3rd Street, San Francisco, CA 94158-9001, USA. june.chan@ucsf.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Randomized Controlled Trial",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01CA101042",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 CA101042",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prostatic Neoplasms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DH",
+              "qualifierName": "diet therapy",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carotenoids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fish Oils",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Insulin-Like Growth Factor I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Inflammatory Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Double-Blind Method"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reverse Transcriptase Polymerase Chain Reaction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Dietary Supplements"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cyclooxygenase 2",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Watchful Waiting"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lycopene"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Carotenoids",
+        "registryNumber": "36-88-4"
+      },
+      {
+        "name": "Anti-Inflammatory Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Fish Oils",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Insulin-Like Growth Factor I",
+        "registryNumber": "67763-96-6"
+      },
+      {
+        "name": "Cyclooxygenase 2",
+        "registryNumber": "EC 1.14.99.1"
+      },
+      {
+        "name": "PTGS2 protein, human",
+        "registryNumber": "EC 1.14.99.1"
+      },
+      {
+        "name": "lycopene",
+        "registryNumber": "SB0N2N0WV6"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s10552-010-9684-5.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s10552-010-9684-5"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3002170"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3002170?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 34,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2011-04-05",
+  "dateOfCreation": "2010-11-25",
+  "firstIndexDate": "2010-12-28",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-11-20",
+  "firstPublicationDate": "2010-11-20"
+}

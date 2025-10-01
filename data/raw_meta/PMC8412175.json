@@ -1,0 +1,254 @@
+{
+  "id": "34484810",
+  "source": "MED",
+  "pmid": "34484810",
+  "pmcid": "PMC8412175",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8412175"
+    ]
+  },
+  "doi": "10.3390/app9194042",
+  "title": "Human Neural Stem Cells Flown into Space Proliferate and Generate Young Neurons.",
+  "authorString": "Cepeda C, Vergnes L, Carpo N, Schibler MJ, Bentolila LA, Karouia F, Espinosa-Jeffrey A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cepeda C",
+        "firstName": "Carlos",
+        "lastName": "Cepeda",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Psychiatry, UCLA, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vergnes L",
+        "firstName": "Laurent",
+        "lastName": "Vergnes",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, University of California, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carpo N",
+        "firstName": "Nicholas",
+        "lastName": "Carpo",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Psychiatry, UCLA, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schibler MJ",
+        "firstName": "Matthew J",
+        "lastName": "Schibler",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, University of California, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bentolila LA",
+        "firstName": "Laurent A",
+        "lastName": "Bentolila",
+        "initials": "LA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8758-1594"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, University of California, Los Angeles, CA 90095, USA."
+            },
+            {
+              "affiliation": "Advanced Light Microscopy/Spectroscopy, California NanoSystems Institute, University of California, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, CA 94158, USA."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Research Branch, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Psychiatry, UCLA, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8758-1594"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "19",
+    "volume": "9",
+    "journalIssueId": 3229424,
+    "dateOfPublication": "2019 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-10-01",
+    "journal": {
+      "title": "Applied sciences (Basel, Switzerland)",
+      "medlineAbbreviation": "Appl Sci (Basel)",
+      "isoabbreviation": "Appl Sci (Basel)",
+      "nlmid": "101633495",
+      "essn": "2076-3417",
+      "issn": "2076-3417"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "4042",
+  "abstractText": "Here we demonstrate that human neural stem cells (NSCs) proliferate while in space and they express specific NSC markers after being in space. NSCs displayed both higher oxygen consumption and glycolysis than ground controls. These cells also kept their ability to become young neurons. Electrophysiological recordings of space NSC-derived neurons showed immature cell membrane properties characterized by small capacitance and very high input resistance. Current injections elicited only an incipient action potential. No spontaneous synaptic events could be detected, suggesting their immature status even though most recorded cells displayed complex morphology and numerous cell processes. Ascertaining the origin of the NSCs' increased energy requirement is of the essence in order to design effective measures to minimize health risks associated with long-duration human spaceflight missions.",
+  "affiliation": "Departments of Psychiatry, UCLA, Los Angeles, CA 90095, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "U54 HD087101",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "S10 OD025017",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54HD087101",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "undefined  &amp;lt;span style=&amp;quot;color:gray;font-size:10px;&amp;quot;&amp;gt;undefined&amp;lt;/span&amp;gt;",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Neurons",
+      "Proliferation",
+      "Space flight",
+      "Microgravity",
+      "Energetics",
+      "Neural stem cells",
+      "Pluripotency",
+      "glycolysis",
+      "Neuronal Specification"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/app9194042"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8412175"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8412175?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1066938",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-09-06",
+  "firstIndexDate": "2021-09-07",
+  "fullTextReceivedDate": "2021-09-04",
+  "dateOfRevision": "2021-09-07",
+  "electronicPublicationDate": "2019-09-27",
+  "firstPublicationDate": "2019-09-27"
+}

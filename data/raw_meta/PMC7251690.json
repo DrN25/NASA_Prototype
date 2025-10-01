@@ -1,0 +1,401 @@
+{
+  "id": "32460700",
+  "source": "MED",
+  "pmid": "32460700",
+  "pmcid": "PMC7251690",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7251690"
+    ]
+  },
+  "doi": "10.1186/s12870-020-02392-6",
+  "title": "Spaceflight induces novel regulatory responses in Arabidopsis seedling as revealed by combined proteomic and transcriptomic analyses.",
+  "authorString": "Kruse CPS, Meyers AD, Basu P, Hutchinson S, Luesse DR, Wyatt SE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kruse CPS",
+        "firstName": "Colin P S",
+        "lastName": "Kruse",
+        "initials": "CPS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7070-8889"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meyers AD",
+        "firstName": "Alexander D",
+        "lastName": "Meyers",
+        "initials": "AD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4681-7855"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Basu P",
+        "firstName": "Proma",
+        "lastName": "Basu",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2723-9981"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hutchinson S",
+        "firstName": "Sarahann",
+        "lastName": "Hutchinson",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Southern Illinois University Edwardsville, Edwardsville, IL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Luesse DR",
+        "firstName": "Darron R",
+        "lastName": "Luesse",
+        "initials": "DR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, Southern Illinois University Edwardsville, Edwardsville, IL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wyatt SE",
+        "firstName": "Sarah E",
+        "lastName": "Wyatt",
+        "initials": "SE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, USA. wyatts@ohio.edu."
+            },
+            {
+              "affiliation": "Interdisciplinary Molecular and Cellular Biology Program, Ohio University, Athens, OH, USA. wyatts@ohio.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7070-8889"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2723-9981"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4681-7855"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "20",
+    "journalIssueId": 2949208,
+    "dateOfPublication": "2020 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-05-01",
+    "journal": {
+      "title": "BMC plant biology",
+      "medlineAbbreviation": "BMC Plant Biol",
+      "issn": "1471-2229",
+      "essn": "1471-2229",
+      "isoabbreviation": "BMC Plant Biol",
+      "nlmid": "100967807"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "237",
+  "abstractText": "<h4>Background</h4>Understanding of gravity sensing and response is critical to long-term human habitation in space and can provide new advantages for terrestrial agriculture. To this end, the altered gene expression profile induced by microgravity has been repeatedly queried by microarray and RNA-seq experiments to understand gravitropism. However, the quantification of altered protein abundance in space has been minimally investigated.<h4>Results</h4>Proteomic (iTRAQ-labelled LC-MS/MS) and transcriptomic (RNA-seq) analyses simultaneously quantified protein and transcript differential expression of three-day old, etiolated Arabidopsis thaliana seedlings grown aboard the International Space Station along with their ground control counterparts. Protein extracts were fractionated to isolate soluble and membrane proteins and analyzed to detect differentially phosphorylated peptides. In total, 968 RNAs, 107 soluble proteins, and 103 membrane proteins were identified as differentially expressed. In addition, the proteomic analyses identified 16 differential phosphorylation events. Proteomic data delivered novel insights and simultaneously provided new context to previously made observations of gene expression in microgravity. There is a sweeping shift in post-transcriptional mechanisms of gene regulation including RNA-decapping protein DCP5, the splicing factors GRP7 and GRP8, and AGO4,. These data also indicate AHA2 and FERONIA as well as CESA1 and SHOU4 as central to the cell wall adaptations seen in spaceflight. Patterns of tubulin-α 1, 3,4 and 6 phosphorylation further reveal an interaction of microtubule and redox homeostasis that mirrors osmotic response signaling elements. The absence of gravity also results in a seemingly wasteful dysregulation of plastid gene transcription.<h4>Conclusions</h4>The datasets gathered from Arabidopsis seedlings exposed to microgravity revealed marked impacts on post-transcriptional regulation, cell wall synthesis, redox/microtubule dynamics, and plastid gene transcription. The impact of post-transcriptional regulatory alterations represents an unstudied element of the plant microgravity response with the potential to significantly impact plant growth efficiency and beyond. What's more, addressing the effects of microgravity on AHA2, CESA1, and alpha tubulins has the potential to enhance cytoskeletal organization and cell wall composition, thereby enhancing biomass production and growth in microgravity. Finally, understanding and manipulating the dysregulation of plastid gene transcription has further potential to address the goal of enhancing plant growth in the stressful conditions of microgravity.",
+  "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 CA091842",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1 TR000448",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#NNX13AM48G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#NNX13AM48G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Wall",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reactive Oxygen Species",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA Processing, Post-Transcriptional"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidation-Reduction"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gravity Sensing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Phosphorylation",
+      "Gravitropism",
+      "Proteomics",
+      "plastid",
+      "Spaceflight",
+      "Gravity",
+      "Post-transcriptional Gene Regulation",
+      "Transcriptomics"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Reactive Oxygen Species",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://bmcplantbiol.biomedcentral.com/track/pdf/10.1186/s12870-020-02392-6"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12870-020-02392-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7251690"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7251690?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR151157",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 41,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-01-06",
+  "dateOfCreation": "2020-05-29",
+  "firstIndexDate": "2020-05-29",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2024-03-30",
+  "electronicPublicationDate": "2020-05-27",
+  "firstPublicationDate": "2020-05-27"
+}

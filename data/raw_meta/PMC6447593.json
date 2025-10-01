@@ -1,0 +1,229 @@
+{
+  "id": "30963109",
+  "source": "MED",
+  "pmid": "30963109",
+  "pmcid": "PMC6447593",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6447593"
+    ]
+  },
+  "doi": "10.1038/s41526-019-0070-7",
+  "title": "Spaceflight-induced alternative splicing during seedling development in <i>Arabidopsis thaliana</i>.",
+  "authorString": "Beisel NS, Noble J, Barbazuk WB, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Beisel NS",
+        "firstName": "Nicole S",
+        "lastName": "Beisel",
+        "initials": "NS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Noble J",
+        "firstName": "Jerald",
+        "lastName": "Noble",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barbazuk WB",
+        "firstName": "W Brad",
+        "lastName": "Barbazuk",
+        "initials": "WB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0909-4563"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "2Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "3Department of Biology, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "4Genetics Institute, University of Florida, Gainesville, FL USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "5Department of Horticultural Sciences, University of Florida, Gainesville, FL USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "2Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL USA."
+            },
+            {
+              "affiliation": "5Department of Horticultural Sciences, University of Florida, Gainesville, FL USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0909-4563"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2769211,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "9",
+  "abstractText": "Plants grown in spaceflight experience novel environmental signals, including those associated with microgravity and ionizing radiation. Spaceflight triggers a response involving transcriptional re-programming and altered cell morphology, though many aspects of this response remain uncharacterized. We analyzed the spaceflight-induced transcriptome with a focus on genes that undergo alternative splicing to examine differential splicing associated with spaceflight-an unstudied characteristic of the molecular response to spaceflight exposure. RNA sequence data obtained during the APEX03 spaceflight experiment that was collected from two <i>Arabidopsis thaliana</i> ecotypes at two seedling stages grown onboard the International Space Station, or as ground controls at Kennedy Space Center, were re-examined to detect alternative splicing differences induced by spaceflight. Presence/absence variation analysis was used to identify putative expression-level differences in alternatively spliced isoforms between spaceflight and ground controls and was followed by analysis of significant differential alternative splicing. This study provides the first evidence of a role for alternative splicing in the molecular processes of physiological adaptation to the spaceflight environment.",
+  "affiliation": "1Plant Molecular & Cellular Biology Program, University of Florida, Gainesville, FL USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AN69G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-019-0070-7.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-019-0070-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6447593"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6447593?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-04-10",
+  "firstIndexDate": "2019-04-11",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2019-04-03",
+  "firstPublicationDate": "2019-04-03"
+}

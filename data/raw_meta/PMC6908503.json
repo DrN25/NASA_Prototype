@@ -1,0 +1,219 @@
+{
+  "id": "31867033",
+  "source": "MED",
+  "pmid": "31867033",
+  "pmcid": "PMC6908503",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6908503"
+    ]
+  },
+  "doi": "10.3389/fpls.2019.01577",
+  "title": "Comparison of Microgravity Analogs to Spaceflight in Studies of Plant Growth and Development.",
+  "authorString": "Kiss JZ, Wolverton C, Wyatt SE, Hasenstein KH, van Loon JJWA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina-Greensboro, Greensboro, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wolverton C",
+        "firstName": "Chris",
+        "lastName": "Wolverton",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1177-707X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany & Microbiology, Ohio Wesleyan University, Delaware, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wyatt SE",
+        "firstName": "Sarah E",
+        "lastName": "Wyatt",
+        "initials": "SE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular and Cellular Biology Program, Department of Environmental & Plant Biology, Ohio University, Athens, OH, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hasenstein KH",
+        "firstName": "Karl H",
+        "lastName": "Hasenstein",
+        "initials": "KH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, University of Louisiana at Lafayette, Lafayette, LA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Loon JJWA",
+        "firstName": "Jack J W A",
+        "lastName": "van Loon",
+        "initials": "JJWA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9051-6016"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "DESC (Dutch Experiment Support Center), Department of Oral and Maxillofacial Surgery/Oral Pathology, Amsterdam University Medical Center, Amsterdam, Netherlands."
+            },
+            {
+              "affiliation": "Academic Centre for Dentistry Amsterdam (ACTA), VU-University, Amsterdam, Netherlands."
+            },
+            {
+              "affiliation": "European Space Agency (ESA) Technology Center (ESTEC), Life & Physical Science, Instrumentation and Life Support Laboratory, TEC-MMG, Noordwijk, Netherlands."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9051-6016"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1177-707X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "10",
+    "journalIssueId": 2777619,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "1577",
+  "abstractText": "Life on Earth has evolved under the influence of gravity. This force has played an important role in shaping development and morphology from the molecular level to the whole organism. Although aquatic life experiences reduced gravity effects, land plants have evolved under a 1-<i>g</i> environment. Understanding gravitational effects requires changing the magnitude of this force. One method of eliminating gravity''s influence is to enter into a free-fall orbit around the planet, thereby achieving a balance between centripetal force of gravity and the centrifugal force of the moving object. This balance is often mistakenly referred to as microgravity, but is best described as weightlessness. In addition to actually compensating gravity, instruments such as clinostats, random-positioning machines (RPM), and magnetic levitation devices have been used to eliminate effects of constant gravity on plant growth and development. However, these platforms do not reduce gravity but constantly change its direction. Despite these fundamental differences, there are few studies that have investigated the comparability between these platforms and weightlessness. Here, we provide a review of the strengths and weaknesses of these analogs for the study of plant growth and development compared to spaceflight experiments. We also consider reduced or partial gravity effects <i>via</i> spaceflight and analog methods. While these analogs are useful, the fidelity of the results relative to spaceflight depends on biological parameters and environmental conditions that cannot be simulated in ground-based studies.",
+  "affiliation": "Department of Biology, University of North Carolina-Greensboro, Greensboro, NC, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Simulated microgravity",
+      "Clinostat",
+      "Plant growth",
+      "Reduced Gravity",
+      "Random Positioning Machine",
+      "Spaceflight Experiments"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2019.01577/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2019.01577"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6908503"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6908503?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 55,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-12-24",
+  "firstIndexDate": "2019-12-30",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-07-23",
+  "electronicPublicationDate": "2019-12-06",
+  "firstPublicationDate": "2019-12-06"
+}

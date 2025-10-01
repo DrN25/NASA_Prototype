@@ -1,0 +1,164 @@
+{
+  "id": "29491852",
+  "source": "MED",
+  "pmid": "29491852",
+  "pmcid": "PMC5817088",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5817088"
+    ]
+  },
+  "doi": "10.3389/fmicb.2018.00192",
+  "title": "Alterations in the Spectrum of Spontaneous Rifampicin-Resistance Mutations in the <i>Bacillus subtilis rpoB</i> Gene after Cultivation in the Human Spaceflight Environment.",
+  "authorString": "Fajardo-Cavazos P, Leehan JD, Nicholson WL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Fajardo-Cavazos P",
+        "firstName": "Patricia",
+        "lastName": "Fajardo-Cavazos",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Leehan JD",
+        "firstName": "Joshua D",
+        "lastName": "Leehan",
+        "initials": "JD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, FL, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "9",
+    "journalIssueId": 2645049,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "issn": "1664-302X",
+      "essn": "1664-302X",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "192",
+  "abstractText": "The effect of <i>Bacillus subtilis</i> exposure to the human spaceflight environment on growth, mutagenic frequency, and spectrum of mutations to rifampicin resistance (Rif<sup>R</sup>) was investigated. <i>B. subtilis</i> cells were cultivated in Biological Research in Canister-Petri Dish Fixation Units (BRIC-PDFUs) on two separate missions to the International Space Station (ISS), dubbed BRIC-18 and BRIC-21, with matching asynchronous ground controls. No statistically significant difference in either growth or in the frequency of mutation to Rif<sup>R</sup> was found in either experiment. However, nucleotide sequencing of the Rif<sup>R</sup> regions of the <i>rpoB</i> gene from Rif<sup>R</sup> mutants revealed dramatic differences in the spectrum of mutations between flight (FL) and ground control (GC) samples, including two newly discovered <i>rpoB</i> alleles in the FL samples (Q137R and L489S). The results strengthen the idea that exposure to the human spaceflight environment causes unique stresses on bacteria, leading to alterations in their mutagenic potential.",
+  "affiliation": "Department of Microbiology and Cell Science, University of Florida, Gainesville, FL, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AN70G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AT38G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mutation",
+      "Bacillus subtilis",
+      "Antibiotic Resistance",
+      "rpoB",
+      "Spaceflight",
+      "rifampicin"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2018.00192"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5817088"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5817088?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 24,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-03-02",
+  "firstIndexDate": "2018-03-02",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2023-11-05",
+  "electronicPublicationDate": "2018-02-14",
+  "firstPublicationDate": "2018-02-14"
+}

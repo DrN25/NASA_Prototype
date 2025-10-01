@@ -1,0 +1,287 @@
+{
+  "id": "32117357",
+  "source": "MED",
+  "pmid": "32117357",
+  "pmcid": "PMC7010715",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7010715"
+    ]
+  },
+  "doi": "10.3389/fpls.2020.00005",
+  "title": "Brassinosteroids Inhibit Autotropic Root Straightening by Modifying Filamentous-Actin Organization and Dynamics.",
+  "authorString": "de Bang L, Paez-Garcia A, Cannon AE, Chin S, Kolape J, Liao F, Sparks JA, Jiang Q, Blancaflor EB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "de Bang L",
+        "firstName": "Louise",
+        "lastName": "de Bang",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            },
+            {
+              "affiliation": "Department of Plant and Environmental Sciences, University of Copenhagen, Copenhagen, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paez-Garcia A",
+        "firstName": "Ana",
+        "lastName": "Paez-Garcia",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2006-8681"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cannon AE",
+        "firstName": "Ashley E",
+        "lastName": "Cannon",
+        "initials": "AE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            },
+            {
+              "affiliation": "Department of Biological Sciences, University of North Texas, Denton, TX, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin S",
+        "firstName": "Sabrina",
+        "lastName": "Chin",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3897-3812"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kolape J",
+        "firstName": "Jaydeep",
+        "lastName": "Kolape",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            },
+            {
+              "affiliation": "Center for Biotechnology, University of Nebraska-Lincoln, Lincoln, NE, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liao F",
+        "firstName": "Fuqi",
+        "lastName": "Liao",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sparks JA",
+        "firstName": "J Alan",
+        "lastName": "Sparks",
+        "initials": "JA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4492-9810"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jiang Q",
+        "firstName": "Qingzhen",
+        "lastName": "Jiang",
+        "initials": "Q",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9017-7533"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blancaflor EB",
+        "firstName": "Elison B",
+        "lastName": "Blancaflor",
+        "initials": "EB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2006-8681"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4492-9810"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9017-7533"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3897-3812"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2914986,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "5",
+  "abstractText": "When positioned horizontally, roots grow down toward the direction of gravity. This phenomenon, called gravitropism, is influenced by most of the major plant hormones including brassinosteroids. Epi-brassinolide (eBL) was previously shown to enhance root gravitropism, a phenomenon similar to the response of roots exposed to the actin inhibitor, latrunculin B (LatB). This led us to hypothesize that eBL might enhance root gravitropism through its effects on filamentous-actin (F-actin). This hypothesis was tested by comparing gravitropic responses of maize (<i>Zea mays</i>) roots treated with eBL or LatB. LatB- and eBL-treated roots displayed similar enhanced downward growth compared with controls when vertical roots were oriented horizontally. Moreover, the effects of the two compounds on root growth directionality were more striking on a slowly-rotating two-dimensional clinostat. Both compounds inhibited autotropism, a process in which the root straightened after the initial gravistimulus was withdrawn by clinorotation. Although eBL reduced F-actin density in chemically-fixed <i>Z. mays</i> roots, the impact was not as strong as that of LatB. Modification of F-actin organization after treatment with both compounds was also observed in living roots of barrel medic (<i>Medicago truncatula</i>) seedlings expressing genetically encoded F-actin reporters. Like in fixed <i>Z. mays</i> roots, eBL effects on F-actin in living <i>M. truncatula</i> roots were modest compared with those of LatB. Furthermore, live cell imaging revealed a decrease in global F-actin dynamics in hypocotyls of etiolated <i>M. truncatula</i> seedlings treated with eBL compared to controls. Collectively, our data indicate that eBL-and LatB-induced enhancement of root gravitropism can be explained by inhibited autotropic root straightening, and that eBL affects this process, in part, by modifying F-actin organization and dynamics.",
+  "affiliation": "Noble Research Institute LLC, Ardmore, OK, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Noble Research Institute",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Actin",
+      "Cytoskeleton",
+      "Gravitropism",
+      "Clinostat",
+      "Root development",
+      "brassinosteroids",
+      "Autotropism"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2020.00005"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7010715"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7010715?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-03-03",
+  "firstIndexDate": "2020-03-03",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-02-04",
+  "firstPublicationDate": "2020-02-04"
+}

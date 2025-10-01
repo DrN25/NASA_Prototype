@@ -1,0 +1,372 @@
+{
+  "id": "23349454",
+  "source": "MED",
+  "pmid": "23349454",
+  "pmcid": "PMC3615599",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3615599"
+    ]
+  },
+  "doi": "10.1152/japplphysiol.01358.2012",
+  "title": "Differential effects of aging and exercise on intra-abdominal adipose arteriolar function and blood flow regulation.",
+  "authorString": "Davis RT, Stabley JN, Dominguez JM, Ramsey MW, McCullough DJ, Lesniewski LA, Delp MD, Behnke BJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Davis RT 3rd",
+        "firstName": "Robert T",
+        "lastName": "Davis",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Physiology and Kinesiology and Center for Exercise Science, University of Florida, Gainesville, Florida 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stabley JN",
+        "firstName": "John N",
+        "lastName": "Stabley",
+        "initials": "JN",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1825-7846"
+        }
+      },
+      {
+        "fullName": "Dominguez JM 2nd",
+        "firstName": "James M",
+        "lastName": "Dominguez",
+        "initials": "JM"
+      },
+      {
+        "fullName": "Ramsey MW",
+        "firstName": "Michael W",
+        "lastName": "Ramsey",
+        "initials": "MW"
+      },
+      {
+        "fullName": "McCullough DJ",
+        "firstName": "Danielle J",
+        "lastName": "McCullough",
+        "initials": "DJ"
+      },
+      {
+        "fullName": "Lesniewski LA",
+        "firstName": "Lisa A",
+        "lastName": "Lesniewski",
+        "initials": "LA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2138-1450"
+        }
+      },
+      {
+        "fullName": "Delp MD",
+        "firstName": "Michael D",
+        "lastName": "Delp",
+        "initials": "MD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2916-0783"
+        }
+      },
+      {
+        "fullName": "Behnke BJ",
+        "firstName": "Brad J",
+        "lastName": "Behnke",
+        "initials": "BJ"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1825-7846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2138-1450"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2916-0783"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "114",
+    "journalIssueId": 2020936,
+    "dateOfPublication": "2013 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-03-01",
+    "journal": {
+      "title": "Journal of applied physiology (Bethesda, Md. : 1985)",
+      "medlineAbbreviation": "J Appl Physiol (1985)",
+      "isoabbreviation": "J Appl Physiol (1985)",
+      "nlmid": "8502536",
+      "essn": "1522-1601",
+      "issn": "8750-7587"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "808-815",
+  "abstractText": "Adipose tissue (AT), which typically comprises an increased percentage of body mass with advancing age, receives a large proportion of resting cardiac output. During exercise, an old age-associated inability to increase vascular resistance within the intra-abdominal AT may compromise the ability of the cardiovascular system to redistribute blood flow to the active musculature, contributing to the decline in exercise capacity observed in this population. We tested the hypotheses that 1) there would be an elevated perfusion of AT during exercise with old age that was associated with diminished vasoconstrictor responses of adipose-resistance arteries, and 2) chronic exercise training would mitigate the age-associated alterations in AT blood flow and vascular function. Young (6 mo; n = 40) and old (24 mo; n = 28) male Fischer 344 rats were divided into young sedentary (YSed), old sedentary (OSed), young exercise trained (YET), or old exercise trained (OET) groups, where training consisted of 10-12 wk of treadmill exercise. In vivo blood flow at rest and during exercise and in vitro α-adrenergic and myogenic vasoconstrictor responses in resistance arteries from AT were measured in all groups. In response to exercise, there was a directionally opposite change in AT blood flow in the OSed group (≈ 150% increase) and YSed (≈ 55% decrease) vs. resting values. Both α-adrenergic and myogenic vasoconstriction were diminished in OSed vs. YSed AT-resistance arteries. Exercise training resulted in a similar AT hyperemic response between age groups during exercise (YET, 9.9 ± 0.5 ml · min(-1) · 100(-1) g; OET, 8.1 ± 0.9 ml · min(-1) · 100(-1) g) and was associated with enhanced myogenic and α-adrenergic vasoconstriction of AT-resistance arteries from the OET group relative to OSed. These results indicate that there is an inability to increase vascular resistance in AT during exercise with old age, due, in part, to a diminished vasoconstriction of AT arteries. Furthermore, the results indicate that exercise training can augment vasoconstriction of AT arteries and mitigate age-related alterations in the regulation of AT blood flow during exercise.",
+  "affiliation": "Department of Applied Physiology and Kinesiology and Center for Exercise Science, University of Florida, Gainesville, Florida 32611, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Comparative Study",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R21 AG-033755",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K01 AG-033196",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K01 AG033196",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG033755",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AG-31317",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arterioles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Inbred F344"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adrenergic alpha-Agonists",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vasoconstrictor Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Blood Flow Velocity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Age Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Aging"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vascular Resistance"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Regional Blood Flow"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Vasoconstriction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Running"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Drug"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Abdominal Fat",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BS",
+              "qualifierName": "blood supply",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Physical Exertion"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arterial Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sedentary Behavior"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Vasoconstrictor Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Adrenergic alpha-Agonists",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.01358.2012"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3615599"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1152/japplphysiol.01358.2012"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 13,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-09-05",
+  "dateOfCreation": "2013-01-26",
+  "firstIndexDate": "2013-01-26",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-01-24",
+  "firstPublicationDate": "2013-01-24"
+}

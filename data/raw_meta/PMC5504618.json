@@ -1,0 +1,336 @@
+{
+  "id": "28693587",
+  "source": "MED",
+  "pmid": "28693587",
+  "pmcid": "PMC5504618",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5504618"
+    ]
+  },
+  "doi": "10.1186/s40168-017-0280-8",
+  "title": "Human presence impacts fungal diversity of inflated lunar/Mars analog habitat.",
+  "authorString": "Blachowicz A, Mayer T, Bashir M, Pieber TR, De León P, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Blachowicz A",
+        "firstName": "A",
+        "lastName": "Blachowicz",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 91109, USA."
+            },
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, CA, 90089, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mayer T",
+        "firstName": "T",
+        "lastName": "Mayer",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6841-2402"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bashir M",
+        "firstName": "M",
+        "lastName": "Bashir",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Endocrinology and Metabolism, Medical University Graz, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pieber TR",
+        "firstName": "T R",
+        "lastName": "Pieber",
+        "initials": "TR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3554-0405"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Endocrinology and Metabolism, Medical University Graz, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "De León P",
+        "firstName": "P",
+        "lastName": "De León",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6046-8700"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Space Studies, University of North Dakota, Grand Forks, ND, 58202, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "K",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6046-8700"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6841-2402"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3554-0405"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "5",
+    "journalIssueId": 2574948,
+    "dateOfPublication": "2017 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-07-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "62",
+  "abstractText": "<h4>Background</h4>An inflatable lunar/Mars analog habitat (ILMAH), simulated closed system isolated by HEPA filtration, mimics International Space Station (ISS) conditions and future human habitation on other planets except for the exchange of air between outdoor and indoor environments. The ILMAH was primarily commissioned to measure physiological, psychological, and immunological characteristics of human inhabiting in isolation, but it was also available for other studies such as examining its microbiological aspects. Characterizing and understanding possible changes and succession of fungal species is of high importance since fungi are not only hazardous to inhabitants but also deteriorate the habitats. Observing the mycobiome changes in the presence of human will enable developing appropriate countermeasures with reference to crew health in a future closed habitat.<h4>Results</h4>Succession of fungi was characterized utilizing both traditional and state-of-the-art molecular techniques during the 30-day human occupation of the ILMAH. Surface samples were collected at various time points and locations to observe both the total and viable fungal populations of common environmental and opportunistic pathogenic species. To estimate the cultivable fungal population, potato dextrose agar plate counts method was utilized. The internal transcribed spacer region-based iTag Illumina sequencing was employed to measure the community structure and fluctuation of the mycobiome over time in various locations. Treatment of samples with propidium monoazide (PMA; a DNA intercalating dye for selective detection of viable microbial populations) had a significant effect on the microbial diversity compared to non-PMA-treated samples. Statistical analysis confirmed that viable fungal community structure changed (increase in diversity and decrease in fungal burden) over the occupation time. Samples collected at day 20 showed distinct fungal profiles from samples collected at any other time point (before or after). Viable fungal families like Davidiellaceae, Teratosphaeriaceae, Pleosporales, and Pleosporaceae were shown to increase during the occupation time.<h4>Conclusions</h4>The results of this study revealed that the overall fungal diversity in the closed habitat changed during human presence; therefore, it is crucial to properly maintain a closed habitat to preserve it from deteriorating and keep it safe for its inhabitants. Differences in community profiles were observed when statistically treated, especially of the mycobiome of samples collected at day 20. On a genus level Epiccocum, Alternaria, Pleosporales, Davidiella, and Cryptococcus showed increased abundance over the occupation time.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, 4800 Oak Grove Dr., M/S 89-2, Pasadena, CA, 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNH12ZTT001N",
+        "agency": "Jet Propulsion Laboratory",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungi",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Fungal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Fungal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Simulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Moon"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mars"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Variation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mycobiome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Succession",
+      "Surface",
+      "Mycobiome",
+      "Closed Habitat"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Fungal",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Fungal",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-017-0280-8"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5504618"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5504618?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 22,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-01-18",
+  "dateOfCreation": "2017-07-12",
+  "firstIndexDate": "2017-07-12",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2024-03-26",
+  "electronicPublicationDate": "2017-07-11",
+  "firstPublicationDate": "2017-07-11"
+}

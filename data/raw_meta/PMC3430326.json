@@ -1,0 +1,246 @@
+{
+  "id": "22685280",
+  "source": "MED",
+  "pmid": "22685280",
+  "pmcid": "PMC3430326",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3430326"
+    ]
+  },
+  "doi": "10.1128/jb.00576-12",
+  "title": "The MscS and MscL families of mechanosensitive channels act as microbial emergency release valves.",
+  "authorString": "Booth IR, Blount P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Booth IR",
+        "firstName": "Ian R",
+        "lastName": "Booth",
+        "initials": "IR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medical Sciences, Institute of Medical Sciences, University of Aberdeen, Aberdeen, United Kingdom."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blount P",
+        "firstName": "Paul",
+        "lastName": "Blount",
+        "initials": "P"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "194",
+    "journalIssueId": 1960999,
+    "dateOfPublication": "2012 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-09-01",
+    "journal": {
+      "title": "Journal of bacteriology",
+      "medlineAbbreviation": "J Bacteriol",
+      "isoabbreviation": "J Bacteriol",
+      "nlmid": "2985120R",
+      "essn": "1098-5530",
+      "issn": "0021-9193"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "4802-4809",
+  "abstractText": "Single-celled organisms must survive exposure to environmental extremes. Perhaps one of the most variable and potentially life-threatening changes that can occur is that of a rapid and acute decrease in external osmolarity. This easily translates into several atmospheres of additional pressure that can build up within the cell. Without a protective mechanism against such pressures, the cell will lyse. Hence, most microbes appear to possess members of one or both families of bacterial mechanosensitive channels, MscS and MscL, which can act as biological emergency release valves that allow cytoplasmic solutes to be jettisoned rapidly from the cell. While this is undoubtedly a function of these proteins, the discovery of the presence of MscS homologues in plant organelles and MscL in fungus and mycoplasma genomes may complicate this simplistic interpretation of the physiology underlying these proteins. Here we compare and contrast these two mechanosensitive channel families, discuss their potential physiological roles, and review some of the most relevant data that underlie the current models for their structure and function.",
+  "affiliation": "School of Medical Sciences, Institute of Medical Sciences, University of Aberdeen, Aberdeen, United Kingdom.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "review-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BB/H017917/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "WT092552MA",
+        "agency": "Wellcome Trust",
+        "acronym": "WT_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AI080807",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "agency": "Wellcome Trust",
+        "acronym": "WT_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM061028",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R03 AI080807",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mechanotransduction, Cellular"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Osmotic Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Molecular"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Stress, Physiological"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bacterial Physiological Phenomena"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/JB.00576-12"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3430326"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3430326?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/jb.00576-12"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 150,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "INTERPRO"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2012-11-19",
+  "dateOfCreation": "2012-06-12",
+  "firstIndexDate": "2012-06-12",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2023-06-10",
+  "electronicPublicationDate": "2012-06-08",
+  "firstPublicationDate": "2012-06-08"
+}

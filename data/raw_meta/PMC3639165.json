@@ -1,0 +1,368 @@
+{
+  "id": "23658630",
+  "source": "MED",
+  "pmid": "23658630",
+  "pmcid": "PMC3639165",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3639165"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0062437",
+  "title": "Spaceflight promotes biofilm formation by Pseudomonas aeruginosa.",
+  "authorString": "Kim W, Tengra FK, Young Z, Shong J, Marchand N, Chan HK, Pangule RC, Parra M, Dordick JS, Plawsky JL, Collins CH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kim W",
+        "firstName": "Wooseong",
+        "lastName": "Kim",
+        "initials": "W",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4597-8374"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical & Biological Engineering, Rensselaer Polytechnic Institute, Troy, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tengra FK",
+        "firstName": "Farah K",
+        "lastName": "Tengra",
+        "initials": "FK"
+      },
+      {
+        "fullName": "Young Z",
+        "firstName": "Zachary",
+        "lastName": "Young",
+        "initials": "Z",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3781-1101"
+        }
+      },
+      {
+        "fullName": "Shong J",
+        "firstName": "Jasmine",
+        "lastName": "Shong",
+        "initials": "J"
+      },
+      {
+        "fullName": "Marchand N",
+        "firstName": "Nicholas",
+        "lastName": "Marchand",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0758-4307"
+        }
+      },
+      {
+        "fullName": "Chan HK",
+        "firstName": "Hon Kit",
+        "lastName": "Chan",
+        "initials": "HK"
+      },
+      {
+        "fullName": "Pangule RC",
+        "firstName": "Ravindra C",
+        "lastName": "Pangule",
+        "initials": "RC"
+      },
+      {
+        "fullName": "Parra M",
+        "firstName": "Macarena",
+        "lastName": "Parra",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5897-3057"
+        }
+      },
+      {
+        "fullName": "Dordick JS",
+        "firstName": "Jonathan S",
+        "lastName": "Dordick",
+        "initials": "JS"
+      },
+      {
+        "fullName": "Plawsky JL",
+        "firstName": "Joel L",
+        "lastName": "Plawsky",
+        "initials": "JL"
+      },
+      {
+        "fullName": "Collins CH",
+        "firstName": "Cynthia H",
+        "lastName": "Collins",
+        "initials": "CH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1647-860X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5897-3057"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0758-4307"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3781-1101"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4597-8374"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1647-860X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "8",
+    "journalIssueId": 2032230,
+    "dateOfPublication": "2013 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "issn": "1932-6203",
+      "essn": "1932-6203",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "e62437",
+  "abstractText": "Understanding the effects of spaceflight on microbial communities is crucial for the success of long-term, manned space missions. Surface-associated bacterial communities, known as biofilms, were abundant on the Mir space station and continue to be a challenge on the International Space Station. The health and safety hazards linked to the development of biofilms are of particular concern due to the suppression of immune function observed during spaceflight. While planktonic cultures of microbes have indicated that spaceflight can lead to increases in growth and virulence, the effects of spaceflight on biofilm development and physiology remain unclear. To address this issue, Pseudomonas aeruginosa was cultured during two Space Shuttle Atlantis missions: STS-132 and STS-135, and the biofilms formed during spaceflight were characterized. Spaceflight was observed to increase the number of viable cells, biofilm biomass, and thickness relative to normal gravity controls. Moreover, the biofilms formed during spaceflight exhibited a column-and-canopy structure that has not been observed on Earth. The increase in the amount of biofilms and the formation of the novel architecture during spaceflight were observed to be independent of carbon source and phosphate concentrations in the media. However, flagella-driven motility was shown to be essential for the formation of this biofilm architecture during spaceflight. These findings represent the first evidence that spaceflight affects community-level behaviors of bacteria and highlight the importance of understanding how both harmful and beneficial human-microbe interactions may be altered during spaceflight.",
+  "affiliation": "Department of Chemical & Biological Engineering, Rensselaer Polytechnic Institute, Troy, New York, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Flagella",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biofilms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas aeruginosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "UL",
+              "qualifierName": "ultrastructure",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phosphates",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbon",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Culture Media",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Colony Count, Microbial"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbial Viability"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Phosphates",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Culture Media",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Carbon",
+        "registryNumber": "7440-44-0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0062437"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3639165"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3639165?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 104,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-12-09",
+  "dateOfCreation": "2013-05-10",
+  "firstIndexDate": "2013-05-10",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2013-04-29",
+  "firstPublicationDate": "2013-04-29"
+}

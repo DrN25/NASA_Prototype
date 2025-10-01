@@ -1,0 +1,425 @@
+{
+  "id": "39342744",
+  "source": "MED",
+  "pmid": "39342744",
+  "pmcid": "PMC11470607",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11470607"
+    ]
+  },
+  "doi": "10.1016/j.redox.2024.103370",
+  "title": "Over-activation of iNKT cells aggravate lung injury in bronchopulmonary dysplasia mice.",
+  "authorString": "Wang MY, Yi MX, Mo XY, Wei SJ, Qiao Y, Zhang Z, Su ZL, Lu HY.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang MY",
+        "firstName": "Ming-Yan",
+        "lastName": "Wang",
+        "initials": "MY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yi MX",
+        "firstName": "Meng-Xu",
+        "lastName": "Yi",
+        "initials": "MX",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mo XY",
+        "firstName": "Xing-Yu",
+        "lastName": "Mo",
+        "initials": "XY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wei SJ",
+        "firstName": "Shan-Jie",
+        "lastName": "Wei",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Qiao Y",
+        "firstName": "Yu",
+        "lastName": "Qiao",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang Z",
+        "firstName": "Zheng",
+        "lastName": "Zhang",
+        "initials": "Z",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Genome Center, Jiangsu University, 301 Xuefu Road, Zhenjiang, 212013, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Su ZL",
+        "firstName": "Zhao-Liang",
+        "lastName": "Su",
+        "initials": "ZL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Genome Center, Jiangsu University, 301 Xuefu Road, Zhenjiang, 212013, China; Institute for Medical Immunology, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China. Electronic address: szl30@ujs.edu.cn."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lu HY",
+        "firstName": "Hong-Yan",
+        "lastName": "Lu",
+        "initials": "HY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China. Electronic address: hylu@ujs.edu.cn."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "77",
+    "journalIssueId": 3845992,
+    "dateOfPublication": "2024 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-11-01",
+    "journal": {
+      "title": "Redox biology",
+      "medlineAbbreviation": "Redox Biol",
+      "issn": "2213-2317",
+      "essn": "2213-2317",
+      "isoabbreviation": "Redox Biol",
+      "nlmid": "101605639"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "103370",
+  "abstractText": "Bronchopulmonary dysplasia (BPD) is a severe lung disease in preterm infants, the abnormal proliferate and differentiate ability of type II epithelial cells (AEC II) is the key to the pathological basis of BPD. Mechanisms regarding abnormal AEC II in BPD remain unclear. The present work investigated the role and mechanisms of invariant natural killer T (iNKT) cells in lung disorder in BPD using public datasets, clinical samples, a hyperoxia-induced BPD mouse model and AEC II-iNKT cells transwell co-culture system. Firstly, we found that the NKT cells development factor IL-15 increased over time in patients with BPD in public databases, and clinically collected peripheral blood NKT cells in patients with BPD were increased. Subsequently, the percentage of iNKT cells increased in hyperoxia group compared with normoxia group, with the highest at P7, accompanied by increased activation with abnormal lung development. The administration of anti-CD1d neutralizing antibody to inhibit iNKT cells could alleviate the abnormal lung development of hyperoxia group mice, while α-GalCer administration could aggravate lung injury in hyperoxia group mice, and adoptive transfer of iNKT cells could aggravate the abnormal lung development in hyperoxia group mice. In addition, to further verify the role of iNKT cells on AEC II, AEC II-iNKT cells co-culture system was established. The presence of iNKT cells could aggravate the abnormal expression of SP-C and T1α under hyperoxia. Meanwhile, RNA-seq analysis showed that ferroptosis-related genes were highly expressed in AEC II co-cultured with iNKT cells under hyperoxia. We further validated the effect of the presence of iNKT cells under hyperoxia environment on AEC II ferroptosis levels, suggested that iNKT cells promote AEC II ferroptosis under hyperoxia, accompanied by decreased expression of SP-C and T1α. Our study found that the recruitment of iNKT cells in the lung may be an important cause of alveolarization disorder in BPD.",
+  "affiliation": "Department of Pediatrics, The Affiliated Hospital of Jiangsu University, 438 Jiefang Road, Zhenjiang, 212001, China.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Natural Science Foundation of China",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lung",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bronchopulmonary Dysplasia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hyperoxia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Interleukin-15",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Coculture Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphocyte Activation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lung Injury",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Natural Killer T-Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ferroptosis"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Differentiation",
+      "Bronchopulmonary Dysplasia",
+      "Ferroptosis",
+      "Invariant Natural Killer T Cells",
+      "Alveolar Type Ii Epithelial Cells"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Interleukin-15",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.redox.2024.103370"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.redox.2024.103370"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11470607"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11470607?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2024-11-04",
+  "dateOfCreation": "2024-09-29",
+  "firstIndexDate": "2024-09-30",
+  "fullTextReceivedDate": "2024-10-30",
+  "dateOfRevision": "2025-04-30",
+  "electronicPublicationDate": "2024-09-24",
+  "firstPublicationDate": "2024-09-24"
+}

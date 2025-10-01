@@ -1,0 +1,351 @@
+{
+  "id": "26276131",
+  "source": "MED",
+  "pmid": "26276131",
+  "pmcid": "PMC4653058",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4653058"
+    ]
+  },
+  "doi": "10.1096/fj.15-277392",
+  "title": "Spaceflight alters expression of microRNA during T-cell activation.",
+  "authorString": "Hughes-Fulford M, Chang TT, Martinez EM, Li CF.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hughes-Fulford M",
+        "firstName": "Millie",
+        "lastName": "Hughes-Fulford",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0756-068X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San Francisco Department of Veterans Affairs Medical Center, San Francisco, California, USA; and Northern California Institute for Research and Education, Department of Medicine, and Department of Surgery, University of California, San Francisco, California, USA milliehf@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chang TT",
+        "firstName": "Tammy T",
+        "lastName": "Chang",
+        "initials": "TT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San Francisco Department of Veterans Affairs Medical Center, San Francisco, California, USA; and Northern California Institute for Research and Education, Department of Medicine, and Department of Surgery, University of California, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Martinez EM",
+        "firstName": "Emily M",
+        "lastName": "Martinez",
+        "initials": "EM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San Francisco Department of Veterans Affairs Medical Center, San Francisco, California, USA; and Northern California Institute for Research and Education, Department of Medicine, and Department of Surgery, University of California, San Francisco, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li CF",
+        "firstName": "Chai-Fei",
+        "lastName": "Li",
+        "initials": "CF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San Francisco Department of Veterans Affairs Medical Center, San Francisco, California, USA; and Northern California Institute for Research and Education, Department of Medicine, and Department of Surgery, University of California, San Francisco, California, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0756-068X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "plain_english",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "29",
+    "journalIssueId": 2347847,
+    "dateOfPublication": "2015 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-12-01",
+    "journal": {
+      "title": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "medlineAbbreviation": "FASEB J",
+      "isoabbreviation": "FASEB J",
+      "nlmid": "8804484",
+      "essn": "1530-6860",
+      "issn": "0892-6638"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "4893-4900",
+  "abstractText": "Altered immune function has been demonstrated in astronauts during spaceflights dating back to Apollo and Skylab; this could be a major barrier to long-term space exploration. We tested the hypothesis that spaceflight causes changes in microRNA (miRNA) expression. Human leukocytes were stimulated with mitogens on board the International Space Station using an onboard normal gravity control. Bioinformatics showed that miR-21 was significantly up-regulated 2-fold during early T-cell activation in normal gravity, and gene expression was suppressed under microgravity. This was confirmed using quantitative real-time PCR (n = 4). This is the first report that spaceflight regulates miRNA expression. Global microarray analysis showed significant (P < 0.05) suppression of 85 genes under microgravity conditions compared to normal gravity samples. EGR3, FASLG, BTG2, SPRY2, and TAGAP are biologically confirmed targets and are co-up-regulated with miR-21. These genes share common promoter regions with pre-mir-21; as the miR-21 matures and accumulates, it most likely will inhibit translation of its target genes and limit the immune response. These data suggest that gravity regulates T-cell activation not only by transcription promotion but also by blocking translation via noncoding RNA mechanisms. Moreover, this study suggests that T-cell activation itself may induce a sequence of gene expressions that is self-limited by miR-21.",
+  "affiliation": "*Hughes-Fulford Laboratory, Department of Medicine, Metabolism Division, San Francisco Department of Veterans Affairs Medical Center, San Francisco, California, USA; and Northern California Institute for Research and Education, Department of Medicine, and Department of Surgery, University of California, San Francisco, California, USA milliehf@gmail.com.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, U.S. Gov't, P.H.S.",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "5UH3AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "5UH3AG037628",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AH21G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Center for the Advancement of Science in Space",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NCC2–1361",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K08 DK093708",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UH3 AG037628",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 DK026743",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "T-Lymphocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcription Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "MicroRNAs",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "3' Untranslated Regions"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oligonucleotide Array Sequence Analysis"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lymphocyte Activation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Promoter Regions, Genetic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Young Adult"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Immune response",
+      "Epigenetics",
+      "Gene Expression"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Transcription Factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "3' Untranslated Regions",
+        "registryNumber": "0"
+      },
+      {
+        "name": "MicroRNAs",
+        "registryNumber": "0"
+      },
+      {
+        "name": "MIRN21 microRNA, human",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.15-277392"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4653058"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1096/fj.15-277392"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 34,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2016-05-27",
+  "dateOfCreation": "2015-08-16",
+  "firstIndexDate": "2015-08-18",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-08-14",
+  "firstPublicationDate": "2015-08-14"
+}

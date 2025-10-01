@@ -1,0 +1,204 @@
+{
+  "id": "25870206",
+  "source": "MED",
+  "pmid": "25870206",
+  "pmcid": "PMC4411250",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4411250"
+    ]
+  },
+  "doi": "10.1085/jgp.201411295",
+  "title": "The ongoing search for the molecular basis of plant osmosensing.",
+  "authorString": "Haswell ES, Verslues PE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Haswell ES",
+        "firstName": "Elizabeth S",
+        "lastName": "Haswell",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4246-065X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Washington University in Saint Louis, Saint Louis, MO 63130 ehaswell@wustl.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Verslues PE",
+        "firstName": "Paul E",
+        "lastName": "Verslues",
+        "initials": "PE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Plant and Microbial Biology, Academia Sinica, Taipei 11529, Taiwan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4246-065X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "145",
+    "journalIssueId": 2277866,
+    "dateOfPublication": "2015 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-05-01",
+    "journal": {
+      "title": "The Journal of general physiology",
+      "medlineAbbreviation": "J Gen Physiol",
+      "issn": "0022-1295",
+      "essn": "1540-7748",
+      "isoabbreviation": "J Gen Physiol",
+      "nlmid": "2985110R"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "389-394",
+  "affiliation": "Department of Biology, Washington University in Saint Louis, Saint Louis, MO 63130 ehaswell@wustl.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2R01GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Osmotic Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://rupress.org/jgp/article-pdf/145/5/389/1035516/jgp_201411295.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1085/jgp.201411295"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4411250"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4411250?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 63,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-sa",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-01-18",
+  "dateOfCreation": "2015-04-15",
+  "firstIndexDate": "2015-04-15",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-04-13",
+  "firstPublicationDate": "2015-04-13"
+}

@@ -1,0 +1,199 @@
+{
+  "id": "36064795",
+  "source": "MED",
+  "pmid": "36064795",
+  "pmcid": "PMC9445043",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9445043"
+    ]
+  },
+  "doi": "10.1038/s41526-022-00226-3",
+  "title": "Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.",
+  "authorString": "Wang M, Danz K, Ly V, Rojas-Pierce M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Wang M",
+        "firstName": "Mengying",
+        "lastName": "Wang",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6955-6811"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Danz K",
+        "firstName": "Katherine",
+        "lastName": "Danz",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ly V",
+        "firstName": "Vanessa",
+        "lastName": "Ly",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rojas-Pierce M",
+        "firstName": "Marcela",
+        "lastName": "Rojas-Pierce",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1051-1827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA. mrojasp@ncsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6955-6811"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1051-1827"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "8",
+    "journalIssueId": 3419054,
+    "dateOfPublication": "2022 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-09-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "38",
+  "abstractText": "The spaceflight environment of the International Space Station poses a multitude of stresses on plant growth including reduced gravity. Plants exposed to microgravity and other conditions on the ISS display root skewing, changes in gene expression and protein abundance that may result in changes in cell wall composition, antioxidant accumulation and modification of growth anisotropy. Systematic studies that address the effects of microgravity on cellular organelles are lacking but altered numbers and sizes of vacuoles have been detected in previous flights. The prominent size of plant vacuoles makes them ideal models to study organelle dynamics in space. Here, we used Arabidopsis zigzag-1 (zig-1) as a sensitized genotype to study the effect of microgravity on plant vacuole fusion. Wortmannin was used to induce vacuole fusion in seedlings and a formaldehyde-based fixation protocol was developed to visualize plant vacuole morphology after sample return, using confocal microscopy. Our results indicate that microgravity enhances the zig-1 phenotype by reducing hypocotyl growth and vacuole fusion in some cells. This study demonstrates the feasibility of chemical inhibitor treatments for plant cell biology experiments in space.",
+  "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K0145",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0145",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-022-00226-3"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9445043"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9445043?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR476907",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-09-06",
+  "firstIndexDate": "2022-09-06",
+  "fullTextReceivedDate": "2022-09-10",
+  "dateOfRevision": "2022-09-10",
+  "electronicPublicationDate": "2022-09-06",
+  "firstPublicationDate": "2022-09-06"
+}

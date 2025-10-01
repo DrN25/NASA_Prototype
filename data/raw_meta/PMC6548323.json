@@ -1,0 +1,386 @@
+{
+  "id": "30870097",
+  "source": "MED",
+  "pmid": "30870097",
+  "pmcid": "PMC6548323",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6548323"
+    ]
+  },
+  "doi": "10.1667/rr15164.1",
+  "title": "Maintenance of Near Normal Bone Mass and Architecture in Lethally Irradiated Female Mice following Adoptive Transfer with as few as 750 Purified Hematopoietic Stem Cells.",
+  "authorString": "Deyhle RT, Wong CP, Martin SA, McDougall MQ, Olson DA, Branscum AJ, Menn SA, Iwaniec UT, Hamby DM, Turner RT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Deyhle RT Jr",
+        "firstName": "Richard T",
+        "lastName": "Deyhle",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            },
+            {
+              "affiliation": "c Nuclear Science and Engineering, Oregon State University, Corvallis, Oregon 97331."
+            },
+            {
+              "affiliation": "f Belgian Nuclear Research Centre (SCK•CEN), Boeretang 200, BE-2400 Mol, Belgium."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Martin SA",
+        "firstName": "Stephen A",
+        "lastName": "Martin",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDougall MQ",
+        "firstName": "Melissa Q",
+        "lastName": "McDougall",
+        "initials": "MQ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "b Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Menn SA",
+        "firstName": "Scott A",
+        "lastName": "Menn",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "d Radiation Center, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            },
+            {
+              "affiliation": "e Center for Healthy Aging Research, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hamby DM",
+        "firstName": "David M",
+        "lastName": "Hamby",
+        "initials": "DM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "c Nuclear Science and Engineering, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331."
+            },
+            {
+              "affiliation": "e Center for Healthy Aging Research, Oregon State University, Corvallis, Oregon 97331."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "191",
+    "journalIssueId": 2815310,
+    "dateOfPublication": "2019 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-05-01",
+    "journal": {
+      "title": "Radiation research",
+      "medlineAbbreviation": "Radiat Res",
+      "issn": "0033-7587",
+      "essn": "1938-5404",
+      "isoabbreviation": "Radiat Res",
+      "nlmid": "0401245"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "413-427",
+  "abstractText": "Total-body irradiation (TBI) followed by transfer of bone marrow cells from donors is routinely performed in immunology research and can be used to manipulate differentiation and/or function of bone cells. However, exposure to high-dose radiation can result in irreversible osteopenia, and transfer of heterogeneous cell populations can complicate interpretation of results. The goal of this research was to establish an approach for reconstituting bone marrow using small numbers of purified donor-derived hematopoietic stem cells (HSCs) without negatively affecting bone metabolism. Gamma-irradiated (9 Gy) WBB6F1 mice were engrafted with bone marrow cells (5 × 10<sup>6</sup> cells) or purified HSCs (3,000 cells) obtained from GFP transgenic mice. <i>In vivo</i> analysis and <i>in vitro</i> differentiation assays performed two months later established that both methods were effective in reconstituting the hematopoietic compartment with donor-derived cells. We confirmed these findings by engrafting C57Bl/6 (B6) mice with bone marrow cells or purified HSCs from CD45.1 B6 congenic mice. We next performed adoptive transfer of purified HSCs (750 cells) into WBB6F1 and radiosensitive Kit<sup>W/W-v</sup> mice and evaluated the skeleton two months later. Minimal differences were observed between controls and WBB6F1-engrafted mice that received fractionated doses of 2 × 5 Gy. Kit<sup>w/wv</sup> mice lost weight and became osteopenic after 2 × 5 Gy irradiations but these abnormalities were negligible after 5 Gy irradiation. Importantly, adoptive transfer of wild-type cells into Kit<sup>w/wv</sup> mice restored normal Kit expression in bone marrow. Together, these findings provide strong evidence for efficient engraftment with purified HSCs after lethal TBI with minimal collateral damage to bone. This approach will be useful for investigating mechanisms by which hematopoietic lineage cells regulate bone metabolism.",
+  "affiliation": "a Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hematopoietic Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteocalcin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Size",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Hematopoietic Stem Cell Transplantation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Count"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Osteocalcin",
+        "registryNumber": "104982-03-8"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc6548323?pdf=render"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1667/RR15164.1"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6548323"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6548323?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1667/rr15164.1"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1029685",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-06-07",
+  "dateOfCreation": "2019-03-15",
+  "firstIndexDate": "2019-03-15",
+  "fullTextReceivedDate": "2020-10-28",
+  "dateOfRevision": "2020-05-01",
+  "electronicPublicationDate": "2019-03-14",
+  "firstPublicationDate": "2019-03-14",
+  "embargoDate": "2020-05-01"
+}

@@ -1,0 +1,641 @@
+{
+  "id": "37513002",
+  "source": "MED",
+  "pmid": "37513002",
+  "pmcid": "PMC10386755",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10386755"
+    ]
+  },
+  "doi": "10.3390/microorganisms11071830",
+  "title": "Sequencing the Genomes of the First Terrestrial Fungal Lineages: What Have We Learned?",
+  "authorString": "Gryganskyi AP, Golan J, Muszewska A, Idnurm A, Dolatabadi S, Mondo SJ, Kutovenko VB, Kutovenko VO, Gajdeczka MT, Anishchenko IM, Pawlowska J, Tran NV, Ebersberger I, Voigt K, Wang Y, Chang Y, Pawlowska TE, Heitman J, Vilgalys R, Bonito G, Benny GL, Smith ME, Reynolds N, James TY, Grigoriev IV, Spatafora JW, Stajich JE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gryganskyi AP",
+        "firstName": "Andrii P",
+        "lastName": "Gryganskyi",
+        "initials": "AP",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6037-0092"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Biological & Nanoscale Technologies, UES, Inc., Dayton, OH 45432, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Golan J",
+        "firstName": "Jacob",
+        "lastName": "Golan",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Muszewska A",
+        "firstName": "Anna",
+        "lastName": "Muszewska",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4578-844X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biochemistry & Biophysics, Polish Academy of Sciences, 01-224 Warsaw, Poland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Idnurm A",
+        "firstName": "Alexander",
+        "lastName": "Idnurm",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5995-7040"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of BioSciences, University of Melbourne, Parkville, VIC 3010, Australia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dolatabadi S",
+        "firstName": "Somayeh",
+        "lastName": "Dolatabadi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, Hakim Sabzevari University, Sabzevar 96179-76487, Iran."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mondo SJ",
+        "firstName": "Stephen J",
+        "lastName": "Mondo",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "U.S. Department of Energy Joint Genome Institute, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kutovenko VB",
+        "firstName": "Vira B",
+        "lastName": "Kutovenko",
+        "initials": "VB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agrobiology, National University of Life & Environmental Sciences, 03041 Kyiv, Ukraine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kutovenko VO",
+        "firstName": "Volodymyr O",
+        "lastName": "Kutovenko",
+        "initials": "VO",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agrobiology, National University of Life & Environmental Sciences, 03041 Kyiv, Ukraine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gajdeczka MT",
+        "firstName": "Michael T",
+        "lastName": "Gajdeczka",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "LF Lambert Spawn Co., Coatesville, PA 19320, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anishchenko IM",
+        "firstName": "Iryna M",
+        "lastName": "Anishchenko",
+        "initials": "IM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "MG Kholodny Institute of Botany, National Academy of Sciences, 01030 Kyiv, Ukraine."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pawlowska J",
+        "firstName": "Julia",
+        "lastName": "Pawlowska",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4914-5182"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Evolutionary Biology, Faculty of Biology, Biological & Chemical Research Centre, University of Warsaw, 02-089 Warsaw, Poland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tran NV",
+        "firstName": "Ngoc Vinh",
+        "lastName": "Tran",
+        "initials": "NV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6772-7595"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Pathology Department, University of Florida, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ebersberger I",
+        "firstName": "Ingo",
+        "lastName": "Ebersberger",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8187-9253"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Leibniz Institute for Natural Product Research & Infection Biology, 07745 Jena, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Voigt K",
+        "firstName": "Kerstin",
+        "lastName": "Voigt",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1345-9991"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Leibniz Institute for Natural Product Research & Infection Biology, 07745 Jena, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang Y",
+        "firstName": "Yan",
+        "lastName": "Wang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5950-8904"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ecology & Evolutionary Biology, University of Toronto, Toronto, ON M5S 1A1, Canada."
+            },
+            {
+              "affiliation": "Department of Biological Sciences, University of Toronto Scarborough, Toronto, ON M1C 1A4, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chang Y",
+        "firstName": "Ying",
+        "lastName": "Chang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8972-1557"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biological Sciences, National University of Singapore, Singapore 119077, Singapore."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pawlowska TE",
+        "firstName": "Teresa E",
+        "lastName": "Pawlowska",
+        "initials": "TE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Integrative Plant Science, Cornell University, Ithaca, NY 14850, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Heitman J",
+        "firstName": "Joseph",
+        "lastName": "Heitman",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Genetics & Microbiology, Duke University School of Medicine, Durham, NC 27710, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vilgalys R",
+        "firstName": "Rytas",
+        "lastName": "Vilgalys",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biology Department, Duke University, Durham, NC 27708, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bonito G",
+        "firstName": "Gregory",
+        "lastName": "Bonito",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7262-8978"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant, Soil & Microbial Sciences, Michigan State University, East Lansing, MI 48824, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benny GL",
+        "firstName": "Gerald L",
+        "lastName": "Benny",
+        "initials": "GL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Pathology Department, University of Florida, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith ME",
+        "firstName": "Matthew E",
+        "lastName": "Smith",
+        "initials": "ME",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0878-0932"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Pathology Department, University of Florida, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reynolds N",
+        "firstName": "Nicole",
+        "lastName": "Reynolds",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6380-7539"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Integrative Plant Science, Cornell University, Ithaca, NY 14850, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "James TY",
+        "firstName": "Timothy Y",
+        "lastName": "James",
+        "initials": "TY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1123-5986"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Ecology & Evolutionary Biology, University of Michigan, Ann Arbor, MI 48109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grigoriev IV",
+        "firstName": "Igor V",
+        "lastName": "Grigoriev",
+        "initials": "IV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3136-8903"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "U.S. Department of Energy Joint Genome Institute, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA."
+            },
+            {
+              "affiliation": "Department of Plant & Microbial Biology, University of California, Berkeley, CA 94720, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spatafora JW",
+        "firstName": "Joseph W",
+        "lastName": "Spatafora",
+        "initials": "JW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany & Plant Pathology, Oregon State University, Corvallis, OR 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stajich JE",
+        "firstName": "Jason E",
+        "lastName": "Stajich",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7591-0020"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Plant Pathology, University of California, Riverside, CA 93106, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5995-7040"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6380-7539"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6772-7595"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8187-9253"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8972-1557"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0878-0932"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1094-2427"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1123-5986"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1345-9991"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3136-8903"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4578-844X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5950-8904"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6037-0092"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7262-8978"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7591-0020"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4914-5182"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "11",
+    "journalIssueId": 3607344,
+    "dateOfPublication": "2023 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-07-01",
+    "journal": {
+      "title": "Microorganisms",
+      "medlineAbbreviation": "Microorganisms",
+      "isoabbreviation": "Microorganisms",
+      "nlmid": "101625893",
+      "essn": "2076-2607",
+      "issn": "2076-2607"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1830",
+  "abstractText": "The first genome sequenced of a eukaryotic organism was for <i>Saccharomyces cerevisiae</i>, as reported in 1996, but it was more than 10 years before any of the zygomycete fungi, which are the early-diverging terrestrial fungi currently placed in the phyla <i>Mucoromycota</i> and <i>Zoopagomycota</i>, were sequenced. The genome for <i>Rhizopus delemar</i> was completed in 2008; currently, more than 1000 zygomycete genomes have been sequenced. Genomic data from these early-diverging terrestrial fungi revealed deep phylogenetic separation of the two major clades-primarily plant-associated saprotrophic and mycorrhizal <i>Mucoromycota</i> versus the primarily mycoparasitic or animal-associated parasites and commensals in the <i>Zoopagomycota</i>. Genomic studies provide many valuable insights into how these fungi evolved in response to the challenges of living on land, including adaptations to sensing light and gravity, development of hyphal growth, and co-existence with the first terrestrial plants. Genome sequence data have facilitated studies of genome architecture, including a history of genome duplications and horizontal gene transfer events, distribution and organization of mating type loci, rDNA genes and transposable elements, methylation processes, and genes useful for various industrial applications. Pathogenicity genes and specialized secondary metabolites have also been detected in soil saprobes and pathogenic fungi. Novel endosymbiotic bacteria and viruses have been discovered during several zygomycete genome projects. Overall, genomic information has helped to resolve a plethora of research questions, from the placement of zygomycetes on the evolutionary tree of life and in natural ecosystems, to the applied biotechnological and medical questions.",
+  "affiliation": "Division of Biological & Nanoscale Technologies, UES, Inc., Dayton, OH 45432, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DEB-1441604",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DEB-1441715",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DEB-1441677",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DE-AC02-05CH11231",
+        "agency": "Office of Science of the U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI039115",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI050113",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "pathogens",
+      "Model Organisms",
+      "Fungal Evolution",
+      "Ecological Relevance",
+      "Saprotrophs"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/1z2724ft"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/microorganisms11071830"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10386755"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10386755?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 15,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-07-29",
+  "firstIndexDate": "2023-07-30",
+  "fullTextReceivedDate": "2023-08-20",
+  "dateOfRevision": "2024-03-27",
+  "electronicPublicationDate": "2023-07-18",
+  "firstPublicationDate": "2023-07-18"
+}

@@ -1,0 +1,456 @@
+{
+  "id": "28678877",
+  "source": "MED",
+  "pmid": "28678877",
+  "pmcid": "PMC5498037",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5498037"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0180594",
+  "title": "Effects of low-dose rate γ-irradiation combined with simulated microgravity on markers of oxidative stress, DNA methylation potential, and remodeling in the mouse heart.",
+  "authorString": "Seawright JW, Samman Y, Sridharan V, Mao XW, Cao M, Singh P, Melnyk S, Koturbash I, Nelson GA, Hauer-Jensen M, Boerma M.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Seawright JW",
+        "firstName": "John W",
+        "lastName": "Seawright",
+        "initials": "JW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3230-7547"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Samman Y",
+        "firstName": "Yusra",
+        "lastName": "Samman",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sridharan V",
+        "firstName": "Vijayalakshmi",
+        "lastName": "Sridharan",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4508-8689"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences and Radiation Medicine, Loma Linda University, Loma Linda, CA, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cao M",
+        "firstName": "Maohua",
+        "lastName": "Cao",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh P",
+        "firstName": "Preeti",
+        "lastName": "Singh",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3481-2771"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Melnyk S",
+        "firstName": "Stepan",
+        "lastName": "Melnyk",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Koturbash I",
+        "firstName": "Igor",
+        "lastName": "Koturbash",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Occupational Health, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelson GA",
+        "firstName": "Gregory A",
+        "lastName": "Nelson",
+        "initials": "GA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences and Radiation Medicine, Loma Linda University, Loma Linda, CA, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hauer-Jensen M",
+        "firstName": "Martin",
+        "lastName": "Hauer-Jensen",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boerma M",
+        "firstName": "Marjan",
+        "lastName": "Boerma",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3230-7547"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4508-8689"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3481-2771"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "12",
+    "journalIssueId": 2572928,
+    "dateOfPublication": "2017 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "e0180594",
+  "abstractText": "<h4>Purpose</h4>Space travel is associated with an exposure to low-dose rate ionizing radiation and the microgravity environment, both of which may lead to impairments in cardiac function. We used a mouse model to determine short- and long-term cardiac effects to simulated microgravity (hindlimb unloading; HU), continuous low-dose rate γ-irradiation, or a combination of HU and low-dose rate γ-irradiation.<h4>Methods</h4>Cardiac tissue was obtained from female, C57BL/6J mice 7 days, 1 month, 4 months, and 9 months following the completion of a 21 day exposure to HU or a 21 day exposure to low-dose rate γ-irradiation (average dose rate of 0.01 cGy/h to a total of 0.04 Gy), or a 21 day simultaneous exposure to HU and low-dose rate γ-irradiation. Immunoblot analysis, rt-PCR, high-performance liquid chromatography, and histology were used to assess inflammatory cell infiltration, cardiac remodeling, oxidative stress, and the methylation potential of cardiac tissue in 3 to 6 animals per group.<h4>Results</h4>The combination of HU and γ-irradiation demonstrated the strongest increase in reduced to oxidized glutathione ratios 7 days and 1 month after treatment, but a difference was no longer apparent after 9 months. On the other hand, no significant changes in 4-hydroxynonenal adducts was seen in any of the groups, at the measured endpoints. While manganese superoxide dismutase protein levels decreased 9 months after low-dose γ-radiation, no changes were observed in expression of catalase or Nrf2, a transcription factor that determines the expression of several antioxidant enzymes, at the measured endpoints. Inflammatory marker, CD-2 protein content was significantly decreased in all groups 4 months after treatment. No significant differences were observed in α-smooth muscle cell actin protein content, collagen type III protein content or % total collagen.<h4>Conclusions</h4>This study has provided the first and relatively broad analysis of small molecule and protein markers of oxidative stress, T-lymphocyte infiltration, and cardiac remodeling in response to HU with simultaneous exposure to low-dose rate γ-radiation. Results from the late observation time points suggest that the hearts had mostly recovered from these two experimental conditions. However, further research is needed with larger numbers of animals for a more robust statistical power to fully characterize the early and late effects of simulated microgravity combined with exposure to low-dose rate ionizing radiation on the heart.",
+  "affiliation": "Division of Radiation Health, Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, The United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AL97G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM109005",
+        "agency": "National Institute of General Medical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RE03701 through NCC 9-58",
+        "agency": "National Space Biomedical Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM109005",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocardium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "EN",
+              "qualifierName": "enzymology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heart",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Collagen",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Enzymes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA Methylation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gamma Rays"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Enzymes",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Collagen",
+        "registryNumber": "9007-34-5"
+      },
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0180594"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5498037"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5498037?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-10-02",
+  "dateOfCreation": "2017-07-06",
+  "firstIndexDate": "2017-07-06",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2019-10-08",
+  "electronicPublicationDate": "2017-07-05",
+  "firstPublicationDate": "2017-07-05"
+}

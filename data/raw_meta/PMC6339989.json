@@ -1,0 +1,428 @@
+{
+  "id": "28962911",
+  "source": "MED",
+  "pmid": "28962911",
+  "pmcid": "PMC6339989",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6339989"
+    ]
+  },
+  "doi": "10.1016/j.spinee.2017.08.261",
+  "title": "From the international space station to the clinic: how prolonged unloading may disrupt lumbar spine stability.",
+  "authorString": "Bailey JF, Miller SL, Khieu K, O'Neill CW, Healey RM, Coughlin DG, Sayson JV, Chang DG, Hargens AR, Lotz JC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Bailey JF",
+        "firstName": "Jeannie F",
+        "lastName": "Bailey",
+        "initials": "JF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miller SL",
+        "firstName": "Stephanie L",
+        "lastName": "Miller",
+        "initials": "SL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0451-8304"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khieu K",
+        "firstName": "Kristine",
+        "lastName": "Khieu",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Diego, 9452 Medical Center Drive, La Jolla, CA 92037-0863, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Neill CW",
+        "firstName": "Conor W",
+        "lastName": "O'Neill",
+        "initials": "CW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Healey RM",
+        "firstName": "Robert M",
+        "lastName": "Healey",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Coughlin DG",
+        "firstName": "Dezba G",
+        "lastName": "Coughlin",
+        "initials": "DG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sayson JV",
+        "firstName": "Jojo V",
+        "lastName": "Sayson",
+        "initials": "JV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ola Grimsby Institute, 8550 United Plaza Blvd. Baton Rouge, LA 70809, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chang DG",
+        "firstName": "Douglas G",
+        "lastName": "Chang",
+        "initials": "DG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Diego, 9452 Medical Center Drive, La Jolla, CA 92037-0863, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hargens AR",
+        "firstName": "Alan R",
+        "lastName": "Hargens",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Diego, 9452 Medical Center Drive, La Jolla, CA 92037-0863, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lotz JC",
+        "firstName": "Jeffrey C",
+        "lastName": "Lotz",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA. Electronic address: jeffrey.lotz@ucsf.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0451-8304"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "18",
+    "journalIssueId": 2630321,
+    "dateOfPublication": "2018 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "The spine journal : official journal of the North American Spine Society",
+      "medlineAbbreviation": "Spine J",
+      "issn": "1529-9430",
+      "essn": "1878-1632",
+      "isoabbreviation": "Spine J",
+      "nlmid": "101130732"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "7-14",
+  "abstractText": "<h4>Background context</h4>Prolonged microgravity exposure is associated with localized low back pain and an elevated risk of post-flight disc herniation. Although the mechanisms by which microgravity impairs the spine are unclear, they should be foundational for developing in-flight countermeasures for maintaining astronaut spine health. Because human spine anatomy has adapted to upright posture on Earth, observations of how spaceflight affects the spine should also provide new and potentially important information on spine biomechanics that benefit the general population.<h4>Purpose</h4>This study compares quantitative measures of lumbar spine anatomy, health, and biomechanics in astronauts before and after 6 months of microgravity exposure on board the International Space Station (ISS).<h4>Study design</h4>This is a prospective longitudinal study.<h4>Sample</h4>Six astronaut crewmember volunteers from the National Aeronautics and Space Administration (NASA) with 6-month missions aboard the ISS comprised our study sample.<h4>Outcome measures</h4>For multifidus and erector spinae at L3-L4, measures include cross-sectional area (CSA), functional cross-sectional area (FCSA), and FCSA/CSA. Other measures include supine lumbar lordosis (L1-S1), active (standing) and passive (lying) flexion-extension range of motion (FE ROM) for each lumbar disc segment, disc water content from T2-weighted intensity, Pfirrmann grade, vertebral end plate pathology, and subject-reported incidence of chronic low back pain or disc injuries at 1-year follow-up.<h4>Methods</h4>3T magnetic resonance imaging and dynamic fluoroscopy of the lumbar spine were collected for each subject at two time points: approximately 30 days before launch (pre-flight) and 1 day following 6 months spaceflight on the ISS (post-flight). Outcome measures were compared between time points using paired t tests and regression analyses.<h4>Results</h4>Supine lumbar lordosis decreased (flattened) by an average of 11% (p=.019). Active FE ROM decreased for the middle three lumbar discs (L2-L3: -22.1%, p=.049; L3-L4: -17.3%, p=.016; L4-L5: -30.3%, p=.004). By contrast, no significant passive FE ROM changes in these discs were observed (p>.05). Disc water content did not differ systematically from pre- to post-flight. Multifidus and erector spinae changed variably between subjects, with five of six subjects experiencing an average decrease 20% for FCSA and 8%-9% for CSA in both muscles. For all subjects, changes in multifidus FCSA strongly correlated with changes in lordosis (r<sup>2</sup>=0.86, p=.008) and active FE ROM at L4-L5 (r<sup>2</sup>=0.94, p=.007). Additionally, changes in multifidus FCSA/CSA correlated with changes in lordosis (r<sup>2</sup>=0.69, p=.03). Although multifidus-associated changes in lordosis and ROM were present among all subjects, only those with severe, pre-flight end plate irregularities (two of six subjects) had post-flight lumbar symptoms (including chronic low back pain or disc herniation).<h4>Conclusions</h4>We observed that multifidus atrophy, rather than intervertebral disc swelling, associated strongly with lumbar flattening and increased stiffness. Because these changes have been previously linked with detrimental spine biomechanics and pain in terrestrial populations, when combined with evidence of pre-flight vertebral end plate insufficiency, they may elevate injury risk for astronauts upon return to gravity loading. Our results also have implications for deconditioned spines on Earth. We anticipate that our results will inform new astronaut countermeasures that target the multifidus muscles, and research on the role of muscular stability in relation to chronic low back pain and disc injury.",
+  "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, 513 Parnassus Ave, S1157, San Francisco, CA, 94143-0514, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AM89G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM89G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX10AM18G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX10AM18G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lumbosacral Region",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Magnetic Resonance Imaging"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Posture"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intervertebral Disc Displacement",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intervertebral Disc Degeneration",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ET",
+              "qualifierName": "etiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Paraspinal Muscles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Lumbar Spine",
+      "Low back pain",
+      "Instability",
+      "Spaceflight",
+      "Multifidus",
+      "Unloading"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.spinee.2017.08.261"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6339989"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6339989?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.spinee.2017.08.261"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 77,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1005952",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-06-18",
+  "dateOfCreation": "2017-10-01",
+  "firstIndexDate": "2017-10-01",
+  "fullTextReceivedDate": "2020-10-22",
+  "dateOfRevision": "2025-05-29",
+  "electronicPublicationDate": "2017-09-28",
+  "firstPublicationDate": "2017-09-28"
+}

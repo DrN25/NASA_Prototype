@@ -1,0 +1,320 @@
+{
+  "id": "40278861",
+  "source": "MED",
+  "pmid": "40278861",
+  "pmcid": "PMC12031868",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC12031868"
+    ]
+  },
+  "doi": "10.1007/s00221-025-07090-z",
+  "title": "Disturbances in human position sense during alterations in gravity: a parabolic flight experiment.",
+  "authorString": "Weber BM, Panzirsch M, Pleintinger B, Stelzer M, Arand S, Schöttler C, Bayer R, Hagengruber A, Proske U.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Weber BM",
+        "firstName": "Bernhard M",
+        "lastName": "Weber",
+        "initials": "BM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany. Bernhard.Weber@dlr.de."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Panzirsch M",
+        "firstName": "Michael",
+        "lastName": "Panzirsch",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pleintinger B",
+        "firstName": "Benedikt",
+        "lastName": "Pleintinger",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stelzer M",
+        "firstName": "Martin",
+        "lastName": "Stelzer",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Arand S",
+        "firstName": "Stella",
+        "lastName": "Arand",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schöttler C",
+        "firstName": "Christian",
+        "lastName": "Schöttler",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bayer R",
+        "firstName": "Ralph",
+        "lastName": "Bayer",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hagengruber A",
+        "firstName": "Annette",
+        "lastName": "Hagengruber",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Proske U",
+        "firstName": "Uwe",
+        "lastName": "Proske",
+        "initials": "U",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Monash University, Clayton, Vic, 3800, Australia. Uwe.Proske@monash.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "243",
+    "journalIssueId": 3922828,
+    "dateOfPublication": "2025 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-04-01",
+    "journal": {
+      "title": "Experimental brain research",
+      "medlineAbbreviation": "Exp Brain Res",
+      "isoabbreviation": "Exp Brain Res",
+      "nlmid": "0043312",
+      "essn": "1432-1106",
+      "issn": "0014-4819"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "127",
+  "abstractText": "Under conditions of weightlessness human position sense appears to deteriorate. This was tested, employing three methods of measurement: two-arm matching, one-arm pointing and one-arm repositioning, carried out during parabolic flight. In hypergravity (1.8G), position sense errors in a matching task increased significantly from the value during horizontal flight (1G) of + 2.5° (± 3.8° SD), to + 3.5° (± 3.3°). For pointing, errors increased significantly from + 9.1° (± 4.4°) to + 11.2° (± 4.4°). In microgravity (0G), matching errors fell significantly to + 0.35° (± 3.5°), while in pointing the fall was not significant. For repositioning, there were no significant changes in errors in either hypergravity or microgravity. It is proposed that the errors in matching and pointing are a consequence of the force of gravity acting at the elbow joint to alter the position signal coming from muscle and joint receptors. For repositioning, memory of the test angle was stored centrally, to be reproduced independently of any changes in gravity.",
+  "affiliation": "German Aerospace Center, Institute of Robotics and Mechatronics, 82234, Wessling, Germany. Bernhard.Weber@dlr.de.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Psychomotor Performance",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Proprioception",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gravitation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hypergravity"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Young Adult"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Proprioception",
+      "Microgravity",
+      "Hypergravity",
+      "Position Sense",
+      "Parabolic Flight"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00221-025-07090-z"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12031868"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC12031868?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 1,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-25",
+  "dateOfCreation": "2025-04-25",
+  "firstIndexDate": "2025-04-26",
+  "fullTextReceivedDate": "2025-04-28",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2025-04-25",
+  "firstPublicationDate": "2025-04-25"
+}

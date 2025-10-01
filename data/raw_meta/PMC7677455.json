@@ -1,0 +1,291 @@
+{
+  "id": "33240227",
+  "source": "MED",
+  "pmid": "33240227",
+  "pmcid": "PMC7677455",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7677455"
+    ]
+  },
+  "doi": "10.3389/fmicb.2020.566412",
+  "title": "Assessing the Risk of Transfer of Microorganisms at the International Space Station Due to Cargo Delivery by Commercial Resupply Vehicles.",
+  "authorString": "Mhatre S, Wood JM, Sielaff AC, Mora M, Duller S, Singh NK, Karouia F, Moissl-Eichinger C, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mhatre S",
+        "firstName": "Snehit",
+        "lastName": "Mhatre",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0847-4695"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sielaff AC",
+        "firstName": "Aleksandra Checinska",
+        "lastName": "Sielaff",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mora M",
+        "firstName": "Maximilian",
+        "lastName": "Mora",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6297-8387"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Medical University of Graz, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Duller S",
+        "firstName": "Stefanie",
+        "lastName": "Duller",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0927-3270"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Medical University of Graz, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin Kumar",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Bioscience Division, NASA Ames Research Center, Moffett Field, CA, United States."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California, San Francisco, San Francisco, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moissl-Eichinger C",
+        "firstName": "Christine",
+        "lastName": "Moissl-Eichinger",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Internal Medicine, Medical University of Graz, Graz, Austria."
+            },
+            {
+              "affiliation": "BioTechMed-Graz, Graz, Austria."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6297-8387"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0847-4695"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0927-3270"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "11",
+    "journalIssueId": 2907387,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977",
+      "essn": "1664-302X",
+      "issn": "1664-302X"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "566412",
+  "abstractText": "<h4>Background</h4>With increasing numbers of interplanetary missions, there is a need to establish robust protocols to ensure the protection of extraterrestrial planets being visited from contamination by terrestrial life forms. The current study is the first report comparing the commercial resupply vehicle (CRV) microbiome with the International Space Station (ISS) microbiome to understand the risks of contamination, thus serving as a model system for future planetary missions.<h4>Results</h4>Samples obtained from the internal surfaces and ground support equipment of three CRV missions were subjected to various molecular techniques for microbial diversity analysis. In total, 25 samples were collected with eight defined locations from each CRV mission prior to launch. In general, the internal surfaces of vehicles were clean, with an order of magnitude fewer microbes compared to ground support equipment. The first CRV mission had a larger microbial population than subsequent CRV missions, which were clean as compared to the initial CRV locations sampled. Cultivation assays showed the presence of <i>Actinobacteria</i>, <i>Proteobacteria</i>, <i>Firmicutes</i>, and <i>Bacteroidetes</i> and members of <i>Ascomycota</i> and <i>Basidiomycota</i>. As expected, shotgun metagenome analyses revealed the presence of more microbial taxa compared to cultivation-based assays. The internal locations of the CRV microbiome reportedly showed the presence of microorganisms capable of tolerating ultraviolet radiation (e.g., <i>Bacillus firmus</i>) and clustered separately from the ISS microbiome.<h4>Conclusions</h4>The metagenome sequence comparison of the CRV microbiome with the ISS microbiome revealed significant differences showing that CRV microbiomes were a negligible part of the ISS environmental microbiome. These findings suggest that the maintenance protocols in cleaning CRV surfaces are highly effective in controlling the contaminating microbial population during cargo transfer to the ISS via the CRV route.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2012 Space Biology NNH12ZTT001N grant no. 19-12829-26 under Task Order NNN13D111T",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microbial diversity",
+      "Viability",
+      "International Space Station",
+      "Forward Contamination",
+      "Commercial Resupply Vehicle"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fmicb.2020.566412/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2020.566412"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7677455"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7677455?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject"
+    ]
+  },
+  "dateOfCreation": "2020-11-26",
+  "firstIndexDate": "2020-11-27",
+  "fullTextReceivedDate": "2020-11-30",
+  "dateOfRevision": "2023-11-04",
+  "electronicPublicationDate": "2020-11-06",
+  "firstPublicationDate": "2020-11-06"
+}

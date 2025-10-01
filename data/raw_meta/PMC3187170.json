@@ -1,0 +1,283 @@
+{
+  "id": "21803898",
+  "source": "MED",
+  "pmid": "21803898",
+  "pmcid": "PMC3187170",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3187170"
+    ]
+  },
+  "doi": "10.1128/aem.00175-11",
+  "title": "Induction of attachment-independent biofilm formation and repression of Hfq expression by low-fluid-shear culture of Staphylococcus aureus.",
+  "authorString": "Castro SL, Nelman-Gonzalez M, Nickerson CA, Ott CM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Castro SL",
+        "firstName": "Sarah L",
+        "lastName": "Castro",
+        "initials": "SL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Immunology, The University of Texas Medical Branch, Galveston, Texas 77555, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelman-Gonzalez M",
+        "firstName": "Mayra",
+        "lastName": "Nelman-Gonzalez",
+        "initials": "M"
+      },
+      {
+        "fullName": "Nickerson CA",
+        "firstName": "Cheryl A",
+        "lastName": "Nickerson",
+        "initials": "CA"
+      },
+      {
+        "fullName": "Ott CM",
+        "firstName": "C Mark",
+        "lastName": "Ott",
+        "initials": "CM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3101-4806"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3101-4806"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "77",
+    "journalIssueId": 1863111,
+    "dateOfPublication": "2011 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2011,
+    "printPublicationDate": "2011-09-01",
+    "journal": {
+      "title": "Applied and environmental microbiology",
+      "medlineAbbreviation": "Appl Environ Microbiol",
+      "isoabbreviation": "Appl Environ Microbiol",
+      "nlmid": "7605801",
+      "essn": "1098-5336",
+      "issn": "0099-2240"
+    }
+  },
+  "pubYear": "2011",
+  "pageInfo": "6368-6378",
+  "abstractText": "The opportunistic pathogen Staphylococcus aureus encounters a wide variety of fluid shear levels within the human host, and they may play a key role in dictating whether this organism adopts a commensal interaction with the host or transitions to cause disease. By using rotating-wall vessel bioreactors to create a physiologically relevant, low-fluid-shear environment, S. aureus was evaluated for cellular responses that could impact its colonization and virulence. S. aureus cells grown in a low-fluid-shear environment initiated a novel attachment-independent biofilm phenotype and were completely encased in extracellular polymeric substances. Compared to controls, low-shear-cultured cells displayed slower growth and repressed virulence characteristics, including decreased carotenoid production, increased susceptibility to oxidative stress, and reduced survival in whole blood. Transcriptional whole-genome microarray profiling suggested alterations in metabolic pathways. Further genetic expression analysis revealed downregulation of the RNA chaperone Hfq, which parallels low-fluid-shear responses of certain Gram-negative organisms. This is the first study to report an Hfq association with fluid shear in a Gram-positive organism, suggesting an evolutionarily conserved response to fluid shear among structurally diverse prokaryotes. Collectively, our results suggest S. aureus responds to a low-fluid-shear environment by initiating a biofilm/colonization phenotype with diminished virulence characteristics, which could lead to insight into key factors influencing the divergence between infection and colonization during the initial host-pathogen interaction.",
+  "affiliation": "Department of Microbiology & Immunology, The University of Texas Medical Branch, Galveston, Texas 77555, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biofilms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Staphylococcus aureus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PY",
+              "qualifierName": "pathogenicity",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Host Factor 1 Protein",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virulence Factors",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BI",
+              "qualifierName": "biosynthesis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microarray Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bioreactors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Bacterial"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Virulence Factors",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Host Factor 1 Protein",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3187170"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AEM.00175-11"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3187170"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3187170?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aem.00175-11"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 84,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2011-12-21",
+  "dateOfCreation": "2011-08-02",
+  "firstIndexDate": "2011-08-03",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2011-07-29",
+  "firstPublicationDate": "2011-07-29"
+}

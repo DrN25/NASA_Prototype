@@ -1,0 +1,208 @@
+{
+  "id": "34575109",
+  "source": "MED",
+  "pmid": "34575109",
+  "pmcid": "PMC8468678",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8468678"
+    ]
+  },
+  "doi": "10.3390/life11090960",
+  "title": "Simulated Microgravity Promotes Horizontal Gene Transfer of Antimicrobial Resistance Genes between Bacterial Genera in the Absence of Antibiotic Selective Pressure.",
+  "authorString": "Urbaniak C, Grams T, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA."
+            },
+            {
+              "affiliation": "ZIN Technologies Inc., Middleburg Heights, OH 44130, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grams T",
+        "firstName": "Tristan",
+        "lastName": "Grams",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2230-3745"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY 10065, USA."
+            },
+            {
+              "affiliation": "The World Quant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2230-3745"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "11",
+    "journalIssueId": 3238885,
+    "dateOfPublication": "2021 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-09-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "960",
+  "abstractText": "Bacteria are able to adapt and survive in harsh and changing environments through many mechanisms, with one of them being horizontal gene transfer (HGT). This process is one of the leading culprits in the spread of antimicrobial resistance (AMR) within bacterial communities and could pose a significant health threat to astronauts if they fell ill, especially on long-duration space missions. In order to better understand the degree of HGT activity that could occur in space, biosafety level-2, donor and recipient bacteria were co-cultured under simulated microgravity (SMG) on Earth with concomitant 1G controls. Two AMR genes, <i>bla</i><sub>OXA-500</sub> and <i>ISAba1,</i> from the donor <i>Acinetobacter pittii,</i> were tracked in four recipient strains of <i>Staphylococcus aureus</i> (which did not harbor those genes) using polymerase chain reaction. All four <i>S. aureus</i> strains that were co-cultured with <i>A. pittii</i> under SMG had a significantly higher number of isolates that were now <i>bla</i><sub>OXA-500</sub>- and <i>ISAba1</i>-positive compared to growth at 1G. The acquisition of these genes by the recipient induced a phenotypic change, as these isolates were now resistant to oxacillin, which they were previously susceptible to. This is a novel study, presenting, for the first time, increased HGT activity under SMG and the potential impact of the space environment in promoting increased gene dissemination within bacterial communities.",
+  "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA 91109, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC21K0320",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Staphylococcus aureus",
+      "Simulated microgravity",
+      "Horizontal gene transfer",
+      "Antimicrobial resistance",
+      "space environment",
+      "Acinetobacter Pittii",
+      "High Aspect Ratio Vessel (Harv)"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/11/9/960/pdf?version=1631621882"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11090960"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8468678"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8468678?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 14,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-09-28",
+  "firstIndexDate": "2021-09-29",
+  "fullTextReceivedDate": "2021-09-28",
+  "dateOfRevision": "2021-10-01",
+  "electronicPublicationDate": "2021-09-13",
+  "firstPublicationDate": "2021-09-13"
+}

@@ -1,0 +1,310 @@
+{
+  "id": "29892747",
+  "source": "MED",
+  "pmid": "29892747",
+  "pmcid": "PMC6057834",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6057834"
+    ]
+  },
+  "doi": "10.1039/c8lc00103k",
+  "title": "NemaFlex: a microfluidics-based technology for standardized measurement of muscular strength of C. elegans.",
+  "authorString": "Rahman M, Hewitt JE, Van-Bussel F, Edwards H, Blawzdziewicz J, Szewczyk NJ, Driscoll M, Vanapalli SA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rahman M",
+        "firstName": "Mizanur",
+        "lastName": "Rahman",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4259-1497"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA. siva.vanapalli@ttu.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hewitt JE",
+        "firstName": "Jennifer E",
+        "lastName": "Hewitt",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8798-1811"
+        }
+      },
+      {
+        "fullName": "Van-Bussel F",
+        "firstName": "Frank",
+        "lastName": "Van-Bussel",
+        "initials": "F"
+      },
+      {
+        "fullName": "Edwards H",
+        "firstName": "Hunter",
+        "lastName": "Edwards",
+        "initials": "H"
+      },
+      {
+        "fullName": "Blawzdziewicz J",
+        "firstName": "Jerzy",
+        "lastName": "Blawzdziewicz",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2446-3654"
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        }
+      },
+      {
+        "fullName": "Driscoll M",
+        "firstName": "Monica",
+        "lastName": "Driscoll",
+        "initials": "M"
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2446-3654"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8798-1811"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4259-1497"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "15",
+    "volume": "18",
+    "journalIssueId": 2709404,
+    "dateOfPublication": "2018 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-07-01",
+    "journal": {
+      "title": "Lab on a chip",
+      "medlineAbbreviation": "Lab Chip",
+      "issn": "1473-0197",
+      "essn": "1473-0189",
+      "isoabbreviation": "Lab Chip",
+      "nlmid": "101128948"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "2187-2201",
+  "abstractText": "Muscle strength is a functional measure of quality of life in humans. Declines in muscle strength are manifested in diseases as well as during inactivity, aging, and space travel. With conserved muscle biology, the simple genetic model C. elegans is a high throughput platform in which to identify molecular mechanisms causing muscle strength loss and to develop interventions based on diet, exercise, and drugs. In the clinic, standardized strength measures are essential to quantitate changes in patients; however, analogous standards have not been recapitulated in the C. elegans model since force generation fluctuates based on animal behavior and locomotion. Here, we report a microfluidics-based system for strength measurement that we call 'NemaFlex', based on pillar deflection as the nematode crawls through a forest of pillars. We have optimized the micropillar forest design and identified robust measurement conditions that yield a measure of strength that is independent of behavior and gait. Validation studies using a muscle contracting agent and mutants confirm that NemaFlex can reliably score muscular strength in C. elegans. Additionally, we report a scaling factor to account for animal size that is consistent with a biomechanics model and enables comparative strength studies of mutants. Taken together, our findings anchor NemaFlex for applications in genetic and drug screens, for defining molecular and cellular circuits of neuromuscular function, and for dissection of degenerative processes in disuse, aging, and disease.",
+  "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA. siva.vanapalli@ttu.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "N015894",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AG051995",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AG051995-01A1",
+        "agency": "Health Services and Delivery Research Programme",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "acronym": "BB_",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P40 OD010440",
+        "agency": "NIH HHS",
+        "acronym": "OD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG050503",
+        "agency": "Health Services and Delivery Research Programme",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RP160806",
+        "agency": "Cancer Prevention and Research Institute of Texas",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG050503",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AH",
+              "qualifierName": "anatomy & histology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reference Standards"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Muscle Strength"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Lab-On-A-Chip Devices"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/c8lc00103k"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6057834"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6057834?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/c8lc00103k"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 32,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS974538",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-12-11",
+  "dateOfCreation": "2018-06-13",
+  "firstIndexDate": "2018-06-13",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2024-06-10",
+  "firstPublicationDate": "2018-07-01",
+  "embargoDate": "2019-07-24"
+}

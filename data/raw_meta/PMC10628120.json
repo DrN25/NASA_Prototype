@@ -1,0 +1,441 @@
+{
+  "id": "37932283",
+  "source": "MED",
+  "pmid": "37932283",
+  "pmcid": "PMC10628120",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10628120"
+    ]
+  },
+  "doi": "10.1038/s41598-023-44172-w",
+  "title": "Phylogenomics, phenotypic, and functional traits of five novel (Earth-derived) bacterial species isolated from the International Space Station and their prevalence in metagenomes.",
+  "authorString": "Simpson AC, Sengupta P, Zhang F, Hameed A, Parker CW, Singh NK, Miliotis G, Rekha PD, Raman K, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Simpson AC",
+        "firstName": "Anna C",
+        "lastName": "Simpson",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sengupta P",
+        "firstName": "Pratyay",
+        "lastName": "Sengupta",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0184-9335"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang F",
+        "firstName": "Flora",
+        "lastName": "Zhang",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hameed A",
+        "firstName": "Asif",
+        "lastName": "Hameed",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4445-7080"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Yenepoya Research Centre, Yenepoya (Deemed to be University), Mangalore, 575018, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Parker CW",
+        "firstName": "Ceth W",
+        "lastName": "Parker",
+        "initials": "CW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Miliotis G",
+        "firstName": "Georgios",
+        "lastName": "Miliotis",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Antimicrobial Resistance and Microbial Ecology Group, School of Medicine, University of Galway, Galway, Ireland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rekha PD",
+        "firstName": "Punchappady D",
+        "lastName": "Rekha",
+        "initials": "PD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9187-6395"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Yenepoya Research Centre, Yenepoya (Deemed to be University), Mangalore, 575018, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Raman K",
+        "firstName": "Karthik",
+        "lastName": "Raman",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9311-7093"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, and the WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0184-9335"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9187-6395"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9311-7093"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4445-7080"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "13",
+    "journalIssueId": 3656691,
+    "dateOfPublication": "2023 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-11-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "19207",
+  "abstractText": "With the advent of long-term human habitation in space and on the moon, understanding how the built environment microbiome of space habitats differs from Earth habitats, and how microbes survive, proliferate and spread in space conditions, is becoming more important. The microbial tracking mission series has been monitoring the microbiome of the International Space Station (ISS) for almost a decade. During this mission series, six unique strains of Gram-stain-positive bacteria, including two spore-forming and three non-spore-forming species, were isolated from the environmental surfaces of the ISS. The analysis of their 16S rRNA gene sequences revealed > 99% similarities with previously described bacterial species. To further explore their phylogenetic affiliation, whole genome sequencing was undertaken. For all strains, the gyrB gene exhibited < 93% similarity with closely related species, which proved effective in categorizing these ISS strains as novel species. Average nucleotide identity and digital DNA-DNA hybridization values, when compared to any known bacterial species, were < 94% and <50% respectively for all species described here. Traditional biochemical tests, fatty acid profiling, polar lipid, and cell wall composition analyses were performed to generate phenotypic characterization of these ISS strains. A study of the shotgun metagenomic reads from the ISS samples, from which the novel species were isolated, showed that only 0.1% of the total reads mapped to the novel species, supporting the idea that these novel species are rare in the ISS environments. In-depth annotation of the genomes unveiled a variety of genes linked to amino acid and derivative synthesis, carbohydrate metabolism, cofactors, vitamins, prosthetic groups, pigments, and protein metabolism. Further analysis of these ISS-isolated organisms revealed that, on average, they contain 46 genes associated with virulence, disease, and defense. The main predicted functions of these genes are: conferring resistance to antibiotics and toxic compounds, and enabling invasion and intracellular resistance. After conducting antiSMASH analysis, it was found that there are roughly 16 cluster types across the six strains, including β-lactone and type III polyketide synthase (T3PKS) clusters. Based on these multi-faceted taxonomic methods, it was concluded that these six ISS strains represent five novel species, which we propose to name as follows: Arthrobacter burdickii IIF3SC-B10<sup>T</sup> (= NRRL B-65660<sup>T</sup> = DSM 115933<sup>T</sup>), Leifsonia virtsii F6_8S_P_1A<sup>T</sup> (= NRRL B-65661<sup>T</sup> = DSM 115931<sup>T</sup>), Leifsonia williamsii F6_8S_P_1B<sup>T</sup> (= NRRL B-65662<sup>T</sup> = DSM 115932<sup>T</sup>), Paenibacillus vandeheii F6_3S_P_1C<sup>T</sup> (= NRRL B-65663<sup>T</sup> = DSM 115940<sup>T</sup>), and Sporosarcina highlanderae F6_3S_P_2<sup>T</sup> (= NRRL B-65664<sup>T</sup> = DSM 115943<sup>T</sup>). Identifying and characterizing the genomes and phenotypes of novel microbes found in space habitats, like those explored in this study, is integral for expanding our genomic databases of space-relevant microbes. This approach offers the only reliable method to determine species composition, track microbial dispersion, and anticipate potential threats to human health from monitoring microbes on the surfaces and equipment within space habitats. By unraveling these microbial mysteries, we take a crucial step towards ensuring the safety and success of future space missions.",
+  "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fatty Acids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AN",
+              "qualifierName": "analysis",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Bacterial",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA, Ribosomal, 16S",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacterial Typing Techniques"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Prevalence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phylogeny"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phenotype"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Metagenome"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Paenibacillus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA",
+        "registryNumber": "9007-49-2"
+      },
+      {
+        "name": "Fatty Acids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "DNA, Bacterial",
+        "registryNumber": "0"
+      },
+      {
+        "name": "RNA, Ribosomal, 16S",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41598-023-44172-w.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-023-44172-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10628120"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10628120?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen",
+      "pfam"
+    ]
+  },
+  "dateOfCompletion": "2023-11-08",
+  "dateOfCreation": "2023-11-06",
+  "firstIndexDate": "2023-11-07",
+  "fullTextReceivedDate": "2023-11-09",
+  "dateOfRevision": "2024-02-10",
+  "electronicPublicationDate": "2023-11-06",
+  "firstPublicationDate": "2023-11-06"
+}

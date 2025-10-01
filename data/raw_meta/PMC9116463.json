@@ -1,0 +1,343 @@
+{
+  "id": "30611835",
+  "source": "MED",
+  "pmid": "30611835",
+  "pmcid": "PMC9116463",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9116463"
+    ]
+  },
+  "doi": "10.1016/j.fgb.2019.01.001",
+  "title": "Proteomic characterization of Aspergillus fumigatus isolated from air and surfaces of the International Space Station.",
+  "authorString": "Blachowicz A, Chiang AJ, Romsdahl J, Kalkum M, Wang CCC, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Blachowicz A",
+        "firstName": "Adriana",
+        "lastName": "Blachowicz",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, CA, USA; Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chiang AJ",
+        "firstName": "Abby J",
+        "lastName": "Chiang",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Immunology, Beckman Research Institute of City of Hope, Duarte, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Romsdahl J",
+        "firstName": "Jillian",
+        "lastName": "Romsdahl",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalkum M",
+        "firstName": "Markus",
+        "lastName": "Kalkum",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9506-671X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Immunology, Beckman Research Institute of City of Hope, Duarte, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang CCC",
+        "firstName": "Clay C C",
+        "lastName": "Wang",
+        "initials": "CCC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2955-7569"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, CA, USA; Department of Chemistry, Dornsife College of Letters, Arts, and Sciences, University of Southern California, Los Angeles, CA, USA. Electronic address: clayw@usc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA. Electronic address: kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9506-671X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2955-7569"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "124",
+    "journalIssueId": 2791560,
+    "dateOfPublication": "2019 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-03-01",
+    "journal": {
+      "title": "Fungal genetics and biology : FG & B",
+      "medlineAbbreviation": "Fungal Genet Biol",
+      "issn": "1087-1845",
+      "essn": "1096-0937",
+      "isoabbreviation": "Fungal Genet Biol",
+      "nlmid": "9607601"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "39-46",
+  "abstractText": "The on-going Microbial Observatory Experiments on the International Space Station (ISS) revealed the presence of various microorganisms that may be affected by the distinct environment of the ISS. The low-nutrient environment combined with enhanced irradiation and microgravity may trigger changes in the molecular suite of microorganisms leading to increased virulence and resistance of microbes. Proteomic characterization of two Aspergillus fumigatus strains, ISSFT-021 and IF1SW-F4, isolated from HEPA filter debris and cupola surface of the ISS, respectively, is presented, along with a comparison to well-studied clinical isolates Af293 and CEA10. In-depth analysis highlights variations in the proteome of both ISS-isolated strains when compared to the clinical strains. Proteins that showed increased abundance in ISS isolates were overall involved in stress responses, and carbohydrate and secondary metabolism. Among the most abundant proteins were Pst2 and ArtA involved in oxidative stress response, PdcA and AcuE responsible for ethanol fermentation and glyoxylate cycle, respectively, TpcA, TpcF, and TpcK that are part of trypacidin biosynthetic pathway, and a toxin Asp-hemolysin. This report provides insight into possible molecular adaptation of filamentous fungi to the unique ISS environment.",
+  "affiliation": "Department of Pharmacology and Pharmaceutical Sciences, School of Pharmacy, University of Southern California, Los Angeles, CA, USA; Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, Pasadena, CA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNN13D111T",
+        "agency": "NASA’s Space Biology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA33572",
+        "agency": "National Cancer Institute of the National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA033572",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aspergillus fumigatus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungal Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Proteome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mycotoxins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Spacecraft"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carbohydrate Metabolism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Secondary Metabolism"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Proteome",
+      "Aspergillus fumigatus",
+      "The International Space Station"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Fungal Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Mycotoxins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Proteome",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/9116463"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.fgb.2019.01.001"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9116463"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9116463?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.fgb.2019.01.001"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 19,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PRIDE"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1518386",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "pxd"
+    ]
+  },
+  "dateOfCompletion": "2019-08-08",
+  "dateOfCreation": "2019-01-07",
+  "firstIndexDate": "2019-01-07",
+  "fullTextReceivedDate": "2022-05-27",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2019-01-03",
+  "firstPublicationDate": "2019-01-03"
+}

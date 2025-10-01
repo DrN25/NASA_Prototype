@@ -1,0 +1,269 @@
+{
+  "id": "26149756",
+  "source": "MED",
+  "pmid": "26149756",
+  "pmcid": "PMC4618186",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4618186"
+    ]
+  },
+  "doi": "10.1016/j.pbi.2015.05.016",
+  "title": "Unfolded protein response in plants: one master, many questions.",
+  "authorString": "Ruberti C, Kim SJ, Stefano G, Brandizzi F.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ruberti C",
+        "firstName": "Cristina",
+        "lastName": "Ruberti",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9013-1412"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Research Laboratory, Department of Energy-Michigan State University, East Lansing, MI, USA; Department of Plant Biology, Michigan State University, East Lansing, MI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim SJ",
+        "firstName": "Sang-Jin",
+        "lastName": "Kim",
+        "initials": "SJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7186-6202"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Research Laboratory, Department of Energy-Michigan State University, East Lansing, MI, USA; Department of Plant Biology, Michigan State University, East Lansing, MI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stefano G",
+        "firstName": "Giovanni",
+        "lastName": "Stefano",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2744-0052"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Research Laboratory, Department of Energy-Michigan State University, East Lansing, MI, USA; Department of Plant Biology, Michigan State University, East Lansing, MI, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Research Laboratory, Department of Energy-Michigan State University, East Lansing, MI, USA; Department of Plant Biology, Michigan State University, East Lansing, MI, USA. Electronic address: fb@msu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2744-0052"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7186-6202"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9013-1412"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "27",
+    "journalIssueId": 2335292,
+    "dateOfPublication": "2015 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-10-01",
+    "journal": {
+      "title": "Current opinion in plant biology",
+      "medlineAbbreviation": "Curr Opin Plant Biol",
+      "isoabbreviation": "Curr Opin Plant Biol",
+      "nlmid": "100883395",
+      "essn": "1879-0356",
+      "issn": "1369-5266"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "59-66",
+  "abstractText": "To overcome endoplasmic reticulum (ER) stress, ER-localized stress sensors actuate distinct downstream organelle-nucleus signaling pathways to invoke a cytoprotective response, known as the unfolded protein response (UPR). Compared to yeast and metazoans, plant UPR studies are more recent but nevertheless fascinating. Here we discuss recent discoveries in plant UPR, highlight conserved and unique features of the plant UPR as well as critical yet-open questions whose answers will likely make significant contributions to the understanding plant ER stress management.",
+  "affiliation": "Plant Research Laboratory, Department of Energy-Michigan State University, East Lansing, MI, USA; Department of Plant Biology, Michigan State University, East Lansing, MI, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Review",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DE-FG02-91ER20021",
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB 1243792",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DE-FC02-07ER64494",
+        "agency": "DOE Great Lakes Bioenergy Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM101038",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "GM101038",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN71G",
+        "agency": "National Aeronautics and Science Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Plant Physiological Phenomena"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Unfolded Protein Response"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Endoplasmic Reticulum Stress"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.pbi.2015.05.016"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4618186"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4618186?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.pbi.2015.05.016"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 52,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS707589",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-07-28",
+  "dateOfCreation": "2015-07-08",
+  "firstIndexDate": "2015-07-14",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2022-03-10",
+  "electronicPublicationDate": "2015-07-05",
+  "firstPublicationDate": "2015-07-05"
+}

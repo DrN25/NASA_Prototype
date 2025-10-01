@@ -1,0 +1,545 @@
+{
+  "id": "30771686",
+  "source": "MED",
+  "pmid": "30771686",
+  "pmcid": "PMC6462350",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6462350"
+    ]
+  },
+  "doi": "10.1016/j.jss.2019.01.038",
+  "title": "Fish Oil Increases Specialized Pro-resolving Lipid Mediators in PAD (The OMEGA-PAD II Trial).",
+  "authorString": "Ramirez JL, Gasper WJ, Khetani SA, Zahner GJ, Hills NK, Mitchell PT, Sansbury BE, Conte MS, Spite M, Grenon SM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ramirez JL",
+        "firstName": "Joel L",
+        "lastName": "Ramirez",
+        "initials": "JL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1154-6482"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gasper WJ",
+        "firstName": "Warren J",
+        "lastName": "Gasper",
+        "initials": "WJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California; Vascular Surgery Section, Veterans Affairs Medical Center, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khetani SA",
+        "firstName": "Sukaynah A",
+        "lastName": "Khetani",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California; Vascular Surgery Section, Veterans Affairs Medical Center, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zahner GJ",
+        "firstName": "Greg J",
+        "lastName": "Zahner",
+        "initials": "GJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hills NK",
+        "firstName": "Nancy K",
+        "lastName": "Hills",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Epidemiology and Biostatistics, University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mitchell PT",
+        "firstName": "Pete T",
+        "lastName": "Mitchell",
+        "initials": "PT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Experimental Therapeutics and Reperfusion Injury, Department of Anesthesiology, Perioperative and Pain Medicine, Brigham and Women's Hospital and Harvard Medical School, Building for Transformative Medicine, Boston, Massachusetts."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sansbury BE",
+        "firstName": "Brian E",
+        "lastName": "Sansbury",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Experimental Therapeutics and Reperfusion Injury, Department of Anesthesiology, Perioperative and Pain Medicine, Brigham and Women's Hospital and Harvard Medical School, Building for Transformative Medicine, Boston, Massachusetts."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Conte MS",
+        "firstName": "Michael S",
+        "lastName": "Conte",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9119-192X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Spite M",
+        "firstName": "Matthew",
+        "lastName": "Spite",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Experimental Therapeutics and Reperfusion Injury, Department of Anesthesiology, Perioperative and Pain Medicine, Brigham and Women's Hospital and Harvard Medical School, Building for Transformative Medicine, Boston, Massachusetts."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grenon SM",
+        "firstName": "S Marlene",
+        "lastName": "Grenon",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California. Electronic address: marlene.grenon@ucsf.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9119-192X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1154-6482"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "238",
+    "journalIssueId": 2803158,
+    "dateOfPublication": "2019 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-06-01",
+    "journal": {
+      "title": "The Journal of surgical research",
+      "medlineAbbreviation": "J Surg Res",
+      "isoabbreviation": "J Surg Res",
+      "nlmid": "0376340",
+      "essn": "1095-8673",
+      "issn": "0022-4804"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "164-174",
+  "abstractText": "<h4>Background</h4>N-3 polyunsaturated fatty acid (PUFA) supplementation has been associated with reduced mortality and inflammation in patients with cardiovascular disease. There are limited data on the effects of n-3 PUFA supplementation in patients with peripheral artery disease (PAD).<h4>Materials and methods</h4>The OMEGA-PAD II trial was a double-blinded, randomized, placebo-controlled trial to assess the effect of 3 mo of high-dose oral n-3 PUFA supplementation on inflammation, endothelial function, and walking ability in patients with PAD.<h4>Results</h4>Twenty-four patients with claudication received 4.4 g/d of fish oil or placebo for 3 mo. Outcomes measured included high-sensitivity C-reactive protein levels, the omega-3 index, endothelial function as measured via flow-mediated vasodilation, walking impairment questionnaire, and a 6-min walk test. Plasma levels of specialized pro-resolving lipid mediators (SPMs) were measured by liquid-chromatography-tandem mass spectrometry. In patients treated with fish oil, the absolute mean omega-3 index significantly increased from baseline (fish oil: 7.2 ± 1.2%, P < 0.001; placebo: -0.4 ± 0.9%, P = 0.31; between-group P < 0.001). Furthermore, there were significant increases in several pathway markers of SPM biosynthesis, including several mono-hydroxyeicosapentaenoic acids and mono-hydroxydocosahexaenoic acids. We also observed significant increases in the SPM lipoxin A<sub>5</sub> (fish oil: 0.57 ± 0.70 pg/mL, P = 0.05; placebo: 0.01 ± 0.38 pg/mL, P = 0.93; between-group P = 0.04) and resolvin E3 (fish oil: 154 ± 171 pg/mL, P = 0.04; placebo: 32 ± 54 pg/mL, P = 0.08; between-group P = 0.04). There were no significant changes in high-sensitivity C-reactive protein, flow-mediated vasodilation, walking impairment questionnaire, or 6-min walk test in the fish oil group.<h4>Conclusions</h4>Fish oil increases SPMs in plasma of patients with PAD. Further studies are required to determine whether these early changes translate to clinical improvements in patients with PAD.",
+  "affiliation": "Division of Vascular and Endovascular Surgery, Department of Surgery, University of California, San Francisco, California.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Randomized Controlled Trial",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "F32 HL136044",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P01 GM095467",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01-HL119508-01",
+        "agency": "Society for Vascular Surgery Seed Grant and Career Development Award",
+        "orderIn": 0
+      },
+      {
+        "grantId": "TL1 TR001871",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "KL2 RR024130",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32-HL136044",
+        "agency": "NIH/NHLBI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL106173",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Heart, Lung, and Blood Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "KL2-RR024130",
+        "agency": "Northern California Institute for Research and Education",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K23 HL122446",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "K23-HL122446-01",
+        "agency": "National Center for Research Resources",
+        "orderIn": 0
+      },
+      {
+        "grantId": "TL1-TR001871",
+        "agency": "Clinical and Translational Science Institute",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Center for Advancing Translational Sciences",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL119508",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Inflammation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DH",
+              "qualifierName": "diet therapy",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fatty Acids, Omega-3",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Docosahexaenoic Acids",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Eicosapentaenoic Acid",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Placebos",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AD",
+              "qualifierName": "administration & dosage",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Treatment Outcome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Administration, Oral"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Double-Blind Method"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dietary Supplements"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aged, 80 and over"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Peripheral Arterial Disease",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DH",
+              "qualifierName": "diet therapy",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Fish oils",
+      "Peripheral Artery Disease",
+      "N-3 Polyunsaturated Fatty Acids",
+      "Specialized Pro-resolving Lipid Mediators",
+      "Other Pharmacotherapy"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Placebos",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Docosahexaenoic Acids",
+        "registryNumber": "25167-62-8"
+      },
+      {
+        "name": "Fatty Acids, Omega-3",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Eicosapentaenoic Acid",
+        "registryNumber": "AAN7QOV9EA"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.jss.2019.01.038"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6462350"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6462350?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.jss.2019.01.038"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 39,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1008290",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "nct"
+    ]
+  },
+  "dateOfCompletion": "2020-02-14",
+  "dateOfCreation": "2019-02-17",
+  "firstIndexDate": "2019-02-17",
+  "fullTextReceivedDate": "2020-10-22",
+  "dateOfRevision": "2020-06-01",
+  "electronicPublicationDate": "2019-02-13",
+  "firstPublicationDate": "2019-02-13",
+  "embargoDate": "2020-06-01"
+}

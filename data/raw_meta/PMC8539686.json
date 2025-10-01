@@ -1,0 +1,234 @@
+{
+  "id": "34685382",
+  "source": "MED",
+  "pmid": "34685382",
+  "pmcid": "PMC8539686",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8539686"
+    ]
+  },
+  "doi": "10.3390/life11101010",
+  "title": "Uncovering Transcriptional Responses to Fractional Gravity in <i>Arabidopsis</i> Roots.",
+  "authorString": "Sheppard J, Land ES, Toennisson TA, Doherty CJ, Perera IY.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sheppard J",
+        "firstName": "James",
+        "lastName": "Sheppard",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Structural Biochemistry, North Carolina State University, Raleigh, NC 27607, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Land ES",
+        "firstName": "Eric S",
+        "lastName": "Land",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3937-3018"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27607, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toennisson TA",
+        "firstName": "Tiffany Aurora",
+        "lastName": "Toennisson",
+        "initials": "TA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0003-9879-2949"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27607, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doherty CJ",
+        "firstName": "Colleen J",
+        "lastName": "Doherty",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1126-5592"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Structural Biochemistry, North Carolina State University, Raleigh, NC 27607, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Perera IY",
+        "firstName": "Imara Y",
+        "lastName": "Perera",
+        "initials": "IY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9421-1420"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC 27607, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9421-1420"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1126-5592"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3937-3018"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0003-9879-2949"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "11",
+    "journalIssueId": 3252302,
+    "dateOfPublication": "2021 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-09-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "1010",
+  "abstractText": "Although many reports characterize the transcriptional response of <i>Arabidopsis</i> seedlings to microgravity, few investigate the effect of partial or fractional gravity on gene expression. Understanding plant responses to fractional gravity is relevant for plant growth on lunar and Martian surfaces. The plant signaling flight experiment utilized the European Modular Cultivation System (EMCS) onboard the International Space Station (ISS). The EMCS consisted of two rotors within a controlled chamber allowing for two experimental conditions, microgravity (stationary rotor) and simulated gravity in space. Seedlings were grown for 5 days under continuous light in seed cassettes. The arrangement of the seed cassettes within each experimental container results in a gradient of fractional <i>g</i> (in the spinning rotor). To investigate whether gene expression patterns are sensitive to fractional <i>g</i>, we carried out transcriptional profiling of root samples exposed to microgravity or partial <i>g</i> (ranging from 0.53 to 0.88 <i>g</i>). Data were analyzed using DESeq2 with fractional <i>g</i> as a continuous variable in the design model in order to query gene expression across the gravity continuum. We identified a subset of genes whose expression correlates with changes in fractional <i>g</i>. Interestingly, the most responsive genes include those encoding transcription factors, defense, and cell wall-related proteins and heat shock proteins.",
+  "affiliation": "Department of Molecular and Structural Biochemistry, North Carolina State University, Raleigh, NC 27607, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX10AM72G",
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Heat shock proteins",
+      "Gene Expression",
+      "Spaceflight",
+      "Rna-seq",
+      "Fractional Gravity"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/11/10/1010/pdf?version=1632643284"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11101010"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8539686"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8539686?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go"
+    ]
+  },
+  "dateOfCreation": "2021-10-23",
+  "firstIndexDate": "2021-11-24",
+  "fullTextReceivedDate": "2021-10-26",
+  "dateOfRevision": "2021-10-26",
+  "electronicPublicationDate": "2021-09-24",
+  "firstPublicationDate": "2021-09-24"
+}

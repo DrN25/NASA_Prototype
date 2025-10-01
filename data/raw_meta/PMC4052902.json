@@ -1,0 +1,206 @@
+{
+  "id": "24966862",
+  "source": "MED",
+  "pmid": "24966862",
+  "pmcid": "PMC4052902",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4052902"
+    ]
+  },
+  "doi": "10.3389/fpls.2014.00267",
+  "title": "Phosphoinositide-signaling is one component of a robust plant defense response.",
+  "authorString": "Hung CY, Aspesi P, Hunter MR, Lomax AW, Perera IY.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hung CY",
+        "firstName": "Chiu-Yueh",
+        "lastName": "Hung",
+        "initials": "CY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0746-2454"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aspesi P Jr",
+        "firstName": "Peter",
+        "lastName": "Aspesi",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hunter MR",
+        "firstName": "Melissa R",
+        "lastName": "Hunter",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lomax AW",
+        "firstName": "Aaron W",
+        "lastName": "Lomax",
+        "initials": "AW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Perera IY",
+        "firstName": "Imara Y",
+        "lastName": "Perera",
+        "initials": "IY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9421-1420"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9421-1420"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0746-2454"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2120434,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "267",
+  "abstractText": "The phosphoinositide pathway and inositol-1,4,5-triphosphate (InsP3) have been implicated in plant responses to many abiotic stresses; however, their role in response to biotic stress is not well characterized. In the current study, we show that both basal defense and systemic acquired resistance responses are affected in transgenic plants constitutively expressing the human type I inositol polyphosphate 5-phosphatase (InsP 5-ptase) which have greatly reduced InsP3 levels. Flagellin induced Ca(2+)-release as well as the expressions of some flg22 responsive genes were attenuated in the InsP 5-ptase plants. Furthermore, the InsP 5-ptase plants were more susceptible to virulent and avirulent strains of Pseudomonas syringae pv. tomato (Pst) DC3000. The InsP 5-ptase plants had lower basal salicylic acid (SA) levels and the induction of SAR in systemic leaves was reduced and delayed. Reciprocal exudate experiments showed that although the InsP 5-ptase plants produced equally effective molecules that could trigger PR-1 gene expression in wild type plants, exudates collected from either wild type or InsP 5-ptase plants triggered less PR-1 gene expression in InsP 5-ptase plants. Additionally, expression profiles indicated that several defense genes including PR-1, PR-2, PR-5, and AIG1 were basally down regulated in the InsP 5-ptase plants compared with wild type. Upon pathogen attack, expression of these genes was either not induced or showed delayed induction in systemic leaves. Our study shows that phosphoinositide signaling is one component of the plant defense network and is involved in both basal and systemic responses. The dampening of InsP3-mediated signaling affects Ca(2+) release, modulates defense gene expression and compromises plant defense responses.",
+  "affiliation": "Department of Plant and Microbial Biology, North Carolina State University Raleigh, NC, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Salicylic acid",
+      "Arabidopsis",
+      "SAR",
+      "Phosphoinositides",
+      "Ca2+",
+      "Plant Defense Signaling",
+      "Insp3"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2014.00267/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2014.00267"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4052902"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4052902?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-06-26",
+  "dateOfCreation": "2014-06-27",
+  "firstIndexDate": "2014-06-27",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2014-06-11",
+  "firstPublicationDate": "2014-06-11"
+}

@@ -1,0 +1,230 @@
+{
+  "id": "31258252",
+  "source": "MED",
+  "pmid": "31258252",
+  "pmcid": "PMC6560652",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6560652"
+    ]
+  },
+  "doi": "10.1007/s12217-017-9588-z",
+  "title": "Physical Forces Modulate Oxidative Status and Stress Defense Meditated Metabolic Adaptation of Yeast Colonies: Spaceflight and Microgravity Simulations.",
+  "authorString": "Hammond TG, Allen PL, Gunter MA, Chiang J, Giaever G, Nislow C, Birdsall HH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hammond TG",
+        "firstName": "Timothy G",
+        "lastName": "Hammond",
+        "initials": "TG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5386-3892"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Durham VA Medical Center, Medicine Service Line, 508 Fulton Street, Durham, NC 27705 USA."
+            },
+            {
+              "affiliation": "2Nephrology Division, Department of Medicine, Duke University School of Medicine, Durham, NC 27710 USA."
+            },
+            {
+              "affiliation": "3Space Policy Institute, Elliott School of International Affairs, George Washington University, Washington, DC 20052 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen PL",
+        "firstName": "Patricia L",
+        "lastName": "Allen",
+        "initials": "PL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Durham VA Medical Center, Medicine Service Line, 508 Fulton Street, Durham, NC 27705 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gunter MA",
+        "firstName": "Margaret A",
+        "lastName": "Gunter",
+        "initials": "MA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "4The Institute for Medical Research, Durham, NC 27705 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chiang J",
+        "firstName": "Jennifer",
+        "lastName": "Chiang",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "5Department of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC V6T 1Z3 Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giaever G",
+        "firstName": "Guri",
+        "lastName": "Giaever",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "5Department of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC V6T 1Z3 Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nislow C",
+        "firstName": "Corey",
+        "lastName": "Nislow",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "5Department of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC V6T 1Z3 Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Birdsall HH",
+        "firstName": "Holly H",
+        "lastName": "Birdsall",
+        "initials": "HH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Space Policy Institute, Elliott School of International Affairs, George Washington University, Washington, DC 20052 USA."
+            },
+            {
+              "affiliation": "6Department of Veterans Affairs, Veterans Healthcare Administration, Office of Research, Washington, DC 20420 USA."
+            },
+            {
+              "affiliation": "7Departments of Otorhinolaryngology, Immunology, and Psychiatry, Baylor College of Medicine, Houston, TX 77030 USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5386-3892"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "30",
+    "journalIssueId": 2831636,
+    "dateOfPublication": "2018 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-01-01",
+    "journal": {
+      "title": "Microgravity science and technology",
+      "medlineAbbreviation": "Microgravity Sci Technol",
+      "issn": "0938-0108",
+      "essn": "1875-0494",
+      "isoabbreviation": "Microgravity Sci Technol",
+      "nlmid": "100971602"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "195-208",
+  "abstractText": "Baker's yeast (<i>Saccharomyces cerevisiae</i>) has broad genetic homology to human cells. Although typically grown as 1-2mm diameter colonies under certain conditions yeast can form very large (10 + mm in diameter) or 'giant' colonies on agar. Giant yeast colonies have been used to study diverse biomedical processes such as cell survival, aging, and the response to cancer pharmacogenomics. Such colonies evolve dynamically into complex stratified structures that respond differentially to environmental cues. Ammonia production, gravity driven ammonia convection, and shear defense responses are key differentiation signals for cell death and reactive oxygen system pathways in these colonies. The response to these signals can be modulated by experimental interventions such as agar composition, gene deletion and application of pharmaceuticals. In this study we used physical factors including colony rotation and microgravity to modify ammonia convection and shear stress as environmental cues and observed differences in the responses of both ammonia dependent and stress response dependent pathways We found that the effects of random positioning are distinct from rotation. Furthermore, both true and simulated microgravity exacerbated both cellular redox responses and apoptosis. These changes were largely shear-response dependent but each model had a unique response signature as measured by shear stress genes and the promoter set which regulates them These physical techniques permitted a graded manipulation of both convection and ammonia signaling and are primed to substantially contribute to our understanding of the mechanisms of drug action, cell aging, and colony differentiation.",
+  "affiliation": "1Durham VA Medical Center, Medicine Service Line, 508 Fulton Street, Durham, NC 27705 USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Apoptosis",
+      "Reactive oxygen species",
+      "Yeast",
+      "Shear stress",
+      "Microgravity",
+      "Spaceflight",
+      "Random Positioning Machine"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://link.springer.com/content/pdf/10.1007/s12217-017-9588-z.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s12217-017-9588-z"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6560652"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6560652?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-07-02",
+  "firstIndexDate": "2019-07-03",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2020-02-25",
+  "electronicPublicationDate": "2017-12-29",
+  "firstPublicationDate": "2017-12-29"
+}

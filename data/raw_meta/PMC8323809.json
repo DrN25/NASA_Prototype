@@ -1,0 +1,306 @@
+{
+  "id": "34381960",
+  "source": "MED",
+  "pmid": "34381960",
+  "pmcid": "PMC8323809",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8323809"
+    ]
+  },
+  "doi": "10.1039/d0na01007c",
+  "title": "The rapid diagnosis and effective inhibition of coronavirus using spike antibody attached gold nanoparticles.",
+  "authorString": "Pramanik A, Gao Y, Patibandla S, Mitra D, McCandless MG, Fassero LA, Gates K, Tandon R, Chandra Ray P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Pramanik A",
+        "firstName": "Avijit",
+        "lastName": "Pramanik",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gao Y",
+        "firstName": "Ye",
+        "lastName": "Gao",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0943-2358"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Patibandla S",
+        "firstName": "Shamily",
+        "lastName": "Patibandla",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0497-5046"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mitra D",
+        "firstName": "Dipanwita",
+        "lastName": "Mitra",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4413-0195"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department: Microbiology and Immunology, University of Mississippi Medical Center Jackson MS 39216 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McCandless MG",
+        "firstName": "Martin G",
+        "lastName": "McCandless",
+        "initials": "MG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9068-8683"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department: Microbiology and Immunology, University of Mississippi Medical Center Jackson MS 39216 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fassero LA",
+        "firstName": "Lauren A",
+        "lastName": "Fassero",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department: Microbiology and Immunology, University of Mississippi Medical Center Jackson MS 39216 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gates K",
+        "firstName": "Kalein",
+        "lastName": "Gates",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8996-8840"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department: Microbiology and Immunology, University of Mississippi Medical Center Jackson MS 39216 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chandra Ray P",
+        "firstName": "Paresh",
+        "lastName": "Chandra Ray",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5398-9930"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5398-9930"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8996-8840"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0497-5046"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0943-2358"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4413-0195"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9068-8683"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "3",
+    "journalIssueId": 3218069,
+    "dateOfPublication": "2021 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-03-01",
+    "journal": {
+      "title": "Nanoscale advances",
+      "medlineAbbreviation": "Nanoscale Adv",
+      "issn": "2516-0230",
+      "essn": "2516-0230",
+      "isoabbreviation": "Nanoscale Adv",
+      "nlmid": "101738708"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "1588-1596",
+  "abstractText": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), the cause of the coronavirus disease that began in 2019 (COVID-19), has been responsible for 1.4 million deaths worldwide as of 13 November 2020. Because at the time of writing no vaccine is yet available, a rapid diagnostic assay is very urgently needed. Herein, we present the development of anti-spike antibody attached gold nanoparticles for the rapid diagnosis of specific COVID-19 viral antigen or virus <i>via</i> a simple colorimetric change observation within a 5 minute time period. For rapid and highly sensitive identification, surface enhanced Raman spectroscopy (SERS) was employed using 4-aminothiophenol as a reporter molecule, which is attached to the gold nanoparticle <i>via</i> an Au-S bond. In the presence of COVID-19 antigen or virus particles, owing to the antigen-antibody interaction, the gold nanoparticles undergo aggregation, changing color from pink to blue, which allows for the determination of the presence of antigen or virus very rapidly by the naked eye, even at concentrations of 1 nanogram (ng) per mL for COVID-19 antigen and 1000 virus particles per mL for SARS-CoV-2 spike protein pseudotyped baculovirus. Importantly, the aggregated gold nanoparticles form \"hot spots\" to provide very strong SERS signal enhancement from anti-spike antibody and 4-aminothiophenol attached gold nanoparticles <i>via</i> light-matter interactions. Finite-difference time-domain (FDTD) simulation data indicate a 4-orders-of-magnitude Raman enhancement in \"hot spot\" positions when gold nanoparticles form aggregates. Using a portable Raman analyzer, our reported data demonstrate that our antibody and 4-aminothiophenol attached gold nanoparticle-based SERS probe has the capability to detect COVID-19 antigen even at a concentration of 4 picograms (pg) per mL and virus at a concentration of 18 virus particles per mL within a 5 minute time period. Using HEK293T cells, which express angiotensin-converting enzyme 2 (ACE2), by which SARS-CoV-2 enters human cells, we show that anti-spike antibody attached gold nanoparticles have the capability to inhibit infection by the virus. Our reported data show that antibody attached gold nanoparticles bind to SARS-CoV-2 spike protein, thereby inhibiting the virus from binding to cell receptors, which stops virus infection and spread. It also has the capability to destroy the lipid membrane of the virus.",
+  "affiliation": "Department of Chemistry and Biochemistry, Jackson State University Jackson MS 39217 USA paresh.c.ray@jsums.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1603",
+        "agency": "Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Mississippi",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSF-RAPID grant # DMR-2030439",
+        "agency": "Division of Materials Research",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 MD015929",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH-RCMI grant # 1U54MD015929-01",
+        "agency": "National Institute on Minority Health and Health Disparities",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSF-PREM grant # DMR-1826886",
+        "agency": "Division of Materials Research",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1039/d0na01007c"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8323809"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8323809?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 65,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-08-12",
+  "firstIndexDate": "2021-08-13",
+  "fullTextReceivedDate": "2022-09-23",
+  "dateOfRevision": "2024-09-03",
+  "electronicPublicationDate": "2021-01-18",
+  "firstPublicationDate": "2021-01-18"
+}

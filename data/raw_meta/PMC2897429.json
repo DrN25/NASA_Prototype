@@ -1,0 +1,380 @@
+{
+  "id": "20435763",
+  "source": "MED",
+  "pmid": "20435763",
+  "pmcid": "PMC2897429",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2897429"
+    ]
+  },
+  "doi": "10.1128/aem.03065-09",
+  "title": "New device for high-throughput viability screening of flow biofilms.",
+  "authorString": "Benoit MR, Conant CG, Ionescu-Zanetti C, Schwartz M, Matin A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Benoit MR",
+        "firstName": "Michael R",
+        "lastName": "Benoit",
+        "initials": "MR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Microbiology & Immunology Department, Stanford University, Stanford, CA 94305-5124, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Conant CG",
+        "firstName": "Carolyn G",
+        "lastName": "Conant",
+        "initials": "CG"
+      },
+      {
+        "fullName": "Ionescu-Zanetti C",
+        "firstName": "Cristian",
+        "lastName": "Ionescu-Zanetti",
+        "initials": "C"
+      },
+      {
+        "fullName": "Schwartz M",
+        "firstName": "Michael",
+        "lastName": "Schwartz",
+        "initials": "M"
+      },
+      {
+        "fullName": "Matin A",
+        "firstName": "A",
+        "lastName": "Matin",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4468-980X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4468-980X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "13",
+    "volume": "76",
+    "journalIssueId": 1741073,
+    "dateOfPublication": "2010 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-07-01",
+    "journal": {
+      "title": "Applied and environmental microbiology",
+      "medlineAbbreviation": "Appl Environ Microbiol",
+      "isoabbreviation": "Appl Environ Microbiol",
+      "nlmid": "7605801",
+      "essn": "1098-5336",
+      "issn": "0099-2240"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "4136-4142",
+  "abstractText": "Control of biofilms requires rapid methods to identify compounds effective against them and to isolate resistance-compromised mutants for identifying genes involved in enhanced biofilm resistance. While rapid screening methods for microtiter plate well (\"static\") biofilms are available, there are no methods for such screening of continuous flow biofilms (\"flow biofilms\"). Since the latter biofilms more closely approximate natural biofilms, development of a high-throughput (HTP) method for screening them is desirable. We describe here a new method using a device comprised of microfluidic channels and a distributed pneumatic pump (BioFlux) that provides fluid flow to 96 individual biofilms. This device allows fine control of continuous or intermittent fluid flow over a broad range of flow rates, and the use of a standard well plate format provides compatibility with plate readers. We show that use of green fluorescent protein (GFP)-expressing bacteria, staining with propidium iodide, and measurement of fluorescence with a plate reader permit rapid and accurate determination of biofilm viability. The biofilm viability measured with the plate reader agreed with that determined using plate counts, as well as with the results of fluorescence microscope image analysis. Using BioFlux and the plate reader, we were able to rapidly screen the effects of several antimicrobials on the viability of Pseudomonas aeruginosa PAO1 flow biofilms.",
+  "affiliation": "Microbiology & Immunology Department, Stanford University, Stanford, CA 94305-5124, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Evaluation Study",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "F32 GM077827",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R43 GM083384",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1R43GM083384-01A1",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32-GM077827",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biofilms",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas aeruginosa",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pseudomonas fluorescens",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Green Fluorescent Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Bacterial Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microscopy, Fluorescence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microfluidic Analytical Techniques",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Colony Count, Microbial"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbial Sensitivity Tests"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbial Viability"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Uropathogenic Escherichia coli",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "High-Throughput Screening Assays",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IS",
+              "qualifierName": "instrumentation",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Bacterial Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Green Fluorescent Proteins",
+        "registryNumber": "147336-22-9"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://europepmc.org/articles/pmc2897429?pdf=render"
+      },
+      {
+        "availability": "Free after 4 months",
+        "availabilityCode": "F4",
+        "documentStyle": "pdf",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/reprint/76/13/4136"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "abs",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/content/abstract/76/13/4136"
+      },
+      {
+        "availability": "Free after 4 months",
+        "availabilityCode": "F4",
+        "documentStyle": "html",
+        "site": "aem.asm.org",
+        "url": "http://aem.asm.org/cgi/content/full/76/13/4136"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/AEM.03065-09"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2897429"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2897429?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/aem.03065-09"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 114,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2010-09-07",
+  "dateOfCreation": "2010-05-04",
+  "firstIndexDate": "2010-09-08",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2021-10-20",
+  "electronicPublicationDate": "2010-04-30",
+  "firstPublicationDate": "2010-04-30"
+}

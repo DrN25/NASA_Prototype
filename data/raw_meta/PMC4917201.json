@@ -1,0 +1,462 @@
+{
+  "id": "26487675",
+  "source": "MED",
+  "pmid": "26487675",
+  "pmcid": "PMC4917201",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4917201"
+    ]
+  },
+  "doi": "10.1530/joe-15-0280",
+  "title": "Hypothalamic leptin gene therapy reduces body weight without accelerating age-related bone loss.",
+  "authorString": "Turner RT, Dube M, Branscum AJ, Wong CP, Olson DA, Zhong X, Kweh MF, Larkin IV, Wronski TJ, Rosen CJ, Kalra SP, Iwaniec UT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Turner RT",
+        "firstName": "Russell T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dube M",
+        "firstName": "Michael",
+        "lastName": "Dube",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "Adam J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "Carmen P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "Dawn A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhong X",
+        "firstName": "Xiaoying",
+        "lastName": "Zhong",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kweh MF",
+        "firstName": "Mercedes F",
+        "lastName": "Kweh",
+        "initials": "MF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Larkin IV",
+        "firstName": "Iske V",
+        "lastName": "Larkin",
+        "initials": "IV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wronski TJ",
+        "firstName": "Thomas J",
+        "lastName": "Wronski",
+        "initials": "TJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosen CJ",
+        "firstName": "Clifford J",
+        "lastName": "Rosen",
+        "initials": "CJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalra SP",
+        "firstName": "Satya P",
+        "lastName": "Kalra",
+        "initials": "SP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "Urszula T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA urszula.iwaniec@oregonstate.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "227",
+    "journalIssueId": 2335586,
+    "dateOfPublication": "2015 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-12-01",
+    "journal": {
+      "title": "The Journal of endocrinology",
+      "medlineAbbreviation": "J Endocrinol",
+      "isoabbreviation": "J Endocrinol",
+      "nlmid": "0375363",
+      "essn": "1479-6805",
+      "issn": "0022-0795"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "129-141",
+  "abstractText": "Excessive weight gain in adults is associated with a variety of negative health outcomes. Unfortunately, dieting, exercise, and pharmacological interventions have had limited long-term success in weight control and can result in detrimental side effects, including accelerating age-related cancellous bone loss. We investigated the efficacy of using hypothalamic leptin gene therapy as an alternative method for reducing weight in skeletally-mature (9 months old) female rats and determined the impact of leptin-induced weight loss on bone mass, density, and microarchitecture, and serum biomarkers of bone turnover (CTx and osteocalcin). Rats were implanted with cannulae in the 3rd ventricle of the hypothalamus and injected with either recombinant adeno-associated virus encoding the gene for rat leptin (rAAV-Leptin, n=7) or a control vector encoding green fluorescent protein (rAAV-GFP, n=10) and sacrificed 18 weeks later. A baseline control group (n=7) was sacrificed at vector administration. rAAV-Leptin-treated rats lost weight (-4±2%) while rAAV-GFP-treated rats gained weight (14±2%) during the study. At study termination, rAAV-Leptin-treated rats weighed 17% less than rAAV-GFP-treated rats and had lower abdominal white adipose tissue weight (-80%), serum leptin (-77%), and serum IGF1 (-34%). Cancellous bone volume fraction in distal femur metaphysis and epiphysis, and in lumbar vertebra tended to be lower (P<0.1) in rAAV-GFP-treated rats (13.5 months old) compared to baseline control rats (9 months old). Significant differences in cancellous bone or biomarkers of bone turnover were not detected between rAAV-Leptin and rAAV-GFP rats. In summary, rAAV-Leptin-treated rats maintained a lower body weight compared to baseline and rAAV-GFP-treated rats with minimal effects on bone mass, density, microarchitecture, or biochemical markers of bone turnover.",
+  "affiliation": "Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA Skeletal Biology LaboratorySchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon 97331, USACenter for Healthy Aging ResearchOregon State University, Corvallis, Oregon, USADepartment of NeuroscienceMcKnight Brain Institute, University of Florida, Gainesville, Florida, USABiostatisticsSchool of Biological and Population Health Sciences, Oregon State University, Corvallis, Oregon, USADepartment of Physiological SciencesUniversity of Florida, Gainesville, Florida, USADepartment of Large Animal Clinical SciencesUniversity of Florida, Gainesville, Florida, USAMaine Medical Center Research InstituteScarborough, Maine, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AR 060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R24 DK092759",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hypothalamus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Obesity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DT",
+              "qualifierName": "drug therapy",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TH",
+              "qualifierName": "therapy",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Weight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight Loss",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Leptin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "BL",
+              "qualifierName": "blood",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TU",
+              "qualifierName": "therapeutic use",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Insulin-Like Growth Factor I",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Density",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Therapy",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "White Adipose Tissue",
+      "Microcomputed Tomography",
+      "Dual Energy Absorptiometry",
+      "Raav-leptin"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Insulin-Like Growth Factor I",
+        "registryNumber": "67763-96-6"
+      },
+      {
+        "name": "Leptin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/JOE-15-0280"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4917201"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4917201?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1530/joe-15-0280"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS723749",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-02-02",
+  "dateOfCreation": "2015-10-22",
+  "firstIndexDate": "2015-10-22",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2015-10-20",
+  "firstPublicationDate": "2015-10-20"
+}

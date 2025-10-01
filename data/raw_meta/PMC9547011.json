@@ -1,0 +1,286 @@
+{
+  "id": "36207342",
+  "source": "MED",
+  "pmid": "36207342",
+  "pmcid": "PMC9547011",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9547011"
+    ]
+  },
+  "doi": "10.1038/s41598-022-19360-9",
+  "title": "A multi-omics longitudinal study of the murine retinal response to chronic low-dose irradiation and simulated microgravity.",
+  "authorString": "Kothiyal P, Eley G, Ilangovan H, Hoadley KA, Elgart SR, Mao XW, Eslami P.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kothiyal P",
+        "firstName": "Prachi",
+        "lastName": "Kothiyal",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Scimentis LLC, Statham, GA, 30666, USA. pkothiyal@symbioseq.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Eley G",
+        "firstName": "Greg",
+        "lastName": "Eley",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Scimentis LLC, Statham, GA, 30666, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ilangovan H",
+        "firstName": "Hari",
+        "lastName": "Ilangovan",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Science Applications International Corporation (SAIC), Reston, VA, 20190, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoadley KA",
+        "firstName": "Katherine A",
+        "lastName": "Hoadley",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics, Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill, Chapel Hill, NC, 27599, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elgart SR",
+        "firstName": "S Robin",
+        "lastName": "Elgart",
+        "initials": "SR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Houston, Houston, TX, 77204, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao W",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Basic Sciences, Loma Linda University, Loma Linda, CA, 92350, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Eslami P",
+        "firstName": "Parastou",
+        "lastName": "Eslami",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universal Artificial Intelligence Inc., Boston, MA, 02130, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "12",
+    "journalIssueId": 3432052,
+    "dateOfPublication": "2022 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-10-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "16825",
+  "abstractText": "The space environment includes unique hazards like radiation and microgravity which can adversely affect biological systems. We assessed a multi-omics NASA GeneLab dataset where mice were hindlimb unloaded and/or gamma irradiated for 21 days followed by retinal analysis at 7 days, 1 month or 4 months post-exposure. We compared time-matched epigenomic and transcriptomic retinal profiles resulting in a total of 4178 differentially methylated loci or regions, and 457 differentially expressed genes. Highest correlation in methylation difference was seen across different conditions at the same time point. Nucleotide metabolism biological processes were enriched in all groups with activation at 1 month and suppression at 7 days and 4 months. Genes and processes related to Notch and Wnt signaling showed alterations 4 months post-exposure. A total of 23 genes showed significant changes in methylation and expression compared to unexposed controls, including genes involved in retinal function and inflammatory response. This multi-omics analysis interrogates the epigenomic and transcriptomic impacts of radiation and hindlimb unloading on the retina in isolation and in combination and highlights important molecular mechanisms at different post-exposure stages.",
+  "affiliation": "Scimentis LLC, Statham, GA, 30666, USA. pkothiyal@symbioseq.com.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AL97G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 ES010126",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AL97G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Retina"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nucleotides"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Longitudinal Studies"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Nucleotides",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41598-022-19360-9.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-022-19360-9"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9547011"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9547011?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go"
+    ]
+  },
+  "dateOfCompletion": "2022-10-11",
+  "dateOfCreation": "2022-10-07",
+  "firstIndexDate": "2022-10-08",
+  "fullTextReceivedDate": "2022-10-10",
+  "dateOfRevision": "2024-11-21",
+  "electronicPublicationDate": "2022-10-07",
+  "firstPublicationDate": "2022-10-07"
+}

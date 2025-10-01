@@ -1,0 +1,413 @@
+{
+  "id": "35121798",
+  "source": "MED",
+  "pmid": "35121798",
+  "pmcid": "PMC8816950",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8816950"
+    ]
+  },
+  "doi": "10.1038/s41598-022-05734-6",
+  "title": "Production of reactive oxygen species and involvement of bioprotectants during anhydrobiosis in the tardigrade Paramacrobiotus spatialis.",
+  "authorString": "Giovannini I, Boothby TC, Cesari M, Goldstein B, Guidetti R, Rebecchi L.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Giovannini I",
+        "firstName": "Ilaria",
+        "lastName": "Giovannini",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 213/D, 41125, Modena, Italy. yllygiovannini1986@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boothby TC",
+        "firstName": "Thomas C",
+        "lastName": "Boothby",
+        "initials": "TC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular Biology, University of Wyoming, Laramie, WY, USA."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cesari M",
+        "firstName": "Michele",
+        "lastName": "Cesari",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 213/D, 41125, Modena, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goldstein B",
+        "firstName": "Bob",
+        "lastName": "Goldstein",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Chapel Hill, Chapel Hill, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guidetti R",
+        "firstName": "Roberto",
+        "lastName": "Guidetti",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 213/D, 41125, Modena, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rebecchi L",
+        "firstName": "Lorena",
+        "lastName": "Rebecchi",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5610-806X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 213/D, 41125, Modena, Italy."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5610-806X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "12",
+    "journalIssueId": 3303042,
+    "dateOfPublication": "2022 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-02-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1938",
+  "abstractText": "Water unavailability is an abiotic stress causing unfavourable conditions for life. Nevertheless, some animals evolved anhydrobiosis, a strategy allowing for the reversible organism dehydration and suspension of metabolism as a direct response to habitat desiccation. Anhydrobiotic animals undergo biochemical changes synthesizing bioprotectants to help combat desiccation stresses. One stress is the generation of reactive oxygen species (ROS). In this study, the eutardigrade Paramacrobiotus spatialis was used to investigate the occurrence of ROS associated with the desiccation process. We observed that the production of ROS significantly increases as a function of time spent in anhydrobiosis and represents a direct demonstration of oxidative stress in tardigrades. The degree of involvement of bioprotectants, including those combating ROS, in the P. spatialis was evaluated by perturbing their gene functions using RNA interference and assessing the successful recovery of animals after desiccation/rehydration. Targeting the glutathione peroxidase gene compromised survival during drying and rehydration, providing evidence for the role of the gene in desiccation tolerance. Targeting genes encoding glutathione reductase and catalase indicated that these molecules play roles during rehydration. Our study also confirms the involvement of aquaporins 3 and 10 during rehydration. Therefore, desiccation tolerance depends on the synergistic action of many different molecules working together.",
+  "affiliation": "Department of Life Sciences, University of Modena and Reggio Emilia, Via G. Campi 213/D, 41125, Modena, Italy. yllygiovannini1986@gmail.com.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2015",
+        "agency": "FAR 2015 Department of Life Sciences, UNIMORE",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC20K0283",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "No. 734434",
+        "agency": "H2020 Marie Skłodowska-Curie Actions",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103432",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Health under Grant # 2P20GM103432",
+        "agency": "Institutional Development Award",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOS 1557432 and IOS 2028860",
+        "agency": "NSF",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Dehydration"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Water",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reactive Oxygen Species",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Glucosyltransferases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Trehalose",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Regulation, Enzymologic"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aquaporin 3",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Stress, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tardigrada",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Organism Hydration Status"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "trehalose-6-phosphate synthase",
+        "registryNumber": "EC 2.4.1.15"
+      },
+      {
+        "name": "aquaporin 3",
+        "registryNumber": "158801-98-0"
+      },
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Glucosyltransferases",
+        "registryNumber": "EC 2.4.1.-"
+      },
+      {
+        "name": "Reactive Oxygen Species",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Water",
+        "registryNumber": "059QF0KO0R"
+      },
+      {
+        "name": "Trehalose",
+        "registryNumber": "B8WCK70T7I"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-022-05734-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8816950"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8816950?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 24,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-03-09",
+  "dateOfCreation": "2022-02-05",
+  "firstIndexDate": "2022-02-06",
+  "fullTextReceivedDate": "2022-02-12",
+  "dateOfRevision": "2022-03-09",
+  "electronicPublicationDate": "2022-02-04",
+  "firstPublicationDate": "2022-02-04"
+}

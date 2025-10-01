@@ -1,0 +1,360 @@
+{
+  "id": "25133741",
+  "source": "MED",
+  "pmid": "25133741",
+  "pmcid": "PMC4136787",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4136787"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0104830",
+  "title": "Mice in Bion-M 1 space mission: training and selection.",
+  "authorString": "Andreev-Andrievskiy A, Popova A, Boyle R, Alberts J, Shenkman B, Vinogradova O, Dolgov O, Anokhin K, Tsvirkun D, Soldatov P, Nemirovskaya T, Ilyin E, Sychev V.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Andreev-Andrievskiy A",
+        "firstName": "Alexander",
+        "lastName": "Andreev-Andrievskiy",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1173-8153"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia; Moscow State University, Biology Faculty, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Popova A",
+        "firstName": "Anfisa",
+        "lastName": "Popova",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia; Moscow State University, Biology Faculty, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boyle R",
+        "firstName": "Richard",
+        "lastName": "Boyle",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bio-Visualization, Imaging and Simulation Technology Center (BioVIS), NASA Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alberts J",
+        "firstName": "Jeffrey",
+        "lastName": "Alberts",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Indiana University, Department of Psychological and Brain Sciences, Bloomington, Indiana, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shenkman B",
+        "firstName": "Boris",
+        "lastName": "Shenkman",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vinogradova O",
+        "firstName": "Olga",
+        "lastName": "Vinogradova",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dolgov O",
+        "firstName": "Oleg",
+        "lastName": "Dolgov",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Anokhin Institute of Normal Physiology, Russian Academy of Medical Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anokhin K",
+        "firstName": "Konstantin",
+        "lastName": "Anokhin",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Anokhin Institute of Normal Physiology, Russian Academy of Medical Sciences, Moscow, Russia; Kurchatov NBIC-center, National Research Centre \"Kurchatov Institute\", Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tsvirkun D",
+        "firstName": "Darya",
+        "lastName": "Tsvirkun",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6599-6844"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Soldatov P",
+        "firstName": "Pavel",
+        "lastName": "Soldatov",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nemirovskaya T",
+        "firstName": "Tatyana",
+        "lastName": "Nemirovskaya",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ilyin E",
+        "firstName": "Eugeniy",
+        "lastName": "Ilyin",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sychev V",
+        "firstName": "Vladimir",
+        "lastName": "Sychev",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1173-8153"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6599-6844"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "9",
+    "journalIssueId": 2185563,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "e104830",
+  "abstractText": "After a 16-year hiatus, Russia has resumed its program of biomedical research in space, with the successful 30-day flight of the Bion-M 1 biosatellite (April 19-May 19, 2013). The principal species for biomedical research in this project was the mouse. This paper presents an overview of the scientific goals, the experimental design and the mouse training/selection program. The aim of mice experiments in the Bion-M 1 project was to elucidate cellular and molecular mechanisms, underlying the adaptation of key physiological systems to long-term exposure in microgravity. The studies with mice combined in vivo measurements, both in flight and post-flight (including continuous blood pressure measurement), with extensive in vitro studies carried out shortly after return of the mice and in the end of recovery study. Male C57/BL6 mice group housed in space habitats were flown aboard the Bion-M 1 biosatellite, or remained on ground in the control experiment that replicated environmental and housing conditions in the spacecraft. Vivarium control groups were used to account for housing effects and possible seasonal differences. Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet. The measures taken to co-adapt aggressive male mice in housing groups and the peculiarities of \"space\" paste food are described. The training program for mice designated for in vivo studies was broader and included behavioral/functional test battery and continuous behavioral measurements in the home-cage. The results of the preliminary tests were used for the selection of homogenous groups. After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity. The outcomes of the training program for the mice welfare are discussed. We conclude that our training program was effective and that male mice can be successfully employed in space biomedical research.",
+  "affiliation": "Institute for Biomedical Problems, Russian Academy of Sciences, Moscow, Russia; Moscow State University, Biology Faculty, Moscow, Russia.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Physical Conditioning, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Housing, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adaptation, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Eating"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomedical Research"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Research Design"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Russia"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0104830&type=printable"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0104830"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4136787"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4136787?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 62,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-05-12",
+  "dateOfCreation": "2014-08-19",
+  "firstIndexDate": "2014-08-19",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2024-11-05",
+  "electronicPublicationDate": "2014-08-18",
+  "firstPublicationDate": "2014-08-18"
+}

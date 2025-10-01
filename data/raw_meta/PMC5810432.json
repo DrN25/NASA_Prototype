@@ -1,0 +1,630 @@
+{
+  "id": "29359999",
+  "source": "MED",
+  "pmid": "29359999",
+  "pmcid": "PMC5810432",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5810432"
+    ]
+  },
+  "doi": "10.1089/lrb.2017.0032",
+  "title": "Burn Injury-Associated MHCII<sup>+</sup> Immune Cell Accumulation Around Lymphatic Vessels of the Mesentery and Increased Lymphatic Endothelial Permeability Are Blocked by Doxycycline Treatment.",
+  "authorString": "Cromer WE, Zawieja SD, Doersch KM, Stagg H, Hunter F, Tharakan B, Childs E, Zawieja DC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cromer WE",
+        "firstName": "Walter E",
+        "lastName": "Cromer",
+        "initials": "WE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Department of Medical Physiology, Texas A&M University Health Science Center , Temple, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zawieja SD",
+        "firstName": "Scott D",
+        "lastName": "Zawieja",
+        "initials": "SD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2 Department of Medical Pharmacology and Physiology, University of Missouri School of Medicine , Columbia, South Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doersch KM",
+        "firstName": "Karen M",
+        "lastName": "Doersch",
+        "initials": "KM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8374-9639"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Department of Medical Physiology, Texas A&M University Health Science Center , Temple, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stagg H",
+        "firstName": "Hayden",
+        "lastName": "Stagg",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3 Department of Surgery, Scott & White Hospital , Temple, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hunter F",
+        "firstName": "Felicia",
+        "lastName": "Hunter",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3 Department of Surgery, Scott & White Hospital , Temple, Texas."
+            },
+            {
+              "affiliation": "4 Department of Surgery, Morehouse Medical College , Atlanta, Georgia ."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tharakan B",
+        "firstName": "Binu",
+        "lastName": "Tharakan",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3 Department of Surgery, Scott & White Hospital , Temple, Texas."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Childs E",
+        "firstName": "Ed",
+        "lastName": "Childs",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3 Department of Surgery, Scott & White Hospital , Temple, Texas."
+            },
+            {
+              "affiliation": "4 Department of Surgery, Morehouse Medical College , Atlanta, Georgia ."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zawieja DC",
+        "firstName": "David C",
+        "lastName": "Zawieja",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Department of Medical Physiology, Texas A&M University Health Science Center , Temple, Texas."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8374-9639"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "16",
+    "journalIssueId": 2651211,
+    "dateOfPublication": "2018 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-02-01",
+    "journal": {
+      "title": "Lymphatic research and biology",
+      "medlineAbbreviation": "Lymphat Res Biol",
+      "issn": "1539-6851",
+      "essn": "1557-8585",
+      "isoabbreviation": "Lymphat Res Biol",
+      "nlmid": "101163587"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "56-64",
+  "abstractText": "It is theorized that toxic agents are transported from the hyperpermeable gut of burn victims through the lymph, to the systemic circulation, causing global injury. We believe that immune cells respond to leakage of \"toxic lymph\" following trauma causing the attraction of these cells to the perilymphatic space. To test this, we utilized a model of burn on rats to examine changes in a single immune cell population associated with mesenteric lymphatic dysfunction. We examined the ability of serum from these animals to increase permeability in lymphatic endothelial monolayers and disrupt cellular junctions. We also treated burn animals with doxycycline, an inhibitor of microvascular permeability, and observed the effects on immune cell populations, morphometry, and lymphatic endothelial permeability. Burn injury increased the number of MHCII<sup>+</sup> immune cells along the vessel (>50%). The size and shape of these cells also changed significantly following burn injury. Serum from burn animals increased lymphatic endothelial permeability (∼1.5-fold) and induced breaks in VE-cadherin staining. Doxycycline treatment blocked the accumulation of immune cells along the vessel, whereas serum from doxycycline-treated animals failed to increase lymphatic endothelial permeability. The size of cells along the vessel in doxycycline-treated burn animals was not affected, suggesting that the cells already present on the lymphatic vessels still respond to substances in the lymph. These findings suggest that factors produced during burn can induce lymphatic endothelial barrier disruption and lymph produced during traumatic injury can influence the attraction and morphology of immune cell populations along the vessel.",
+  "affiliation": "1 Department of Medical Physiology, Texas A&M University Health Science Center , Temple, Texas.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 HL094269",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mesentery",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endothelium, Lymphatic",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antigen-Presenting Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Monocytes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Macrophages",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Endothelial Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymph",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lymphatic Vessels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats, Sprague-Dawley"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Burns",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DT",
+              "qualifierName": "drug therapy",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Doxycycline",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cadherins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antigens, CD",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Histocompatibility Antigens Class II",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Movement",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Size"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Capillary Permeability"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomarkers",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Macrophage",
+      "Burn",
+      "Lymphatic",
+      "Permeability"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "cadherin 5",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Histocompatibility Antigens Class II",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Antigens, CD",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cadherins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Doxycycline",
+        "registryNumber": "N12000U13O"
+      },
+      {
+        "name": "Biomarkers",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/lrb.2017.0032"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5810432"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5810432?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/lrb.2017.0032"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2019-01-17",
+  "dateOfCreation": "2018-01-24",
+  "firstIndexDate": "2018-01-24",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2019-02-01",
+  "electronicPublicationDate": "2018-01-23",
+  "firstPublicationDate": "2018-01-23",
+  "embargoDate": "2019-02-01"
+}

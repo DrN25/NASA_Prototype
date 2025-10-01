@@ -1,0 +1,371 @@
+{
+  "id": "32942630",
+  "source": "MED",
+  "pmid": "32942630",
+  "pmcid": "PMC7555797",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7555797"
+    ]
+  },
+  "doi": "10.3390/ijms21186762",
+  "title": "Changes in Nuclear Shape and Gene Expression in Response to Simulated Microgravity Are LINC Complex-Dependent.",
+  "authorString": "Neelam S, Richardson B, Barker R, Udave C, Gilroy S, Cameron MJ, Levine HG, Zhang Y.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Neelam S",
+        "firstName": "Srujana",
+        "lastName": "Neelam",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            },
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD 21046, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Richardson B",
+        "firstName": "Brian",
+        "lastName": "Richardson",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Population and Quantitative Health Sciences, Case Western Reserve University, Cleveland, OH 44106, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Barker R",
+        "firstName": "Richard",
+        "lastName": "Barker",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5681-9857"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Udave C",
+        "firstName": "Ceasar",
+        "lastName": "Udave",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, Arizona State University, Tempe, AZ 85281, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cameron MJ",
+        "firstName": "Mark J",
+        "lastName": "Cameron",
+        "initials": "MJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Population and Quantitative Health Sciences, Case Western Reserve University, Cleveland, OH 44106, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Levine HG",
+        "firstName": "Howard G",
+        "lastName": "Levine",
+        "initials": "HG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Ye",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4883-8097"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5681-9857"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4883-8097"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "21",
+    "journalIssueId": 3008733,
+    "dateOfPublication": "2020 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-09-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "E6762",
+  "abstractText": "Microgravity is known to affect the organization of the cytoskeleton, cell and nuclear morphology and to elicit differential expression of genes associated with the cytoskeleton, focal adhesions and the extracellular matrix. Although the nucleus is mechanically connected to the cytoskeleton through the Linker of Nucleoskeleton and Cytoskeleton (LINC) complex, the role of this group of proteins in these responses to microgravity has yet to be defined. In our study, we used a simulated microgravity device, a 3-D clinostat (Gravite), to investigate whether the LINC complex mediates cellular responses to the simulated microgravity environment. We show that nuclear shape and differential gene expression are both responsive to simulated microgravity in a LINC-dependent manner and that this response changes with the duration of exposure to simulated microgravity. These LINC-dependent genes likely represent elements normally regulated by the mechanical forces imposed by gravity on Earth.",
+  "affiliation": "Utilization and Life Sciences, NASA John F. Kennedy Space Center, Kennedy Space Center, Merritt Island, FL 32899, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Focal Adhesions",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Matrix",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Nucleus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Nuclear Matrix",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytoskeleton",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Simulated microgravity",
+      "Linc Complex",
+      "Nuclear Morphology"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/1422-0067/21/18/6762/pdf?version=1600226273"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms21186762"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7555797"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7555797?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 22,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-02-24",
+  "dateOfCreation": "2020-09-18",
+  "firstIndexDate": "2020-09-23",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2021-02-24",
+  "electronicPublicationDate": "2020-09-15",
+  "firstPublicationDate": "2020-09-15"
+}

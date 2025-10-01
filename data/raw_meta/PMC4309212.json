@@ -1,0 +1,341 @@
+{
+  "id": "25667933",
+  "source": "MED",
+  "pmid": "25667933",
+  "pmcid": "PMC4309212",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4309212"
+    ]
+  },
+  "doi": "10.1155/2015/976458",
+  "title": "Genes required for survival in microgravity revealed by genome-wide yeast deletion collections cultured during spaceflight.",
+  "authorString": "Nislow C, Lee AY, Allen PL, Giaever G, Smith A, Gebbia M, Stodieck LS, Hammond JS, Birdsall HH, Hammond TG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nislow C",
+        "firstName": "Corey",
+        "lastName": "Nislow",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4016-8874"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC, Canada V6T 1Z3."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee AY",
+        "firstName": "Anna Y",
+        "lastName": "Lee",
+        "initials": "AY",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen PL",
+        "firstName": "Patricia L",
+        "lastName": "Allen",
+        "initials": "PL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Durham VA Medical Center, Research & Development Service, Durham, NC 27705, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giaever G",
+        "firstName": "Guri",
+        "lastName": "Giaever",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Faculty of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC, Canada V6T 1Z3."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith A",
+        "firstName": "Andrew",
+        "lastName": "Smith",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gebbia M",
+        "firstName": "Marinella",
+        "lastName": "Gebbia",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Donnelly CCBR, University of Toronto, Toronto, ON, Canada M5S 3E1."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck LS",
+        "firstName": "Louis S",
+        "lastName": "Stodieck",
+        "initials": "LS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioserve Space Technologies, University of Colorado, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hammond JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Hammond",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Institute for Medical Research, Durham, NC 27705, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Birdsall HH",
+        "firstName": "Holly H",
+        "lastName": "Birdsall",
+        "initials": "HH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Veterans Affairs Office of Research and Development, Washington, DC 20420, USA ; Departments of Otorhinolaryngology, Immunology, and Psychiatry, Baylor College of Medicine, Houston, TX 77030, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hammond TG",
+        "firstName": "Timothy G",
+        "lastName": "Hammond",
+        "initials": "TG",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Durham VA Medical Center, Research & Development Service, Durham, NC 27705, USA ; Department of Veterans Affairs Office of Research and Development, Washington, DC 20420, USA ; Nephrology Division, Department of Internal Medicine, Duke University School of Medicine, Durham, NC 27705, USA ; Nephrology Section, Department of Internal Medicine, George Washington University School of Medicine, Washington, DC 20052, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4016-8874"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "2015",
+    "journalIssueId": 2246988,
+    "dateOfPublication": "2015 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "BioMed research international",
+      "medlineAbbreviation": "Biomed Res Int",
+      "issn": "2314-6133",
+      "essn": "2314-6141",
+      "isoabbreviation": "Biomed Res Int",
+      "nlmid": "101600173"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "976458",
+  "abstractText": "Spaceflight is a unique environment with profound effects on biological systems including tissue redistribution and musculoskeletal stresses. However, the more subtle biological effects of spaceflight on cells and organisms are difficult to measure in a systematic, unbiased manner. Here we test the utility of the molecularly barcoded yeast deletion collection to provide a quantitative assessment of the effects of microgravity on a model organism. We developed robust hardware to screen, in parallel, the complete collection of ~4800 homozygous and ~5900 heterozygous (including ~1100 single-copy deletions of essential genes) yeast deletion strains, each carrying unique DNA that acts as strain identifiers. We compared strain fitness for the homozygous and heterozygous yeast deletion collections grown in spaceflight and ground, as well as plus and minus hyperosmolar sodium chloride, providing a second additive stressor. The genome-wide sensitivity profiles obtained from these treatments were then queried for their similarity to a compendium of drugs whose effects on the yeast collection have been previously reported. We found that the effects of spaceflight have high concordance with the effects of DNA-damaging agents and changes in redox state, suggesting mechanisms by which spaceflight may negatively affect cell fitness.",
+  "affiliation": "Faculty of Pharmaceutical Sciences, The University of British Columbia, Vancouver, BC, Canada V6T 1Z3.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX10AP01G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Yeasts",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Fungal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Deletion",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Evaluation Studies as Topic"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Fungal",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1155/2015/976458"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4309212"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4309212?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2015-11-16",
+  "dateOfCreation": "2015-02-11",
+  "firstIndexDate": "2015-02-11",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2023-01-20",
+  "electronicPublicationDate": "2015-01-13",
+  "firstPublicationDate": "2015-01-13"
+}

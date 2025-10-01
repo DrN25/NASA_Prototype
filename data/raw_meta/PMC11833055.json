@@ -1,0 +1,361 @@
+{
+  "id": "39962314",
+  "source": "MED",
+  "pmid": "39962314",
+  "pmcid": "PMC11833055",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11833055"
+    ]
+  },
+  "doi": "10.1038/s41598-025-90212-y",
+  "title": "Behavioral and multiomics analysis of 3D clinostat simulated microgravity effect in mice focusing on the central nervous system.",
+  "authorString": "Zhou L, Song C, Yang H, Zhao L, Li X, Sun X, Gao K, Guo J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zhou L",
+        "firstName": "Li",
+        "lastName": "Zhou",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Song C",
+        "firstName": "Chenchen",
+        "lastName": "Song",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang H",
+        "firstName": "Hu",
+        "lastName": "Yang",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhao L",
+        "firstName": "Lianlian",
+        "lastName": "Zhao",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li X",
+        "firstName": "Xianglei",
+        "lastName": "Li",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun X",
+        "firstName": "Xiuping",
+        "lastName": "Sun",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gao K",
+        "firstName": "Kai",
+        "lastName": "Gao",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guo J",
+        "firstName": "Jianguo",
+        "lastName": "Guo",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China. mybestguo@163.com."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3893908,
+    "dateOfPublication": "2025 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-02-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "5731",
+  "abstractText": "A study was conducted to evaluate the three-dimensional clinostat simulated microgravity effect on mouse models, focusing on the central nervous system. Eighteen mice were divided into three groups: control, survival box, and clinostat + survival box. Behavioral tests, femur micro-CT, brain transcriptomics, serum metabolomics, and fecal microbiomics were performed. Results showed decreased activity, altered gait, enhanced fear memory, bone loss, immune/endocrine changes in brain transcriptome, and altered metabolic pathways in serum and gut microbiota in clinostat-treated mice. The model closely mimics spaceflight-induced transcriptome changes, suggesting its value in studying microgravity-related neurological alterations and highlighting the need for attention to emotional changes in space.",
+  "affiliation": "Key Laboratory of Human Disease Comparative Medicine, Chinese Ministry of Health, Key Laboratory for Animal Models of Emerging and Reemerging Infectious Diseases, Institute of Laboratory Animal Science, Chinese Academy of Medical Sciences and Comparative Medicine Center, Peking Union Medical College, Beijing, China.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BSAUEA5740600223",
+        "agency": "Aerospace Science and Technology Collaborative Innovation Center Project",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CIFMS, 2021-I2M-1-036",
+        "agency": "CAMS Innovation Fund for Medical Science",
+        "orderIn": 0
+      },
+      {
+        "grantId": "General Program, 82070103",
+        "agency": "National Natural Science Foundation of China",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2022YFF0710803",
+        "agency": "National Key R&D Program of China",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2023-PT180-01",
+        "agency": "Non-profit Central Research Institute Fund of the Chinese Academy of Medical Sciences",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Central Nervous System",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Behavior, Animal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metabolomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gastrointestinal Microbiome"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Multiomics"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Brain",
+      "Animal model",
+      "Microgravity",
+      "Transcriptomics",
+      "Microbiomics",
+      "Serum Metabolomics",
+      "Three-dimensional Clinostat"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-025-90212-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11833055"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11833055?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-05-08",
+  "dateOfCreation": "2025-02-17",
+  "firstIndexDate": "2025-02-19",
+  "fullTextReceivedDate": "2025-02-24",
+  "dateOfRevision": "2025-05-08",
+  "electronicPublicationDate": "2025-02-17",
+  "firstPublicationDate": "2025-02-17"
+}

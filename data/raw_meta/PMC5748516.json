@@ -1,0 +1,298 @@
+{
+  "id": "27507239",
+  "source": "MED",
+  "pmid": "27507239",
+  "pmcid": "PMC5748516",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5748516"
+    ]
+  },
+  "doi": "10.1007/s00425-016-2581-8",
+  "title": "A novel blue-light phototropic response is revealed in roots of Arabidopsis thaliana in microgravity.",
+  "authorString": "Vandenbrink JP, Herranz R, Medina FJ, Edelmann RE, Kiss JZ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vandenbrink JP",
+        "firstName": "Joshua P",
+        "lastName": "Vandenbrink",
+        "initials": "JP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Mississippi, University, Oxford, MS, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raul",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Medina FJ",
+        "firstName": "F Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0866-7710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Edelmann RE",
+        "firstName": "Richard E",
+        "lastName": "Edelmann",
+        "initials": "RE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Miami University, Oxford, OH, 45056, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Mississippi, University, Oxford, MS, 38677, USA. jzkiss@uncg.edu."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Greensboro, Greensboro, NC, 27402, USA. jzkiss@uncg.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0866-7710"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "244",
+    "journalIssueId": 2463564,
+    "dateOfPublication": "2016 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-12-01",
+    "journal": {
+      "title": "Planta",
+      "medlineAbbreviation": "Planta",
+      "issn": "0032-0935",
+      "essn": "1432-2048",
+      "isoabbreviation": "Planta",
+      "nlmid": "1250576"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "1201-1215",
+  "abstractText": "<h4>Main conclusion</h4>Blue-light positive phototropism in roots is masked by gravity and revealed in conditions of microgravity. In addition, the magnitude of red-light positive phototropic curvature is correlated to the magnitude of gravity. Due to their sessile nature, plants utilize environmental cues to grow and respond to their surroundings. Two of these cues, light and gravity, play a substantial role in plant orientation and directed growth movements (tropisms). However, very little is currently known about the interaction between light- (phototropic) and gravity (gravitropic)-mediated growth responses. Utilizing the European Modular Cultivation System on board the International Space Station, we investigated the interaction between phototropic and gravitropic responses in three Arabidopsis thaliana genotypes, Landsberg wild type, as well as mutants of phytochrome A and phytochrome B. Onboard centrifuges were used to create a fractional gravity gradient ranging from reduced gravity up to 1g. A novel positive blue-light phototropic response of roots was observed during conditions of microgravity, and this response was attenuated at 0.1g. In addition, a red-light pretreatment of plants enhanced the magnitude of positive phototropic curvature of roots in response to blue illumination. In addition, a positive phototropic response of roots was observed when exposed to red light, and a decrease in response was gradual and correlated with the increase in gravity. The positive red-light phototropic curvature of hypocotyls when exposed to red light was also confirmed. Both red-light and blue-light phototropic responses were also shown to be affected by directional light intensity. To our knowledge, this is the first characterization of a positive blue-light phototropic response in Arabidopsis roots, as well as the first description of the relationship between these phototropic responses in fractional or reduced gravities.",
+  "affiliation": "Department of Biology, University of Mississippi, University, Oxford, MS, 38677, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AO65G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0546",
+        "agency": "Shared Services Center NASA",
+        "acronym": "NSSC",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phototropism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Light"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Phototropism",
+      "Microgravity",
+      "Spaceflight",
+      "Fractional Gravity",
+      "Reduced Gravity"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00425-016-2581-8"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5748516"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5748516?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00425-016-2581-8"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 32,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS926550",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-04-17",
+  "dateOfCreation": "2016-08-11",
+  "firstIndexDate": "2016-08-11",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2025-05-30",
+  "electronicPublicationDate": "2016-08-09",
+  "firstPublicationDate": "2016-08-09"
+}

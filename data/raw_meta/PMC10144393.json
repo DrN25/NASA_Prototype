@@ -1,0 +1,295 @@
+{
+  "id": "37109532",
+  "source": "MED",
+  "pmid": "37109532",
+  "pmcid": "PMC10144393",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10144393"
+    ]
+  },
+  "doi": "10.3390/life13041001",
+  "title": "Morphology of <i>Penicillium rubens</i> Biofilms Formed in Space.",
+  "authorString": "Hupka M, Kedia R, Schauer R, Shepard B, Granados-Presa M, Vande Hei M, Flores P, Zea L.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hupka M",
+        "firstName": "Megan",
+        "lastName": "Hupka",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-3543-8604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular, Cellular, and Developmental Biology Department, University of Colorado Boulder, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kedia R",
+        "firstName": "Raj",
+        "lastName": "Kedia",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Smead Aerospace Engineering Sciences Department, University of Colorado, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schauer R",
+        "firstName": "Rylee",
+        "lastName": "Schauer",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Aerospace Engineering Sciences Department, University of Colorado, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shepard B",
+        "firstName": "Brooke",
+        "lastName": "Shepard",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular, Cellular, and Developmental Biology Department, University of Colorado Boulder, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Granados-Presa M",
+        "firstName": "María",
+        "lastName": "Granados-Presa",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0004-3256-6495"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universidad del Valle de Guatemala, Guatemala City 01015, Guatemala."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vande Hei M",
+        "firstName": "Mark",
+        "lastName": "Vande Hei",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Johnson Space Center, NASA, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Flores P",
+        "firstName": "Pamela",
+        "lastName": "Flores",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4878-9429"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular, Cellular, and Developmental Biology Department, University of Colorado Boulder, Boulder, CO 80309, USA."
+            },
+            {
+              "affiliation": "BioServe Space Technologies, Aerospace Engineering Sciences Department, University of Colorado, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zea L",
+        "firstName": "Luis",
+        "lastName": "Zea",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4301-9620"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Aerospace Engineering Sciences Department, University of Colorado, Boulder, CO 80309, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4301-9620"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4878-9429"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0004-3256-6495"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0009-3543-8604"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "4",
+    "volume": "13",
+    "journalIssueId": 3553114,
+    "dateOfPublication": "2023 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-04-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1001",
+  "abstractText": "Fungi biofilms have been found growing on spacecraft surfaces such as windows, piping, cables, etc. The contamination of these surfaces with fungi, although undesirable, is highly difficult to avoid. While several biofilm forming species, including <i>Penicillium rubens</i>, have been identified in spacecraft, the effect of microgravity on fungal biofilm formation is unknown. This study sent seven material surfaces (Stainless Steel 316, Aluminum Alloy, Titanium Alloy, Carbon Fiber, Quartz, Silicone, and Nanograss) inoculated with spores of <i>P. rubens</i> to the International Space Station and allowed biofilms to form for 10, 15, and 20 days to understand the effects of microgravity on biofilm morphology and growth. In general, microgravity did not induce changes in the shape of biofilms, nor did it affect growth in terms of biomass, thickness, and surface area coverage. However, microgravity increased or decreased biofilm formation in some cases, and this was incubation-time- and material-dependent. Nanograss was the material with significantly less biofilm formation, both in microgravity and on Earth, and it could potentially be interfering with hyphal adhesion and/or spore germination. Additionally, a decrease in biofilm formation at 20 days, potentially due to nutrient depletion, was seen in some space and Earth samples and was material-dependent.",
+  "affiliation": "Molecular, Cellular, and Developmental Biology Department, University of Colorado Boulder, Boulder, CO 80309, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC21K1950",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0036",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC21K1950",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC17K0036",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microscopy",
+      "Microgravity",
+      "Penicillium chrysogenum",
+      "Spacecraft",
+      "International Space Station",
+      "Fungal Biofilm"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2075-1729/13/4/1001/pdf?version=1681371849"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life13041001"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10144393"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10144393?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "rrid"
+    ]
+  },
+  "dateOfCreation": "2023-04-28",
+  "firstIndexDate": "2023-04-29",
+  "fullTextReceivedDate": "2023-05-01",
+  "dateOfRevision": "2024-09-17",
+  "electronicPublicationDate": "2023-04-13",
+  "firstPublicationDate": "2023-04-13"
+}

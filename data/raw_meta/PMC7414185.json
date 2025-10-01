@@ -1,0 +1,444 @@
+{
+  "id": "32690691",
+  "source": "MED",
+  "pmid": "32690691",
+  "pmcid": "PMC7414185",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7414185"
+    ]
+  },
+  "doi": "10.1073/pnas.2004183117",
+  "title": "Tonoplast-localized Ca<sup>2+</sup> pumps regulate Ca<sup>2+</sup> signals during pattern-triggered immunity in <i>Arabidopsis thaliana</i>.",
+  "authorString": "Hilleary R, Paez-Valencia J, Vens CS, Toyota M, Palmgren M, Gilroy S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hilleary R",
+        "firstName": "Richard",
+        "lastName": "Hilleary",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7129-805X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706."
+            },
+            {
+              "affiliation": "Department of Plant and Environmental Sciences, University of Copenhagen, DK-1871 Frederiksberg C, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paez-Valencia J",
+        "firstName": "Julio",
+        "lastName": "Paez-Valencia",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3013-6959"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Cell and Molecular Biology, Department of Botany and Genetics, University of Wisconsin-Madison, Madison, WI 53706."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vens CS",
+        "firstName": "Cullen S",
+        "lastName": "Vens",
+        "initials": "CS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8245-2008"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Toyota M",
+        "firstName": "Masatsugu",
+        "lastName": "Toyota",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9544-0978"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biochemistry and Molecular Biology, Saitama University, Sakura-ku, 338-8570 Saitama, Japan."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Palmgren M",
+        "firstName": "Michael",
+        "lastName": "Palmgren",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9982-6114"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Environmental Sciences, University of Copenhagen, DK-1871 Frederiksberg C, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706; SGilroy@wisc.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7129-805X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8245-2008"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3013-6959"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9544-0978"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9982-6114"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "recommended_reviews"
+    ]
+  },
+  "journalInfo": {
+    "issue": "31",
+    "volume": "117",
+    "journalIssueId": 2991295,
+    "dateOfPublication": "2020 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-08-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "18849-18857",
+  "abstractText": "One of the major events of early plant immune responses is a rapid influx of Ca<sup>2+</sup> into the cytosol following pathogen recognition. Indeed, changes in cytosolic Ca<sup>2+</sup> are recognized as ubiquitous elements of cellular signaling networks and are thought to encode stimulus-specific information in their duration, amplitude, and frequency. Despite the wealth of observations showing that the bacterial elicitor peptide flg22 triggers Ca<sup>2+</sup> transients, there remain limited data defining the molecular identities of Ca<sup>2+</sup> transporters involved in shaping the cellular Ca<sup>2+</sup> dynamics during the triggering of the defense response network. However, the autoinhibited Ca<sup>2+</sup>-ATPase (ACA) pumps that act to expel Ca<sup>2+</sup> from the cytosol have been linked to these events, with knockouts in the vacuolar members of this family showing hypersensitive lesion-mimic phenotypes. We have therefore explored how the two tonoplast-localized pumps, ACA4 and ACA11, impact flg22-dependent Ca<sup>2+</sup> signaling and related defense responses. The double-knockout <i>aca4/11</i> exhibited increased basal Ca<sup>2+</sup> levels and Ca<sup>2+</sup> signals of higher amplitude than wild-type plants. Both the aberrant Ca<sup>2+</sup> dynamics and associated defense-related phenotypes could be suppressed by growing the <i>aca4/11</i> seedlings at elevated temperatures. Relocalization of ACA8 from its normal cellular locale of the plasma membrane to the tonoplast also suppressed the <i>aca4/11</i> phenotypes but not when a catalytically inactive mutant was used. These observations indicate that regulation of vacuolar Ca<sup>2+</sup> sequestration is an integral component of plant immune signaling, but also that the action of tonoplast-localized Ca<sup>2+</sup> pumps does not require specific regulatory elements not found in plasma membrane-localized pumps.",
+  "affiliation": "Department of Botany, University of Wisconsin-Madison, Madison, WI 53706.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "17H050077",
+        "agency": "Japan Society for the Promotion of Science KAKENHI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "18H04775",
+        "agency": "Japan Society for the Promotion of Science KAKENHI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB1329723",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "18H05491",
+        "agency": "Japan Society for the Promotion of Science KAKENHI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB1614965",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0126",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Graduate School Fellowship",
+        "agency": "University of Wisconsin-Madison",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM50G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AT25G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "Graduate Research Fellowship",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOS1557899",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "PRESTO",
+        "agency": "Japan Science and Technology Agency",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vacuoles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Calcium Signaling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Calcium-Transporting ATPases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Immunity",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Calcium",
+      "Vacuole",
+      "Flg22",
+      "Autoinhibited Calcium Atpase"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Calcium",
+        "registryNumber": "SY7Q814VUP"
+      },
+      {
+        "name": "Calcium-Transporting ATPases",
+        "registryNumber": "EC 7.2.2.10"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.2004183117"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7414185"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7414185?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 59,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-09-21",
+  "dateOfCreation": "2020-07-22",
+  "firstIndexDate": "2020-07-22",
+  "fullTextReceivedDate": "2020-08-23",
+  "dateOfRevision": "2024-02-29",
+  "electronicPublicationDate": "2020-07-20",
+  "firstPublicationDate": "2020-07-20"
+}

@@ -1,0 +1,248 @@
+{
+  "id": "37662183",
+  "source": "MED",
+  "pmid": "37662183",
+  "pmcid": "PMC10472590",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10472590"
+    ]
+  },
+  "doi": "10.3389/fpls.2023.1267183",
+  "title": "Editorial: Revisiting the limits of plant life - plant adaptations to extreme terrestrial environments relating to astrobiology and space biology.",
+  "authorString": "Zupanska AK, Arena C, Zuñiga GE, Casanova-Katny A, Turnbull JD, Bravo LA, Ramos P, Sun H, Shishov VV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zupanska AK",
+        "firstName": "Agata K",
+        "lastName": "Zupanska",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Carl Sagan Center, SETI Institute, Mountain View, CA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Arena C",
+        "firstName": "Carmen",
+        "lastName": "Arena",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zuñiga GE",
+        "firstName": "Gustavo E",
+        "lastName": "Zuñiga",
+        "initials": "GE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratorio de Fisiología y Biotecnología Vegetal, Universidad de Santiago de Chile, Santiago, Chile."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Casanova-Katny A",
+        "firstName": "Angelica",
+        "lastName": "Casanova-Katny",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental Sciences, Faculty of Natural Resources, Catholic University of Temuco, Temuco, Chile."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turnbull JD",
+        "firstName": "Johanna D",
+        "lastName": "Turnbull",
+        "initials": "JD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4214-1675"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Earth, Atmospheric and Life Sciences (SEALS), University of Wollongong, Wollongong, NSW, Australia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bravo LA",
+        "firstName": "León A",
+        "lastName": "Bravo",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of La Frontera, Temuco, Chile."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ramos P",
+        "firstName": "Patricio",
+        "lastName": "Ramos",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8341-314X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Instituto de Ciencias Biológicas, Universidad de Talca, Talca, Chile."
+            },
+            {
+              "affiliation": "Vicerrectoría de Investigación y Postgrado, Universidad Católica del Maule, Talca, Chile."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sun H",
+        "firstName": "Hang",
+        "lastName": "Sun",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kunming Institute of Botany, Chinese Academy of Sciences (CAS), Kunming, China."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shishov VV",
+        "firstName": "Vladimir V",
+        "lastName": "Shishov",
+        "initials": "VV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Fundamental Biology and Biotechnology, Siberian Federal University, Krasnoyarsk, Russia."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8341-314X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4214-1675"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3497063,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1267183",
+  "affiliation": "Carl Sagan Center, SETI Institute, Mountain View, CA, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Editorial"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Plant",
+      "Extreme environment",
+      "Astrobiology",
+      "Limits Of Life",
+      "Deep Space Exploration"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2023.1267183"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10472590"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10472590?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-09-04",
+  "firstIndexDate": "2023-09-05",
+  "fullTextReceivedDate": "2023-09-04",
+  "dateOfRevision": "2023-09-05",
+  "electronicPublicationDate": "2023-08-17",
+  "firstPublicationDate": "2023-08-17"
+}

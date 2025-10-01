@@ -1,0 +1,487 @@
+{
+  "id": "30955503",
+  "source": "MED",
+  "pmid": "30955503",
+  "pmcid": "PMC6452512",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6452512"
+    ]
+  },
+  "doi": "10.1186/s40168-019-0666-x",
+  "title": "Characterization of the total and viable bacterial and fungal communities associated with the International Space Station surfaces.",
+  "authorString": "Checinska Sielaff A, Urbaniak C, Mohan GBM, Stepanov VG, Tran Q, Wood JM, Minich J, McDonald D, Mayer T, Knight R, Karouia F, Fox GE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Checinska Sielaff A",
+        "firstName": "Aleksandra",
+        "lastName": "Checinska Sielaff",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA."
+            },
+            {
+              "affiliation": "Washington State University Extension - Youth and Families Program Unit, Washington State University, Pullman, WA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urbaniak C",
+        "firstName": "Camilla",
+        "lastName": "Urbaniak",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mohan GBM",
+        "firstName": "Ganesh Babu Malli",
+        "lastName": "Mohan",
+        "initials": "GBM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stepanov VG",
+        "firstName": "Victor G",
+        "lastName": "Stepanov",
+        "initials": "VG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5540-7914"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tran Q",
+        "firstName": "Quyen",
+        "lastName": "Tran",
+        "initials": "Q",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0847-4695"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Minich J",
+        "firstName": "Jeremiah",
+        "lastName": "Minich",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7202-965X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Marine Biology Research Division, Scripps Institute of Oceanography, University of California San Diego, La Jolla, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDonald D",
+        "firstName": "Daniel",
+        "lastName": "McDonald",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mayer T",
+        "firstName": "Teresa",
+        "lastName": "Mayer",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6841-2402"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Knight R",
+        "firstName": "Rob",
+        "lastName": "Knight",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0975-9019"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, University of California San Diego, La Jolla, CA, USA."
+            },
+            {
+              "affiliation": "Center for Microbiome Innovation, University of California San Diego, La Jolla, CA, USA."
+            },
+            {
+              "affiliation": "Department of Computer Science and Engineering, University of California San Diego, La Jolla, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Bioscience Division, Moffett Field, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "Research Center, Moffett Field, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Chemistry, University of California San Francisco, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fox GE",
+        "firstName": "George E",
+        "lastName": "Fox",
+        "initials": "GE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology and Biochemistry, University of Houston, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5540-7914"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5696-5846"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0847-4695"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0975-9019"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6841-2402"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7202-965X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 2800150,
+    "dateOfPublication": "2019 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-04-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "50",
+  "abstractText": "<h4>Background</h4>The International Space Station (ISS) is a closed system inhabited by microorganisms originating from life support systems, cargo, and crew that are exposed to unique selective pressures such as microgravity. To date, mandatory microbial monitoring and observational studies of spacecraft and space stations have been conducted by traditional culture methods, although it is known that many microbes cannot be cultured with standard techniques. To fully appreciate the true number and diversity of microbes that survive in the ISS, molecular and culture-based methods were used to assess microbial communities on ISS surfaces. Samples were taken at eight pre-defined locations during three flight missions spanning 14 months and analyzed upon return to Earth.<h4>Results</h4>The cultivable bacterial and fungal population ranged from 10<sup>4</sup> to 10<sup>9</sup> CFU/m<sup>2</sup> depending on location and consisted of various bacterial (Actinobacteria, Firmicutes, and Proteobacteria) and fungal (Ascomycota and Basidiomycota) phyla. Amplicon sequencing detected more bacterial phyla when compared to the culture-based analyses, but both methods identified similar numbers of fungal phyla. Changes in bacterial and fungal load (by culture and qPCR) were observed over time but not across locations. Bacterial community composition changed over time, but not across locations, while fungal community remained the same between samplings and locations. There were no significant differences in community composition and richness after propidium monoazide sample treatment, suggesting that the analyzed DNA was extracted from intact/viable organisms. Moreover, approximately 46% of intact/viable bacteria and 40% of intact/viable fungi could be cultured.<h4>Conclusions</h4>The results reveal a diverse population of bacteria and fungi on ISS environmental surfaces that changed over time but remained similar between locations. The dominant organisms are associated with the human microbiome and may include opportunistic pathogens. This study provides the first comprehensive catalog of both total and intact/viable bacteria and fungi found on surfaces in closed space systems and can be used to help develop safety measures that meet NASA requirements for deep space human habitation. The results of this study can have significant impact on our understanding of other confined built environments on the Earth such as clean rooms used in the pharmaceutical and medical industries.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Biotechnology and Planetary Protection Group,, Pasadena, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Fungi",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CL",
+              "qualifierName": "classification",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IP",
+              "qualifierName": "isolation & purification",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Microbiological Techniques",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Environmental Microbiology"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Confined Spaces"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phylogeny"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Spacecraft"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "16S rRNA",
+      "Microbial diversity",
+      "ITS",
+      "Microbiome",
+      "International Space Station",
+      "Propidium Monoazide",
+      "Environmental Surface",
+      "Built Microbiome"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/6xq980bk"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-019-0666-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6452512"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6452512?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 145,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2019-06-20",
+  "dateOfCreation": "2019-04-09",
+  "firstIndexDate": "2019-04-11",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2023-10-06",
+  "electronicPublicationDate": "2019-04-08",
+  "firstPublicationDate": "2019-04-08"
+}

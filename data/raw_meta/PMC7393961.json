@@ -1,0 +1,248 @@
+{
+  "id": "32732232",
+  "source": "MED",
+  "pmid": "32732232",
+  "pmcid": "PMC7393961",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7393961"
+    ]
+  },
+  "doi": "10.1128/mra.00570-20",
+  "title": "Draft Genome Sequences of Rhodotorula mucilaginosa Strains Isolated from the International Space Station.",
+  "authorString": "Daudu R, Parker CW, Singh NK, Wood JM, Debieu M, O'Hara NB, Mason CE, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Daudu R",
+        "firstName": "Robert",
+        "lastName": "Daudu",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Parker CW",
+        "firstName": "Ceth W",
+        "lastName": "Parker",
+        "initials": "CW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin K",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wood JM",
+        "firstName": "Jason M",
+        "lastName": "Wood",
+        "initials": "JM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0847-4695"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Debieu M",
+        "firstName": "Marilyne",
+        "lastName": "Debieu",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biota, New York, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Hara NB",
+        "firstName": "Niamh B",
+        "lastName": "O'Hara",
+        "initials": "NB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biota, New York, New York, USA."
+            },
+            {
+              "affiliation": "Department of Cell Biology, College of Medicine, SUNY Downstate Health Sciences University, Brooklyn, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, New York, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, New York, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0847-4695"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "31",
+    "volume": "9",
+    "journalIssueId": 2987148,
+    "dateOfPublication": "2020 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-07-01",
+    "journal": {
+      "title": "Microbiology resource announcements",
+      "medlineAbbreviation": "Microbiol Resour Announc",
+      "issn": "2576-098X",
+      "essn": "2576-098X",
+      "isoabbreviation": "Microbiol Resour Announc",
+      "nlmid": "101728794"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "e00570-20",
+  "abstractText": "The whole-genome sequences (WGS) of 28 isolates from the International Space Station were generated and identified as <i>Rhodotorula mucilaginosa</i>, a pigmented yeast that has been classified as an emerging human pathogen in recent times. These WGS enable the identification of genes responsible for synthesizing compounds with biological implications.",
+  "affiliation": "Jet Propulsion Laboratory, California Institute of Technology, Pasadena, California, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "19-12829-26",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/MRA.00570-20"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7393961"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7393961?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "bioproject",
+      "gen"
+    ]
+  },
+  "dateOfCreation": "2020-08-01",
+  "firstIndexDate": "2020-08-01",
+  "fullTextReceivedDate": "2020-08-13",
+  "dateOfRevision": "2020-09-28",
+  "electronicPublicationDate": "2020-07-30",
+  "firstPublicationDate": "2020-07-30"
+}

@@ -1,0 +1,399 @@
+{
+  "id": "25411250",
+  "source": "MED",
+  "pmid": "25411250",
+  "pmcid": "PMC4340379",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4340379"
+    ]
+  },
+  "doi": "10.1074/jbc.m114.611780",
+  "title": "Trimeric structure of (+)-pinoresinol-forming dirigent protein at 1.95 Å resolution with three isolated active sites.",
+  "authorString": "Kim KW, Smith CA, Daily MD, Cort JR, Davin LB, Lewis NG.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kim KW",
+        "firstName": "Kye-Won",
+        "lastName": "Kim",
+        "initials": "KW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the Institute of Biological Chemistry, Washington State University, Pullman, Washington 99164-6340."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith CA",
+        "firstName": "Clyde A",
+        "lastName": "Smith",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "the Stanford Synchrotron Radiation Lightsource, Menlo Park, California 94025, and."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Daily MD",
+        "firstName": "Michael D",
+        "lastName": "Daily",
+        "initials": "MD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "the Fundamental and Computational Sciences Directorate, Pacific Northwest National Laboratory, Richland, Washington 99354."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cort JR",
+        "firstName": "John R",
+        "lastName": "Cort",
+        "initials": "JR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "the Fundamental and Computational Sciences Directorate, Pacific Northwest National Laboratory, Richland, Washington 99354."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Davin LB",
+        "firstName": "Laurence B",
+        "lastName": "Davin",
+        "initials": "LB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the Institute of Biological Chemistry, Washington State University, Pullman, Washington 99164-6340."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lewis NG",
+        "firstName": "Norman G",
+        "lastName": "Lewis",
+        "initials": "NG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5742-032X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "From the Institute of Biological Chemistry, Washington State University, Pullman, Washington 99164-6340, lewisn@wsu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5742-032X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9222-1729"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "290",
+    "journalIssueId": 2247887,
+    "dateOfPublication": "2015 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2015,
+    "printPublicationDate": "2015-01-01",
+    "journal": {
+      "title": "The Journal of biological chemistry",
+      "medlineAbbreviation": "J Biol Chem",
+      "isoabbreviation": "J Biol Chem",
+      "nlmid": "2985121R",
+      "essn": "1083-351X",
+      "issn": "0021-9258"
+    }
+  },
+  "pubYear": "2015",
+  "pageInfo": "1308-1318",
+  "abstractText": "Control over phenoxy radical-radical coupling reactions in vivo in vascular plants was enigmatic until our discovery of dirigent proteins (DPs, from the Latin dirigere, to guide or align). The first three-dimensional structure of a DP ((+)-pinoresinol-forming DP, 1.95 Å resolution, rhombohedral space group H32)) is reported herein. It has a tightly packed trimeric structure with an eight-stranded β-barrel topology for each DP monomer. Each putative substrate binding and orientation coupling site is located on the trimer surface but too far apart for intermolecular coupling between sites. It is proposed that each site enables stereoselective coupling (using either two coniferyl alcohol radicals or a radical and a monolignol). Interestingly, there are six differentially conserved residues in DPs affording either the (+)- or (-)-antipodes in the vicinity of the putative binding site and region known to control stereoselectivity. DPs are involved in lignan biosynthesis, whereas dirigent domains/sites have been implicated in lignin deposition.",
+  "affiliation": "From the Institute of Biological Chemistry, Washington State University, Pullman, Washington 99164-6340.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P41 GM103393",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Alcohols",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lignans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Furans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lignin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Crystallography, X-Ray"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cloning, Molecular"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Amino Acid Sequence"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Catalytic Domain"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Structure, Secondary"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Binding"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Substrate Specificity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stereoisomerism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Sequence Data"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Multimerization"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Docking Simulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Pisum sativum",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Crystallography",
+      "Protein crystallization",
+      "Homology modeling",
+      "Molecular docking",
+      "secondary metabolism",
+      "Dirigent Proteins",
+      "Phenoxy Radical Radical Coupling"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Plant Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Furans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Alcohols",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Lignin",
+        "registryNumber": "9005-53-2"
+      },
+      {
+        "name": "Lignans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "pinoresinol",
+        "registryNumber": "V4N1UDY811"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1074/jbc.M114.611780"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4340379"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4340379?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "PDB"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "pdb"
+    ]
+  },
+  "dateOfCompletion": "2015-05-04",
+  "dateOfCreation": "2014-11-21",
+  "firstIndexDate": "2014-11-21",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-01-09",
+  "electronicPublicationDate": "2014-11-19",
+  "firstPublicationDate": "2014-11-19"
+}

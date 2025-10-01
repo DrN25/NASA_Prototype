@@ -1,0 +1,294 @@
+{
+  "id": "31805482",
+  "source": "MED",
+  "pmid": "31805482",
+  "pmcid": "PMC6981245",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6981245"
+    ]
+  },
+  "doi": "10.1016/j.archoralbio.2019.104621",
+  "title": "Effects of spaceflight on the mouse submandibular gland.",
+  "authorString": "Hand AR, Dagdeviren D, Larson NA, Haxhi C, Mednieks MI.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hand AR",
+        "firstName": "Arthur R",
+        "lastName": "Hand",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA. Electronic address: hand@uchc.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dagdeviren D",
+        "firstName": "Didem",
+        "lastName": "Dagdeviren",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Oral Health and Diagnostic Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Larson NA",
+        "firstName": "Natasha A",
+        "lastName": "Larson",
+        "initials": "NA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haxhi C",
+        "firstName": "Christopher",
+        "lastName": "Haxhi",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mednieks MI",
+        "firstName": "Maija I",
+        "lastName": "Mednieks",
+        "initials": "MI",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Oral Health and Diagnostic Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "110",
+    "journalIssueId": 2901442,
+    "dateOfPublication": "2020 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-02-01",
+    "journal": {
+      "title": "Archives of oral biology",
+      "medlineAbbreviation": "Arch Oral Biol",
+      "isoabbreviation": "Arch Oral Biol",
+      "nlmid": "0116711",
+      "essn": "1879-1506",
+      "issn": "0003-9969"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "104621",
+  "abstractText": "<h4>Objective</h4>This study was conducted to determine if the morphology and biochemistry of the mouse submandibular gland is affected by microgravity and the spaceflight environment.<h4>Design</h4>Tissues from female mice flown on the US space shuttle missions Space Transportation System (STS)-131 and STS-135 for 15 and 13 d, respectively, and from male mice flown on the 30 d Russian Bion-M1 biosatellite, were examined using transmission electron microscopy and light and electron microscopic immunohistochemistry.<h4>Results</h4>In contrast to the parotid gland, morphologic changes were not apparent in the submandibular gland. No significant changes in protein expression, as assessed by quantitative immunogold labeling, occurred in female mice flown for 13-15 d. In male mice, however, increased labeling for salivary androgen binding protein alpha (in acinar cell secretory granules), and epidermal growth factor and nerve growth factor (in granular convoluted duct cell granules) was seen after 30 d in space.<h4>Conclusion</h4>These results indicate that spaceflight alters secretory protein expression in the submandibular gland and suggest that the sex of the animals and the length of the flight may affect the response. These findings also show that individual salivary glands respond differently to spaceflight. Saliva contains proteins secreted from salivary glands and is easily collected, therefore is a useful biofluid for general medical analyses and in particular for monitoring the physiology and health of astronauts.",
+  "affiliation": "Department of Craniofacial Sciences, School of Dental Medicine, University of Connecticut, Farmington, CT, USA. Electronic address: hand@uchc.edu.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "S10 RR024742",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "Connecticut Space Grant College Consortium",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Salivary Glands"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Parotid Gland"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Submandibular Gland",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Russia"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Electron microscopy",
+      "Immunohistochemistry",
+      "Salivary glands",
+      "Microgravity"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/6981245"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.archoralbio.2019.104621"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6981245"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6981245?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.archoralbio.2019.104621"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1545090",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2020-02-03",
+  "dateOfCreation": "2019-12-06",
+  "firstIndexDate": "2019-12-06",
+  "fullTextReceivedDate": "2021-02-02",
+  "dateOfRevision": "2021-02-01",
+  "electronicPublicationDate": "2019-11-18",
+  "firstPublicationDate": "2019-11-18",
+  "embargoDate": "2021-02-01"
+}

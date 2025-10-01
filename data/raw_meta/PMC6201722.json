@@ -1,0 +1,248 @@
+{
+  "id": "30386712",
+  "source": "MED",
+  "pmid": "30386712",
+  "pmcid": "PMC6201722",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6201722"
+    ]
+  },
+  "doi": "10.1002/aps3.1186",
+  "title": "Utilization of single-image normalized difference vegetation index (SI-NDVI) for early plant stress detection.",
+  "authorString": "Beisel NS, Callaham JB, Sng NJ, Taylor DJ, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Beisel NS",
+        "firstName": "Nicole S",
+        "lastName": "Beisel",
+        "initials": "NS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Callaham JB",
+        "firstName": "Jordan B",
+        "lastName": "Callaham",
+        "initials": "JB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5220-1790"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sng NJ",
+        "firstName": "Natasha J",
+        "lastName": "Sng",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taylor DJ",
+        "firstName": "Dylan J",
+        "lastName": "Taylor",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program University of Florida Gainesville Florida USA."
+            },
+            {
+              "affiliation": "Department of Horticultural Sciences University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology Program University of Florida Gainesville Florida USA."
+            },
+            {
+              "affiliation": "Department of Horticultural Sciences University of Florida Gainesville Florida USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research University of Florida Gainesville Florida USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7083-5925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5220-1790"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-1828-3043"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "6",
+    "journalIssueId": 2743946,
+    "dateOfPublication": "2018 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-10-01",
+    "journal": {
+      "title": "Applications in plant sciences",
+      "medlineAbbreviation": "Appl Plant Sci",
+      "issn": "2168-0450",
+      "essn": "2168-0450",
+      "isoabbreviation": "Appl Plant Sci",
+      "nlmid": "101590473"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "e01186",
+  "abstractText": "<h4>Premise of the study</h4>An imaging system was refined to monitor the health of vegetation grown in controlled conditions using spectral reflectance patterns. To measure plant health, the single-image normalized difference vegetation index (SI-NDVI) compares leaf reflectance in visible and near-infrared light spectrums.<h4>Methods and results</h4>The SI-NDVI imaging system was characterized to assess plant responses to stress before visual detection during controlled stress assays. Images were analyzed using Fiji image processing software and Microsoft Excel to create qualitative false color images and quantitative graphs to detect plant stress.<h4>Conclusions</h4>Stress was detected in <i>Arabidopsis thaliana</i> seedlings within 15 min of salinity application using SI-NDVI analysis, before stress was visible. Stress was also observed during ammonium nitrate treatment of <i>Eruca sativa</i> plants before visual detection. Early detection of plant stress is possible using SI-NDVI imaging, which is both simpler to use and more cost efficient than traditional dual-image NDVI or hyper-spectral imaging.",
+  "affiliation": "Plant Molecular and Cellular Biology Program University of Florida Gainesville Florida USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC17K0199",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15_016/FSGC08",
+        "agency": "Florida Space Grant Consortium",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Vegetation index",
+      "Imaging",
+      "Early Stress Detection",
+      "Plant Health Monitoring"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/aps3.1186"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6201722"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6201722?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-11-03",
+  "firstIndexDate": "2018-11-03",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2023-10-04",
+  "electronicPublicationDate": "2018-10-19",
+  "firstPublicationDate": "2018-10-19"
+}

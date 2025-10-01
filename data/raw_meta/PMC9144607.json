@@ -1,0 +1,171 @@
+{
+  "id": "35629329",
+  "source": "MED",
+  "pmid": "35629329",
+  "pmcid": "PMC9144607",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9144607"
+    ]
+  },
+  "doi": "10.3390/life12050660",
+  "title": "CAMDLES: CFD-DEM Simulation of Microbial Communities in Spaceflight and Artificial Microgravity.",
+  "authorString": "An R, Lee JA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "An R",
+        "firstName": "Rocky",
+        "lastName": "An",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0944-1358"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sibley School of Mechanical and Aerospace Engineering, Cornell University, Ithaca, NY 14850, USA."
+            },
+            {
+              "affiliation": "Department of Biological and Environmental Engineering, Cornell University, Ithaca, NY 14850, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee JA",
+        "firstName": "Jessica Audrey",
+        "lastName": "Lee",
+        "initials": "JA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0250-4064"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0250-4064"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0944-1358"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "12",
+    "journalIssueId": 3364897,
+    "dateOfPublication": "2022 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-04-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "660",
+  "abstractText": "We present CAMDLES (CFD-DEM Artificial Microgravity Developments for Living Ecosystem Simulation), an extension of CFDEM<sup>®</sup>Coupling to model biological flows, growth, and mass transfer in artificial microgravity devices. For microbes that accompany humans into space, microgravity-induced alterations in the fluid environment are likely to be a major factor in the microbial experience of spaceflight. Computational modeling is needed to investigate how well ground-based microgravity simulation methods replicate that experience. CAMDLES incorporates agent-based modeling to study inter-species metabolite transport within microbial communities in rotating wall vessel bioreactors (RWVs). Preexisting CFD modeling of RWVs has not yet incorporated growth; CAMDLES employs the simultaneous modeling of biological, chemical, and mechanical processes in a micro-scale rotating reference frame environment. Simulation mass transfer calculations were correlated with Monod dynamic parameters to predict relative growth rates between artificial microgravity, spaceflight microgravity, and 1 g conditions. By simulating a microbial model community of metabolically cooperative strains of <i>Escherichia coli</i> and <i>Salmonella enterica,</i> we found that the greatest difference between microgravity and an RWV or 1 g gravity was when species colocalized in dense aggregates. We also investigated the influence of other features of the system on growth, such as spatial distribution, product yields, and diffusivity. Our simulation provides a basis for future laboratory experiments using this community for investigation in artificial microgravity and spaceflight microgravity. More broadly, our development of these models creates a framework for novel hypothesis generation and design of biological experiments with RWVs, coupling the effects of RWV size, rotation rate, and mass transport directly to bacterial growth in microbial communities.",
+  "affiliation": "Sibley School of Mechanical and Aerospace Engineering, Cornell University, Ithaca, NY 14850, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Population dynamics",
+      "Clinostat",
+      "Microgravity",
+      "Microbial community",
+      "Computational Fluid Dynamics",
+      "Rotating Wall Vessel",
+      "Cfd-dem"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12050660"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9144607"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9144607?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-05-28",
+  "firstIndexDate": "2022-05-28",
+  "fullTextReceivedDate": "2022-05-30",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2022-04-29",
+  "firstPublicationDate": "2022-04-29"
+}

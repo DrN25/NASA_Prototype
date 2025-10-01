@@ -1,0 +1,178 @@
+{
+  "id": "30793021",
+  "source": "MED",
+  "pmid": "30793021",
+  "pmcid": "PMC6379395",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6379395"
+    ]
+  },
+  "doi": "10.1038/s41526-019-0063-6",
+  "title": "Articular cartilage and sternal fibrocartilage respond differently to extended microgravity.",
+  "authorString": "Fitzgerald J, Endicott J, Hansen U, Janowitz C.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Fitzgerald J",
+        "firstName": "Jamie",
+        "lastName": "Fitzgerald",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5346-5379"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Bone and Joint Center, Department of Orthopedic Surgery, Henry Ford Hospital System, Detroit, MI 48202 USA."
+            },
+            {
+              "affiliation": "2Department of Orthopaedics and Rehabilitation, Oregon Health and Science University, Portland, OR 97239 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Endicott J",
+        "firstName": "Jamie",
+        "lastName": "Endicott",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Bone and Joint Center, Department of Orthopedic Surgery, Henry Ford Hospital System, Detroit, MI 48202 USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hansen U",
+        "firstName": "Uwe",
+        "lastName": "Hansen",
+        "initials": "U",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Institute of Musculoskeletal Medicine (IMM), University Hospital of Münster, 48149 Münster, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Janowitz C",
+        "firstName": "Cathleen",
+        "lastName": "Janowitz",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Orthopaedics and Rehabilitation, Oregon Health and Science University, Portland, OR 97239 USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5346-5379"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2769211,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "3",
+  "abstractText": "The effects of spaceflight on cartilaginous structure are largely unknown. To address this deficiency, articular cartilage (AC) and sternal cartilage (SC) from mice exposed to 30 days of microgravity on the BION-M1 craft were investigated for pathological changes. The flight AC showed some evidence of degradation at the tissue level with loss of proteoglycan staining and a reduction in mRNA expression of mechano-responsive and structural cartilage matrix proteins compared to non-flight controls. These data suggest that degradative changes are underway in the AC extracellular matrix exposed to microgravity. In contrast, there was no evidence of cartilage breakdown in SC flight samples and the gene expression profile was distinct from that of AC with a reduction in metalloproteinase gene transcription. Since the two cartilages respond differently to microgravity we propose that each is tuned to the biomechanical environments in which they are normally maintained. That is, the differences between magnitude of normal terrestrial loading and the unloading of microgravity dictates the tissue response. Weight-bearing articular cartilage, but not minimally loaded sternal fibrocartilage, is negatively affected by the unloading of microgravity. We speculate that the maintenance of physiological loading on AC during spaceflight will minimize AC damage.",
+  "affiliation": "1Bone and Joint Center, Department of Orthopedic Surgery, Henry Ford Hospital System, Detroit, MI 48202 USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX09AQ03G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-019-0063-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6379395"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6379395?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 26,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-02-23",
+  "firstIndexDate": "2019-02-23",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-29",
+  "electronicPublicationDate": "2019-02-18",
+  "firstPublicationDate": "2019-02-18"
+}

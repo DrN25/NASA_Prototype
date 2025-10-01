@@ -1,0 +1,389 @@
+{
+  "id": "33881536",
+  "source": "MED",
+  "pmid": "33881536",
+  "pmcid": "PMC8364238",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8364238"
+    ]
+  },
+  "doi": "10.1093/plcell/koab115",
+  "title": "Spatial and temporal localization of SPIRRIG and WAVE/SCAR reveal roles for these proteins in actin-mediated root hair development.",
+  "authorString": "Chin S, Kwon T, Khan BR, Sparks JA, Mallery EL, Szymanski DB, Blancaflor EB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Chin S",
+        "firstName": "Sabrina",
+        "lastName": "Chin",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3897-3812"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kwon T",
+        "firstName": "Taegun",
+        "lastName": "Kwon",
+        "initials": "T",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0205-8535"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khan BR",
+        "firstName": "Bibi Rafeiza",
+        "lastName": "Khan",
+        "initials": "BR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7661-0142"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sparks JA",
+        "firstName": "J Alan",
+        "lastName": "Sparks",
+        "initials": "JA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4492-9810"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mallery EL",
+        "firstName": "Eileen L",
+        "lastName": "Mallery",
+        "initials": "EL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0363-5920"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, Indiana 47907, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szymanski DB",
+        "firstName": "Daniel B",
+        "lastName": "Szymanski",
+        "initials": "DB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8255-424X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Purdue University, West Lafayette, Indiana 47907, USA."
+            },
+            {
+              "affiliation": "Department of Biological Sciences, Purdue University, West Lafayette, Indiana 47907, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blancaflor EB",
+        "firstName": "Elison B",
+        "lastName": "Blancaflor",
+        "initials": "EB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6115-9670"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6115-9670"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8255-424X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0205-8535"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0363-5920"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4492-9810"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7661-0142"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3897-3812"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "7",
+    "volume": "33",
+    "journalIssueId": 3222733,
+    "dateOfPublication": "2021 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-08-01",
+    "journal": {
+      "title": "The Plant cell",
+      "medlineAbbreviation": "Plant Cell",
+      "isoabbreviation": "Plant Cell",
+      "nlmid": "9208688",
+      "essn": "1532-298X",
+      "issn": "1040-4651"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "2131-2148",
+  "abstractText": "Root hairs are single-cell protrusions that enable roots to optimize nutrient and water acquisition. These structures attain their tubular shapes by confining growth to the cell apex, a process called tip growth. The actin cytoskeleton and endomembrane systems are essential for tip growth; however, little is known about how these cellular components coordinate their activities during this process. Here, we show that SPIRRIG (SPI), a beige and Chediak Higashi domain-containing protein involved in membrane trafficking, and BRK1 and SCAR2, subunits of the WAVE/SCAR (W/SC) actin nucleating promoting complex, display polarized localizations in Arabidopsis thaliana root hairs during distinct developmental stages. SPI accumulates at the root hair apex via post-Golgi compartments and positively regulates tip growth by maintaining tip-focused vesicle secretion and filamentous-actin integrity. BRK1 and SCAR2 on the other hand, mark the root hair initiation domain to specify the position of root hair emergence. Consistent with the localization data, tip growth was reduced in spi and the position of root hair emergence was disrupted in brk1 and scar1234. BRK1 depletion coincided with SPI accumulation as root hairs transitioned from initiation to tip growth. Taken together, our work uncovers a role for SPI in facilitating actin-dependent root hair development in Arabidopsis through pathways that might intersect with W/SC.",
+  "affiliation": "Noble Research Institute LLC, 2510 Sam Noble Parkway, Ardmore, Oklahoma 73401, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K1462",
+        "agency": "National Aeronautics and Space Administration (NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0129",
+        "agency": "National Aeronautics and Space Administration (NASA",
+        "orderIn": 0
+      },
+      {
+        "agency": "Noble Research Institute",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1715544",
+        "agency": "National Science Foundation (NSF Molecular and Cellular Biosciences",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Actin Cytoskeleton",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "SPIRRIG protein, Arabidopsis",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/plcell/koab115"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8364238"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8364238?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "35233604",
+        "source": "MED",
+        "reference": "Plant Cell. 2021 Aug 13;33(7):2106-2107. doi: 10.1093/plcell/koab129",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-12-27",
+  "dateOfCreation": "2021-04-21",
+  "firstIndexDate": "2021-04-22",
+  "fullTextReceivedDate": "2021-10-16",
+  "dateOfRevision": "2024-04-03",
+  "firstPublicationDate": "2021-08-01"
+}

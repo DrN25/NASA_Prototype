@@ -1,0 +1,282 @@
+{
+  "id": "38225252",
+  "source": "MED",
+  "pmid": "38225252",
+  "pmcid": "PMC10789781",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10789781"
+    ]
+  },
+  "doi": "10.1038/s41598-024-51756-7",
+  "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation.",
+  "authorString": "Perdyan A, Jąkalski M, Horbacz M, Beheshti A, Mieczkowski J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Perdyan A",
+        "firstName": "Adrian",
+        "lastName": "Perdyan",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Research Agenda 3P - Medicine Laboratory, Medical University of Gdansk, Marii Sklodowskiej Curie 3a, 80-210, Gdansk, Poland."
+            },
+            {
+              "affiliation": "Department of Biology, Stanford University, Stanford, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jąkalski M",
+        "firstName": "Marcin",
+        "lastName": "Jąkalski",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Research Agenda 3P - Medicine Laboratory, Medical University of Gdansk, Marii Sklodowskiej Curie 3a, 80-210, Gdansk, Poland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Horbacz M",
+        "firstName": "Monika",
+        "lastName": "Horbacz",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Research Agenda 3P - Medicine Laboratory, Medical University of Gdansk, Marii Sklodowskiej Curie 3a, 80-210, Gdansk, Poland."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Blue Marble Space Institute of Science, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mieczkowski J",
+        "firstName": "Jakub",
+        "lastName": "Mieczkowski",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Research Agenda 3P - Medicine Laboratory, Medical University of Gdansk, Marii Sklodowskiej Curie 3a, 80-210, Gdansk, Poland. jakubm@gumed.edu.pl."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "14",
+    "journalIssueId": 3689431,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Scientific reports",
+      "medlineAbbreviation": "Sci Rep",
+      "issn": "2045-2322",
+      "essn": "2045-2322",
+      "isoabbreviation": "Sci Rep",
+      "nlmid": "101563288"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1324",
+  "abstractText": "Despite surging interest in space travel in recent decades, the impacts of prolonged, elevated exposure to galactic cosmic radiation (GCR) on human health remain poorly understood. This form of ionizing radiation causes significant changes to biological systems including damage to DNA structure by altering epigenetic phenotype with emphasis on DNA methylation. Building on previous work by Kennedy et al. (Sci Rep 8(1): 6709. 10.1038/S41598-018-24755-8), we evaluated spatial DNA methylation patterns triggered by high-LET (<sup>56</sup>Fe, <sup>28</sup>Si) and low-LET (X-ray) radiation and the influence of chromosome positioning and epigenetic architecture in distinct radial layers of cell nucleus. Next, we validated our results using gene expression data of mice irradiated with simulated GCR and JAXA astronauts. We showed that primarily <sup>56</sup>Fe induces a persistent DNA methylation increase whereas <sup>28</sup>Si and X-ray induce a decrease DNA methylation which is not persistent with time. Moreover, we highlighted the role of nuclear chromatin architecture in cell response to external radiation. In summary, our study provides novel insights towards epigenetic and transcriptomic response as well as chromatin multidimensional structure influence on galactic cosmic radiation damage.",
+  "affiliation": "International Research Agenda 3P - Medicine Laboratory, Medical University of Gdansk, Marii Sklodowskiej Curie 3a, 80-210, Gdansk, Poland.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "MAB/2018/6",
+        "agency": "Fundacja na rzecz Nauki Polskiej",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BPN/WAL/2022/1/00024/U/00001",
+        "agency": "Narodowa Agencja Wymiany Akademickiej",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chromatin",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cosmic Radiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chromosome Positioning"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA Methylation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Epigenesis, Genetic"
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Chromatin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41598-024-51756-7.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41598-024-51756-7"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10789781"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10789781?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR641144",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "Link created based on a title-first author match",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 3,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2024-01-17",
+  "dateOfCreation": "2024-01-15",
+  "firstIndexDate": "2024-01-16",
+  "fullTextReceivedDate": "2024-01-18",
+  "dateOfRevision": "2024-01-18",
+  "electronicPublicationDate": "2024-01-15",
+  "firstPublicationDate": "2024-01-15"
+}

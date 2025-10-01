@@ -1,0 +1,292 @@
+{
+  "id": "36672205",
+  "source": "MED",
+  "pmid": "36672205",
+  "pmcid": "PMC9856674",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9856674"
+    ]
+  },
+  "doi": "10.3390/cells12020270",
+  "title": "Transcriptomic Signature of the Simulated Microgravity Response in <i>Caenorhabditis elegans</i> and Comparison to Spaceflight Experiments.",
+  "authorString": "Çelen İ, Jayasinghe A, Doh JH, Sabanayagam CR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Çelen İ",
+        "firstName": "İrem",
+        "lastName": "Çelen",
+        "initials": "İ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE 19711, USA."
+            },
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jayasinghe A",
+        "firstName": "Aroshan",
+        "lastName": "Jayasinghe",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doh JH",
+        "firstName": "Jung H",
+        "lastName": "Doh",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sabanayagam CR",
+        "firstName": "Chandran R",
+        "lastName": "Sabanayagam",
+        "initials": "CR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Delaware Biotechnology Institute, University of Delaware, Newark, DE 19711, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "12",
+    "journalIssueId": 3493362,
+    "dateOfPublication": "2023 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Cells",
+      "medlineAbbreviation": "Cells",
+      "isoabbreviation": "Cells",
+      "nlmid": "101600052",
+      "essn": "2073-4409",
+      "issn": "2073-4409"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "270",
+  "abstractText": "Given the growing interest in human exploration of space, it is crucial to identify the effects of space conditions on biological processes. Here, we analyze the transcriptomic response of <i>Caenorhabditis elegans</i> to simulated microgravity and observe the maintained transcriptomic response after returning to ground conditions for four, eight, and twelve days. We show that 75% of the simulated microgravity-induced changes on gene expression persist after returning to ground conditions for four days while most of these changes are reverted after twelve days. Our results from integrative RNA-seq and mass spectrometry analyses suggest that simulated microgravity affects longevity-regulating insulin/IGF-1 and sphingolipid signaling pathways. Finally, we identified 118 genes that are commonly differentially expressed in simulated microgravity- and space-exposed worms. Overall, this work provides insight into the effect of microgravity on biological systems during and after exposure.",
+  "affiliation": "Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE 19711, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AR59G",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "#P20 GM103446",
+        "agency": "NIH NIGMS IDeA Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "G2016100191301836,",
+        "agency": "Sigma Xi",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSF EPS-0814251",
+        "agency": "Delaware EPSCoR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P20 GM103446",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM08G",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX10AN63H",
+        "agency": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSF IIA-1330446",
+        "agency": "Delaware EPSCoR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NIH/NIGMS GM103446",
+        "agency": "Delaware INBRE",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Longevity",
+      "Space",
+      "Ceramide",
+      "Microgravity",
+      "Transcriptome",
+      "Intergenerational",
+      "Sphinogolipid Signaling"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/cells12020270"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9856674"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9856674?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 8,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo",
+      "bioproject"
+    ]
+  },
+  "dateOfCompletion": "2023-01-24",
+  "dateOfCreation": "2023-01-21",
+  "firstIndexDate": "2023-01-23",
+  "fullTextReceivedDate": "2023-01-24",
+  "dateOfRevision": "2023-08-14",
+  "electronicPublicationDate": "2023-01-10",
+  "firstPublicationDate": "2023-01-10"
+}

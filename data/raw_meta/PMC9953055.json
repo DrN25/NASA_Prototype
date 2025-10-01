@@ -1,0 +1,260 @@
+{
+  "id": "36830573",
+  "source": "MED",
+  "pmid": "36830573",
+  "pmcid": "PMC9953055",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9953055"
+    ]
+  },
+  "doi": "10.3390/biom13020201",
+  "title": "Oligodendrocyte Progenitors Display Enhanced Proliferation and Autophagy after Space Flight.",
+  "authorString": "Tran V, Carpo N, Cepeda C, Espinosa-Jeffrey A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tran V",
+        "firstName": "Victoria",
+        "lastName": "Tran",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carpo N",
+        "firstName": "Nicholas",
+        "lastName": "Carpo",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cepeda C",
+        "firstName": "Carlos",
+        "lastName": "Cepeda",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8569-116X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8569-116X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "13",
+    "journalIssueId": 3502011,
+    "dateOfPublication": "2023 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Biomolecules",
+      "medlineAbbreviation": "Biomolecules",
+      "isoabbreviation": "Biomolecules",
+      "nlmid": "101596414",
+      "essn": "2218-273X",
+      "issn": "2218-273X"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "201",
+  "abstractText": "Intracranial hypertension (ICP) and visual impairment intracranial pressure (VIIP) are some of the consequences of long-term space missions. Here we examined the behavior of oligodendrocyte progenitors (OLPs) after space flight using time-lapse microscopy. We show that most OLPs divided more than ground control (GC) counterparts did. Nonetheless, a subpopulation of OLPs flown to space presented a significant increase in autophagic cell death. Examination of the proteomic profile of the secretome of space flown OLPs (SPC-OLPs) revealed that the stress protein heat shock protein-90 beta \"HSP-90β\" was the 5<sup>th</sup> most enriched (6.8 times) and the secreted protein acidic and rich in cysteine \"SPARC\" was the 7<sup>th</sup> most enriched (5.2 times), with respect to ground control cells. SPARC induces endoplasmic reticulum stress, which leads to autophagy. Given the roles and importance of these two proteins in mammalian cells' metabolism, their upregulation may hold the key to modulating cell proliferation and autophagy, in order to mitigate ICP and VIIP during and after space missions.",
+  "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "NASA Space Biology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54HD08710",
+        "agency": "NIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "F32 HD008710",
+        "agency": "NICHD NIH HHS",
+        "acronym": "HD",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mammals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteonectin"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Proteomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Proliferation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Autophagy"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Oligodendrocyte Precursor Cells"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Proliferation",
+      "Space flight",
+      "Autophagy",
+      "Oligodendrocyte Progenitors",
+      "Intracranial Hypertension",
+      "Sparc",
+      "Hsp-90",
+      "Visual Impairment Intracranial Pressure"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Osteonectin",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.mdpi.com/2218-273X/13/2/201/pdf?version=1674128942"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/biom13020201"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9953055"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9953055?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-02-28",
+  "dateOfCreation": "2023-02-25",
+  "firstIndexDate": "2023-02-26",
+  "fullTextReceivedDate": "2023-02-27",
+  "dateOfRevision": "2024-09-13",
+  "electronicPublicationDate": "2023-01-19",
+  "firstPublicationDate": "2023-01-19"
+}

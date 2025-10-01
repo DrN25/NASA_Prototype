@@ -1,0 +1,340 @@
+{
+  "id": "28143395",
+  "source": "MED",
+  "pmid": "28143395",
+  "pmcid": "PMC5286820",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5286820"
+    ]
+  },
+  "doi": "10.1186/s12870-017-0975-9",
+  "title": "Skewing in Arabidopsis roots involves disparate environmental signaling pathways.",
+  "authorString": "Schultz ER, Zupanska AK, Sng NJ, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Schultz ER",
+        "firstName": "Eric R",
+        "lastName": "Schultz",
+        "initials": "ER",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA."
+            },
+            {
+              "affiliation": "Present address: Department of Biology, Washington University in St. Louis, St. Louis, MO, 63130, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zupanska AK",
+        "firstName": "Agata K",
+        "lastName": "Zupanska",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sng NJ",
+        "firstName": "Natasha J",
+        "lastName": "Sng",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA. robferl@ufl.edu."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL, 32610, USA. robferl@ufl.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7083-5925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "17",
+    "journalIssueId": 2519611,
+    "dateOfPublication": "2017 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-02-01",
+    "journal": {
+      "title": "BMC plant biology",
+      "medlineAbbreviation": "BMC Plant Biol",
+      "isoabbreviation": "BMC Plant Biol",
+      "nlmid": "100967807",
+      "essn": "1471-2229",
+      "issn": "1471-2229"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "31",
+  "abstractText": "<h4>Background</h4>Skewing root patterns provide key insights into root growth strategies and mechanisms that produce root architectures. Roots exhibit skewing and waving when grown on a tilted, impenetrable surface. The genetics guiding these morphologies have been examined, revealing that some Arabidopsis ecotypes skew and wave (e.g. WS), while others skew insignificantly but still wave (e.g. Col-0). The underlying molecular mechanisms of skewing and waving remain unclear. In this study, transcriptome data were derived from two Arabidopsis ecotypes, WS and Col-0, under three tilted growth conditions in order to identify candidate genes involved in skewing.<h4>Results</h4>This work identifies a number of genes that are likely involved in skewing, using growth conditions that differentially affect skewing and waving. Comparing the gene expression profiles of WS and Col-0 in different tilted growth conditions identified 11 candidate genes as potentially involved in the control of skewing. These 11 genes are involved in several different cellular processes, including sugar transport, salt signaling, cell wall organization, and hormone signaling.<h4>Conclusions</h4>This study identified 11 genes whose change in expression level is associated with root skewing behavior. These genes are involved in signaling and perception, rather than the physical restructuring of root. Future work is needed to elucidate the potential role of these candidate genes during root skewing.",
+  "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL, 32611, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX12AN69G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AI10H",
+        "agency": "Florida Space Grant Consortium",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX07AH27G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation, Plant"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ecotype"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis thaliana",
+      "Microarray",
+      "Morphometrics",
+      "Transcriptomics",
+      "Root Waving",
+      "Root Skewing"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12870-017-0975-9"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5286820"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5286820?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 18,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCompletion": "2017-10-10",
+  "dateOfCreation": "2017-02-02",
+  "firstIndexDate": "2017-02-02",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2022-03-30",
+  "electronicPublicationDate": "2017-02-01",
+  "firstPublicationDate": "2017-02-01"
+}

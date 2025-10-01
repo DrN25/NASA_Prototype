@@ -1,0 +1,374 @@
+{
+  "id": "20155736",
+  "source": "MED",
+  "pmid": "20155736",
+  "pmcid": "PMC2910419",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC2910419"
+    ]
+  },
+  "doi": "10.1002/dneu.20787",
+  "title": "Development of otolith receptors in Japanese quail.",
+  "authorString": "Huss D, Navaluri R, Faulkner KF, Dickman JD.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Huss D",
+        "firstName": "David",
+        "lastName": "Huss",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, California Institute of Technology, Pasadena, California 91125, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Navaluri R",
+        "firstName": "Rena",
+        "lastName": "Navaluri",
+        "initials": "R"
+      },
+      {
+        "fullName": "Faulkner KF",
+        "firstName": "Kathleen F",
+        "lastName": "Faulkner",
+        "initials": "KF",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9002-7324"
+        }
+      },
+      {
+        "fullName": "Dickman JD",
+        "firstName": "J David",
+        "lastName": "Dickman",
+        "initials": "JD"
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9002-7324"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "6",
+    "volume": "70",
+    "journalIssueId": 1724218,
+    "dateOfPublication": "2010 May",
+    "monthOfPublication": 5,
+    "yearOfPublication": 2010,
+    "printPublicationDate": "2010-05-01",
+    "journal": {
+      "title": "Developmental neurobiology",
+      "medlineAbbreviation": "Dev Neurobiol",
+      "isoabbreviation": "Dev Neurobiol",
+      "nlmid": "101300215",
+      "essn": "1932-846X",
+      "issn": "1932-8451"
+    }
+  },
+  "pubYear": "2010",
+  "pageInfo": "436-455",
+  "abstractText": "This study examined the morphological development of the otolith vestibular receptors in quail. Here, we describe epithelial growth, hair cell density, stereocilia polarization, and afferent nerve innervation during development. The otolith maculae epithelial areas increased exponentially throughout embryonic development reaching asymptotic values near posthatch day P7. Increases in hair cell density were dependent upon macular location; striolar hair cells developed first followed by hair cells in extrastriola regions. Stereocilia polarization was initiated early, with defining reversal zones forming at E8. Less than half of all immature hair cells observed had nonpolarized internal kinocilia with the remaining exhibiting planar polarity. Immunohistochemistry and neural tracing techniques were employed to examine the shape and location of the striolar regions. Initial innervation of the maculae was by small fibers with terminal growth cones at E6, followed by collateral branches with apparent bouton terminals at E8. Calyceal terminal formation began at E10; however, no mature calyces were observed until E12, when all fibers appeared to be dimorphs. Calyx afferents innervating only Type I hair cells did not develop until E14. Finally, the topographic organization of afferent macular innervation in the adult quail utricle was quantified. Calyx and dimorph afferents were primarily confined to the striolar regions, while bouton fibers were located in the extrastriola and Type II band. Calyx fibers were the least complex, followed by dimorph units. Bouton fibers had large innervation fields, with arborous branches and many terminal boutons.",
+  "affiliation": "Department of Biology, California Institute of Technology, Pasadena, California 91125, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 DC004665",
+        "agency": "NIDCD NIH HHS",
+        "acronym": "DC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DC006913",
+        "agency": "NIDCD NIH HHS",
+        "acronym": "DC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DC007618",
+        "agency": "NIDCD NIH HHS",
+        "acronym": "DC",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 DC003286",
+        "agency": "NIDCD NIH HHS",
+        "acronym": "DC",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Afferent Pathways",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Growth Cones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Presynaptic Terminals",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hair Cells, Vestibular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vestibular Nerve",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Saccule and Utricle",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IR",
+              "qualifierName": "innervation",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Otolithic Membrane",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IR",
+              "qualifierName": "innervation",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Epithelium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cilia",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Coturnix",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Count"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Apoptosis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Polarity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Aging"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/dneu.20787"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2910419"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC2910419?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1002/dneu.20787"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 5,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS214708",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2010-07-20",
+  "dateOfCreation": "2010-02-16",
+  "firstIndexDate": "2010-07-30",
+  "fullTextReceivedDate": "2020-10-27",
+  "dateOfRevision": "2025-05-29",
+  "firstPublicationDate": "2010-05-01"
+}

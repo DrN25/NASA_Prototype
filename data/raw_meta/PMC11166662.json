@@ -1,0 +1,732 @@
+{
+  "id": "38862509",
+  "source": "MED",
+  "pmid": "38862509",
+  "pmcid": "PMC11166662",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11166662"
+    ]
+  },
+  "doi": "10.1038/s41467-024-48806-z",
+  "title": "Collection of biospecimens from the inspiration4 mission establishes the standards for the space omics and medical atlas (SOMA).",
+  "authorString": "Overbey EG, Ryon K, Kim J, Tierney BT, Klotz R, Ortiz V, Mullane S, Schmidt JC, MacKay M, Damle N, Najjar D, Matei I, Patras L, Garcia Medina JS, Kleinman AS, Wain Hirschberg J, Proszynski J, Narayanan SA, Schmidt CM, Afshin EE, Innes L, Saldarriaga MM, Schmidt MA, Granstein RD, Shirah B, Yu M, Lyden D, Mateus J, Mason CE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Overbey EG",
+        "firstName": "Eliah G",
+        "lastName": "Overbey",
+        "initials": "EG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "BioAstra, Inc, New York, NY, USA."
+            },
+            {
+              "affiliation": "Center for STEM, University of Austin, Austin, TX, 78701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ryon K",
+        "firstName": "Krista",
+        "lastName": "Ryon",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "JangKeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tierney BT",
+        "firstName": "Braden T",
+        "lastName": "Tierney",
+        "initials": "BT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7533-8802"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Klotz R",
+        "firstName": "Remi",
+        "lastName": "Klotz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2100-0635"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            },
+            {
+              "affiliation": "Department of Pharmacology, University of Maryland School of Medicine, Baltimore, MD, 21201, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ortiz V",
+        "firstName": "Veronica",
+        "lastName": "Ortiz",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mullane S",
+        "firstName": "Sean",
+        "lastName": "Mullane",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Exploration Technologies Corporation, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schmidt JC",
+        "firstName": "Julian C",
+        "lastName": "Schmidt",
+        "initials": "JC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sovaris Aerospace, Boulder, Colorado, USA."
+            },
+            {
+              "affiliation": "Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay M",
+        "firstName": "Matthew",
+        "lastName": "MacKay",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Damle N",
+        "firstName": "Namita",
+        "lastName": "Damle",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Najjar D",
+        "firstName": "Deena",
+        "lastName": "Najjar",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-7950-2866"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matei I",
+        "firstName": "Irina",
+        "lastName": "Matei",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5712-8430"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Patras L",
+        "firstName": "Laura",
+        "lastName": "Patras",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Department of Molecular Biology and Biotechnology, Center of Systems Biology, Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai University, Cluj-Napoca, Romania."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Garcia Medina JS",
+        "firstName": "J Sebastian",
+        "lastName": "Garcia Medina",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kleinman AS",
+        "firstName": "Ashley S",
+        "lastName": "Kleinman",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wain Hirschberg J",
+        "firstName": "Jeremy",
+        "lastName": "Wain Hirschberg",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Proszynski J",
+        "firstName": "Jacqueline",
+        "lastName": "Proszynski",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Narayanan SA",
+        "firstName": "S Anand",
+        "lastName": "Narayanan",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Florida State University, College of Education, Health, and Human Sciences, Department of Health, Nutrition, and Food Sciences, Tallahassee, FL, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schmidt CM",
+        "firstName": "Caleb M",
+        "lastName": "Schmidt",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sovaris Aerospace, Boulder, Colorado, USA."
+            },
+            {
+              "affiliation": "Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA."
+            },
+            {
+              "affiliation": "Department of Systems Engineering, Colorado State University, Fort Collins, Colorado, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Afshin EE",
+        "firstName": "Evan E",
+        "lastName": "Afshin",
+        "initials": "EE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Innes L",
+        "firstName": "Lucinda",
+        "lastName": "Innes",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saldarriaga MM",
+        "firstName": "Mateo Mejia",
+        "lastName": "Saldarriaga",
+        "initials": "MM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Hematology and Oncology Division, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schmidt MA",
+        "firstName": "Michael A",
+        "lastName": "Schmidt",
+        "initials": "MA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Sovaris Aerospace, Boulder, Colorado, USA."
+            },
+            {
+              "affiliation": "Advanced Pattern Analysis & Human Performance Group, Boulder, Colorado, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Granstein RD",
+        "firstName": "Richard D",
+        "lastName": "Granstein",
+        "initials": "RD",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2824-7411"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Dermatology, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirah B",
+        "firstName": "Bader",
+        "lastName": "Shirah",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6493-2155"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neuroscience, King Faisal Specialist Hospital & Research Centre, Jeddah, Saudi Arabia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yu M",
+        "firstName": "Min",
+        "lastName": "Yu",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            },
+            {
+              "affiliation": "Department of Pharmacology, University of Maryland School of Medicine, Baltimore, MD, 21201, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lyden D",
+        "firstName": "David",
+        "lastName": "Lyden",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0193-4131"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Meyer Cancer Center, Weill Cornell Medicine, New York, NY, 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mateus J",
+        "firstName": "Jaime",
+        "lastName": "Mateus",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Exploration Technologies Corporation, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "BioAstra, Inc, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, 10021, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, 10021, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6493-2155"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5712-8430"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7533-8802"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0193-4131"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2100-0635"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2824-7411"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0009-7950-2866"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "15",
+    "journalIssueId": 3778419,
+    "dateOfPublication": "2024 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-06-01",
+    "journal": {
+      "title": "Nature communications",
+      "medlineAbbreviation": "Nat Commun",
+      "issn": "2041-1723",
+      "essn": "2041-1723",
+      "isoabbreviation": "Nat Commun",
+      "nlmid": "101528555"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "4964",
+  "abstractText": "The SpaceX Inspiration4 mission provided a unique opportunity to study the impact of spaceflight on the human body. Biospecimen samples were collected from four crew members longitudinally before (Launch: L-92, L-44, L-3 days), during (Flight Day: FD1, FD2, FD3), and after (Return: R + 1, R + 45, R + 82, R + 194 days) spaceflight, spanning a total of 289 days across 2021-2022. The collection process included venous whole blood, capillary dried blood spot cards, saliva, urine, stool, body swabs, capsule swabs, SpaceX Dragon capsule HEPA filter, and skin biopsies. Venous whole blood was further processed to obtain aliquots of serum, plasma, extracellular vesicles and particles, and peripheral blood mononuclear cells. In total, 2,911 sample aliquots were shipped to our central lab at Weill Cornell Medicine for downstream assays and biobanking. This paper provides an overview of the extensive biospecimen collection and highlights their processing procedures and long-term biobanking techniques, facilitating future molecular tests and evaluations.As such, this study details a robust framework for obtaining and preserving high-quality human, microbial, and environmental samples for aerospace medicine in the Space Omics and Medical Atlas (SOMA) initiative, which can aid future human spaceflight and space biology experiments.",
+  "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, Cornell University, New York, NY, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 ES032638",
+        "agency": "NIEHS NIH HHS",
+        "acronym": "ES",
+        "orderIn": 0
+      },
+      {
+        "agency": "WorldQuant Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Specimen Handling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Preservation, Biological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Exobiology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Biological Specimen Banks",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metagenomics",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ST",
+              "qualifierName": "standards",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41467-024-48806-z"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166662"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11166662?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "37205403",
+        "source": "MED",
+        "reference": "bioRxiv. 2023 May 02:2023.05.02.539108. doi: 10.1101/2023.05.02.539108",
+        "type": "Update of",
+        "orderIn": 1
+      },
+      {
+        "id": "PPR653163",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 20,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-09-24",
+  "dateOfCreation": "2024-06-11",
+  "firstIndexDate": "2024-06-13",
+  "fullTextReceivedDate": "2024-06-22",
+  "dateOfRevision": "2024-09-24",
+  "electronicPublicationDate": "2024-06-11",
+  "firstPublicationDate": "2024-06-11"
+}

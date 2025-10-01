@@ -1,0 +1,432 @@
+{
+  "id": "39202335",
+  "source": "MED",
+  "pmid": "39202335",
+  "pmcid": "PMC11353732",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11353732"
+    ]
+  },
+  "doi": "10.3390/genes15080975",
+  "title": "Simulated Microgravity Alters Gene Regulation Linked to Immunity and Cardiovascular Disease.",
+  "authorString": "Tahimic CGT, Steczina S, Sebastian A, Hum NR, Abegaz M, Terada M, Cimini M, Goukassian DA, Schreurs AS, Hoban-Higgins TM, Fuller CA, Loots GG, Globus RK, Shirazi-Fard Y.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL 32224, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steczina S",
+        "firstName": "Sonette",
+        "lastName": "Steczina",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5415-828X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sebastian A",
+        "firstName": "Aimy",
+        "lastName": "Sebastian",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7822-7040"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, CA 94550, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hum NR",
+        "firstName": "Nicholas R",
+        "lastName": "Hum",
+        "initials": "NR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1605-3193"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, CA 94550, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Abegaz M",
+        "firstName": "Metadel",
+        "lastName": "Abegaz",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA 98104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Terada M",
+        "firstName": "Masahiro",
+        "lastName": "Terada",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Washington, DC 20024, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cimini M",
+        "firstName": "Maria",
+        "lastName": "Cimini",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Temple University School of Medicine, Philadelphia, PA 19140, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goukassian DA",
+        "firstName": "David A",
+        "lastName": "Goukassian",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Cardiovascular Research Institute, Icahn School of Medicine at Mount Sinai, New York, NY 10029, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Universities Space Research Association, Washington, DC 20024, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hoban-Higgins TM",
+        "firstName": "Tana M",
+        "lastName": "Hoban-Higgins",
+        "initials": "TM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, Physiology and Behavior, University of California Davis, Davis, CA 95616, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fuller CA",
+        "firstName": "Charles A",
+        "lastName": "Fuller",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurobiology, Physiology and Behavior, University of California Davis, Davis, CA 95616, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Loots GG",
+        "firstName": "Gabriela G",
+        "lastName": "Loots",
+        "initials": "GG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9546-5561"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Lawrence Livermore National Laboratory, Livermore, CA 94550, USA."
+            },
+            {
+              "affiliation": "Department of Orthopedic Surgery, University of California Davis Health, Sacramento, CA 95817, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirazi-Fard Y",
+        "firstName": "Yasaman",
+        "lastName": "Shirazi-Fard",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9546-5561"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5415-828X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7822-7040"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1605-3193"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "15",
+    "journalIssueId": 3820364,
+    "dateOfPublication": "2024 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-07-01",
+    "journal": {
+      "title": "Genes",
+      "medlineAbbreviation": "Genes (Basel)",
+      "issn": "2073-4425",
+      "essn": "2073-4425",
+      "isoabbreviation": "Genes (Basel)",
+      "nlmid": "101551097"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "975",
+  "abstractText": "Microgravity exposure induces a cephalad fluid shift and an overall reduction in physical activity levels which can lead to cardiovascular deconditioning in the absence of countermeasures. Future spaceflight missions will expose crew to extended periods of microgravity among other stressors, the effects of which on cardiovascular health are not fully known. In this study, we determined cardiac responses to extended microgravity exposure using the rat hindlimb unloading (HU) model. We hypothesized that exposure to prolonged simulated microgravity and subsequent recovery would lead to increased oxidative damage and altered expression of genes involved in the oxidative response. To test this hypothesis, we examined hearts of male (three and nine months of age) and female (3 months of age) Long-Evans rats that underwent HU for various durations up to 90 days and reambulated up to 90 days post-HU. Results indicate sex-dependent changes in oxidative damage marker 8-hydroxydeoxyguanosine (8-OHdG) and antioxidant gene expression in left ventricular tissue. Three-month-old females displayed elevated 8-OHdG levels after 14 days of HU while age-matched males did not. In nine-month-old males, there were no differences in 8-OHdG levels between HU and normally loaded control males at any of the timepoints tested following HU. RNAseq analysis of left ventricular tissue from nine-month-old males after 14 days of HU revealed upregulation of pathways involved in pro-inflammatory signaling, immune cell activation and differential expression of genes associated with cardiovascular disease progression. Taken together, these findings provide a rationale for targeting antioxidant and immune pathways and that sex differences should be taken into account in the development of countermeasures to maintain cardiovascular health in space.",
+  "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL 32224, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DE-AC52-07NA27344.",
+        "agency": "US Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNJ14ZSA001N-FLAGSHIP, NNJ13ZSA002N-FLAGSHIP and NNX13AD94G",
+        "agency": "NASA Human Research Program",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Rats, Long-Evans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cardiovascular Diseases",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness Simulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gene Expression Regulation"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Immune response",
+      "Cardiovascular system",
+      "Transcriptomics",
+      "Hindlimb Unloading"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/genes15080975"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11353732"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11353732?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-08-29",
+  "dateOfCreation": "2024-08-29",
+  "firstIndexDate": "2024-09-01",
+  "fullTextReceivedDate": "2024-09-02",
+  "dateOfRevision": "2024-09-03",
+  "electronicPublicationDate": "2024-07-24",
+  "firstPublicationDate": "2024-07-24"
+}

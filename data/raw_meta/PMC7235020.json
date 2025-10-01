@@ -1,0 +1,253 @@
+{
+  "id": "32435691",
+  "source": "MED",
+  "pmid": "32435691",
+  "pmcid": "PMC7235020",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7235020"
+    ]
+  },
+  "doi": "10.1038/s41526-020-0105-0",
+  "title": "Dose-dependent skeletal deficits due to varied reductions in mechanical loading in rats.",
+  "authorString": "Ko FC, Mortreux M, Riveros D, Nagy JA, Rutkove SB, Bouxsein ML.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ko FC",
+        "firstName": "Frank C",
+        "lastName": "Ko",
+        "initials": "FC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7305-7946"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Center for Advanced Orthopaedic Studies, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Neurology, Harvard Medical School, Boston, MA USA."
+            },
+            {
+              "affiliation": "3Department of Neurology, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Riveros D",
+        "firstName": "Daniela",
+        "lastName": "Riveros",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8937-2761"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Department of Neurology, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nagy JA",
+        "firstName": "Janice A",
+        "lastName": "Nagy",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "3Department of Neurology, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove SB",
+        "firstName": "Seward B",
+        "lastName": "Rutkove",
+        "initials": "SB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "2Department of Neurology, Harvard Medical School, Boston, MA USA."
+            },
+            {
+              "affiliation": "3Department of Neurology, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bouxsein ML",
+        "firstName": "Mary L",
+        "lastName": "Bouxsein",
+        "initials": "ML",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1Center for Advanced Orthopaedic Studies, Beth Israel Deaconess Medical Center, Boston, MA USA."
+            },
+            {
+              "affiliation": "4Department of Orthopaedic Surgery, Harvard Medical School, Boston, MA USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7305-7946"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8937-2761"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "6",
+    "journalIssueId": 2898988,
+    "dateOfPublication": "2020 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-01-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "15",
+  "abstractText": "Reduced skeletal loading leads to marked bone loss. Animal models of hindlimb suspension are widely used to assess alterations in skeleton during the course of complete unloading. More recently, the effects of partial unloading on the musculoskeletal system have been interrogated in mice and rats, revealing dose-dependent effects of partial weight bearing (PWB) on the skeleton and skeletal muscle. Here, we extended these studies to determine the structural and functional skeletal alterations in 14-week-old male Wister rats exposed to 20%, 40%, 70%, or 100% of body weight for 1, 2, or 4 weeks (<i>n</i> = 11-12/group). Using in vivo pQCT, we found that trabecular bone density at the proximal tibia declined in proportion to the degree of unloading and continued progressively with time, without evidence of a plateau by 4 weeks. Ex vivo measurements of trabecular microarchitecture in the distal femur by microcomputed tomography revealed deficits in bone volume fraction, 2 and 4 weeks after unloading. Histologic analyses of trabecular bone in the distal femur revealed the decreased osteoblast number and mineralizing surface in unloaded rats. Three-point bending of the femoral diaphysis indicated modest or no reductions in femoral stiffness and estimated modulus due to PWB. Our results suggest that this rat model of PWB leads to trabecular bone deterioration that is progressive and generally proportional to the degree of PWB, with minimal effects on cortical bone.",
+  "affiliation": "1Center for Advanced Orthopaedic Studies, Beth Israel Deaconess Medical Center, Boston, MA USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX16AL36G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Preclinical Research",
+      "Experimental Models Of Disease"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-020-0105-0.pdf"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-020-0105-0.pdf"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-020-0105-0.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-020-0105-0"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7235020"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7235020?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2020-05-22",
+  "firstIndexDate": "2020-05-22",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2021-06-28",
+  "electronicPublicationDate": "2020-05-18",
+  "firstPublicationDate": "2020-05-18"
+}

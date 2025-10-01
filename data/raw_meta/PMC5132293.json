@@ -1,0 +1,271 @@
+{
+  "id": "27907194",
+  "source": "MED",
+  "pmid": "27907194",
+  "pmcid": "PMC5132293",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5132293"
+    ]
+  },
+  "doi": "10.1371/journal.pone.0167391",
+  "title": "Preservation of Multiple Mammalian Tissues to Maximize Science Return from Ground Based and Spaceflight Experiments.",
+  "authorString": "Choi S, Ray HE, Lai SH, Alwood JS, Globus RK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Choi S",
+        "firstName": "Sungshin",
+        "lastName": "Choi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ray HE",
+        "firstName": "Hami E",
+        "lastName": "Ray",
+        "initials": "HE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "ASRC Federal Space and Defense, Inc., Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lai SH",
+        "firstName": "San-Huei",
+        "lastName": "Lai",
+        "initials": "SH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBRwyle, Moffett Field, California, United States of America."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA-Ames Research Center, Moffett Field, California, United States of America."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1460-6647"
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "11",
+    "journalIssueId": 2498409,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "PloS one",
+      "medlineAbbreviation": "PLoS One",
+      "isoabbreviation": "PLoS One",
+      "nlmid": "101285081",
+      "essn": "1932-6203",
+      "issn": "1932-6203"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "e0167391",
+  "abstractText": "<h4>Background</h4>Even with recent scientific advancements, challenges posed by limited resources and capabilities at the time of sample dissection continue to limit the collection of high quality tissues from experiments that can be conducted only infrequently and at high cost, such as in space. The resources and time it takes to harvest tissues post-euthanasia, and the methods and duration of long duration storage, potentially have negative impacts on sample quantity and quality, thereby limiting the scientific outcome that can be achieved.<h4>Objectives</h4>The goals of this study were to optimize methods for both sample recovery and science return from rodent experiments, with possible relevance to both ground based and spaceflight studies. The first objective was to determine the impacts of tissue harvest time post-euthanasia, preservation methods, and storage duration, focusing on RNA quality and enzyme activities in liver and spleen as indices of sample quality. The second objective was to develop methods that will maximize science return by dissecting multiple tissues after long duration storage in situ at -80°C.<h4>Methods</h4>Tissues of C57Bl/6J mice were dissected and preserved at various time points post-euthanasia and stored at -80°C for up to 11 months. In some experiments, tissues were recovered from frozen carcasses which had been stored at -80°C up to 7 months. RNA quantity and quality was assessed by measuring RNA Integrity Number (RIN) values using an Agilent Bioanalyzer. Additionally, the quality of tissues was assessed by measuring activities of hepatic enzymes (catalase, glutathione reductase and GAPDH).<h4>Results</h4>Fresh tissues were collected up to one hour post-euthanasia, and stored up to 11 months at -80°C, with minimal adverse effects on the RNA quality of either livers or RNAlater-preserved spleens. Liver enzyme activities were similar to those of positive controls, with no significant effect observed at any time point. Tissues dissected from frozen carcasses that had been stored for up to 7 months at -80°C had variable results, depending on the specific tissue analyzed. RNA quality of liver, heart, and kidneys were minimally affected after 6-7 months of storage at -80°C, whereas RNA degradation was evident in tissues such as small intestine, bone, and bone marrow when they were collected from the carcasses frozen for 2.5 months.<h4>Conclusion</h4>These results demonstrate that 1) the protocols developed for spaceflight experiments with on-orbit dissections support the retrieval of high quality samples for RNA expression and some protein analyses, despite delayed preservation post-euthanasia or prolonged storage, and 2) many additional tissues for gene expression analysis can be obtained by dissection even following prolonged storage of the tissue in situ at -80°C. These findings have relevance both to high value, ground-based experiments when sample collection capability is severely constrained, and to spaceflight experiments that entail on-orbit sample recovery by astronauts.",
+  "affiliation": "KBRwyle, Moffett Field, California, United States of America.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "NASA Space Biology Program",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mammals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Specimen Handling"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cryopreservation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Tissue and Organ Harvesting",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "RNA Stability",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Freezing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1371/journal.pone.0167391"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5132293"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5132293?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc0",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-07-03",
+  "dateOfCreation": "2016-12-02",
+  "firstIndexDate": "2016-12-02",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2016-12-01",
+  "firstPublicationDate": "2016-12-01"
+}

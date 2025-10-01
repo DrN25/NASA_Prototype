@@ -1,0 +1,214 @@
+{
+  "id": "37895487",
+  "source": "MED",
+  "pmid": "37895487",
+  "pmcid": "PMC10607959",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10607959"
+    ]
+  },
+  "doi": "10.3390/life13102051",
+  "title": "Correction: Tran et al. Delayed Maturation of Oligodendrocyte Progenitors by Microgravity: Implications for Multiple Sclerosis and Space Flight. <i>Life</i> 2022, <i>12</i>, 797.",
+  "authorString": "Tran V, Carpo N, Shaka S, Zamudio J, Choi S, Cepeda C, Espinosa-Jeffrey A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tran V",
+        "firstName": "Victoria",
+        "lastName": "Tran",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Carpo N",
+        "firstName": "Nicholas",
+        "lastName": "Carpo",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shaka S",
+        "firstName": "Sophia",
+        "lastName": "Shaka",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zamudio J",
+        "firstName": "Joile",
+        "lastName": "Zamudio",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Choi S",
+        "firstName": "Sungshin",
+        "lastName": "Choi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cepeda C",
+        "firstName": "Carlos",
+        "lastName": "Cepeda",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Espinosa-Jeffrey A",
+        "firstName": "Araceli",
+        "lastName": "Espinosa-Jeffrey",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "13",
+    "journalIssueId": 3654436,
+    "dateOfPublication": "2023 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-10-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "2051",
+  "abstractText": "The authors wish to make the following corrections to Figure 10 of this paper [...].",
+  "affiliation": "Department of Psychiatry, Semel Institute for Neuroscience and Human Behavior, The University of California Los Angeles, Los Angeles, CA 90095, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AB43G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life13102051"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10607959"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10607959?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "35743828",
+        "source": "MED",
+        "reference": "Life (Basel). 2022 May 27;12(6):797. doi: 10.3390/life12060797",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "N",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-10-28",
+  "firstIndexDate": "2023-10-31",
+  "fullTextReceivedDate": "2023-10-30",
+  "dateOfRevision": "2023-10-30",
+  "electronicPublicationDate": "2023-10-13",
+  "firstPublicationDate": "2023-10-13"
+}

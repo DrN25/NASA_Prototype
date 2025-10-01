@@ -1,0 +1,207 @@
+{
+  "id": "27877191",
+  "source": "MED",
+  "pmid": "27877191",
+  "pmcid": "PMC5116466",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5116466"
+    ]
+  },
+  "doi": "10.3389/fpls.2016.01753",
+  "title": "Corrigendum: High atomic weight, high-energy radiation (HZE) induces transcriptional responses shared with conventional stresses in addition to a core \"DSB\" response specific to clastogenic treatments.",
+  "authorString": "Missirian V, Conklin PA, Culligan KM, Huefner ND, Britt AB.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Missirian V",
+        "firstName": "Victor",
+        "lastName": "Missirian",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, University of California, Davis Davis, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Conklin PA",
+        "firstName": "Phillip A",
+        "lastName": "Conklin",
+        "initials": "PA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, University of California, Davis Davis, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Culligan KM",
+        "firstName": "Kevin M",
+        "lastName": "Culligan",
+        "initials": "KM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular, Cellular, and Biomedical Sciences, University of New Hampshire Durham, NH, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Huefner ND",
+        "firstName": "Neil D",
+        "lastName": "Huefner",
+        "initials": "ND",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, University of California, Davis Davis, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Britt AB",
+        "firstName": "Anne B",
+        "lastName": "Britt",
+        "initials": "AB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, University of California, Davis Davis, CA, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "7",
+    "journalIssueId": 2378185,
+    "dateOfPublication": "2016 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "1753",
+  "abstractText": "[This corrects the article on p. 364 in vol. 5, PMID: 25136344.].",
+  "affiliation": "Department of Plant Biology, University of California, Davis Davis, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Stress",
+      "DNA repair",
+      "Ionizing Radiation",
+      "Gamma radiation",
+      "Hze",
+      "Transcriptomics",
+      "Cell-cycle",
+      "Double-strand Breaks"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.frontiersin.org/articles/10.3389/fpls.2016.01753/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2016.01753"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5116466"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5116466?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "25136344",
+        "source": "MED",
+        "reference": "Front Plant Sci. 2014 Aug 01;5:364. doi: 10.3389/fpls.2014.00364",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "N",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "geo"
+    ]
+  },
+  "dateOfCreation": "2016-11-24",
+  "firstIndexDate": "2016-11-24",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2016-11-21",
+  "firstPublicationDate": "2016-11-21"
+}

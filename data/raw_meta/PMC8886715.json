@@ -1,0 +1,366 @@
+{
+  "id": "35252734",
+  "source": "MED",
+  "pmid": "35252734",
+  "pmcid": "PMC8886715",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8886715"
+    ]
+  },
+  "doi": "10.1021/acsomega.2c00113",
+  "title": "Blocking SARS-CoV-2 Delta Variant (B.1.617.2) Spike Protein Receptor-Binding Domain Binding with the ACE2 Receptor of the Host Cell and Inhibiting Virus Infections Using Human Host Defense Peptide-Conjugated Graphene Quantum Dots.",
+  "authorString": "Pramanik A, Sharma PC, Patibandla S, Gao Y, Ruppa-Kasani V, Goli J, Kumar A, Chatterjee A, Sinha SS, Bates JT, Bierdeman MA, Tandon R, Ray PC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Pramanik A",
+        "firstName": "Avijit",
+        "lastName": "Pramanik",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4623-2099"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sharma PC",
+        "firstName": "Poonam C",
+        "lastName": "Sharma",
+        "initials": "PC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi 39216, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Patibandla S",
+        "firstName": "Shamily",
+        "lastName": "Patibandla",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0497-5046"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gao Y",
+        "firstName": "Ye",
+        "lastName": "Gao",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0943-2358"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ruppa-Kasani V",
+        "firstName": "Vinod",
+        "lastName": "Ruppa-Kasani",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Goli J",
+        "firstName": "Jagruti",
+        "lastName": "Goli",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kumar A",
+        "firstName": "Animesh",
+        "lastName": "Kumar",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chatterjee A",
+        "firstName": "Abhirup",
+        "lastName": "Chatterjee",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sinha SS",
+        "firstName": "Sudarson Sekhar",
+        "lastName": "Sinha",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0831-2338"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bates JT",
+        "firstName": "John T",
+        "lastName": "Bates",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5545-6871"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi 39216, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bierdeman MA",
+        "firstName": "Michael A",
+        "lastName": "Bierdeman",
+        "initials": "MA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi 39216, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8996-8840"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi 39216, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ray PC",
+        "firstName": "Paresh Chandra",
+        "lastName": "Ray",
+        "initials": "PC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5398-9930"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5398-9930"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5545-6871"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8996-8840"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0497-5046"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0831-2338"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0943-2358"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4623-2099"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "7",
+    "journalIssueId": 3325185,
+    "dateOfPublication": "2022 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-03-01",
+    "journal": {
+      "title": "ACS omega",
+      "medlineAbbreviation": "ACS Omega",
+      "issn": "2470-1343",
+      "essn": "2470-1343",
+      "isoabbreviation": "ACS Omega",
+      "nlmid": "101691658"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "8150-8157",
+  "abstractText": "The emergence of double mutation delta (B.1.617.2) variants has dropped vaccine effectiveness against SARS-CoV-2 infection. Although COVID-19 is responsible for more than 5.4 M deaths till now, more than 40% of infected individuals are asymptomatic carriers as the immune system of the human body can control the SARS-CoV-2 infection. Herein, we report for the first time that human host defense neutrophil α-defensin HNP1 and human cathelicidin LL-37 peptide-conjugated graphene quantum dots (GQDs) have the capability to prevent the delta variant virus entry into the host cells via blocking SARS-CoV-2 delta variant (B.1.617.2) spike protein receptor-binding domain (RBD) binding with host cells' angiotensin converting enzyme 2 (ACE2). Experimental data shows that due to the binding between the delta variant spike protein RBD and bioconjugate GQDs, in the presence of the delta variant spike protein, the fluorescence signal from GQDs quenched abruptly. Experimental quenching data shows a nonlinear Stern-Volmer quenching profile, which indicates multiple binding sites. Using the modified Hill equation, we have determined <i>n</i> = 2.6 and the effective binding affinity 9 nM, which is comparable with the ACE2-spike protein binding affinity (8 nM). Using the alpha, beta, and gamma variant spike-RBD, experimental data shows that the binding affinity for the delta B.1.617.2 variant is higher than those for the other variants. Further investigation using the HEK293T-human ACE2 cell line indicates that peptide-conjugated GQDs have the capability for completely inhibiting the entry of delta variant SARS-CoV-2 pseudovirions into host cells via blocking the ACE2-spike protein binding. Experimental data shows that the inhibition efficiency for LL-37 peptide- and HNP1 peptide-attached GQDs are much higher than that of only one type of peptide-attached GQDs.",
+  "affiliation": "Department of Chemistry and Biochemistry, Jackson State University, Jackson, Mississippi 39217, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DMR-2030439",
+        "agency": "Division of Materials Research",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1603",
+        "agency": "Aeronautics Research Mission Directorate",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1U54MD015929-01",
+        "agency": "National Institute on Minority Health and Health Disparities",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DMR-1826886",
+        "agency": "Division of Materials Research",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 MD015929",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "agency": "University of Mississippi",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1021/acsomega.2c00113"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8886715"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8886715?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-03-07",
+  "firstIndexDate": "2022-03-07",
+  "fullTextReceivedDate": "2022-03-14",
+  "dateOfRevision": "2024-09-23",
+  "electronicPublicationDate": "2022-02-22",
+  "firstPublicationDate": "2022-02-22"
+}

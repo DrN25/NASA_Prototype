@@ -1,0 +1,673 @@
+<!doctype html>
+<html>
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Space Biology Knowledge Graph</title>
+    <style>
+      :root{--panel-width:360px}
+  body { margin: 0; font-family: Inter, Arial, Helvetica, sans-serif; background: #000; color: #fff }
+  #graph { width: 100vw; height: 100vh; background: #000 }
+  /* floating info panel (desktop) */
+  #panel { position: absolute; right: 16px; top: 16px; width: var(--panel-width); max-height: 86vh; overflow: auto; background: rgba(255,255,255,0.98); padding: 14px; border-radius: 8px; box-shadow: 0 6px 20px rgba(20,30,40,0.12); color: #111 }
+  /* Make the panel touch-friendly and responsive on small screens */
+  #panel { -webkit-overflow-scrolling: touch; }
+
+  /* Responsive adjustments for small screens (mobile / narrow) */
+  @media (max-width: 640px) {
+    :root{ --panel-width: 92vw }
+    /* convert panel to bottom sheet to avoid covering the whole screen */
+    #panel {
+      left: 4%;
+      right: 4%;
+      top: auto;
+      bottom: 12px;
+      width: var(--panel-width);
+      max-height: 42vh;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    /* slightly reduce font sizes for compactness */
+    #panel, #panel * { font-size: 14px !important }
+    /* ensure the search box is comfortably tappable */
+    #search { padding: 12px; font-size: 15px }
+    /* leave the graph full-bleed; panel overlays the bottom portion */
+    #graph { width: 100vw; height: 100vh }
+  }
+  /* ensure panel text and inputs are dark on the white panel */
+  #panel, #panel * { color: #111 !important }
+  #search { color: #111 }
+  #search { width: calc(100% - 36px); box-sizing: border-box; padding: 10px; margin-bottom: 10px; border: 1px solid #d7e0ea; border-radius: 6px }
+  /* small inline loader next to search */
+  .loader { width:20px;height:20px;border-radius:50%;border:3px solid rgba(11,79,118,0.15);border-top-color:#0b4f76;animation:spin 0.9s linear infinite;display:inline-block;vertical-align:middle;margin-left:8px }
+  @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+      .muted { color: #556; font-size: 13px }
+      #details h4{margin:4px 0}
+      #details pre{background:#f7f9fb;padding:8px;border-radius:6px;overflow:auto}
+      .btn { display:inline-block;padding:6px 10px;border-radius:6px;border:1px solid #cfe0ee;background:#fff;color:#0b4f76;cursor:pointer;margin-right:6px }
+      .btn.secondary{background:#0b4f76;color:#fff;border-color:#0b4f76}
+      .highlight{outline:4px solid rgba(11,79,118,0.12);box-shadow:0 2px 8px rgba(11,79,118,0.08)}
+    </style>
+  </head>
+  <body>
+  <div id="graph"></div>
+  <div id="debug" style="position:fixed;left:8px;top:8px;background:rgba(0,0,0,0.6);color:#fff;padding:6px 8px;border-radius:6px;font-size:12px;z-index:999">DBG</div>
+    <div id="panel">
+      <div style="display:flex;align-items:center;gap:6px">
+        <input id="search" placeholder="Search (e.g. microgravity stem cells)"/>
+        <div id="loading" class="loader" title="loading" style="display:none"></div>
+      </div>
+      <div id="info"><strong>Node details</strong><div id="details">Click a node</div></div>
+    </div>
+
+  <script src="https://unpkg.com/three@0.150.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/3d-force-graph"></script>
+    <script>
+      // surface uncaught JS errors to the details panel for easier debugging
+      window.onerror = function(message, source, lineno, colno, error){
+        try{ document.getElementById('details').innerText = 'JS error: '+message + ' at ' + source + ':' + lineno; }catch(e){}
+        console.error('Uncaught error', message, source, lineno, colno, error);
+      };
+
+      // small helpers
+      async function loadGraph(){
+        try{
+          const res = await fetch('/graph');
+          if(!res.ok){
+            document.getElementById('details').innerText = 'Failed to load graph: ' + res.status + ' ' + res.statusText;
+            return {nodes:[], links:[]};
+          }
+          return await res.json();
+        }catch(e){
+          document.getElementById('details').innerText = 'Error fetching graph: ' + e;
+          return {nodes:[], links:[]};
+        }
+      }
+
+      let _graphData = {nodes:[], links:[]};
+      let fg = null;
+      let lastSelected = null;
+  let currentCenterId = null;
+
+      function renderDetails(node){
+        const el = document.getElementById('details');
+        const title = node.title || node.id;
+        const cluster = node.cluster ?? 'N/A';
+          // build details header
+          const typeLabel = node.type ? `<div class='muted'>Type: ${node.type}</div>` : '';
+          el.innerHTML = `<h4>${title}</h4>${typeLabel}<div class='muted'>Cluster: ${cluster} • id: ${node.id}</div>`;
+          // action buttons
+          const actions = document.createElement('p'); actions.style.marginTop = '8px';
+          const openBtn = document.createElement('button'); openBtn.className='btn'; openBtn.id='openMeta'; openBtn.textContent='Open details';
+          const focusBtn = document.createElement('button'); focusBtn.className='btn secondary'; focusBtn.id='focus'; focusBtn.textContent='Focus';
+          actions.appendChild(openBtn); actions.appendChild(focusBtn);
+          el.appendChild(actions);
+
+          // click handlers
+          openBtn.onclick = async ()=>{
+            // If the UI is currently showing just 1 node (initial view), interpret Open as 'use this as query'
+            const g = fg.graphData();
+            const isInitial = (g.nodes && g.nodes.length===1 && (!g.links || g.links.length===0));
+            if(isInitial){
+              const sbox = document.getElementById('search');
+              sbox.value = node.title || node.id;
+              sbox.focus();
+              return;
+            }
+
+            // Avoid refetching if we already have metadata cached on the node
+            if(node._meta){
+              showMeta(node._meta); return;
+            }
+
+            const r = await fetch('/doc/'+node.id);
+            if(!r.ok){
+              const msg = document.createElement('div'); msg.className='muted'; msg.textContent = 'Failed to load doc'; el.appendChild(msg); return;
+            }
+            const meta = await r.json();
+            node._meta = meta;
+            showMeta(meta);
+          };
+
+          focusBtn.onclick = ()=>{ focusNode(node); };
+
+          // helper to render metadata into the details pane
+          function showMeta(meta){
+            // remove previous meta area if any
+            const old = document.getElementById('metaArea'); if(old) old.remove();
+            const area = document.createElement('div'); area.id = 'metaArea'; area.style.marginTop = '8px';
+            const txt = meta.abstractText || meta.title || '';
+            if(txt && txt.trim().length){
+              const pre = document.createElement('pre'); pre.id='abstract'; pre.style.whiteSpace='pre-wrap'; pre.style.marginTop='8px'; pre.textContent = txt.length>2000 ? txt.slice(0,1000)+'…' : txt;
+              area.appendChild(pre);
+              if(txt.length>1000){ const btn = document.createElement('button'); btn.className='btn'; btn.textContent='Toggle full'; btn.onclick = ()=>{ pre.textContent = pre.textContent.length>1200 ? txt.slice(0,1000)+'…' : txt }; area.appendChild(btn); }
+            } else {
+              // fallback: no abstract or title to show — leave canonical link (added below) as the single entry
+            }
+            // always include the canonical article link below the abstract or fallback
+            try{ const alwaysLink = document.createElement('div'); alwaysLink.style.marginTop='8px'; alwaysLink.innerHTML = `<a href='${node.url || `https://www.ncbi.nlm.nih.gov/pmc/articles/${node.id}/`}' target='_blank'>Open article on PMC</a>`; area.appendChild(alwaysLink); }catch(e){}
+            // optional keywords
+            if(meta.keywords && meta.keywords.length){ const kw = document.createElement('div'); kw.className='muted'; kw.style.marginTop='8px'; kw.textContent = 'Keywords: ' + meta.keywords.join(', '); area.appendChild(kw); }
+            el.appendChild(area);
+          }
+      }
+
+      function focusNode(node){
+        if(!fg) return;
+        // Always focus the clicked node (so user clicks bring that node into the camera view)
+        const distance = 120;
+        const distanceRatio = 1 + distance/Math.hypot(node.x||0, node.y||0, node.z||0);
+        const newPos = { x: (node.x||0)*distanceRatio, y: (node.y||0)*distanceRatio, z: (node.z||0)*distanceRatio };
+        fg.cameraPosition(newPos, node, 1500);
+        highlightNode(node);
+      }
+
+      // robust focus: if node coords are invalid, compute centroid of displayed nodes
+      function safeFocus(node){
+        try{
+          const displayed = fg && fg.graphData ? (fg.graphData().nodes || []) : [];
+          // prefer the currentCenterId as the camera target when available
+          let target = node;
+          if(currentCenterId && (displayed.length>1)){
+            const cn = displayed.find(n=>n.id===currentCenterId);
+            if(cn) target = cn;
+          }
+          if(!target || !isFinite(target.x) || !isFinite(target.y) || !isFinite(target.z)){
+            // compute centroid
+            if(displayed.length===0) return;
+            const sum = displayed.reduce((acc,n)=>{ acc.x += (n.x||0); acc.y += (n.y||0); acc.z += (n.z||0); return acc; }, {x:0,y:0,z:0});
+            target = { x: sum.x/displayed.length, y: sum.y/displayed.length, z: sum.z/displayed.length };
+          }
+          const dx = target.x||0, dy = target.y||0, dz = target.z||0;
+          const distance = 120;
+          const distLen = Math.hypot(dx,dy,dz) || 1;
+          const ratio = 1 + distance/distLen;
+          const newPos = { x: dx*ratio, y: dy*ratio, z: dz*ratio };
+          fg.cameraPosition(newPos, target, 900);
+          if(target) highlightNode(target);
+        }catch(e){ console.warn('safeFocus failed', e); }
+      }
+
+      function highlightNode(node){
+        lastSelected = node;
+        // update sprite scale/color for currently rendered nodes
+        try{
+          const displayed = fg && fg.graphData ? (fg.graphData().nodes || []) : [];
+          displayed.forEach(n=>{
+            // legacy sprite support removed; operate on meshes when available
+            const m = n.__mesh;
+            if(!m) return;
+            if(n.id === node.id){
+              // do not recolor the node on select; use emissive and scale relative to base size instead
+              try{ if(m.material.emissive) m.material.emissive.setHex(0xfff1c8); m.material.emissiveIntensity = 0.28; }catch(e){}
+              const b = n.__baseSize || (m.scale.x || 1);
+              m.scale.set(b * 1.6, b * 1.6, b * 1.6);
+            } else {
+              try{ if(m.material.color) m.material.color.setHex(n.color || 0x8899aa); }catch(e){}
+              // reset to base size
+              const b = n.__baseSize || (m.scale.x || 1);
+              m.scale.set(b, b, b);
+            }
+          });
+        }catch(e){ console.warn('highlightNode failed', e); }
+        // re-render labels if needed
+        fg.nodeLabel(n=>n.title||n.id);
+      }
+
+  async function init(){
+        _graphData = await loadGraph();
+
+        // nudge link strength / charge to reduce tight polygon clumping
+        // start with empty graphData; we'll populate based on search to limit nodes
+        fg = ForceGraph3D()(document.getElementById('graph'))
+          .graphData({nodes:[], links:[]})
+          .nodeLabel(n=>n.title||n.id)
+          .nodeAutoColorBy('cluster')
+          // simpler, understated links: thin neutral grey lines
+          .linkWidth(0.45)
+          .linkOpacity(0.55)
+          // default linkColor will be computed per-link in the linkColor callback below
+          .linkColor(l => {
+            try{
+              const src = (typeof l.source === 'object') ? l.source : (_graphData.nodes||[]).find(n=>n.id===l.source);
+              const tgt = (typeof l.target === 'object') ? l.target : (_graphData.nodes||[]).find(n=>n.id===l.target);
+              // if both nodes have numeric colors, blend them for edge color
+              const sc = src && src.color ? src.color : null;
+              const tc = tgt && tgt.color ? tgt.color : null;
+              if(sc && tc){
+                const scr = (sc>>16)&0xff, scg=(sc>>8)&0xff, scb=sc&0xff;
+                const tcr = (tc>>16)&0xff, tcg=(tc>>8)&0xff, tcb=tc&0xff;
+                const t = 0.5;
+                const rr = Math.round(scr*(1-t) + tcr*t);
+                const rg = Math.round(scg*(1-t) + tcg*t);
+                const rb = Math.round(scb*(1-t) + tcb*t);
+                // desaturate slightly by blending toward grey
+                const blendGrey = {r:0x6f, g:0x7a, b:0x85};
+                const d = 0.25;
+                const r2 = Math.round(rr*(1-d) + blendGrey.r*d);
+                const g2 = Math.round(rg*(1-d) + blendGrey.g*d);
+                const b2 = Math.round(rb*(1-d) + blendGrey.b*d);
+                const hex = (r2<<16)|(g2<<8)|b2;
+                return '#' + hex.toString(16).padStart(6,'0');
+              }
+              // fallback: use ringColor average
+              const sRing = src?.ring || 0;
+              const tRing = tgt?.ring || 0;
+              const avg = Math.round((sRing + tRing) / 2);
+              const base = ringColor(avg, Math.max(1, (Math.max(sRing,tRing)||1)));
+              return base;
+            }catch(e){ return '#5f6b75'; }
+          })
+          .cooldownTicks(60)
+          .d3AlphaDecay(0.02)
+          .d3VelocityDecay(0.5)
+          .linkDirectionalParticles(0)
+          .onNodeClick(node => {
+            // if we're in the initial single-node view, clicking should populate the search box instead
+            const g = fg.graphData();
+            const isInitial = (g.nodes && g.nodes.length===1 && (!g.links || g.links.length===0));
+            if(isInitial){
+              const sbox = document.getElementById('search');
+              sbox.value = node.title || node.id;
+              sbox.focus();
+              return;
+            }
+            renderDetails(node); highlightNode(node); focusNode(node);
+          });
+
+        // If ForceGraph didn't pick up the global THREE instance, assign it so
+        // nodeThreeObject functions use the same Three library as our textures.
+        if(!fg.THREE && window.THREE){ fg.THREE = window.THREE; console.log('Assigned fg.THREE = window.THREE'); }
+
+        // tune the link force distances based on link weight so stronger links pull nodes closer
+        try{
+          const linkForce = fg.d3Force('link');
+          if(linkForce && typeof linkForce.distance === 'function'){
+            // map higher weight -> shorter distance
+            linkForce.distance(l => {
+              const w = l.weight || 1;
+              // clamp and invert: make overall distances smaller so nodes sit closer
+              // weight 1 -> ~70, weight 5 -> ~24
+              return Math.max(14, Math.round(90 / (w || 1)));
+            });
+            linkForce.strength(l => Math.min(0.9, 0.2 + (l.weight||1)*0.08));
+          }
+        }catch(e){ console.warn('failed to tune linkForce', e); }
+
+        // use custom node render for better highlighting after data loads
+        // get THREE from the library instance or window
+        const THREE = (fg && fg.THREE) ? fg.THREE : (window.THREE || null);
+
+        // create a circular sprite texture using an offscreen canvas
+        // create a circular sprite texture using an offscreen canvas. Accept the THREE lib.
+        function createCircleTexture(threelib, radius=64, fill='#0b4f76', stroke='#ffffff'){
+          threelib = threelib || window.THREE;
+          if(!threelib){ console.warn('No THREE available for createCircleTexture'); return null; }
+          const c = document.createElement('canvas');
+          c.width = c.height = radius*2;
+          const ctx = c.getContext('2d');
+          const r = radius - 2;
+          ctx.clearRect(0,0,c.width,c.height);
+          // draw circle
+          ctx.beginPath(); ctx.arc(radius, radius, r, 0, Math.PI*2); ctx.closePath();
+          ctx.fillStyle = fill; ctx.fill();
+          // optional stroke
+          ctx.lineWidth = Math.max(2, Math.floor(radius*0.08));
+          ctx.strokeStyle = stroke; ctx.stroke();
+          // Use generic Texture constructor in case CanvasTexture isn't available in this build
+          const tex = new threelib.Texture(c);
+          tex.needsUpdate = true;
+          return tex;
+        }
+
+        // convert ring index -> color string. Center (ring 0) -> bright yellow, outer -> blue.
+        function ringColor(ringIndex, ringSizeEstimate){
+          // ringIndex: 0..n, map to t in [0,1]
+          const t = Math.min(1, Math.max(0, ringIndex / Math.max(1, (ringSizeEstimate||3))));
+          // center: #ffd24a (warm yellow), outer: #3a7bd5 (blue)
+          const c0 = {r:0xff, g:0xd2, b:0x4a};
+          const c1 = {r:0x3a, g:0x7b, b:0xd5};
+          const r = Math.round(c0.r * (1-t) + c1.r * t);
+          const g = Math.round(c0.g * (1-t) + c1.g * t);
+          const b = Math.round(c0.b * (1-t) + c1.b * t);
+          const hex = (r<<16) + (g<<8) + b;
+          return '#' + hex.toString(16).padStart(6,'0');
+        }
+
+        // ensure node meshes are attached after graphData updates. Create Mesh spheres
+        // for nodes so they render as solid spheres instead of sprites.
+        async function ensureNodeMeshesAttached(retries=8){
+          try{
+            const THREElib = (fg && fg.THREE) ? fg.THREE : (window.THREE || null);
+            if(!THREElib){
+              if(retries>0){ setTimeout(()=>ensureNodeMeshesAttached(retries-1), 200); return; }
+              console.warn('THREE not available after retries; falling back to default nodes');
+              return;
+            }
+
+            // add simple lighting so Mesh materials are visible
+            try{
+              const scene = fg.scene();
+              if(!scene.__lightsAdded){
+                const amb = new THREElib.AmbientLight(0xffffff, 0.8);
+                const dir = new THREElib.DirectionalLight(0xffffff, 0.6);
+                dir.position.set(50,50,50);
+                scene.add(amb); scene.add(dir);
+                scene.__lightsAdded = true;
+              }
+            }catch(e){ /* non-fatal */ }
+
+            const sphereGeom = new THREElib.SphereGeometry(1.0, 16, 12);
+            const materialCache = {};
+
+            const nodeMeshCreator = (node) => {
+              if(node.__mesh) return node.__mesh;
+                // color nodes by their ring (center yellow -> outer blue)
+                const ringIdx = node.ring || 0;
+                const colorStr = ringColor(ringIdx, 3) || '#769ab0';
+                const color = parseInt(colorStr.replace('#',''),16);
+                // store numeric color on node for later updates
+                node.color = color;
+                let mat = materialCache[color];
+                if(!mat){ mat = new THREElib.MeshLambertMaterial({ color, transparent:false, opacity:1.0 }); materialCache[color]=mat; }
+              const mesh = new THREElib.Mesh(sphereGeom, mat);
+              // larger base size as requested; store base size to prevent cumulative scaling
+              const baseSize = 1.6 + (node.size||0)*0.22;
+              mesh.scale.set(baseSize, baseSize, baseSize);
+              node.__baseSize = baseSize;
+              mesh.frustumCulled = false;
+              mesh.renderOrder = 1;
+              node.__mesh = mesh;
+              return mesh;
+            };
+
+            fg.nodeThreeObject(nodeMeshCreator);
+
+            // proactively create meshes for visible nodes so they appear immediately
+            const data = fg.graphData ? fg.graphData() : (_graphData||{nodes:[]});
+            (data.nodes||[]).forEach(n=>{ try{ if(!n.__mesh){ const m = nodeMeshCreator(n); if(m) n.__mesh = m; } }catch(e){} });
+          }catch(e){ console.error('ensureNodeMeshesAttached error', e); }
+        }
+
+        // watch for graphData changes and re-attach sprites after each update
+        const originalGraphData = fg.graphData.bind(fg);
+        fg.graphData = function(data){
+          // setter: when called with an object, call original and then ensure sprites
+          if(arguments.length){
+            const res = originalGraphData(data);
+            // attach node meshes shortly after render to avoid interfering with internal setup
+            setTimeout(()=>{ ensureNodeMeshesAttached();
+              // diagnostic: log camera and sprite summary
+              try{
+                const cam = fg.cameraPosition ? fg.cameraPosition() : (fg.camera && {x:fg.camera.position.x, y:fg.camera.position.y, z:fg.camera.position.z});
+                console.log('DIAG fg camera pos', cam);
+                const displayed = fg.graphData().nodes || [];
+                console.log('DIAG displayed nodes count', displayed.length);
+                displayed.forEach(n=>{
+                  try{
+                    if(!n.__mesh){ const m = fg.nodeThreeObject()(n); if(m) n.__mesh = m; }
+                    const m = n.__mesh;
+                    console.log('DIAG node', n.id, 'mesh?', !!m, 'pos', (n.x||0).toFixed(2), (n.y||0).toFixed(2), (n.z||0).toFixed(2), 'scale', m && m.scale ? {x:m.scale.x, y:m.scale.y, z:m.scale.z} : null);
+                  }catch(e){ console.warn('diag node mesh create failed', e); }
+                });
+              }catch(e){ console.warn('diag failed', e); }
+            }, 120);
+            return res;
+          }
+          return originalGraphData();
+        }
+
+  // initial attach attempt
+  ensureNodeMeshesAttached();
+        // debug hook: log when fg exposes THREE
+        (function watchThree(){
+          if(fg && fg.THREE){ console.log('ForceGraph THREE ready'); return; }
+          setTimeout(watchThree, 300);
+        })();
+
+        // debug overlay updater
+        setInterval(()=>{
+          try{
+            const data = (fg && fg.graphData) ? fg.graphData() : (_graphData||{nodes:[],links:[]});
+            const total = (data.nodes||[]).length;
+            const meshes = (data.nodes||[]).filter(n=>n.__mesh).length;
+            const threeOk = !!(fg && fg.THREE);
+            const windowThree = !!window.THREE;
+            document.getElementById('debug').innerText = `nodes:${total} meshes:${meshes} fg.THREE:${threeOk} window.THREE:${windowThree}`;
+          }catch(e){}
+        }, 600);
+
+        // search-driven expansion: initial view shows a single node (first in graph)
+        const MAX_NODES = 25;
+
+        // helper: find original meta from loaded graph.json
+        function findOrigNode(id){ return (_graphData.nodes || []).find(n=>n.id===id) || null }
+        function findOrigLink(a,b){
+          return (_graphData.links||[]).find(l => (l.source===a && l.target===b) || (l.source===b && l.target===a));
+        }
+
+        async function fetchMeta(id){
+          try{
+            const r = await fetch('/doc/'+id);
+            if(!r.ok) return {};
+            return await r.json();
+          }catch(e){ return {} }
+        }
+
+        // build and render a small graph centered on centerId using suggested ids
+        async function renderCenterGraph(centerId, suggestionIds){
+          try{ document.getElementById('loading').style.display = 'inline-block'; }catch(e){}
+          currentCenterId = centerId;
+          const ids = [centerId, ...suggestionIds].slice(0, MAX_NODES);
+          const nodes = [];
+          for(const id of ids){
+            const orig = findOrigNode(id) || {};
+            const meta = await fetchMeta(id);
+            // ensure each node carries a stable URL to the original article (PMC)
+            const url = orig.url || meta.url || (`https://www.ncbi.nlm.nih.gov/pmc/articles/${id}/`);
+            const title = orig.title || meta.title || meta.abstractText?.slice(0,200) || id;
+            nodes.push({ id, title, cluster: orig.cluster ?? 0, url });
+          }
+          const links = [];
+          for(const tgt of ids){ if(tgt===centerId) continue; const l = findOrigLink(centerId, tgt); links.push({ source: centerId, target: tgt, weight: l?.weight ?? 1 }); }
+
+          // compute a ring layout and hierarchical links so nodes are placed in concentric layers
+          const layout = layoutInRings(centerId, nodes, links, 3);
+          fg.graphData(layout);
+          // ensure meshes are created and then restyle/focus
+          const centerNode = layout.nodes.find(n=>n.id===centerId);
+          if(centerNode){
+            // create meshes and then focus
+            setTimeout(()=>{
+              try{ ensureNodeMeshesAttached(); }catch(e){}
+              restyleVisibleNodes(centerId);
+              waitForNodePosition(centerId, 20, 80).then(found => { if(found) safeFocus(found); });
+            }, 80);
+          }
+          // after rendering a multi-node layout, ensure camera is zoomed out enough to see the whole set
+          try{ document.getElementById('loading').style.display = 'none'; }catch(e){}
+          try{
+            const all = layout.nodes || [];
+            if(all.length>1){
+              const maxR = Math.max(...(all.map(n=>Math.hypot(n.x||0, n.y||0, n.z||0))));
+              const camTarget = (fg.graphData().nodes || []).find(n=>n.id===currentCenterId) || {x:0,y:0,z:0};
+              const camPos = { x: camTarget.x || 0, y: camTarget.y || 0, z: Math.max(220, Math.round(maxR*2.6)) };
+              try{ fg.cameraPosition(camPos, camTarget, 900); }catch(e){}
+            }
+          }catch(e){ /* non-fatal */ }
+        }
+
+        // Create concentric ring layout and hierarchical links
+        function layoutInRings(centerId, nodes, links, ringCount=3){
+          // map weight to center
+          const weightMap = {};
+          links.forEach(l=>{
+            const a = (typeof l.source === 'object') ? l.source.id : l.source;
+            const b = (typeof l.target === 'object') ? l.target.id : l.target;
+            if(a===centerId) weightMap[b] = (l.weight||1);
+            if(b===centerId) weightMap[a] = (l.weight||1);
+          });
+          const center = nodes.find(n=>n.id===centerId);
+          const others = nodes.filter(n=>n.id!==centerId);
+          // sort by descending proximity (higher weight -> closer)
+          others.sort((x,y)=> (weightMap[y.id]||0) - (weightMap[x.id]||0));
+
+          // determine ring sizes
+          const n = others.length;
+          const rings = [];
+          if(n===0){ center.x=0; center.y=0; center.z=0; return {nodes:[center], links:[]}; }
+          if(n<=6){ rings.push(others); }
+          else {
+            const r1 = Math.ceil(Math.min(n, Math.round(n*0.45)));
+            const r2 = Math.ceil(Math.min(n-r1, Math.round(n*0.35)));
+            const r3 = n - r1 - r2;
+            rings.push(others.slice(0,r1)); if(r2>0) rings.push(others.slice(r1,r1+r2)); if(r3>0) rings.push(others.slice(r1+r2));
+          }
+
+          // position parameters
+          // Reduced radii so nodes sit closer together visually
+          const baseRadii = [42, 92, 140, 190];
+          // set center
+          center.x=0; center.y=0; center.z=0; center.ring=0;
+          // place nodes in rings
+          for(let i=0;i<rings.length;i++){
+            const arr = rings[i]; const rad = baseRadii[i] || (200 + i*60);
+            const len = arr.length;
+            for(let j=0;j<len;j++){
+              const ang = (2*Math.PI * j) / Math.max(1,len);
+              // distribute in 3D: give each ring a vertical offset and a touch of jitter
+              const ringCenterOffset = (i - (rings.length-1)/2) * 18; // center rings around y=0
+              const jitter = (Math.random() - 0.5) * 8; // small random vertical jitter
+              arr[j].x = Math.cos(ang)*rad;
+              arr[j].y = ringCenterOffset + Math.sin(ang*2 + j)*6 + jitter;
+              arr[j].z = Math.sin(ang)*rad;
+              arr[j].ring = i+1;
+            }
+          }
+
+          // ensure each node has a numeric color based on ring
+          const allNodes = [center, ...[].concat(...rings)];
+          allNodes.forEach(n=>{ try{ const cstr = ringColor(n.ring||0, rings.length||3); n.color = parseInt(cstr.replace('#',''),16); }catch(e){} });
+
+          // build hierarchical links: ring1->center; ring2-> nearest ring1; ring3->nearest ring2, etc.
+          const newLinks = [];
+          for(let i=0;i<rings.length;i++){
+            const arr = rings[i];
+            if(i===0){ arr.forEach(n=> newLinks.push({ source: centerId, target: n.id, weight: weightMap[n.id]||1 })); }
+            else {
+              const prev = rings[i-1];
+              arr.forEach(n=>{
+                // nearest in prev by 2D distance
+                let best = null; let bestD = Infinity;
+                prev.forEach(p=>{ const d = Math.hypot((p.x||0)-(n.x||0), (p.z||0)-(n.z||0)); if(d<bestD){ bestD=d; best=p; } });
+                if(best) newLinks.push({ source: best.id, target: n.id, weight: weightMap[n.id]||1 });
+              });
+            }
+          }
+
+          return { nodes: [center, ...[].concat(...rings)], links: newLinks };
+        }
+
+        function restyleVisibleNodes(centerId){
+          try{
+            const displayed = fg.graphData().nodes || [];
+            const links = fg.graphData().links || [];
+            // compute degree and weight sum per node relative to center
+            const weightMap = {};
+            links.forEach(l=>{
+              weightMap[l.source] = (weightMap[l.source]||0) + (l.weight||1);
+              weightMap[l.target] = (weightMap[l.target]||0) + (l.weight||1);
+            });
+            // size nodes by weightMap (or degree) and set material emissive for center
+            displayed.forEach(n=>{
+              const m = n.__mesh;
+              if(!m) return;
+              const w = weightMap[n.id] || 1;
+              // smaller, subtler sizes for a cleaner visual
+              const size = 1.3 + Math.log(1 + w) * 0.9;
+              m.scale.set(size, size, size);
+              // apply node color if available (ensures center is yellow)
+              try{ if(n.color && m.material && m.material.color) m.material.color.setHex(n.color); }catch(e){}
+              // subtle center highlight: slightly emissive, not recoloring
+              if(n.id === centerId){
+                try{
+                  if(m.material.emissive) m.material.emissive.setHex(0xffd24a);
+                  m.material.emissiveIntensity = 0.22;
+                  const csize = 1.6 + Math.log(1 + w) * 1.1;
+                  m.scale.set(csize, csize, csize);
+                }catch(e){}
+              } else {
+                try{ if(m.material.emissive) m.material.emissive.setHex(0x000000); }catch(e){}
+              }
+            });
+          }catch(e){ console.warn('restyleVisibleNodes failed', e); }
+        }
+
+        // poll for a node to have finite x/y/z (positions assigned by the force engine)
+        function waitForNodePosition(nodeId, maxAttempts=20, delayMs=150){
+          return new Promise(resolve=>{
+            let attempts = 0;
+            const iv = setInterval(()=>{
+              attempts++;
+              try{
+                const displayed = fg && fg.graphData ? (fg.graphData().nodes||[]) : [];
+                const n = displayed.find(x=>x.id===nodeId);
+                if(n && isFinite(n.x) && isFinite(n.y) && isFinite(n.z)){
+                  clearInterval(iv); resolve(n); return;
+                }
+              }catch(e){ /* ignore */ }
+              if(attempts>=maxAttempts){ clearInterval(iv); resolve(null); }
+            }, delayMs);
+          });
+        }
+
+        // initial: if graph.json had nodes, show only the first node as starting point
+        if((_graphData.nodes||[]).length){
+          const first = _graphData.nodes[0];
+          // render a single node graph initially; ensure it has ring/color set so it appears yellow
+          const colorStr = ringColor(0,3); const colorNum = parseInt(colorStr.replace('#',''),16);
+          // create a much larger single-node and ensure it's centered and visible
+          fg.graphData({ nodes: [{id:first.id, title:first.title, cluster:first.cluster, ring:0, color: colorNum, size: 18, x:0, y:0, z:0}], links: [] });
+          currentCenterId = first.id;
+          // after a short delay, position the camera very close to the node so it dominates the viewport
+          setTimeout(()=>{
+            try{
+              ensureNodeMeshesAttached();
+              const camTarget = { x:0, y:0, z:0 };
+              const camPos = { x:0, y:0, z:80 };
+              try{ fg.cameraPosition(camPos, camTarget, 900); }catch(e){}
+            }catch(e){ console.warn('initial zoom failed', e); }
+          }, 140);
+        }
+
+        // search box handler — perform text search -> get top doc -> fetch suggestions -> render small graph
+        const s = document.getElementById('search');
+        s.addEventListener('keydown', async (e)=>{
+          if(e.key!=='Enter') return;
+          const q = s.value.trim();
+          if(!q) return;
+          try{ document.getElementById('loading').style.display = 'inline-block'; }catch(e){}
+          // text search (backend uses embeddings). ask for more results to pick good center
+          const resp = await fetch('/search', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({q:q,k:5,page:1,size:5})});
+          if(!resp.ok){ document.getElementById('details').innerText = 'Search failed'; try{ document.getElementById('loading').style.display = 'none'; }catch(e){}; return }
+          const json = await resp.json();
+          const results = json.results || [];
+          if(!results.length){ document.getElementById('details').innerText = 'No results for query'; return }
+          const centerId = results[0].id;
+          // get suggestions (neighbors) for this doc
+          const sugr = await fetch(`/suggest/${centerId}?k=${MAX_NODES-1}`);
+          let sugids = [];
+          if(sugr.ok){
+            const js = await sugr.json();
+            sugids = (js.suggestions || []).map(x=>x.id);
+          }
+          // render combined small graph
+          await renderCenterGraph(centerId, sugids);
+          try{ document.getElementById('loading').style.display = 'none'; }catch(e){}
+        });
+
+      }
+      init();
+    </script>
+  </body>
+</html>

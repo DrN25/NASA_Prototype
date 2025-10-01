@@ -1,0 +1,196 @@
+{
+  "id": "40236754",
+  "source": "MED",
+  "pmid": "40236754",
+  "pmcid": "PMC11998595",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11998595"
+    ]
+  },
+  "doi": "10.3389/ti.2025.14565",
+  "title": "The Last Mile in Beta-Cell Replacement Therapy for Type 1 Diabetes: Time to Grow Up.",
+  "authorString": "Piemonti L.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Piemonti L",
+        "firstName": "Lorenzo",
+        "lastName": "Piemonti",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit of Regenerative Medicine and Organ Transplants, IRCCS Ospedale San Raffaele, Milan, Italy."
+            },
+            {
+              "affiliation": "Università Vita-Salute San Raffaele, Milan, Italy."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "38",
+    "journalIssueId": 3897185,
+    "dateOfPublication": "2025 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2025,
+    "printPublicationDate": "2025-01-01",
+    "journal": {
+      "title": "Transplant international : official journal of the European Society for Organ Transplantation",
+      "medlineAbbreviation": "Transpl Int",
+      "issn": "0934-0874",
+      "essn": "1432-2277",
+      "isoabbreviation": "Transpl Int",
+      "nlmid": "8908516"
+    }
+  },
+  "pubYear": "2025",
+  "pageInfo": "14565",
+  "abstractText": "Beta cell replacement therapy for type 1 diabetes (T1D) is undergoing a transformative shift, driven by advances in stem cell biology, gene editing, and tissue engineering. While islet transplantation has demonstrated proof-of-concept success in restoring endogenous insulin production, its clinical impact remains limited by donor scarcity, immune rejection, and procedural complexities. The emergence of stem cell-derived beta-like cells represents a paradigm shift, with initial clinical trials showing promising insulin secretion <i>in vivo</i>. However, translating these breakthroughs into scalable, widely accessible treatments poses significant challenges. Drawing parallels to space exploration, this paper argues that while scientific feasibility has been demonstrated, true accessibility remains elusive. Without a strategic shift, beta cell therapy risks becoming an elite intervention, restricted by cost and infrastructure. Lessons from gene and cell therapies for rare diseases highlight the dangers of unsustainable pricing and limited market viability. To bridge the \"last mile\" a Quality by Design approach is proposed, emphasizing scalability, ease of use, and economic feasibility from the outset. By emphasizing practical implementation over academic achievements, corporate interests, market economics, or patent constraints, beta cell therapy can progress from proof-of-concept to a viable, widely accessible treatment.",
+  "affiliation": "Unit of Regenerative Medicine and Organ Transplants, IRCCS Ospedale San Raffaele, Milan, Italy.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "Review",
+      "discussion",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Diabetes Mellitus, Type 1",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "TH",
+              "qualifierName": "therapy",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Islets of Langerhans Transplantation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Insulin-Secreting Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "CY",
+              "qualifierName": "cytology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "TR",
+              "qualifierName": "transplantation",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genetic Therapy"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Islet",
+      "Scalability",
+      "Diabetes Type 1",
+      "Beta Cell Replacement Therapy",
+      "Stem Cell Derived Beta Cells"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/ti.2025.14565"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11998595"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11998595?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2025-04-16",
+  "dateOfCreation": "2025-04-16",
+  "firstIndexDate": "2025-04-17",
+  "fullTextReceivedDate": "2025-04-23",
+  "dateOfRevision": "2025-04-17",
+  "electronicPublicationDate": "2025-04-01",
+  "firstPublicationDate": "2025-04-01"
+}

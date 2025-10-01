@@ -1,0 +1,411 @@
+{
+  "id": "38664855",
+  "source": "MED",
+  "pmid": "38664855",
+  "pmcid": "PMC11046949",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11046949"
+    ]
+  },
+  "doi": "10.1186/s12985-024-02374-2",
+  "title": "Antiviral screening of natural, anti-inflammatory compound library against African swine fever virus.",
+  "authorString": "Jackman JA, Hakobyan A, Grigoryan R, Izmailyan R, Elrod CC, Zakaryan H.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Jackman JA",
+        "firstName": "Joshua A",
+        "lastName": "Jackman",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Chemical Engineering and Translational Nanobioscience Research Center, Sungkyunkwan University, Suwon, 16419, Republic of Korea. jjackman@skku.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hakobyan A",
+        "firstName": "Astghik",
+        "lastName": "Hakobyan",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, Yerevan, Armenia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grigoryan R",
+        "firstName": "Rafayela",
+        "lastName": "Grigoryan",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, Yerevan, Armenia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Izmailyan R",
+        "firstName": "Roza",
+        "lastName": "Izmailyan",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, Yerevan, Armenia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elrod CC",
+        "firstName": "Charles C",
+        "lastName": "Elrod",
+        "initials": "CC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Natural Biologics Inc, Newfield, NY, 14867, USA. cce1@cornell.edu."
+            },
+            {
+              "affiliation": "Department of Animal Science, Cornell University, Ithaca, NY, 14853, USA. cce1@cornell.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zakaryan H",
+        "firstName": "Hovakim",
+        "lastName": "Zakaryan",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Antiviral Drug Discovery, Institute of Molecular Biology of NAS, Yerevan, Armenia. h_zakaryan@mb.sci.am."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "21",
+    "journalIssueId": 3749531,
+    "dateOfPublication": "2024 Apr",
+    "monthOfPublication": 4,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-04-01",
+    "journal": {
+      "title": "Virology journal",
+      "medlineAbbreviation": "Virol J",
+      "issn": "1743-422X",
+      "essn": "1743-422X",
+      "isoabbreviation": "Virol J",
+      "nlmid": "101231645"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "95",
+  "abstractText": "<h4>Background</h4>African swine fever virus (ASFV) is a major threat to pig production and the lack of effective vaccines underscores the need to develop robust antiviral countermeasures. Pathologically, a significant elevation in pro-inflammatory cytokine production is associated with ASFV infection in pigs and there is high interest in identifying dual-acting natural compounds that exhibit antiviral and anti-inflammatory activities.<h4>Methods</h4>Using the laboratory-adapted ASFV BA71V strain, we screened a library of 297 natural, anti-inflammatory compounds to identify promising candidates that protected Vero cells against virus-induced cytopathic effect (CPE). Virus yield reduction, virucidal, and cell cytotoxicity experiments were performed on positive hits and two lead compounds were further characterized in dose-dependent assays along with time-of-addition, time-of-removal, virus entry, and viral protein synthesis assays. The antiviral effects of the two lead compounds on mitigating virulent ASFV infection in porcine macrophages (PAMs) were also tested using similar methods, and the ability to inhibit pro-inflammatory cytokine production during virulent ASFV infection was assessed by enzyme-linked immunosorbent assay (ELISA).<h4>Results</h4>The screen identified five compounds that inhibited ASFV-induced CPE by greater than 50% and virus yield reduction experiments showed that two of these compounds, tetrandrine and berbamine, exhibited particularly high levels of anti-ASFV activity. Mechanistic analysis confirmed that both compounds potently inhibited early stages of ASFV infection and that the compounds also inhibited infection of PAMs by the virulent ASFV Arm/07 isolate. Importantly, during ASFV infection in PAM cells, both compounds markedly reduced the production of pro-inflammatory cytokines involved in disease pathogenesis while tetrandrine had a greater and more sustained anti-inflammatory effect than berbamine.<h4>Conclusions</h4>Together, these findings support that dual-acting natural compounds with antiviral and anti-inflammatory properties hold promise as preventative and therapeutic agents to combat ASFV infection by simultaneously inhibiting viral replication and reducing virus-induced cytokine production.",
+  "affiliation": "School of Chemical Engineering and Translational Nanobioscience Research Center, Sungkyunkwan University, Suwon, 16419, Republic of Korea. jjackman@skku.edu.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "2020R1C1C1004385",
+        "agency": "National Research Foundation of Korea",
+        "orderIn": 0
+      },
+      {
+        "agency": "Natural Biologics Inc.",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Vero Cells"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Macrophages",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Swine"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "African Swine Fever Virus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "African Swine Fever",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Anti-Inflammatory Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biological Products",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytokines",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Antiviral Agents",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytopathogenic Effect, Viral",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drug Evaluation, Preclinical"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Replication",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Internalization",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Chlorocebus aethiops"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Screening",
+      "Anti-inflammatory",
+      "Antiviral",
+      "African swine fever virus",
+      "Cytokine Production"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antiviral Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Anti-Inflammatory Agents",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Biological Products",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Cytokines",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://virologyj.biomedcentral.com/counter/pdf/10.1186/s12985-024-02374-2"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s12985-024-02374-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11046949"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11046949?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-04-26",
+  "dateOfCreation": "2024-04-25",
+  "firstIndexDate": "2024-04-26",
+  "fullTextReceivedDate": "2024-04-29",
+  "dateOfRevision": "2024-05-13",
+  "electronicPublicationDate": "2024-04-25",
+  "firstPublicationDate": "2024-04-25"
+}

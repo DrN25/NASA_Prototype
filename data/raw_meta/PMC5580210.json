@@ -1,0 +1,234 @@
+{
+  "id": "28863784",
+  "source": "MED",
+  "pmid": "28863784",
+  "pmcid": "PMC5580210",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5580210"
+    ]
+  },
+  "doi": "10.1186/s40168-017-0330-2",
+  "title": "Erratum to: Whole metagenome profiles of particulates collected from the International Space Station.",
+  "authorString": "Be NA, Avila-Herrera A, Allen JE, Singh N, Sielaff AC, Jaing C, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Be NA",
+        "firstName": "Nicholas A",
+        "lastName": "Be",
+        "initials": "NA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore NationalLaboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Avila-Herrera A",
+        "firstName": "Aram",
+        "lastName": "Avila-Herrera",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Computation Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen JE",
+        "firstName": "Jonathan E",
+        "lastName": "Allen",
+        "initials": "JE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4359-8263"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Computation Directorate, Lawrence Livermore National Laboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh N",
+        "firstName": "Nitin",
+        "lastName": "Singh",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sielaff AC",
+        "firstName": "Aleksandra Checinska",
+        "lastName": "Sielaff",
+        "initials": "AC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA."
+            },
+            {
+              "affiliation": "Present Address: Department of Ecology, Evolution and Organismal Biology, Iowa State University, Ames, IA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaing C",
+        "firstName": "Crystal",
+        "lastName": "Jaing",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9933-3005"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore NationalLaboratory, Livermore, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biotechnology and Planetary Protection Group, Jet Propulsion Laboratory, California Institute of Technology, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9933-3005"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4359-8263"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "5",
+    "journalIssueId": 2591317,
+    "dateOfPublication": "2017 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-09-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147",
+      "essn": "2049-2618",
+      "issn": "2049-2618"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "111",
+  "affiliation": "Physical and Life Sciences Directorate, Lawrence Livermore NationalLaboratory, Livermore, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Published Erratum",
+      "correction",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-017-0330-2"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-017-0330-2"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5580210"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5580210?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "28716113",
+        "source": "MED",
+        "reference": "Microbiome. 2017 Jul 17;5(1):81. doi: 10.1186/s40168-017-0292-4",
+        "type": "Erratum for",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 2,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-09-03",
+  "firstIndexDate": "2017-09-03",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2019-11-20",
+  "electronicPublicationDate": "2017-09-01",
+  "firstPublicationDate": "2017-09-01"
+}

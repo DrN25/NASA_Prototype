@@ -1,0 +1,411 @@
+{
+  "id": "28994728",
+  "source": "MED",
+  "pmid": "28994728",
+  "pmcid": "PMC5666799",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5666799"
+    ]
+  },
+  "doi": "10.3390/ijms18102117",
+  "title": "Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System.",
+  "authorString": "Alwood JS, Tran LH, Schreurs AS, Shirazi-Fard Y, Kumar A, Hilton D, Tahimic CGT, Globus RK.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. joshua.s.alwood@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tran LH",
+        "firstName": "Luan H",
+        "lastName": "Tran",
+        "initials": "LH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. luan.h.tran@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. ann-sofie.schreurs@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirazi-Fard Y",
+        "firstName": "Yasaman",
+        "lastName": "Shirazi-Fard",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. yasaman.shirazi-fard@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kumar A",
+        "firstName": "Akhilesh",
+        "lastName": "Kumar",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. akhilesh482@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hilton D",
+        "firstName": "Diane",
+        "lastName": "Hilton",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. Hilton.Diane@att.net."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. candiceginn.t.tahimic@nasa.gov."
+            },
+            {
+              "affiliation": "Wyle Laboratories, Mail-Stop 236-7, Moffett Field, CA 94035, USA. candiceginn.t.tahimic@nasa.gov."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. ruth.k.globus@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "18",
+    "journalIssueId": 2603420,
+    "dateOfPublication": "2017 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-10-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "E2117",
+  "abstractText": "Space radiation may pose a risk to skeletal health during subsequent aging. Irradiation acutely stimulates bone remodeling in mice, although the long-term influence of space radiation on bone-forming potential (osteoblastogenesis) and possible adaptive mechanisms are not well understood. We hypothesized that ionizing radiation impairs osteoblastogenesis in an ion-type specific manner, with low doses capable of modulating expression of redox-related genes. 16-weeks old, male, C57BL6/J mice were exposed to low linear-energy-transfer (LET) protons (150 MeV/n) or high-LET <sup>56</sup>Fe ions (600 MeV/n) using either low (5 or 10 cGy) or high (50 or 200 cGy) doses at NASA's Space Radiation Lab. Five weeks or one year after irradiation, tissues were harvested and analyzed by microcomputed tomography for cancellous microarchitecture and cortical geometry. Marrow-derived, adherent cells were grown under osteoblastogenic culture conditions. Cell lysates were analyzed by RT-PCR during the proliferative or mineralizing phase of growth, and differentiation was analyzed by imaging mineralized nodules. As expected, a high dose (200 cGy), but not lower doses, of either <sup>56</sup>Fe or protons caused a loss of cancellous bone volume/total volume. Marrow cells produced mineralized nodules ex vivo regardless of radiation type or dose; <sup>56</sup>Fe (200 cGy) inhibited osteoblastogenesis by more than 90% (5 weeks and 1 year post-IR). After 5 weeks, irradiation (protons or <sup>56</sup>Fe) caused few changes in gene expression levels during osteoblastogenesis, although a high dose <sup>56</sup>Fe (200 cGy) increased <i>Catalase</i> and <i>Gadd45</i>. The addition of exogenous superoxide dismutase (SOD) protected marrow-derived osteoprogenitors from the damaging effects of exposure to low-LET (<sup>137</sup>Cs γ) when irradiated in vitro, but had limited protective effects on high-LET <sup>56</sup>Fe-exposed cells. In sum, either protons or <sup>56</sup>Fe at a relatively high dose (200 cGy) caused persistent bone loss, whereas only high-LET <sup>56</sup>Fe increased redox-related gene expression, albeit to a limited extent, and inhibited osteoblastogenesis. Doses below 50 cGy did not elicit widespread responses in any parameter measured. We conclude that high-LET irradiation at 200 cGy impaired osteoblastogenesis and regulated steady-state gene expression of select redox-related genes during osteoblastogenesis, which may contribute to persistent bone loss.",
+  "affiliation": "Bone and Signaling Laboratory, Space BioSciences Division, NASA Ames Research Center, Mail-Stop 236-7, Moffett Field, CA 94035, USA. joshua.s.alwood@nasa.gov.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone Marrow Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protons",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Iron Isotopes",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Radiation Dosage"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Linear Energy Transfer"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidation-Reduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Oxidative Stress"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteogenesis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Radiation, Ionizing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Musculoskeletal Physiological Phenomena",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Radiation Exposure",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Oxidative stress",
+      "Osteoblast",
+      "Cancellous bone",
+      "Ionizing Radiation",
+      "Spaceflight"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Protons",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Iron Isotopes",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms18102117"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5666799"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5666799?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 21,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "refseq"
+    ]
+  },
+  "dateOfCompletion": "2018-05-25",
+  "dateOfCreation": "2017-10-11",
+  "firstIndexDate": "2017-10-11",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2017-10-10",
+  "firstPublicationDate": "2017-10-10"
+}

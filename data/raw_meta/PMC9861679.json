@@ -1,0 +1,353 @@
+{
+  "id": "36675054",
+  "source": "MED",
+  "pmid": "36675054",
+  "pmcid": "PMC9861679",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9861679"
+    ]
+  },
+  "doi": "10.3390/ijms24021540",
+  "title": "Low-Speed Clinorotation of <i>Brachypodium distachyon</i> and <i>Arabidopsis thaliana</i> Seedlings Triggers Root Tip Curvatures That Are Reminiscent of Gravitropism.",
+  "authorString": "Su SH, Moen A, Groskopf RM, Baldwin KL, Vesperman B, Masson PH.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Su SH",
+        "firstName": "Shih-Heng",
+        "lastName": "Su",
+        "initials": "SH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5006-5951"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moen A",
+        "firstName": "Alexander",
+        "lastName": "Moen",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Groskopf RM",
+        "firstName": "Rien M",
+        "lastName": "Groskopf",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Baldwin KL",
+        "firstName": "Katherine L",
+        "lastName": "Baldwin",
+        "initials": "KL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kate Baldwin LLC, Analytical Design, Cross Plains, WI 53528, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vesperman B",
+        "firstName": "Brian",
+        "lastName": "Vesperman",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Kate Baldwin LLC, Analytical Design, Cross Plains, WI 53528, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Masson PH",
+        "firstName": "Patrick H",
+        "lastName": "Masson",
+        "initials": "PH",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5029-8296"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, WI 53706, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5006-5951"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5029-8296"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "24",
+    "journalIssueId": 3493373,
+    "dateOfPublication": "2023 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791",
+      "essn": "1422-0067",
+      "issn": "1422-0067"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1540",
+  "abstractText": "Clinostats are instruments that continuously rotate biological specimens along an axis, thereby averaging their orientation relative to gravity over time. Our previous experiments indicated that low-speed clinorotation may itself trigger directional root tip curvature. In this project, we have investigated the root curvature response to low-speed clinorotation using <i>Arabidopsis thaliana</i> and <i>Brachypodium distachyon</i> seedlings as models. We show that low-speed clinorotation triggers root tip curvature in which direction is dictated by gravitropism during the first half-turn of clinorotation. We also show that the angle of root tip curvature is modulated by the speed of clinorotation. <i>Arabidopsis</i> mutations affecting gravity susception (<i>pgm</i>) or gravity signal transduction (<i>arg1</i>, <i>toc132</i>) are shown to affect the root tip curvature response to low-speed clinorotation. Furthermore, low-speed vertical clinorotation triggers relocalization of the PIN3 auxin efflux facilitator to the lateral membrane of <i>Arabidopsis</i> root cap statocytes, and creates a lateral gradient of auxin across the root tip. Together, these observations support a role for gravitropism in modulating root curvature responses to clinorotation. Interestingly, distinct <i>Brachypodium distachyon</i> accessions display different abilities to develop root tip curvature responses to low-speed vertical clinorotation, suggesting the possibility of using genome-wide association studies to further investigate this process.",
+  "affiliation": "Laboratory of Genetics, University of Wisconsin-Madison, 425 Henry Mall, Madison, WI 53706, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC18K1481",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1951182-IOS",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K1481",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Meristem"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Plant Roots",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Indoleacetic Acids"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gravitropism",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rotation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome-Wide Association Study"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Brachypodium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Seedlings",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis thaliana",
+      "Gravitropism",
+      "Clinostat",
+      "Brachypodium Distachyon",
+      "Presentation Time",
+      "Perception Time",
+      "Clinostat Effect",
+      "Realization Time",
+      "Gravisensitivity"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Indoleacetic Acids",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms24021540"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9861679"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9861679?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2023-01-24",
+  "dateOfCreation": "2023-01-21",
+  "firstIndexDate": "2023-01-23",
+  "fullTextReceivedDate": "2023-01-24",
+  "dateOfRevision": "2024-09-11",
+  "electronicPublicationDate": "2023-01-12",
+  "firstPublicationDate": "2023-01-12"
+}

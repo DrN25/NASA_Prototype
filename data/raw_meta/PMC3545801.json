@@ -1,0 +1,261 @@
+{
+  "id": "23267097",
+  "source": "MED",
+  "pmid": "23267097",
+  "pmcid": "PMC3545801",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3545801"
+    ]
+  },
+  "doi": "10.1073/pnas.1209793110",
+  "title": "Growth of Carnobacterium spp. from permafrost under low pressure, temperature, and anoxic atmosphere has implications for Earth microbes on Mars.",
+  "authorString": "Nicholson WL, Krivushin K, Gilichinsky D, Schuerger AC.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nicholson WL",
+        "firstName": "Wayne L",
+        "lastName": "Nicholson",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Cell Science, Space Life Sciences Laboratory, University of Florida, Merritt Island, FL 32953, USA. WLN@ufl.edu"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Krivushin K",
+        "firstName": "Kirill",
+        "lastName": "Krivushin",
+        "initials": "K"
+      },
+      {
+        "fullName": "Gilichinsky D",
+        "firstName": "David",
+        "lastName": "Gilichinsky",
+        "initials": "D"
+      },
+      {
+        "fullName": "Schuerger AC",
+        "firstName": "Andrew C",
+        "lastName": "Schuerger",
+        "initials": "AC"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data",
+      "wikipedia"
+    ]
+  },
+  "journalInfo": {
+    "issue": "2",
+    "volume": "110",
+    "journalIssueId": 1999592,
+    "dateOfPublication": "2013 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2013,
+    "printPublicationDate": "2013-01-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2013",
+  "pageInfo": "666-671",
+  "abstractText": "The ability of terrestrial microorganisms to grow in the near-surface environment of Mars is of importance to the search for life and protection of that planet from forward contamination by human and robotic exploration. Because most water on present-day Mars is frozen in the regolith, permafrosts are considered to be terrestrial analogs of the martian subsurface environment. Six bacterial isolates were obtained from a permafrost borehole in northeastern Siberia capable of growth under conditions of low temperature (0 °C), low pressure (7 mbar), and a CO(2)-enriched anoxic atmosphere. By 16S ribosomal DNA analysis, all six permafrost isolates were identified as species of the genus Carnobacterium, most closely related to C. inhibens (five isolates) and C. viridans (one isolate). Quantitative growth assays demonstrated that the six permafrost isolates, as well as nine type species of Carnobacterium (C. alterfunditum, C. divergens, C. funditum, C. gallinarum, C. inhibens, C. maltaromaticum, C. mobile, C. pleistocenium, and C. viridans) were all capable of growth under cold, low-pressure, anoxic conditions, thus extending the low-pressure extreme at which life can function.",
+  "affiliation": "Department of Microbiology and Cell Science, Space Life Sciences Laboratory, University of Florida, Merritt Island, FL 32953, USA. WLN@ufl.edu",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "DNA, Ribosomal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cluster Analysis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, DNA"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Exobiology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Soil Microbiology"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Temperature"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Extraterrestrial Environment"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Atmospheric Pressure"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Phylogeny"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Species Specificity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anaerobiosis"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Base Sequence"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Mars"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Molecular Sequence Data"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Siberia"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Carnobacterium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "GD",
+              "qualifierName": "growth & development",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "DNA, Ribosomal",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1209793110"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3545801"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3545801?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1209793110"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 39,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "EMBL"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen"
+    ]
+  },
+  "dateOfCompletion": "2013-03-07",
+  "dateOfCreation": "2012-12-26",
+  "firstIndexDate": "2012-12-26",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2021-10-21",
+  "electronicPublicationDate": "2012-12-24",
+  "firstPublicationDate": "2012-12-24"
+}

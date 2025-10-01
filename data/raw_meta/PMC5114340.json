@@ -1,0 +1,198 @@
+{
+  "id": "27609032",
+  "source": "MED",
+  "pmid": "27609032",
+  "pmcid": "PMC5114340",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5114340"
+    ]
+  },
+  "title": "Genetic and tissue level muscle-bone interactions during unloading and reambulation.",
+  "authorString": "Judex S, Zhang W, Donahue LR, Ozcivici E.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Judex S",
+        "firstName": "S",
+        "lastName": "Judex",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY 11794, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang W",
+        "firstName": "W",
+        "lastName": "Zhang",
+        "initials": "W"
+      },
+      {
+        "fullName": "Donahue LR",
+        "firstName": "L R",
+        "lastName": "Donahue",
+        "initials": "LR"
+      },
+      {
+        "fullName": "Ozcivici E",
+        "firstName": "E",
+        "lastName": "Ozcivici",
+        "initials": "E"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "16",
+    "journalIssueId": 2492549,
+    "dateOfPublication": "2016 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-09-01",
+    "journal": {
+      "title": "Journal of musculoskeletal & neuronal interactions",
+      "medlineAbbreviation": "J Musculoskelet Neuronal Interact",
+      "issn": "1108-7161",
+      "isoabbreviation": "J Musculoskelet Neuronal Interact",
+      "nlmid": "101084496"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "174-182",
+  "abstractText": "Little is known about interactions between muscle and bone during the removal and application of mechanical signals. Here, we applied 3wk of hindlimb unloading followed by 3wk of reambulation to a genetically heterogeneous population of 352 adult mice and tested the hypothesis that changes in muscle are associated with changes in bone at the level of the tissue and the genome. During unloading and relative to normally ambulating control mice, most mice lost muscle and cortical bone with large variability across the population. During reambulation, individual mice regained bone and muscle at different rates. Across mice, changes in muscle and trabecular/cortical bone were not correlated to each other during unloading or reambulation. For unloading, we found one significant quantitative trait locus (QTL) for muscle area and five QTLs for cortical bone without overlap between mechano-sensitive muscle and cortical bone QTLs (but some overlap between muscle and trabecular QTLs). The low correlations between morphological changes in muscle and bone, together with the largely distinct genetic regulation of the response indicate that the premise of a muscle-bone unit that co-adjusts its size during (un)loading may need to be reassessed.",
+  "affiliation": "Department of Biomedical Engineering, Stony Brook University, Stony Brook, NY 11794, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bone and Bones",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Hindlimb Suspension",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Quantitative Trait Loci"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "X-Ray Microtomography"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5114340"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5114340?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-sa",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2017-10-25",
+  "dateOfCreation": "2016-09-10",
+  "firstIndexDate": "2016-09-13",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2018-11-13",
+  "electronicPublicationDate": "2016-09-07",
+  "firstPublicationDate": "2016-09-07"
+}

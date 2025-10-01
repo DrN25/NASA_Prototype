@@ -1,0 +1,616 @@
+{
+  "id": "33242407",
+  "source": "MED",
+  "pmid": "33242407",
+  "pmcid": "PMC7787258",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7787258"
+    ]
+  },
+  "doi": "10.1016/j.celrep.2020.108445",
+  "title": "Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila.",
+  "authorString": "Walls S, Diop S, Birse R, Elmen L, Gan Z, Kalvakuri S, Pineda S, Reddy C, Taylor E, Trinh B, Vogler G, Zarndt R, McCulloch A, Lee P, Bhattacharya S, Bodmer R, Ocorr K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Walls S",
+        "firstName": "Stanley",
+        "lastName": "Walls",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Diop S",
+        "firstName": "Soda",
+        "lastName": "Diop",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Birse R",
+        "firstName": "Ryan",
+        "lastName": "Birse",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elmen L",
+        "firstName": "Lisa",
+        "lastName": "Elmen",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gan Z",
+        "firstName": "Zhuohui",
+        "lastName": "Gan",
+        "initials": "Z",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California, San Diego, 9500 Gilman Drive, La Jolla, CA 92093, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kalvakuri S",
+        "firstName": "Sreehari",
+        "lastName": "Kalvakuri",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3495-3697"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pineda S",
+        "firstName": "Santiago",
+        "lastName": "Pineda",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reddy C",
+        "firstName": "Curran",
+        "lastName": "Reddy",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2016-0194"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Mailstop 236-5, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taylor E",
+        "firstName": "Erika",
+        "lastName": "Taylor",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Trinh B",
+        "firstName": "Bosco",
+        "lastName": "Trinh",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vogler G",
+        "firstName": "Georg",
+        "lastName": "Vogler",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zarndt R",
+        "firstName": "Rachel",
+        "lastName": "Zarndt",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McCulloch A",
+        "firstName": "Andrew",
+        "lastName": "McCulloch",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California, San Diego, 9500 Gilman Drive, La Jolla, CA 92093, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lee P",
+        "firstName": "Peter",
+        "lastName": "Lee",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology and Laboratory Medicine, Brown University, 69 Brown Street, Providence, RI 02912, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhattacharya S",
+        "firstName": "Sharmila",
+        "lastName": "Bhattacharya",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Mailstop 236-5, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bodmer R",
+        "firstName": "Rolf",
+        "lastName": "Bodmer",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA. Electronic address: rolf@sbpdiscovery.org."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ocorr K",
+        "firstName": "Karen",
+        "lastName": "Ocorr",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2593-0119"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA. Electronic address: kocorr@sbpdiscovery.org."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2016-0194"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2593-0119"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3495-3697"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "33",
+    "journalIssueId": 3064880,
+    "dateOfPublication": "2020 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-12-01",
+    "journal": {
+      "title": "Cell reports",
+      "medlineAbbreviation": "Cell Rep",
+      "isoabbreviation": "Cell Rep",
+      "nlmid": "101573691",
+      "essn": "2211-1247",
+      "issn": "2211-1247"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "108445",
+  "abstractText": "Understanding the effects of microgravity on human organs is crucial to exploration of low-earth orbit, the moon, and beyond. Drosophila can be sent to space in large numbers to examine the effects of microgravity on heart structure and function, which is fundamentally conserved from flies to humans. Flies reared in microgravity exhibit cardiac constriction with myofibrillar remodeling and diminished output. RNA sequencing (RNA-seq) in isolated hearts revealed reduced expression of sarcomeric/extracellular matrix (ECM) genes and dramatically increased proteasomal gene expression, consistent with the observed compromised, smaller hearts and suggesting abnormal proteostasis. This was examined further on a second flight in which we found dramatically elevated proteasome aggregates co-localizing with increased amyloid and polyQ deposits. Remarkably, in long-QT causing sei/hERG mutants, proteasomal gene expression at 1g, although less than the wild-type expression, was nevertheless increased in microgravity. Therefore, cardiac remodeling and proteostatic stress may be a fundamental response of heart muscle to microgravity.",
+  "affiliation": "Development, Aging & Regeneration Program, Sanford Burnham Prebys Medical Discovery Institute, 10901 N. Torrey Pines Rd., La Jolla, CA 92037, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 HL132241",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG058075",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL054732",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL137100",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL149992",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "agency": "American Heart Association",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 HL121754",
+        "agency": "NHLBI NIH HHS",
+        "acronym": "HL",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R21 AG061598",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institute on Aging",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sarcomeres",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocardium",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Heart",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Matrix",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Drosophila melanogaster",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Myocardial Contraction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ventricular Remodeling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Atrial Remodeling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Collagen",
+      "Heart",
+      "Extracellular matrix",
+      "Proteasome",
+      "Arrhythmia",
+      "fibrosis",
+      "Transcriptomics",
+      "International Space Station",
+      "Pericardin",
+      "Myofibrillar Structure"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "http://www.cell.com/article/S2211124720314340/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.celrep.2020.108445"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7787258"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7787258?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 27,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1653536",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go",
+      "rrid"
+    ]
+  },
+  "dateOfCompletion": "2021-11-08",
+  "dateOfCreation": "2020-11-26",
+  "firstIndexDate": "2020-11-27",
+  "fullTextReceivedDate": "2021-01-08",
+  "dateOfRevision": "2024-06-04",
+  "electronicPublicationDate": "2020-11-25",
+  "firstPublicationDate": "2020-11-25"
+}

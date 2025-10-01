@@ -1,0 +1,324 @@
+{
+  "id": "37664111",
+  "source": "MED",
+  "pmid": "37664111",
+  "pmcid": "PMC10470837",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10470837"
+    ]
+  },
+  "doi": "10.3389/fmicb.2023.1215529",
+  "title": "Reviewing the state of biosensors and lab-on-a- chip technologies: opportunities for extreme environments and space exploration.",
+  "authorString": "Cinti S, Singh S, Covone G, Tonietti L, Ricciardelli A, Cordone A, Iacono R, Mazzoli A, Moracci M, Rotundi A, Giovannelli D.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cinti S",
+        "firstName": "Stefano",
+        "lastName": "Cinti",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacy, University of Naples Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "BAT Center-Interuniversity Center for Studies on Bioinspired Agro-Environmental Technology, University of Napoli Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "Bioelectronics Task Force at University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh S",
+        "firstName": "Sima",
+        "lastName": "Singh",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5277-3430"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmacy, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Covone G",
+        "firstName": "Giovanni",
+        "lastName": "Covone",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physics, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tonietti L",
+        "firstName": "Luca",
+        "lastName": "Tonietti",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Science and Technology, University of Naples Parthenope, Naples, Italy."
+            },
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ricciardelli A",
+        "firstName": "Annarita",
+        "lastName": "Ricciardelli",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2084-0579"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cordone A",
+        "firstName": "Angelina",
+        "lastName": "Cordone",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6131-3145"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Iacono R",
+        "firstName": "Roberta",
+        "lastName": "Iacono",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mazzoli A",
+        "firstName": "Arianna",
+        "lastName": "Mazzoli",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moracci M",
+        "firstName": "Marco",
+        "lastName": "Moracci",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "Task Force on Microbiome Studies, University of Naples Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "NBFC, National Biodiversity Future Center, Palermo, Italy."
+            },
+            {
+              "affiliation": "Institute of Biosciences and Bioresources, National Research Council of Italy, Naples, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rotundi A",
+        "firstName": "Alessandra",
+        "lastName": "Rotundi",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Science and Technology, University of Naples Parthenope, Naples, Italy."
+            },
+            {
+              "affiliation": "INAF-IAPS, Istituto di Astrofisica e Planetologie Spaziali, Rome, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giovannelli D",
+        "firstName": "Donato",
+        "lastName": "Giovannelli",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Naples Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "Task Force on Microbiome Studies, University of Naples Federico II, Naples, Italy."
+            },
+            {
+              "affiliation": "National Research Council-Institute of Marine Biological Resources and Biotechnologies-CNR-IRBIM, Ancona, Italy."
+            },
+            {
+              "affiliation": "Earth-Life Science Institute, Tokyo Institute of Technology, Tokyo, Japan."
+            },
+            {
+              "affiliation": "Marine Chemistry and Geochemistry Department, Woods Hole Oceanographic Institution, Woods Hole, MA, United States."
+            },
+            {
+              "affiliation": "Department of Marine and Coastal Science, Rutgers University, New Brunswick, NJ, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5277-3430"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6131-3145"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2084-0579"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3496024,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Frontiers in microbiology",
+      "medlineAbbreviation": "Front Microbiol",
+      "issn": "1664-302X",
+      "essn": "1664-302X",
+      "isoabbreviation": "Front Microbiol",
+      "nlmid": "101548977"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1215529",
+  "abstractText": "The space race is entering a new era of exploration, in which the number of robotic and human missions to various places in our solar system is rapidly increasing. Despite the recent advances in propulsion and life support technologies, there is a growing need to perform analytical measurements and laboratory experiments across diverse domains of science, while keeping low payload requirements. In this context, lab-on-a-chip nanobiosensors appear to be an emerging technology capable of revolutionizing space exploration, given their low footprint, high accuracy, and low payload requirements. To date, only some approaches for monitoring astronaut health in spacecraft environments have been reported. Although non-invasive molecular diagnostics, like lab-on-a-chip technology, are expected to improve the quality of long-term space missions, their application to monitor microbiological and environmental variables is rarely reported, even for analogous extreme environments on Earth. The possibility of evaluating the occurrence of unknown or unexpected species, identifying redox gradients relevant to microbial metabolism, or testing for specific possible biosignatures, will play a key role in the future of space microbiology. In this review, we will examine the current and potential roles of lab-on-a-chip technology in space exploration and in extreme environment investigation, reporting what has been tested so far, and clarifying the direction toward which the newly developed technologies of portable lab-on-a-chip sensors are heading for exploration in extreme environments and in space.",
+  "affiliation": "Department of Pharmacy, University of Naples Federico II, Naples, Italy.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Biosensors",
+      "Extreme environment",
+      "Point Of Care",
+      "Lab On Chip",
+      "Space Exploration"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fmicb.2023.1215529"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10470837"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10470837?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2023-09-04",
+  "firstIndexDate": "2023-09-05",
+  "fullTextReceivedDate": "2023-09-02",
+  "dateOfRevision": "2024-09-24",
+  "electronicPublicationDate": "2023-08-17",
+  "firstPublicationDate": "2023-08-17"
+}

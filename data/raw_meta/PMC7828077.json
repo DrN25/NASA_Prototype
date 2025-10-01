@@ -1,0 +1,312 @@
+{
+  "id": "33445483",
+  "source": "MED",
+  "pmid": "33445483",
+  "pmcid": "PMC7828077",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7828077"
+    ]
+  },
+  "doi": "10.3390/life11010042",
+  "title": "Knowledge Network Embedding of Transcriptomic Data from Spaceflown Mice Uncovers Signs and Symptoms Associated with Terrestrial Diseases.",
+  "authorString": "Nelson CA, Acuna AU, Paul AM, Scott RT, Butte AJ, Cekanaviciute E, Baranzini SE, Costes SV.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Nelson CA",
+        "firstName": "Charlotte A",
+        "lastName": "Nelson",
+        "initials": "CA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3687-1102"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Integrated Program in Quantitative Biology, University of California San Francisco, San Francisco, CA 94143, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Acuna AU",
+        "firstName": "Ana Uriarte",
+        "lastName": "Acuna",
+        "initials": "AU",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AM",
+        "firstName": "Amber M",
+        "lastName": "Paul",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1657-3618"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "NASA Postdoctoral Program, Universities Space Research Association (USRA), Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scott RT",
+        "firstName": "Ryan T",
+        "lastName": "Scott",
+        "initials": "RT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0654-5661"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Butte AJ",
+        "firstName": "Atul J",
+        "lastName": "Butte",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7433-2740"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bakar Computational Health Sciences Institute, University of California San Francisco, San Francisco, CA 94143, USA."
+            },
+            {
+              "affiliation": "Department of Pediatrics, University of California San Francisco, San Francisco, CA 94143, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cekanaviciute E",
+        "firstName": "Egle",
+        "lastName": "Cekanaviciute",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3306-1806"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Baranzini SE",
+        "firstName": "Sergio E",
+        "lastName": "Baranzini",
+        "initials": "SE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0067-194X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Integrated Program in Quantitative Biology, University of California San Francisco, San Francisco, CA 94143, USA."
+            },
+            {
+              "affiliation": "Bakar Computational Health Sciences Institute, University of California San Francisco, San Francisco, CA 94143, USA."
+            },
+            {
+              "affiliation": "Weill Institute for Neuroscience, Department of Neurology, University of California San Francisco, San Francisco, CA 94143, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1657-3618"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3687-1102"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7433-2740"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0067-194X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0654-5661"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3306-1806"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "11",
+    "journalIssueId": 3085021,
+    "dateOfPublication": "2021 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-01-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "42",
+  "abstractText": "There has long been an interest in understanding how the hazards from spaceflight may trigger or exacerbate human diseases. With the goal of advancing our knowledge on physiological changes during space travel, NASA GeneLab provides an open-source repository of multi-omics data from real and simulated spaceflight studies. Alone, this data enables identification of biological changes during spaceflight, but cannot infer how that may impact an astronaut at the phenotypic level. To bridge this gap, Scalable Precision Medicine Oriented Knowledge Engine (SPOKE), a heterogeneous knowledge graph connecting biological and clinical data from over 30 databases, was used in combination with GeneLab transcriptomic data from six studies. This integration identified critical symptoms and physiological changes incurred during spaceflight.",
+  "affiliation": "Integrated Program in Quantitative Biology, University of California San Francisco, San Francisco, CA 94143, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "T32 GM067547",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NSF_2033569",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Spaceflight",
+      "Transcriptomics",
+      "Knowledge Graph"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life11010042"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7828077"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7828077?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2021-01-15",
+  "firstIndexDate": "2021-01-16",
+  "fullTextReceivedDate": "2021-01-26",
+  "dateOfRevision": "2021-10-15",
+  "electronicPublicationDate": "2021-01-12",
+  "firstPublicationDate": "2021-01-12"
+}

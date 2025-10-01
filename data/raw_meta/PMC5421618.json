@@ -1,0 +1,373 @@
+{
+  "id": "27189604",
+  "source": "MED",
+  "pmid": "27189604",
+  "pmcid": "PMC5421618",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5421618"
+    ]
+  },
+  "doi": "10.1007/s00198-016-3634-3",
+  "title": "Room temperature housing results in premature cancellous bone loss in growing female mice: implications for the mouse as a preclinical model for age-related bone loss.",
+  "authorString": "Iwaniec UT, Philbrick KA, Wong CP, Gordon JL, Kahler-Quesada AM, Olson DA, Branscum AJ, Sargent JL, DeMambro VE, Rosen CJ, Turner RT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Iwaniec UT",
+        "firstName": "U T",
+        "lastName": "Iwaniec",
+        "initials": "UT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Philbrick KA",
+        "firstName": "K A",
+        "lastName": "Philbrick",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wong CP",
+        "firstName": "C P",
+        "lastName": "Wong",
+        "initials": "CP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gordon JL",
+        "firstName": "J L",
+        "lastName": "Gordon",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kahler-Quesada AM",
+        "firstName": "A M",
+        "lastName": "Kahler-Quesada",
+        "initials": "AM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olson DA",
+        "firstName": "D A",
+        "lastName": "Olson",
+        "initials": "DA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Branscum AJ",
+        "firstName": "A J",
+        "lastName": "Branscum",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biostatistics Program, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sargent JL",
+        "firstName": "J L",
+        "lastName": "Sargent",
+        "initials": "JL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "College of Veterinary Medicine, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "DeMambro VE",
+        "firstName": "V E",
+        "lastName": "DeMambro",
+        "initials": "VE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Maine Medical Center Research Institute, Scarborough, ME, 04074, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosen CJ",
+        "firstName": "C J",
+        "lastName": "Rosen",
+        "initials": "CJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Maine Medical Center Research Institute, Scarborough, ME, 04074, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Turner RT",
+        "firstName": "R T",
+        "lastName": "Turner",
+        "initials": "RT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA. russell.turner@oregonstate.edu."
+            },
+            {
+              "affiliation": "Center for Healthy Aging Research, Oregon State University, Corvallis, OR, 97331, USA. russell.turner@oregonstate.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "27",
+    "journalIssueId": 2456361,
+    "dateOfPublication": "2016 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-10-01",
+    "journal": {
+      "title": "Osteoporosis international : a journal established as result of cooperation between the European Foundation for Osteoporosis and the National Osteoporosis Foundation of the USA",
+      "medlineAbbreviation": "Osteoporos Int",
+      "issn": "0937-941X",
+      "essn": "1433-2965",
+      "isoabbreviation": "Osteoporos Int",
+      "nlmid": "9100105"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "3091-3101",
+  "abstractText": "<h4>Unlabelled</h4>Room temperature housing (22 °C) results in premature cancellous bone loss in female mice. The bone loss was prevented by housing mice at thermoneutral temperature (32 °C). Thermogenesis differs markedly between mice and humans and mild cold stress induced by standard room temperature housing may introduce an unrecognized confounding variable into preclinical studies.<h4>Introduction</h4>Female mice are often used as preclinical models for osteoporosis but, in contrast to humans, mice exhibit cancellous bone loss during growth. Mice are routinely housed at room temperature (18-23 °C), a strategy that exaggerates physiological differences in thermoregulation between mice (obligatory daily heterotherms) and humans (homeotherms). The purpose of this investigation was to assess whether housing female mice at thermoneutral (temperature range where the basal rate of energy production is at equilibrium with heat loss) alters bone growth, turnover and microarchitecture.<h4>Methods</h4>Growing (4-week-old) female C57BL/6J and C3H/HeJ mice were housed at either 22 or 32 °C for up to 18 weeks.<h4>Results</h4>C57BL/6J mice housed at 22 °C experienced a 62 % cancellous bone loss from the distal femur metaphysis during the interval from 8 to 18 weeks of age and lesser bone loss from the distal femur epiphysis, whereas cancellous and cortical bone mass in 32 °C-housed mice were unchanged or increased. The impact of thermoneutral housing on cancellous bone was not limited to C57BL/6J mice as C3H/HeJ mice exhibited a similar skeletal response. The beneficial effects of thermoneutral housing on cancellous bone were associated with decreased Ucp1 gene expression in brown adipose tissue, increased bone marrow adiposity, higher rates of bone formation, higher expression levels of osteogenic genes and locally decreased bone resorption.<h4>Conclusions</h4>Housing female mice at 22 °C resulted in premature cancellous bone loss. Failure to account for species differences in thermoregulation may seriously confound interpretation of studies utilizing mice as preclinical models for osteoporosis.",
+  "affiliation": "Skeletal Biology Laboratory, School of Biological and Population Health Sciences, Oregon State University, Corvallis, OR, 97331, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01 AR060913",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "3842017804",
+        "agency": "U.S. Department of Agriculture",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R24 DK092759",
+        "agency": "NIDDK NIH HHS",
+        "acronym": "DK",
+        "orderIn": 0
+      },
+      {
+        "grantId": "AR060913",
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AL24",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C3H"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Osteoporosis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PP",
+              "qualifierName": "physiopathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Disease Models, Animal"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Housing, Animal"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Temperature"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Body Temperature Regulation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cancellous Bone",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Thermogenesis",
+      "Osteoporosis",
+      "Animal Models",
+      "Sympathetic Signaling"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00198-016-3634-3"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5421618"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5421618?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s00198-016-3634-3"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 53,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS861145",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2018-04-10",
+  "dateOfCreation": "2016-05-19",
+  "firstIndexDate": "2016-05-18",
+  "fullTextReceivedDate": "2020-10-21",
+  "dateOfRevision": "2018-12-02",
+  "electronicPublicationDate": "2016-05-17",
+  "firstPublicationDate": "2016-05-17"
+}

@@ -1,0 +1,333 @@
+{
+  "id": "35791019",
+  "source": "MED",
+  "pmid": "35791019",
+  "pmcid": "PMC9258157",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9258157"
+    ]
+  },
+  "doi": "10.1186/s40168-022-01279-y",
+  "title": "Metabolic modeling of the International Space Station microbiome reveals key microbial interactions.",
+  "authorString": "Kumar RK, Singh NK, Balakrishnan S, Parker CW, Raman K, Venkateswaran K.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Kumar RK",
+        "firstName": "Rachita K",
+        "lastName": "Kumar",
+        "initials": "RK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4863-403X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh NK",
+        "firstName": "Nitin Kumar",
+        "lastName": "Singh",
+        "initials": "NK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5344-1190"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Balakrishnan S",
+        "firstName": "Sanjaay",
+        "lastName": "Balakrishnan",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3393-0557"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of Technology Madras, Chennai, 600 036, India."
+            },
+            {
+              "affiliation": "Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian Institute of Technology Madras, Chennai, 600 036, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Parker CW",
+        "firstName": "Ceth W",
+        "lastName": "Parker",
+        "initials": "CW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4328-490X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Raman K",
+        "firstName": "Karthik",
+        "lastName": "Raman",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9311-7093"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), Indian Institute of Technology Madras, Chennai, 600 036, India. kraman@iitm.ac.in."
+            },
+            {
+              "affiliation": "Center for Integrative Biology and Systems mEdicine (IBSE), Indian Institute of Technology Madras, Chennai, 600 036, India. kraman@iitm.ac.in."
+            },
+            {
+              "affiliation": "Department of Biotechnology, Bhupat and Jyoti Mehta School of Biosciences, Indian Institute of Technology Madras, Chennai, 600 036, India. kraman@iitm.ac.in."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Venkateswaran K",
+        "firstName": "Kasthuri",
+        "lastName": "Venkateswaran",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6742-0873"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Jet Propulsion Laboratory, California Institute of Technology, Pasadena, M/S 89-2, 4800 Oak Grove Dr, Pasadena, CA, CA 91109, USA. kjvenkat@jpl.nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5344-1190"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4328-490X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6742-0873"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9311-7093"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3393-0557"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4863-403X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3385650,
+    "dateOfPublication": "2022 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-07-01",
+    "journal": {
+      "title": "Microbiome",
+      "medlineAbbreviation": "Microbiome",
+      "issn": "2049-2618",
+      "essn": "2049-2618",
+      "isoabbreviation": "Microbiome",
+      "nlmid": "101615147"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "102",
+  "abstractText": "<h4>Background</h4>Recent studies have provided insights into the persistence and succession of microbes aboard the International Space Station (ISS), notably the dominance of Klebsiella pneumoniae. However, the interactions between the various microbes aboard the ISS and how they shape the microbiome remain to be clearly understood. In this study, we apply a computational approach to predict possible metabolic interactions in the ISS microbiome and shed further light on its organization.<h4>Results</h4>Through a combination of a systems-based graph-theoretical approach, and a constraint-based community metabolic modeling approach, we demonstrated several key interactions in the ISS microbiome. These complementary approaches provided insights into the metabolic interactions and dependencies present amongst various microbes in a community, highlighting key interactions and keystone species. Our results showed that the presence of K. pneumoniae is beneficial to many other microorganisms it coexists with, notably those from the Pantoea genus. Species belonging to the Enterobacteriaceae family were often found to be the most beneficial for the survival of other microorganisms in the ISS microbiome. However, K. pneumoniae was found to exhibit parasitic and amensalistic interactions with Aspergillus and Penicillium species, respectively. To prove this metabolic prediction, K. pneumoniae and Aspergillus fumigatus were co-cultured under normal and simulated microgravity, where K. pneumoniae cells showed parasitic characteristics to the fungus. The electron micrography revealed that the presence of K. pneumoniae compromised the morphology of fungal conidia and degenerated its biofilm-forming structures.<h4>Conclusion</h4>Our study underscores the importance of K. pneumoniae in the ISS, and its potential positive and negative interactions with other microbes, including potential pathogens. This integrated modeling approach, combined with experiments, demonstrates the potential for understanding the organization of other such microbiomes, unravelling key organisms and their interdependencies. Video Abstract.",
+  "affiliation": "Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI), Indian Institute of Technology Madras, Chennai, 600 036, India.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Video-Audio Media",
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Ministry of Education, Government of India",
+        "orderIn": 0
+      },
+      {
+        "grantId": "2012 Space Biology NNH12ZTT001N grant nos. 19-12829-26",
+        "agency": "Jet Propulsion Laboratory",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MTR/2020/000490",
+        "agency": "Science and Engineering Research Board",
+        "orderIn": 0
+      },
+      {
+        "agency": "Robert Bosch Centre for Data Science and Artificial Intelligence",
+        "orderIn": 0
+      },
+      {
+        "agency": "Centre for Integrative Biology and Systems mEdicine, India",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biofilms"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Enterobacteriaceae"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Coculture Techniques"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbial Interactions"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microbial communities",
+      "Network Biology",
+      "Metabolic Networks",
+      "Community Modeling",
+      "Space Microbiome"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://microbiomejournal.biomedcentral.com/counter/pdf/10.1186/s40168-022-01279-y"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1186/s40168-022-01279-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9258157"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9258157?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR391099",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 23,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-07-07",
+  "dateOfCreation": "2022-07-05",
+  "firstIndexDate": "2022-07-07",
+  "fullTextReceivedDate": "2022-07-12",
+  "dateOfRevision": "2024-08-31",
+  "electronicPublicationDate": "2022-07-06",
+  "firstPublicationDate": "2022-07-06"
+}

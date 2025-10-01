@@ -1,0 +1,577 @@
+{
+  "id": "35806469",
+  "source": "MED",
+  "pmid": "35806469",
+  "pmcid": "PMC9267413",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9267413"
+    ]
+  },
+  "doi": "10.3390/ijms23137465",
+  "title": "Extraterrestrial Gynecology: Could Spaceflight Increase the Risk of Developing Cancer in Female Astronauts? An Updated Review.",
+  "authorString": "Drago-Ferrante R, Di Fiore R, Karouia F, Subbannayya Y, Das S, Aydogan Mathyk B, Arif S, Guevara-Cerdán AP, Seylani A, Galsinh AS, Kukulska W, Borg J, Suleiman S, Porterfield DM, Camera A, Christenson LK, Ronca AE, Steller JG, Beheshti A, Calleja-Agius J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Drago-Ferrante R",
+        "firstName": "Rosa",
+        "lastName": "Drago-Ferrante",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioDNA Laboratories, Malta Life Sciences Park, SGN 3000 San Gwann, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Di Fiore R",
+        "firstName": "Riccardo",
+        "lastName": "Di Fiore",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4905-6948"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy, Faculty of Medicine and Surgery, University of Malta, MSD 2080 Msida, Malta."
+            },
+            {
+              "affiliation": "Sbarro Institute for Cancer Research and Molecular Medicine, Center for Biotechnology, College of Science and Technology, Temple University, Philadelphia, PA 19122, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karouia F",
+        "firstName": "Fathi",
+        "lastName": "Karouia",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1142-9684"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Exobiology Branch, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Space Research Within Reach, San Francisco, CA 94110, USA."
+            },
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX 77030, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Subbannayya Y",
+        "firstName": "Yashwanth",
+        "lastName": "Subbannayya",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3885-3514"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centre of Molecular Inflammation Research (CEMIR), Department of Clinical and Molecular Medicine (IKOM), Norwegian University of Science and Technology, 7491 Trondheim, Norway."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Das S",
+        "firstName": "Saswati",
+        "lastName": "Das",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Atal Bihari Vajpayee Institute of Medical Sciences and Dr. Ram Manohar Lohia Hospital, New Delhi 110001, India."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aydogan Mathyk B",
+        "firstName": "Begum",
+        "lastName": "Aydogan Mathyk",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Obstetrics and Gynecology, HCA Healthcare/University of South Florida Morsani College of Medicine GME, Brandon Regional Hospital, Brandon, FL 33511, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Arif S",
+        "firstName": "Shehbeel",
+        "lastName": "Arif",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0358-6866"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Cooper Neurological Institute, Cooper University Health Care, Cherry Hill, NJ 08002, USA."
+            },
+            {
+              "affiliation": "The G.W.C. Whiting School of Engineering, Johns Hopkins University, Baltimore, MD 21218, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Guevara-Cerdán AP",
+        "firstName": "Ana Paula",
+        "lastName": "Guevara-Cerdán",
+        "initials": "AP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Molecular and Cellular Biology, School of Biosciences, The University of Sheffield, Western Bank, Sheffield S10 2TN, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Seylani A",
+        "firstName": "Allen",
+        "lastName": "Seylani",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, University of California, Riverside, CA 92521, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galsinh AS",
+        "firstName": "Aman Singh",
+        "lastName": "Galsinh",
+        "initials": "AS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8787-949X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, Medical Sciences and Nutrition, University of Aberdeen, Aberdeen AB24 3FX, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kukulska W",
+        "firstName": "Weronika",
+        "lastName": "Kukulska",
+        "initials": "W",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "School of Medicine, Medical Sciences and Nutrition, University of Aberdeen, Aberdeen AB24 3FX, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Borg J",
+        "firstName": "Joseph",
+        "lastName": "Borg",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2220-5651"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Applied Biomedical Science, Faculty of Health Sciences, University of Malta, MSD 2080 Msida, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Suleiman S",
+        "firstName": "Sherif",
+        "lastName": "Suleiman",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy, Faculty of Medicine and Surgery, University of Malta, MSD 2080 Msida, Malta."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Porterfield DM",
+        "firstName": "David Marshall",
+        "lastName": "Porterfield",
+        "initials": "DM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3339-4766"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Agricultural and Biological Engineering, Purdue University, West Lafayette, IN 47907, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Camera A",
+        "firstName": "Andrea",
+        "lastName": "Camera",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9172-5589"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ordine dei Medici Chirurghi e degli Odontoiatri della Provincia di Brescia, 25124 Brescia, Italy."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Christenson LK",
+        "firstName": "Lane K",
+        "lastName": "Christenson",
+        "initials": "LK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3846-5674"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Integrative Physiology, University of Kansas Medical Center, 3075 HLSIC, 3901 Rainbow Blvd, Kansas City, KS 66160, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca AE",
+        "firstName": "April Elizabeth",
+        "lastName": "Ronca",
+        "initials": "AE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Space Biosciences Division, Moffett Field, CA 94568, USA."
+            },
+            {
+              "affiliation": "Department of Obstetrics & Gynecology, Wake Forest School of Medicine, Winston-Salem, NC 27101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steller JG",
+        "firstName": "Jonathan G",
+        "lastName": "Steller",
+        "initials": "JG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2164-1080"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Obstetrics & Gynecology, University of California Irvine, Orange, CA 92868, USA."
+            },
+            {
+              "affiliation": "Exploration Medical Capability Element, NASA Johnson Space Center, 2400 E NASA Parkway, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Calleja-Agius J",
+        "firstName": "Jean",
+        "lastName": "Calleja-Agius",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6369-0297"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Anatomy, Faculty of Medicine and Surgery, University of Malta, MSD 2080 Msida, Malta."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6369-0297"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8787-949X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0358-6866"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1142-9684"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2164-1080"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2220-5651"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3885-3514"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9172-5589"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3339-4766"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3846-5674"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4905-6948"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "13",
+    "volume": "23",
+    "journalIssueId": 3388175,
+    "dateOfPublication": "2022 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-07-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "7465",
+  "abstractText": "Outer space is an extremely hostile environment for human life, with ionizing radiation from galactic cosmic rays and microgravity posing the most significant hazards to the health of astronauts. Spaceflight has also been shown to have an impact on established cancer hallmarks, possibly increasing carcinogenic risk. Terrestrially, women have a higher incidence of radiation-induced cancers, largely driven by lung, thyroid, breast, and ovarian cancers, and therefore, historically, they have been permitted to spend significantly less time in space than men. In the present review, we focus on the effects of microgravity and radiation on the female reproductive system, particularly gynecological cancer. The aim is to provide a summary of the research that has been carried out related to the risk of gynecological cancer, highlighting what further studies are needed to pave the way for safer exploration class missions, as well as postflight screening and management of women astronauts following long-duration spaceflight.",
+  "affiliation": "BioDNA Laboratories, Malta Life Sciences Park, SGN 3000 San Gwann, Malta.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "CA18117",
+        "agency": "European Cooperation in Science and Technology",
+        "orderIn": 0
+      },
+      {
+        "grantId": "CA18117",
+        "agency": "COST",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Neoplasms, Radiation-Induced"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Gynecology"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Female reproductive system",
+      "Space radiation",
+      "Gynecological Cancers",
+      "Space Exploration",
+      "Astronaut Health"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://hdl.handle.net/11250/3047314"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms23137465"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9267413"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9267413?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 10,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2022-07-12",
+  "dateOfCreation": "2022-07-09",
+  "firstIndexDate": "2022-07-09",
+  "fullTextReceivedDate": "2022-07-13",
+  "dateOfRevision": "2022-07-16",
+  "electronicPublicationDate": "2022-07-05",
+  "firstPublicationDate": "2022-07-05"
+}

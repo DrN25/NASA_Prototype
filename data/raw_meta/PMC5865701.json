@@ -1,0 +1,656 @@
+{
+  "id": "29581875",
+  "source": "MED",
+  "pmid": "29581875",
+  "pmcid": "PMC5865701",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5865701"
+    ]
+  },
+  "doi": "10.18632/oncotarget.24461",
+  "title": "Vive la radiorésistance!: converging research in radiobiology and biogerontology to enhance human radioresistance for deep space exploration and colonization.",
+  "authorString": "Cortese F, Klokov D, Osipov A, Stefaniak J, Moskalev A, Schastnaya J, Cantor C, Aliper A, Mamoshina P, Ushakov I, Sapetsky A, Vanhaelen Q, Alchinova I, Karganov M, Kovalchuk O, Wilkins R, Shtemberg A, Moreels M, Baatout S, Izumchenko E, de Magalhães JP, Artemov AV, Costes SV, Beheshti A, Mao XW, Pecaut MJ, Kaminskiy D, Ozerov IV, Scheibye-Knudsen M, Zhavoronkov A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Cortese F",
+        "firstName": "Franco",
+        "lastName": "Cortese",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biogerontology Research Foundation, London, UK."
+            },
+            {
+              "affiliation": "Department of Biomedical and Molecular Sciences, Queen's University School of Medicine, Queen's University, Kingston, Ontario, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Klokov D",
+        "firstName": "Dmitry",
+        "lastName": "Klokov",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Canadian Nuclear Laboratories, Chalk River, Ontario, Canada."
+            },
+            {
+              "affiliation": "Department of Biochemistry, Microbiology and Immunology, University of Ottawa, Ottawa, Ontario, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Osipov A",
+        "firstName": "Andreyan",
+        "lastName": "Osipov",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5921-9056"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            },
+            {
+              "affiliation": "State Research Center - Burnasyan Federal Medical Biophysical Center of Federal Medical Biological Agency, Moscow, Russia."
+            },
+            {
+              "affiliation": "Moscow Institute of Physics and Technology, Dolgoprudny, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stefaniak J",
+        "firstName": "Jakub",
+        "lastName": "Stefaniak",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9151-4485"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biogerontology Research Foundation, London, UK."
+            },
+            {
+              "affiliation": "Nuffield Department of Medicine, Target Discovery Institute, University of Oxford, Oxford, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moskalev A",
+        "firstName": "Alexey",
+        "lastName": "Moskalev",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3248-1633"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Moscow Institute of Physics and Technology, Dolgoprudny, Russia."
+            },
+            {
+              "affiliation": "Laboratory of Molecular Radiobiology and Gerontology, Institute of Biology of Komi Science Center of Ural Branch of Russian Academy of Sciences, Syktyvkar, Russia."
+            },
+            {
+              "affiliation": "Engelhardt Institute of Molecular Biology of Russian Academy of Sciences, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schastnaya J",
+        "firstName": "Jane",
+        "lastName": "Schastnaya",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cantor C",
+        "firstName": "Charles",
+        "lastName": "Cantor",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Boston University, Department of Biomedical Engineering, Boston, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aliper A",
+        "firstName": "Alexander",
+        "lastName": "Aliper",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            },
+            {
+              "affiliation": "Laboratory of Bioinformatics, D. Rogachev Federal Medical Research Center of Pediatric Hematology, Oncology and Immunology, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mamoshina P",
+        "firstName": "Polina",
+        "lastName": "Mamoshina",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            },
+            {
+              "affiliation": "Computer Science Department, University of Oxford, Oxford, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ushakov I",
+        "firstName": "Igor",
+        "lastName": "Ushakov",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "State Research Center - Burnasyan Federal Medical Biophysical Center of Federal Medical Biological Agency, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sapetsky A",
+        "firstName": "Alex",
+        "lastName": "Sapetsky",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "State Research Center - Burnasyan Federal Medical Biophysical Center of Federal Medical Biological Agency, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanhaelen Q",
+        "firstName": "Quentin",
+        "lastName": "Vanhaelen",
+        "initials": "Q",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4611-2046"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alchinova I",
+        "firstName": "Irina",
+        "lastName": "Alchinova",
+        "initials": "I",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Physicochemical and Ecological Pathophysiology, Institute of General Pathology and Pathophysiology, Moscow, Russia."
+            },
+            {
+              "affiliation": "Research Institute for Space Medicine, Federal Medical Biological Agency, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Karganov M",
+        "firstName": "Mikhail",
+        "lastName": "Karganov",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5862-8090"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Physicochemical and Ecological Pathophysiology, Institute of General Pathology and Pathophysiology, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kovalchuk O",
+        "firstName": "Olga",
+        "lastName": "Kovalchuk",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Canada Cancer and Aging Research Laboratories, Ltd., Lethbridge, Alberta, Canada."
+            },
+            {
+              "affiliation": "University of Lethbridge, Lethbridge, Alberta, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wilkins R",
+        "firstName": "Ruth",
+        "lastName": "Wilkins",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9621-477X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Environmental and Radiation and Health Sciences Directorate, Health Canada, Ottawa, Ontario, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shtemberg A",
+        "firstName": "Andrey",
+        "lastName": "Shtemberg",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Laboratory of Extreme Physiology, Institute of Medical and Biological Problems RAS, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moreels M",
+        "firstName": "Marjan",
+        "lastName": "Moreels",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiobiology Unit, Interdisciplinary Biosciences, Institute for Environment, Health and Safety, Belgian Nuclear Research Centre, (SCK·CEN), Mol, Belgium."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Baatout S",
+        "firstName": "Sarah",
+        "lastName": "Baatout",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8110-751X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Radiobiology Unit, Interdisciplinary Biosciences, Institute for Environment, Health and Safety, Belgian Nuclear Research Centre, (SCK·CEN), Mol, Belgium."
+            },
+            {
+              "affiliation": "Department of Molecular Biotechnology, Ghent University, Ghent, Belgium."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Izumchenko E",
+        "firstName": "Evgeny",
+        "lastName": "Izumchenko",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            },
+            {
+              "affiliation": "The Johns Hopkins University, School of Medicine, Department of Otolaryngology, Head and Neck Cancer Research, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "de Magalhães JP",
+        "firstName": "João Pedro",
+        "lastName": "de Magalhães",
+        "initials": "JP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biogerontology Research Foundation, London, UK."
+            },
+            {
+              "affiliation": "Integrative Genomics of Ageing Group, Institute of Ageing and Chronic Disease, University of Liverpool, Liverpool, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Artemov AV",
+        "firstName": "Artem V",
+        "lastName": "Artemov",
+        "initials": "AV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0056-4549"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wyle Laboratories, Space Biosciences Division, NASA Ames Research Center, Mountain View, CA, USA."
+            },
+            {
+              "affiliation": "Division of Hematology/Oncology, Molecular Oncology Research Institute, Tufts Medical Center, Boston, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mao XW",
+        "firstName": "Xiao Wen",
+        "lastName": "Mao",
+        "initials": "XW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University, Loma Linda, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pecaut MJ",
+        "firstName": "Michael J",
+        "lastName": "Pecaut",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2915-9686"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Basic Sciences, Division of Biomedical Engineering Sciences (BMES), Loma Linda University, Loma Linda, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kaminskiy D",
+        "firstName": "Dmitry",
+        "lastName": "Kaminskiy",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biogerontology Research Foundation, London, UK."
+            },
+            {
+              "affiliation": "Deep Knowledge Life Sciences, London, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ozerov IV",
+        "firstName": "Ivan V",
+        "lastName": "Ozerov",
+        "initials": "IV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            },
+            {
+              "affiliation": "State Research Center - Burnasyan Federal Medical Biophysical Center of Federal Medical Biological Agency, Moscow, Russia."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Scheibye-Knudsen M",
+        "firstName": "Morten",
+        "lastName": "Scheibye-Knudsen",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6637-1280"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Healthy Aging, University of Copenhagen, Copenhagen, Denmark."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhavoronkov A",
+        "firstName": "Alex",
+        "lastName": "Zhavoronkov",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biogerontology Research Foundation, London, UK."
+            },
+            {
+              "affiliation": "Insilico Medicine, Inc., Emerging Technology Centers, Johns Hopkins University, Baltimore, MD, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5921-9056"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8110-751X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9151-4485"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0056-4549"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2915-9686"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3248-1633"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4611-2046"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5862-8090"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6637-1280"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9621-477X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "18",
+    "volume": "9",
+    "journalIssueId": 2665071,
+    "dateOfPublication": "2018 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-03-01",
+    "journal": {
+      "title": "Oncotarget",
+      "medlineAbbreviation": "Oncotarget",
+      "isoabbreviation": "Oncotarget",
+      "nlmid": "101532965",
+      "essn": "1949-2553",
+      "issn": "1949-2553"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "14692-14722",
+  "abstractText": "While many efforts have been made to pave the way toward human space colonization, little consideration has been given to the methods of protecting spacefarers against harsh cosmic and local radioactive environments and the high costs associated with protection from the deleterious physiological effects of exposure to high-Linear energy transfer (high-LET) radiation. Herein, we lay the foundations of a roadmap toward enhancing human radioresistance for the purposes of deep space colonization and exploration. We outline future research directions toward the goal of enhancing human radioresistance, including upregulation of endogenous repair and radioprotective mechanisms, possible leeways into gene therapy in order to enhance radioresistance via the translation of exogenous and engineered DNA repair and radioprotective mechanisms, the substitution of organic molecules with fortified isoforms, and methods of slowing metabolic activity while preserving cognitive function. We conclude by presenting the known associations between radioresistance and longevity, and articulating the position that enhancing human radioresistance is likely to extend the healthspan of human spacefarers as well.",
+  "affiliation": "Biogerontology Research Foundation, London, UK.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Longevity",
+      "DNA damage",
+      "Radioresistance",
+      "Space Exploration",
+      "Mars Mission"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.18632/oncotarget.24461"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5865701"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5865701?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 38,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-03-28",
+  "firstIndexDate": "2018-03-27",
+  "fullTextReceivedDate": "2020-07-11",
+  "dateOfRevision": "2023-11-12",
+  "electronicPublicationDate": "2018-02-12",
+  "firstPublicationDate": "2018-02-12"
+}

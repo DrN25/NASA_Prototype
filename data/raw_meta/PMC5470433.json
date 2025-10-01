@@ -1,0 +1,215 @@
+{
+  "id": "28649584",
+  "source": "MED",
+  "pmid": "28649584",
+  "pmcid": "PMC5470433",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5470433"
+    ]
+  },
+  "doi": "10.1016/j.dib.2017.05.047",
+  "title": "Data for characterization of SALK_084889, a T-DNA insertion line of <i>Arabidopsis thaliana</i>.",
+  "authorString": "Zhou M, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Zhou M",
+        "firstName": "Mingqi",
+        "lastName": "Zhou",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4605-5467"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, United States."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research, University of Florida, Gainesville, FL 32610, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4605-5467"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "13",
+    "journalIssueId": 2561530,
+    "dateOfPublication": "2017 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2017,
+    "printPublicationDate": "2017-08-01",
+    "journal": {
+      "title": "Data in brief",
+      "medlineAbbreviation": "Data Brief",
+      "isoabbreviation": "Data Brief",
+      "nlmid": "101654995",
+      "essn": "2352-3409",
+      "issn": "2352-3409"
+    }
+  },
+  "pubYear": "2017",
+  "pageInfo": "253-258",
+  "abstractText": "In this article we report the identification of T-DNA (transfer DNA) insertion sites within two different gene regions in the genome of an Arabidopsis mutant line, SALK_084889. The T-DNA positions are in the 3' UTR (untranslated region) of DREB2A (Dehydration-responsive element-binding protein 2A) (AT5G05410) and promoter of LOX1 (Lipoxygenase 1) (AT1G55020) as determined by DNA-PCR and sanger sequencing. The expression levels of DREB2A and LOX1 were also analyzed using quantitative realtime PCR (qPCR) in SALK_084889 and wild type Arabidopsis (Col, Columbia). Further, the comparison of drought and heat tolerance between Col and SALK_084889 were conducted by stress treatments. The present data indicate that in SALK_084889, the expression of DREB2A is not downregulated under normal growth conditions but can be affected only in roots under drought treatment, while LOX1 is significantly downregulated in both roots and shoots under all tested conditions. These data are original and have not been published elsewhere.",
+  "affiliation": "Department of Horticultural Sciences, Program in Plant Molecular and Cellular Biology, University of Florida, Gainesville, FL 32611, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "other",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX13AM46G",
+        "agency": "University of Florida",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNA04CC61G",
+        "agency": "University of Florida",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM46G",
+        "agency": "Kennedy Space Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNA04CC61G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNA04CC61G",
+        "agency": "Kennedy Space Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX13AM46G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "T-DNA",
+      "Dreb2a",
+      "Lox1",
+      "Salk_084889"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.dib.2017.05.047"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5470433"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5470433?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 5,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2017-06-27",
+  "firstIndexDate": "2017-06-26",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2017-05-31",
+  "firstPublicationDate": "2017-05-31"
+}

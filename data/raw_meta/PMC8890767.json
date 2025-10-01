@@ -1,0 +1,500 @@
+{
+  "id": "35237922",
+  "source": "MED",
+  "pmid": "35237922",
+  "pmcid": "PMC8890767",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8890767"
+    ]
+  },
+  "doi": "10.1007/s11095-022-03191-4",
+  "title": "Safety and Pharmacokinetics of Intranasally Administered Heparin.",
+  "authorString": "Harris HM, Boyet KL, Liu H, Dwivedi R, Ashpole NM, Tandon R, Bidwell GL, Cheng Z, Fassero LA, Yu CS, Pomin VH, Mitra D, Harrison KA, Dahl E, Gurley BJ, Kotha AK, Chougule MB, Sharp JS.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Harris HM",
+        "firstName": "Hannah M",
+        "lastName": "Harris",
+        "initials": "HM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boyet KL",
+        "firstName": "Katherine L",
+        "lastName": "Boyet",
+        "initials": "KL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Liu H",
+        "firstName": "Hao",
+        "lastName": "Liu",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3059-4351"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dwivedi R",
+        "firstName": "Rohini",
+        "lastName": "Dwivedi",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ashpole NM",
+        "firstName": "Nicole M",
+        "lastName": "Ashpole",
+        "initials": "NM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8996-8840"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            },
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            },
+            {
+              "affiliation": "Department of Medicine, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bidwell GL 3rd",
+        "firstName": "Gene L",
+        "lastName": "Bidwell",
+        "initials": "GL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cheng Z",
+        "firstName": "Zhi",
+        "lastName": "Cheng",
+        "initials": "Z",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fassero LA",
+        "firstName": "Lauren A",
+        "lastName": "Fassero",
+        "initials": "LA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yu CS",
+        "firstName": "Christian S",
+        "lastName": "Yu",
+        "initials": "CS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Pomin VH",
+        "firstName": "Vitor H",
+        "lastName": "Pomin",
+        "initials": "VH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mitra D",
+        "firstName": "Dipanwita",
+        "lastName": "Mitra",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4413-0195"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology and Immunology, University of Mississippi Medical Center, Jackson, Mississippi, 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Harrison KA",
+        "firstName": "Kerri A",
+        "lastName": "Harrison",
+        "initials": "KA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Center for Natural Products Research, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dahl E",
+        "firstName": "Eric",
+        "lastName": "Dahl",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Center for Natural Products Research, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gurley BJ",
+        "firstName": "Bill J",
+        "lastName": "Gurley",
+        "initials": "BJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "National Center for Natural Products Research, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kotha AK",
+        "firstName": "Arun Kumar",
+        "lastName": "Kotha",
+        "initials": "AK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmaceutics and Drug Delivery, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Sciences, Mercer University, Atlanta, Georgia, 30341, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chougule MB",
+        "firstName": "Mahavir Bhupal",
+        "lastName": "Chougule",
+        "initials": "MB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pharmaceutics and Drug Delivery, University of Mississippi, Oxford, Mississippi, 38677, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Sciences, Mercer University, Atlanta, Georgia, 30341, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sharp JS",
+        "firstName": "Joshua S",
+        "lastName": "Sharp",
+        "initials": "JS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0115-0276"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA. jsharp@olemiss.edu."
+            },
+            {
+              "affiliation": "Department of Chemistry and Biochemistry, University of Mississippi, Oxford, Mississippi, 38677, USA. jsharp@olemiss.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8996-8840"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0115-0276"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3059-4351"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4413-0195"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "39",
+    "journalIssueId": 3338506,
+    "dateOfPublication": "2022 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-03-01",
+    "journal": {
+      "title": "Pharmaceutical research",
+      "medlineAbbreviation": "Pharm Res",
+      "isoabbreviation": "Pharm Res",
+      "nlmid": "8406521",
+      "essn": "1573-904X",
+      "issn": "0724-8741"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "541-551",
+  "abstractText": "<h4>Purpose</h4>Intranasally administered unfractionated heparin (UFH) and other sulfated polysaccharides are potential prophylactics for COVID-19. The purpose of this research was to measure the safety and pharmacokinetics of clearance of intranasally administered UFH solution from the nasal cavity.<h4>Methods</h4>Double-blinded daily intranasal dosing in C57Bl6 mice with four doses (60 ng to 60 μg) of UFH was carried out for fourteen consecutive days, with both blood coagulation measurements and subject adverse event monitoring. The pharmacokinetics of fluorescent-labeled UFH clearance from the nasal cavity were measured in mice by in vivo imaging. Intranasal UFH at 2000 U/day solution with nasal spray device was tested for safety in a small number of healthy human subjects.<h4>Results</h4>UFH showed no evidence of toxicity in mice at any dose measured. No significant changes were observed in activated partial thromboplastin time (aPTT), platelet count, or frequency of minor irritant events over vehicle-only control. Human subjects showed no significant changes in aPTT time, international normalized ratio (INR), or platelet count over baseline measurements. No serious adverse events were observed. In vivo imaging in a mouse model showed a single phase clearance of UFH from the nasal cavity. After 12 h, 3.2% of the administered UFH remained in the nasal cavity, decaying to background levels by 48 h.<h4>Conclusions</h4>UFH showed no toxic effects for extended daily intranasal dosing in mice as well as humans. The clearance kinetics of intranasal heparin solution from the nasal cavity indicates potentially protective levels for up to 12 h after dosing.",
+  "affiliation": "Department of BioMolecular Sciences, University of Mississippi, Oxford, Mississippi, 38677, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P20 GM130460",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 GM122733",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Heparin"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anticoagulants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Partial Thromboplastin Time"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "COVID-19"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Heparin",
+      "Intranasal Delivery",
+      "Covid-19",
+      "Sars-cov-2"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anticoagulants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Heparin",
+        "registryNumber": "9005-49-6"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1007/s11095-022-03191-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8890767"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8890767?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "35194614",
+        "source": "MED",
+        "reference": "medRxiv. 2022 Feb 17:2021.07.05.21259936. doi: 10.1101/2021.07.05.21259936",
+        "type": "Update of",
+        "orderIn": 1
+      },
+      {
+        "id": "PPR365697",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "nct"
+    ]
+  },
+  "dateOfCompletion": "2022-04-08",
+  "dateOfCreation": "2022-03-03",
+  "firstIndexDate": "2022-03-03",
+  "fullTextReceivedDate": "2022-03-07",
+  "dateOfRevision": "2023-01-11",
+  "electronicPublicationDate": "2022-03-02",
+  "firstPublicationDate": "2022-03-02"
+}

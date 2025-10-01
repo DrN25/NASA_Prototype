@@ -1,0 +1,187 @@
+{
+  "id": "39765755",
+  "source": "MED",
+  "pmid": "39765755",
+  "pmcid": "PMC11673879",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11673879"
+    ]
+  },
+  "doi": "10.3390/biology13121088",
+  "title": "Thermal Plasticity and Evolutionary Constraints in <i>Bacillus</i>: Implications for Climate Change Adaptation.",
+  "authorString": "Hurtado-Bautista E, Islas-Robles A, Moreno-Hagelsieb G, Olmedo-Alvarez G.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Hurtado-Bautista E",
+        "firstName": "Enrique",
+        "lastName": "Hurtado-Bautista",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departamento de Ingeniería Genética, Unidad Irapuato, Cinvestav 36824, Mexico."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Islas-Robles A",
+        "firstName": "Africa",
+        "lastName": "Islas-Robles",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departamento de Ingeniería Genética, Unidad Irapuato, Cinvestav 36824, Mexico."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moreno-Hagelsieb G",
+        "firstName": "Gabriel",
+        "lastName": "Moreno-Hagelsieb",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2457-4450"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Wilfrid Laurier University, Waterloo, ON N2L 3C5, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Olmedo-Alvarez G",
+        "firstName": "Gabriela",
+        "lastName": "Olmedo-Alvarez",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departamento de Ingeniería Genética, Unidad Irapuato, Cinvestav 36824, Mexico."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2457-4450"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "13",
+    "journalIssueId": 3876373,
+    "dateOfPublication": "2024 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-12-01",
+    "journal": {
+      "title": "Biology",
+      "medlineAbbreviation": "Biology (Basel)",
+      "isoabbreviation": "Biology (Basel)",
+      "nlmid": "101587988",
+      "essn": "2079-7737",
+      "issn": "2079-7737"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1088",
+  "abstractText": "The ongoing rise in global temperatures poses significant challenges to ecosystems, particularly impacting bacterial communities that are central to biogeochemical cycles. The resilience of wild mesophilic bacteria to temperature increases of 2-4 °C remains poorly understood. In this study, we conducted experimental evolution on six wild <i>Bacillus</i> strains from two lineages (<i>Bacillus cereus</i> and <i>Bacillus subtilis</i>) to examine their thermal adaptation strategies. We exposed the bacteria to gradually increasing temperatures to assess their thermal plasticity, focusing on the genetic mechanisms underlying adaptation. While <i>B. subtilis</i> lineages improved growth at highly critical temperatures, only one increased its thermal niche to 4 °C above their natural range. This finding is concerning given climate change projections. <i>B. cereus</i> strains exhibited higher mutation rates but were not able to grow at increasing temperatures, while <i>B. subtilis</i> required fewer genetic changes to increase heat tolerance, indicating distinct adaptive strategies. We observed convergent evolution in five evolved lines, with mutations in genes involved in c-di-AMP synthesis, which is crucial for potassium transport, implicating this chemical messenger for the first time in heat tolerance. These insights highlight the vulnerability of bacteria to climate change and underscore the importance of genetic background in shaping thermal adaptation.",
+  "affiliation": "Departamento de Ingeniería Genética, Unidad Irapuato, Cinvestav 36824, Mexico.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Phenotypic plasticity",
+      "Experimental Evolution",
+      "C-di-amp",
+      "Convergent Evolution",
+      "Evolutionary Rescue",
+      "Thermal Plasticity",
+      "Thermal Niche",
+      "Upper Thermal Limit",
+      "Critical High Temperature",
+      "Norms Of Reaction To Temperature"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/biology13121088"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11673879"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11673879?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 1,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "gen",
+      "biosample"
+    ]
+  },
+  "dateOfCreation": "2025-01-08",
+  "firstIndexDate": "2025-01-11",
+  "fullTextReceivedDate": "2024-12-30",
+  "dateOfRevision": "2025-01-08",
+  "electronicPublicationDate": "2024-12-23",
+  "firstPublicationDate": "2024-12-23"
+}

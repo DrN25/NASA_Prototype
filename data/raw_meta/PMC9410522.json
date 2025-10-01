@@ -1,0 +1,249 @@
+{
+  "id": "36013347",
+  "source": "MED",
+  "pmid": "36013347",
+  "pmcid": "PMC9410522",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9410522"
+    ]
+  },
+  "doi": "10.3390/life12081168",
+  "title": "Enabling Clonal Analyses of Yeast in Outer Space by Encapsulation and Desiccation in Hollow Microparticles.",
+  "authorString": "Ng S, Williamson C, van Zee M, Di Carlo D, Santa Maria SR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Ng S",
+        "firstName": "Simon",
+        "lastName": "Ng",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0396-218X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            },
+            {
+              "affiliation": "Space Life Sciences Training Program, NASA Ames Research Center, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Williamson C",
+        "firstName": "Cayden",
+        "lastName": "Williamson",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2885-5177"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "van Zee M",
+        "firstName": "Mark",
+        "lastName": "van Zee",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Di Carlo D",
+        "firstName": "Dino",
+        "lastName": "Di Carlo",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            },
+            {
+              "affiliation": "Department of Mechanical and Aerospace Engineering, University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            },
+            {
+              "affiliation": "California NanoSystems Institute (CNSI), University of California-Los Angeles, Los Angeles, CA 90095, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Santa Maria SR",
+        "firstName": "Sergio R",
+        "lastName": "Santa Maria",
+        "initials": "SR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1300-4329"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences, NASA Ames Research Center, Mountain View, CA 94035, USA."
+            },
+            {
+              "affiliation": "KBR, Fully Integrated Lifecycle Mission Support Services, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0396-218X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1300-4329"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2885-5177"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "12",
+    "journalIssueId": 3397173,
+    "dateOfPublication": "2022 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-07-01",
+    "journal": {
+      "title": "Life (Basel, Switzerland)",
+      "medlineAbbreviation": "Life (Basel)",
+      "issn": "2075-1729",
+      "essn": "2075-1729",
+      "isoabbreviation": "Life (Basel)",
+      "nlmid": "101580444"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "1168",
+  "abstractText": "Studying microbes at the single-cell level in space can accelerate human space exploration both via the development of novel biotechnologies and via the understanding of cellular responses to space stressors and countermeasures. High-throughput technologies for screening natural and engineered cell populations can reveal cellular heterogeneity and identify high-performance cells. Here, we present a method to desiccate and preserve microbes in nanoliter-scale compartments, termed PicoShells, which are microparticles with a hollow inner cavity. In PicoShells, single cells are confined in an inner aqueous core by a porous hydrogel shell, allowing the diffusion of nutrients, wastes, and assay reagents for uninhibited cell growth and flexible assay protocols. Desiccated PicoShells offer analysis capabilities for single-cell derived colonies with a simple, low resource workflow, requiring only the addition of water to rehydrate hundreds of thousands of PicoShells and the single microbes encapsulated inside. Our desiccation method results in the recovery of desiccated microparticle morphology and porosity after a multi-week storage period and rehydration, with particle diameter and porosity metrics changing by less than 18% and 7%, respectively, compared to fresh microparticles. We also recorded the high viability of <i>Saccharomyces cerevisiae</i> yeast desiccated and rehydrated inside PicoShells, with only a 14% decrease in viability compared to non-desiccated yeast over 8.5 weeks, although we observed an 85% decrease in initial growth potential over the same duration. We show a proof-of-concept for a growth rate-based analysis of single-cell derived colonies in rehydrated PicoShells, where we identified 11% of the population that grows at an accelerated rate. Desiccated PicoShells thus provide a robust method for cell preservation before and during launch, promising a simple single-cell analysis method for studying heterogeneity in microbial populations in space.",
+  "affiliation": "Department of Bioengineering, University of California-Los Angeles, Los Angeles, CA 90095, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "University of California- Los Angeles Department of Bioengineering",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA Space Biology program through the Space Life Sciences Training Program",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BioSentinel Project",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "agency": "NASA Advanced Exploration Systems and NASA Space Biology",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Preservation",
+      "Space biology",
+      "Saccharomyces cerevisiae",
+      "Microbes",
+      "hydrogel",
+      "Microfluidics",
+      "Cell Encapsulation",
+      "Single-cell Analysis"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Unpaywall",
+        "url": "https://escholarship.org/uc/item/647735dm"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/life12081168"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9410522"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9410522?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 2,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-08-26",
+  "firstIndexDate": "2022-08-27",
+  "fullTextReceivedDate": "2022-08-29",
+  "dateOfRevision": "2022-08-30",
+  "electronicPublicationDate": "2022-07-31",
+  "firstPublicationDate": "2022-07-31"
+}

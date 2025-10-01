@@ -1,0 +1,210 @@
+{
+  "id": "30417036",
+  "source": "MED",
+  "pmid": "30417036",
+  "pmcid": "PMC6222041",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6222041"
+    ]
+  },
+  "doi": "10.1016/j.bonr.2018.10.002",
+  "title": "High-precision method for cyclic loading of small-animal vertebrae to assess bone quality.",
+  "authorString": "Pendleton MM, Sadoughi S, Li A, O'Connell GD, Alwood JS, Keaveny TM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Pendleton MM",
+        "firstName": "Megan M",
+        "lastName": "Pendleton",
+        "initials": "MM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sadoughi S",
+        "firstName": "Saghi",
+        "lastName": "Sadoughi",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li A",
+        "firstName": "Alfred",
+        "lastName": "Li",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Endocrine Research Unit, University of California and Veteran Affairs Medical Center, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "O'Connell GD",
+        "firstName": "Grace D",
+        "lastName": "O'Connell",
+        "initials": "GD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            },
+            {
+              "affiliation": "Department of Orthopaedic Surgery, University of California, San Francisco, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Alwood JS",
+        "firstName": "Joshua S",
+        "lastName": "Alwood",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Keaveny TM",
+        "firstName": "Tony M",
+        "lastName": "Keaveny",
+        "initials": "TM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA."
+            },
+            {
+              "affiliation": "Department of Bioengineering, University of California, Berkeley, CA, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "9",
+    "journalIssueId": 2700754,
+    "dateOfPublication": "2018 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-12-01",
+    "journal": {
+      "title": "Bone reports",
+      "medlineAbbreviation": "Bone Rep",
+      "issn": "2352-1872",
+      "essn": "2352-1872",
+      "isoabbreviation": "Bone Rep",
+      "nlmid": "101646176"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "165-172",
+  "abstractText": "One potentially important bone quality characteristic is the response of bone to cyclic (repetitive) mechanical loading. In small animals, such as in rats and mice, cyclic loading experiments are particularly challenging to perform in a precise manner due to the small size of the bones and difficult-to-eliminate machine compliance. Addressing this issue, we developed a precise method for ex vivo cyclic compressive loading of isolated mouse vertebral bodies. The method has three key characteristics: 3D-printed support jigs for machining plano-parallel surfaces of the tiny vertebrae; pivotable loading platens to ensure uniform contact and loading of specimen surfaces; and specimen-specific micro-CT-based finite element analysis to measure stiffness to prescribe force levels that produce the same specified level of strain for all test specimens. To demonstrate utility, we measured fatigue life for three groups (<i>n</i> = 5-6 per group) of L5 vertebrae of C57BL/6J male mice, comparing our new method against two methods commonly used in the literature. We found reduced scatter of the mechanical behavior for this new method compared to the literature methods. In particular, for a controlled level of strain, the standard deviation of the measured fatigue life was up to 5-fold lower for the new method (F-ratio = 4.9; <i>p</i> < 0.01). The improved precision for this new method for biomechanical testing of small-animal vertebrae may help elucidate aspects of bone quality.",
+  "affiliation": "Department of Mechanical Engineering, University of California, Berkeley, CA, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX14AM56H",
+        "agency": "NASA Science and Technology Research Fellowship",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mouse",
+      "Fatigue",
+      "vertebrae",
+      "Bone Quality",
+      "Bone Mechanics"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.bonr.2018.10.002"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.bonr.2018.10.002"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6222041"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6222041?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 7,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-11-13",
+  "firstIndexDate": "2018-11-12",
+  "fullTextReceivedDate": "2020-07-08",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2018-10-27",
+  "firstPublicationDate": "2018-10-27"
+}

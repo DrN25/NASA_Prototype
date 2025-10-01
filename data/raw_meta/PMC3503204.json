@@ -1,0 +1,315 @@
+{
+  "id": "23112188",
+  "source": "MED",
+  "pmid": "23112188",
+  "pmcid": "PMC3503204",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3503204"
+    ]
+  },
+  "doi": "10.1073/pnas.1213931109",
+  "title": "MscS-Like10 is a stretch-activated ion channel from Arabidopsis thaliana with a preference for anions.",
+  "authorString": "Maksaev G, Haswell ES.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Maksaev G",
+        "firstName": "Grigory",
+        "lastName": "Maksaev",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Washington University in St. Louis, St. Louis, MO 63130, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Haswell ES",
+        "firstName": "Elizabeth S",
+        "lastName": "Haswell",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4246-065X"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4246-065X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "46",
+    "volume": "109",
+    "journalIssueId": 1983938,
+    "dateOfPublication": "2012 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2012,
+    "printPublicationDate": "2012-11-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876",
+      "essn": "1091-6490",
+      "issn": "0027-8424"
+    }
+  },
+  "pubYear": "2012",
+  "pageInfo": "19015-19020",
+  "abstractText": "Like many other organisms, plants are capable of sensing and responding to mechanical stimuli such as touch, osmotic pressure, and gravity. One mechanism for the perception of force is the activation of mechanosensitive (or stretch-activated) ion channels, and a number of mechanosensitive channel activities have been described in plant membranes. Based on their homology to the bacterial mechanosensitive channel MscS, the 10 MscS-Like (MSL) proteins of Arabidopsis thaliana have been hypothesized to form mechanosensitive channels in plant cell and organelle membranes. However, definitive proof that MSLs form mechanosensitive channels has been lacking. Here we used single-channel patch clamp electrophysiology to show that MSL10 is capable of providing a MS channel activity when heterologously expressed in Xenopus laevis oocytes. This channel had a conductance of ∼100 pS, consistent with the hypothesis that it underlies an activity previously observed in the plasma membrane of plant root cells. We found that MSL10 formed a channel with a moderate preference for anions, which was modulated by strongly positive and negative membrane potentials, and was reversibly inhibited by gadolinium, a known inhibitor of mechanosensitive channels. MSL10 demonstrated asymmetric activation/inactivation kinetics, with the channel closing at substantially lower tensions than channel opening. The electrophysiological characterization of MSL10 reported here provides insight into the evolution of structure and function of this important family of proteins.",
+  "affiliation": "Department of Biology, Washington University in St. Louis, St. Louis, MO 63130, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, American Recovery and Reinvestment Act",
+      "research-article",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "R01GM084211-01",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM084211",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oocytes"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Xenopus"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Channels",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mechanotransduction, Cellular",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Ion Transport",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Structure-Activity Relationship"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Membrane Potentials",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Ion Channels",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.pnas.org/content/pnas/109/46/19015.full.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1213931109"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3503204"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3503204?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1213931109"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "23590902",
+        "source": "MED",
+        "reference": "Channels (Austin). 2013 May-Jun;7(3):215-20. doi: 10.4161/chan.24505",
+        "type": "Comment in",
+        "orderIn": 1
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 96,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2013-02-01",
+  "dateOfCreation": "2012-11-01",
+  "firstIndexDate": "2012-11-03",
+  "fullTextReceivedDate": "2020-07-09",
+  "dateOfRevision": "2024-05-12",
+  "electronicPublicationDate": "2012-10-29",
+  "firstPublicationDate": "2012-10-29"
+}

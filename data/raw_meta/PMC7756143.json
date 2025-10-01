@@ -1,0 +1,362 @@
+{
+  "id": "33376967",
+  "source": "MED",
+  "pmid": "33376967",
+  "pmcid": "PMC7756143",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7756143"
+    ]
+  },
+  "doi": "10.1016/j.isci.2020.101733",
+  "title": "RNAseq Analysis of Rodent Spaceflight Experiments Is Confounded by Sample Collection Techniques.",
+  "authorString": "Lai Polo SH, Saravia-Butler AM, Boyko V, Dinh MT, Chen YC, Fogle H, Reinsch SS, Ray S, Chakravarty K, Marcu O, Chen RB, Costes SV, Galazka JM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Lai Polo SH",
+        "firstName": "San-Huei",
+        "lastName": "Lai Polo",
+        "initials": "SH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler AM",
+        "firstName": "Amanda M",
+        "lastName": "Saravia-Butler",
+        "initials": "AM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7505-2743"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Logyx, LLC, Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Boyko V",
+        "firstName": "Valery",
+        "lastName": "Boyko",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "The Bionetics Corporation, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dinh MT",
+        "firstName": "Marie T",
+        "lastName": "Dinh",
+        "initials": "MT",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Logyx, LLC, Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen YC",
+        "firstName": "Yi-Chun",
+        "lastName": "Chen",
+        "initials": "YC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fogle H",
+        "firstName": "Homer",
+        "lastName": "Fogle",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "The Bionetics Corporation, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch SS",
+        "firstName": "Sigrid S",
+        "lastName": "Reinsch",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ray S",
+        "firstName": "Shayoni",
+        "lastName": "Ray",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NGM Biopharmaceuticals, South San Francisco, CA 94080, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chakravarty K",
+        "firstName": "Kaushik",
+        "lastName": "Chakravarty",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "VeriSIM Life, San Francisco, CA 94104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Marcu O",
+        "firstName": "Oana",
+        "lastName": "Marcu",
+        "initials": "O",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Carl Sagan Center, SETI Institute, Mountain View, CA 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen RB",
+        "firstName": "Rick B",
+        "lastName": "Chen",
+        "initials": "RB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8542-2389"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Galazka JM",
+        "firstName": "Jonathan M",
+        "lastName": "Galazka",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7505-2743"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8542-2389"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9092-7189"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "12",
+    "volume": "23",
+    "journalIssueId": 3057581,
+    "dateOfPublication": "2020 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-12-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "issn": "2589-0042",
+      "essn": "2589-0042",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "101733",
+  "abstractText": "To understand the physiological changes that occur in response to spaceflight, mice are transported to the International Space Station (ISS) and housed for variable periods of time before euthanasia on-orbit or return to Earth. Sample collection under such difficult conditions introduces confounding factors that need to be identified and addressed. We found large changes in the transcriptome of mouse tissues dissected and preserved on-orbit compared with tissues from mice euthanized on-orbit, preserved, and dissected after return to Earth. Changes due to preservation method eclipsed those between flight and ground samples, making it difficult to identify spaceflight-specific changes. Follow-on experiments to interrogate the roles of euthanasia methods, tissue and carcass preservation protocols, and library preparation methods suggested that differences due to preservation protocols are exacerbated when coupled with polyA selection. This has important implications for the interpretation of existing datasets and the design of future experiments.",
+  "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "Science Mission Directorate",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Transcriptomics",
+      "Space Sciences"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "http://www.cell.com/article/S2589004220309305/pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2020.101733"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7756143"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7756143?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR189318",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 9,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "doi"
+    ]
+  },
+  "dateOfCreation": "2020-12-30",
+  "firstIndexDate": "2020-12-31",
+  "fullTextReceivedDate": "2020-12-31",
+  "dateOfRevision": "2020-12-31",
+  "electronicPublicationDate": "2020-11-25",
+  "firstPublicationDate": "2020-11-25"
+}

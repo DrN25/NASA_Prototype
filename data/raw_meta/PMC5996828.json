@@ -1,0 +1,215 @@
+{
+  "id": "29900258",
+  "source": "MED",
+  "pmid": "29900258",
+  "pmcid": "PMC5996828",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC5996828"
+    ]
+  },
+  "doi": "10.1016/j.dib.2018.03.107",
+  "title": "Phenotypic characterization of an Arabidopsis T-DNA insertion line SALK_063500.",
+  "authorString": "Sng NJ, Paul AL, Ferl RJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Sng NJ",
+        "firstName": "Natasha J",
+        "lastName": "Sng",
+        "initials": "NJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Paul AL",
+        "firstName": "Anna-Lisa",
+        "lastName": "Paul",
+        "initials": "AL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2211-2604"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA."
+            },
+            {
+              "affiliation": "Horticultural Science Department, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ferl RJ",
+        "firstName": "Robert J",
+        "lastName": "Ferl",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4178-764X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Molecular and Cellular Biology, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA."
+            },
+            {
+              "affiliation": "Horticultural Science Department, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA."
+            },
+            {
+              "affiliation": "Interdisciplinary Center for Biotechnology Research (ICBR), University of Florida, 2033 Mowry Road, Gainesville, FL 32601, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7083-5925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2211-2604"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4178-764X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "18",
+    "journalIssueId": 2696451,
+    "dateOfPublication": "2018 Jun",
+    "monthOfPublication": 6,
+    "yearOfPublication": 2018,
+    "printPublicationDate": "2018-06-01",
+    "journal": {
+      "title": "Data in brief",
+      "medlineAbbreviation": "Data Brief",
+      "issn": "2352-3409",
+      "essn": "2352-3409",
+      "isoabbreviation": "Data Brief",
+      "nlmid": "101654995"
+    }
+  },
+  "pubYear": "2018",
+  "pageInfo": "913-919",
+  "abstractText": "In this article we report the identification of a homozygous lethal T-DNA (transfer DNA) line within the coding region of the At1G05290 gene in the genome <i>of Arabidopsis thaliana</i> (Arabidopsis) line, SALK_063500. The T-DNA insertion is found within exon one of the AT1G05290 gene, however a homozygous T-DNA allele is unattainable. In the heterozygous T-DNA allele the expression levels of AT1G05290 were compared to wild type Arabidopsis (Col-0, Columbia). Further analyses revealed an aberrant silique phenotype found in the heterozygous SALK_063500 plants that is attributed to the reduced rate of pollen tube germination. These data are original and have not been published elsewhere.",
+  "affiliation": "Plant Molecular and Cellular Biology, University of Florida, Fifield Hall, 2550 Hull Road, Gainesville, FL 32611, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "other",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX07AH270",
+        "agency": "NASA Space Life and Physical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN69G",
+        "agency": "NASA Space Life and Physical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AT24G",
+        "agency": "NASA Space Life and Physical Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX09AL96G",
+        "agency": "NASA Space Life and Physical Sciences",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Phenotype",
+      "T-DNA",
+      "Silique",
+      "poLLen",
+      "Salk_063500",
+      "At1g05290"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1016/j.dib.2018.03.107"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.dib.2018.03.107"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5996828"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC5996828?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2018-06-15",
+  "firstIndexDate": "2018-06-15",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2020-09-30",
+  "electronicPublicationDate": "2018-03-26",
+  "firstPublicationDate": "2018-03-26"
+}

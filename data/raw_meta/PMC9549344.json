@@ -1,0 +1,440 @@
+{
+  "id": "32645312",
+  "source": "MED",
+  "pmid": "32645312",
+  "pmcid": "PMC9549344",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9549344"
+    ]
+  },
+  "doi": "10.1016/j.jmb.2020.06.024",
+  "title": "A Region of UNC-89 (Obscurin) Lying between Two Protein Kinase Domains Is a Highly Elastic Spring Required for Proper Sarcomere Organization.",
+  "authorString": "Qadota H, Moody JC, Lesanpezeshki L, Moncrief T, Kitzler D, Bhat PD, Vanapalli SA, Oberhauser AF, Benian GM.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Qadota H",
+        "firstName": "Hiroshi",
+        "lastName": "Qadota",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moody JC",
+        "firstName": "Jasmine C",
+        "lastName": "Moody",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0465-0647"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lesanpezeshki L",
+        "firstName": "Leila",
+        "lastName": "Lesanpezeshki",
+        "initials": "L",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8111-4314"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Moncrief T",
+        "firstName": "Taylor",
+        "lastName": "Moncrief",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neuroscience, Cell Biology and Anatomy, University of Texas Medical Branch, Galveston, TX 77555, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kitzler D",
+        "firstName": "Deborah",
+        "lastName": "Kitzler",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bhat PD",
+        "firstName": "Purnima Devaki",
+        "lastName": "Bhat",
+        "initials": "PD",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Oberhauser AF",
+        "firstName": "Andres F",
+        "lastName": "Oberhauser",
+        "initials": "AF",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neuroscience, Cell Biology and Anatomy, University of Texas Medical Branch, Galveston, TX 77555, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Benian GM",
+        "firstName": "Guy M",
+        "lastName": "Benian",
+        "initials": "GM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA. Electronic address: pathgb@emory.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8111-4314"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0465-0647"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "17",
+    "volume": "432",
+    "journalIssueId": 2992973,
+    "dateOfPublication": "2020 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-08-01",
+    "journal": {
+      "title": "Journal of molecular biology",
+      "medlineAbbreviation": "J Mol Biol",
+      "issn": "0022-2836",
+      "essn": "1089-8638",
+      "isoabbreviation": "J Mol Biol",
+      "nlmid": "2985088R"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "4799-4814",
+  "abstractText": "In Caenorhabditis elegans, unc-89 encodes a set of giant multi-domain proteins (up 8081 residues) localized to the M-lines of muscle sarcomeres and required for normal sarcomere organization and whole-animal locomotion. Multiple UNC-89 isoforms contain two protein kinase domains. There is conservation in arrangement of domains between UNC-89 and its two mammalian homologs, obscurin and SPEG: kinase, a non-domain region of 647-742 residues, Ig domain, Fn3 domain and a second kinase domain. In all three proteins, this non-domain \"interkinase region\" has low sequence complexity, has high proline content, and lacks predicted secondary structure. We report that a major portion of this interkinase (571 residues out of 647 residues) when examined by single molecule force spectroscopy in vitro displays the properties of a random coil and acts as an entropic spring. We used CRISPR/Cas9 to create nematodes carrying an in-frame deletion of the same 571-residue portion of the interkinase. These animals display severe disorganization of all portions of the sarcomere in body wall muscle. Super-resolution microscopy reveals extra, short-A-bands lying close to the outer muscle cell membrane and between normally spaced A-bands. Nematodes with this in-frame deletion show defective locomotion and muscle force generation. We designed our CRISPR-generatedin-frame deletion to contain an HA tag at the N terminus of the large UNC-89 isoforms. This HA tag results in normal organization of body wall muscle, but approximately half the normal levels of the giant UNC-89 isoforms, dis-organization of pharyngeal muscle, small body size, and reduced muscle force, likely due to poor nutritional uptake.",
+  "affiliation": "Department of Pathology, Emory University, Atlanta, GA 30322, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 GM118534",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AR064307",
+        "agency": "NIAMS NIH HHS",
+        "acronym": "AR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sarcomeres",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle, Skeletal",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscle Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Caenorhabditis elegans Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "CH",
+              "qualifierName": "chemistry",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Body Size"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Sequence Deletion"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Locomotion"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Plasticity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Protein Domains"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Single Molecule Imaging"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Sarcomere",
+      "C. Elegans",
+      "Unc-89",
+      "Obscurin",
+      "Giant Polypeptides"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Unc-89 protein, C elegans",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Muscle Proteins",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Caenorhabditis elegans Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.jmb.2020.06.024"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9549344"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9549344?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.jmb.2020.06.024"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR139322",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 10,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1838736",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2021-01-25",
+  "dateOfCreation": "2020-07-10",
+  "firstIndexDate": "2020-07-15",
+  "fullTextReceivedDate": "2022-10-12",
+  "dateOfRevision": "2022-10-12",
+  "electronicPublicationDate": "2020-07-06",
+  "firstPublicationDate": "2020-07-06"
+}

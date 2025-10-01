@@ -1,0 +1,916 @@
+{
+  "id": "33242417",
+  "source": "MED",
+  "pmid": "33242417",
+  "pmcid": "PMC7870178",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC7870178"
+    ]
+  },
+  "doi": "10.1016/j.cell.2020.11.002",
+  "title": "Comprehensive Multi-omics Analysis Reveals Mitochondrial Stress as a Central Biological Hub for Spaceflight Impact.",
+  "authorString": "da Silveira WA, Fazelinia H, Rosenthal SB, Laiakis EC, Kim MS, Meydan C, Kidane Y, Rathi KS, Smith SM, Stear B, Ying Y, Zhang Y, Foox J, Zanello S, Crucian B, Wang D, Nugent A, Costa HA, Zwart SR, Schrepfer S, Elworth RAL, Sapoval N, Treangen T, MacKay M, Gokhale NS, Horner SM, Singh LN, Wallace DC, Willey JS, Schisler JC, Meller R, McDonald JT, Fisch KM, Hardiman G, Taylor D, Mason CE, Costes SV, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian A",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6370-2884"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Queens University Belfast, Belfast BT9 5DL, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fazelinia H",
+        "firstName": "Hossein",
+        "lastName": "Fazelinia",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rosenthal SB",
+        "firstName": "Sara Brin",
+        "lastName": "Rosenthal",
+        "initials": "SB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California San Diego, La Jolla, CA 92093, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Laiakis EC",
+        "firstName": "Evagelia C",
+        "lastName": "Laiakis",
+        "initials": "EC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4924-9013"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Georgetown University Medical Center, Washington D.C. 20057, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim MS",
+        "firstName": "Man S",
+        "lastName": "Kim",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1507-9829"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meydan C",
+        "firstName": "Cem",
+        "lastName": "Meydan",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0663-6216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Weill Cornell Medical College, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kidane Y",
+        "firstName": "Yared",
+        "lastName": "Kidane",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Texas Scottish Rite Hospital for Children, Dallas, TX 75219, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rathi KS",
+        "firstName": "Komal S",
+        "lastName": "Rathi",
+        "initials": "KS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5534-6904"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Smith SM",
+        "firstName": "Scott M",
+        "lastName": "Smith",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stear B",
+        "firstName": "Benjamin",
+        "lastName": "Stear",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-2972-0354"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ying Y",
+        "firstName": "Yue",
+        "lastName": "Ying",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zhang Y",
+        "firstName": "Yuanchao",
+        "lastName": "Zhang",
+        "initials": "Y",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foox J",
+        "firstName": "Jonathan",
+        "lastName": "Foox",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Weill Cornell Medical College, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zanello S",
+        "firstName": "Susana",
+        "lastName": "Zanello",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "imec USA, Kissimmee, FL 34744, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian B",
+        "firstName": "Brian",
+        "lastName": "Crucian",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wang D",
+        "firstName": "Dong",
+        "lastName": "Wang",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California San Francisco, San Francisco, CA 94115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nugent A",
+        "firstName": "Adrienne",
+        "lastName": "Nugent",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Hampton University, Hampton, VA 23669, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costa HA",
+        "firstName": "Helio A",
+        "lastName": "Costa",
+        "initials": "HA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Stanford University, Stanford, CA 94305, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zwart SR",
+        "firstName": "Sara R",
+        "lastName": "Zwart",
+        "initials": "SR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Texas Medical Branch, Galveston, TX 77555, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schrepfer S",
+        "firstName": "Sonja",
+        "lastName": "Schrepfer",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California San Francisco, San Francisco, CA 94115, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Elworth RAL",
+        "firstName": "R A Leo",
+        "lastName": "Elworth",
+        "initials": "RAL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Rice University, Houston, TX 77005, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sapoval N",
+        "firstName": "Nicolae",
+        "lastName": "Sapoval",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0736-5075"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Rice University, Houston, TX 77005, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Treangen T",
+        "firstName": "Todd",
+        "lastName": "Treangen",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Rice University, Houston, TX 77005, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay M",
+        "firstName": "Matthew",
+        "lastName": "MacKay",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Weill Cornell Medical College, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gokhale NS",
+        "firstName": "Nandan S",
+        "lastName": "Gokhale",
+        "initials": "NS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4459-4053"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Duke University Medical Center, Durham, NC 27710, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Horner SM",
+        "firstName": "Stacy M",
+        "lastName": "Horner",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Duke University Medical Center, Durham, NC 27710, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Singh LN",
+        "firstName": "Larry N",
+        "lastName": "Singh",
+        "initials": "LN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wallace DC",
+        "firstName": "Douglas C",
+        "lastName": "Wallace",
+        "initials": "DC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA; Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Willey JS",
+        "firstName": "Jeffrey S",
+        "lastName": "Willey",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wake Forest School of Medicine, Winston-Salem, NC 27101, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schisler JC",
+        "firstName": "Jonathan C",
+        "lastName": "Schisler",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7382-2783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The University of North Carolina at Chapel Hill, NC 27599, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meller R",
+        "firstName": "Robert",
+        "lastName": "Meller",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3528-8019"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Morehouse School of Medicine, Atlanta, GA 30310, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDonald JT",
+        "firstName": "J Tyson",
+        "lastName": "McDonald",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4300-6827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Georgetown University Medical Center, Washington D.C. 20057, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fisch KM",
+        "firstName": "Kathleen M",
+        "lastName": "Fisch",
+        "initials": "KM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of California San Diego, La Jolla, CA 92093, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hardiman G",
+        "firstName": "Gary",
+        "lastName": "Hardiman",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4558-0400"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Queens University Belfast, Belfast BT9 5DL, UK; Medical University of South Carolina, Charleston, SC 29425, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Taylor D",
+        "firstName": "Deanne",
+        "lastName": "Taylor",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA; Center for Mitochondrial and Epigenomic Medicine, Children's Hospital of Philadelphia, Philadelphia, PA 19104, USA; Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA 19104, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Weill Cornell Medical College, New York, NY 10065, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, NASA Ames Research Center, Moffett Field, CA 94035, USA. Electronic address: afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5534-6904"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6370-2884"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7382-2783"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0663-6216"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0736-5075"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1507-9829"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4459-4053"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4924-9013"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-2972-0354"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3528-8019"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4300-6827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4558-0400"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "5",
+    "volume": "183",
+    "journalIssueId": 3057465,
+    "dateOfPublication": "2020 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-11-01",
+    "journal": {
+      "title": "Cell",
+      "medlineAbbreviation": "Cell",
+      "issn": "0092-8674",
+      "essn": "1097-4172",
+      "isoabbreviation": "Cell",
+      "nlmid": "0413066"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "1185-1201.e20",
+  "abstractText": "Spaceflight is known to impose changes on human physiology with unknown molecular etiologies. To reveal these causes, we used a multi-omics, systems biology analytical approach using biomedical profiles from fifty-nine astronauts and data from NASA's GeneLab derived from hundreds of samples flown in space to determine transcriptomic, proteomic, metabolomic, and epigenetic responses to spaceflight. Overall pathway analyses on the multi-omics datasets showed significant enrichment for mitochondrial processes, as well as innate immunity, chronic inflammation, cell cycle, circadian rhythm, and olfactory functions. Importantly, NASA's Twin Study provided a platform to confirm several of our principal findings. Evidence of altered mitochondrial function and DNA damage was also found in the urine and blood metabolic data compiled from the astronaut cohort and NASA Twin Study data, indicating mitochondrial stress as a consistent phenotype of spaceflight.",
+  "affiliation": "Queens University Belfast, Belfast BT9 5DL, UK.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "NNX17AB26G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "P30 CA051008",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX14AH50G",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 DA045300",
+        "agency": "NIDA NIH HHS",
+        "acronym": "DA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 MD010706",
+        "agency": "NIMHD NIH HHS",
+        "acronym": "MD",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AG066710",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 CA249054",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1 TR001442",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Muscles",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "IM",
+              "qualifierName": "immunology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Extracellular Matrix",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mitochondria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PA",
+              "qualifierName": "pathology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred BALB C"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred C57BL"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Smell",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Genomics"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Organ Specificity"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Circadian Rhythm"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lipid Metabolism"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Immunity, Innate"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Stress, Physiological"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Metabolic Flux Analysis"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Mitochondria",
+      "Lipids",
+      "Microgravity",
+      "Space radiation",
+      "Spaceflight",
+      "Transcriptomic",
+      "Nasa",
+      "Genelab",
+      "Rodent Research Missions",
+      "Nasa Twin Study"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cell.2020.11.002"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7870178"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC7870178?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.cell.2020.11.002"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 221,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1645808",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "cellosaurus",
+      "doi",
+      "biomodels"
+    ]
+  },
+  "dateOfCompletion": "2021-05-19",
+  "dateOfCreation": "2020-11-26",
+  "firstIndexDate": "2020-11-27",
+  "fullTextReceivedDate": "2021-11-29",
+  "dateOfRevision": "2021-11-26",
+  "firstPublicationDate": "2020-11-01",
+  "embargoDate": "2021-11-25"
+}

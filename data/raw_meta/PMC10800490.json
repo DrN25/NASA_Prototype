@@ -1,0 +1,197 @@
+{
+  "id": "38259952",
+  "source": "MED",
+  "pmid": "38259952",
+  "pmcid": "PMC10800490",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10800490"
+    ]
+  },
+  "doi": "10.3389/fpls.2023.1308713",
+  "title": "Conserved plant transcriptional responses to microgravity from two consecutive spaceflight experiments.",
+  "authorString": "Land ES, Sheppard J, Doherty CJ, Perera IY.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Land ES",
+        "firstName": "Eric S",
+        "lastName": "Land",
+        "initials": "ES",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3937-3018"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sheppard J",
+        "firstName": "James",
+        "lastName": "Sheppard",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Structural Biochemistry, North Carolina State University, Raleigh, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Doherty CJ",
+        "firstName": "Colleen J",
+        "lastName": "Doherty",
+        "initials": "CJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1126-5592"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Molecular and Structural Biochemistry, North Carolina State University, Raleigh, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Perera IY",
+        "firstName": "Imara Y",
+        "lastName": "Perera",
+        "initials": "IY",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9421-1420"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9421-1420"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1126-5592"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3937-3018"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "14",
+    "journalIssueId": 3497063,
+    "dateOfPublication": "2023 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "1308713",
+  "abstractText": "<h4>Introduction</h4>Understanding how plants adapt to the space environment is essential, as plants will be a valuable component of long duration space missions. Several spaceflight experiments have focused on transcriptional profiling as a means of understanding plant adaptation to microgravity. However, there is limited overlap between results from different experiments. Differences in experimental conditions and hardware make it difficult to find a consistent response across experiments and to distinguish the primary effects of microgravity from other spaceflight effects.<h4>Methods</h4>Plant Signaling (PS) and Plant RNA Regulation (PRR) were two separate spaceflight experiments conducted on the International Space Station utilizing the European Modular Cultivation System (EMCS). The EMCS provided a lighted environment for plant growth with centrifugal capabilities providing an onboard 1 <i>g</i> control.<h4>Results and discussion</h4>An RNA-Seq analysis of shoot samples from PS and PRR revealed a significant overlap of genes differentially expressed in microgravity between the two experiments. Relative to onboard 1 <i>g</i> controls, genes involved in transcriptional regulation, shoot development, and response to auxin and light were upregulated in microgravity in both experiments. Conversely, genes involved in defense response, abiotic stress, Ca<sup>++</sup> signaling, and cell wall modification were commonly downregulated in both datasets. The downregulation of stress responses in microgravity in these two experiments is interesting as these pathways have been previously observed as upregulated in spaceflight compared to ground controls. Similarly, we have observed many stress response genes to be upregulated in the 1 <i>g</i> onboard control compared to ground reference controls; however these genes were specifically downregulated in microgravity. In addition, we analyzed the sRNA landscape of the 1 <i>g</i> and microgravity (μ <i>g</i>) shoot samples from PRR. We identified three miRNAs (miR319c, miR398b, and miR8683) which were upregulated in microgravity, while several of their corresponding target genes were found to be downregulated in microgravity. Interestingly, the downregulated target genes are enriched in those encoding chloroplast-localized enzymes and proteins. These results uncover microgravity unique transcriptional changes and highlight the validity and importance of an onboard 1 <i>g</i> control.",
+  "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, United States.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Plants",
+      "Arabidopsis",
+      "Transcriptional Profiling",
+      "Microgravity (Μg)",
+      "Adaptation To Spaceflight"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2023.1308713"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10800490"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10800490?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "go",
+      "uniprot"
+    ]
+  },
+  "dateOfCreation": "2024-01-23",
+  "firstIndexDate": "2024-01-24",
+  "fullTextReceivedDate": "2024-01-24",
+  "dateOfRevision": "2024-01-24",
+  "electronicPublicationDate": "2024-01-08",
+  "firstPublicationDate": "2024-01-08"
+}

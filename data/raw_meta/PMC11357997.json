@@ -1,0 +1,1310 @@
+{
+  "id": "38862026",
+  "source": "MED",
+  "pmid": "38862026",
+  "pmcid": "PMC11357997",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11357997"
+    ]
+  },
+  "doi": "10.1038/s41586-024-07648-x",
+  "title": "Molecular and physiological changes in the SpaceX Inspiration4 civilian crew.",
+  "authorString": "Jones CW, Overbey EG, Lacombe J, Ecker AJ, Meydan C, Ryon K, Tierney B, Damle N, MacKay M, Afshin EE, Foox J, Park J, Nelson TM, Suhail Mohamad M, Byhaqui SGA, Aslam B, Tali UA, Nisa L, Menon PV, Patel CO, Khan SA, Ebert DJ, Everson A, Schubert MC, Ali NN, Sarma MS, Kim J, Houerbi N, Grigorev K, Garcia Medina JS, Summers AJ, Gu J, Altin JA, Fattahi A, Hirzallah MI, Wu JH, Stahn AC, Beheshti A, Klotz R, Ortiz V, Yu M, Patras L, Matei I, Lyden D, Melnick A, Banerjee N, Mullane S, Kleinman AS, Loesche M, Menon AS, Donoviel DB, Urquieta E, Mateus J, Sargsyan AE, Shelhamer M, Zenhausern F, Bershad EM, Basner M, Mason CE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Jones CW",
+        "firstName": "Christopher W",
+        "lastName": "Jones",
+        "initials": "CW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8173-721X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department of Psychiatry, University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Overbey EG",
+        "firstName": "Eliah G",
+        "lastName": "Overbey",
+        "initials": "EG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2866-8294"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Center for STEM, University of Austin, Austin, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lacombe J",
+        "firstName": "Jerome",
+        "lastName": "Lacombe",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, University of Arizona, Phoenix, AZ, USA."
+            },
+            {
+              "affiliation": "Department of Basic Medical Sciences, College of Medicine Phoenix, University of Arizona, Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ecker AJ",
+        "firstName": "Adrian J",
+        "lastName": "Ecker",
+        "initials": "AJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department of Psychiatry, University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meydan C",
+        "firstName": "Cem",
+        "lastName": "Meydan",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0663-6216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ryon K",
+        "firstName": "Krista",
+        "lastName": "Ryon",
+        "initials": "K",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tierney B",
+        "firstName": "Braden",
+        "lastName": "Tierney",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7533-8802"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Damle N",
+        "firstName": "Namita",
+        "lastName": "Damle",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay M",
+        "firstName": "Matthew",
+        "lastName": "MacKay",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Afshin EE",
+        "firstName": "Evan E",
+        "lastName": "Afshin",
+        "initials": "EE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Foox J",
+        "firstName": "Jonathan",
+        "lastName": "Foox",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Park J",
+        "firstName": "Jiwoon",
+        "lastName": "Park",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0045-1429"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelson TM",
+        "firstName": "Theodore M",
+        "lastName": "Nelson",
+        "initials": "TM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8600-0444"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Microbiology & Immunology, Vagelos College of Physicians & Surgeons, Columbia University Irving Medical Center, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Suhail Mohamad M",
+        "firstName": "Mir",
+        "lastName": "Suhail Mohamad",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Byhaqui SGA",
+        "firstName": "Syed Gufran Ahmad",
+        "lastName": "Byhaqui",
+        "initials": "SGA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Aslam B",
+        "firstName": "Burhan",
+        "lastName": "Aslam",
+        "initials": "B",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tali UA",
+        "firstName": "Ummer Akbar",
+        "lastName": "Tali",
+        "initials": "UA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nisa L",
+        "firstName": "Liaqun",
+        "lastName": "Nisa",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Menon PV",
+        "firstName": "Priya V",
+        "lastName": "Menon",
+        "initials": "PV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Patel CO",
+        "firstName": "Chintan O",
+        "lastName": "Patel",
+        "initials": "CO",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Khan SA",
+        "firstName": "Sharib A",
+        "lastName": "Khan",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "TrialX Inc., New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ebert DJ",
+        "firstName": "Doug J",
+        "lastName": "Ebert",
+        "initials": "DJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Science & Space, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Everson A",
+        "firstName": "Aaron",
+        "lastName": "Everson",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Science & Space, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schubert MC",
+        "firstName": "Michael C",
+        "lastName": "Schubert",
+        "initials": "MC",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ali NN",
+        "firstName": "Nabila N",
+        "lastName": "Ali",
+        "initials": "NN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sarma MS",
+        "firstName": "Mallika S",
+        "lastName": "Sarma",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6693-9382"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kim J",
+        "firstName": "JangKeun",
+        "lastName": "Kim",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8733-9925"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Houerbi N",
+        "firstName": "Nadia",
+        "lastName": "Houerbi",
+        "initials": "N",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grigorev K",
+        "firstName": "Kirill",
+        "lastName": "Grigorev",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3628-0123"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Garcia Medina JS",
+        "firstName": "J Sebastian",
+        "lastName": "Garcia Medina",
+        "initials": "JS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Summers AJ",
+        "firstName": "Alexander J",
+        "lastName": "Summers",
+        "initials": "AJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7372-0610"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, University of Arizona, Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gu J",
+        "firstName": "Jian",
+        "lastName": "Gu",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, University of Arizona, Phoenix, AZ, USA."
+            },
+            {
+              "affiliation": "Department of Basic Medical Sciences, College of Medicine Phoenix, University of Arizona, Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Altin JA",
+        "firstName": "John A",
+        "lastName": "Altin",
+        "initials": "JA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Translational Genomics Research Institute (TGen), Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fattahi A",
+        "firstName": "Ali",
+        "lastName": "Fattahi",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8226-5835"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, University of Arizona, Phoenix, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hirzallah MI",
+        "firstName": "Mohammad I",
+        "lastName": "Hirzallah",
+        "initials": "MI",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0542-8025"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Neurology and Neurosurgery, Baylor College of Medicine, Houston, TX, USA."
+            },
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wu JH",
+        "firstName": "Jimmy H",
+        "lastName": "Wu",
+        "initials": "JH",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA."
+            },
+            {
+              "affiliation": "The Translational Research Institute for Space Health (TRISH), Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stahn AC",
+        "firstName": "Alexander C",
+        "lastName": "Stahn",
+        "initials": "AC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4030-4944"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department of Psychiatry, University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Klotz R",
+        "firstName": "Remi",
+        "lastName": "Klotz",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ortiz V",
+        "firstName": "Veronica",
+        "lastName": "Ortiz",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yu M",
+        "firstName": "Min",
+        "lastName": "Yu",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Stem Cell Biology and Regenerative Medicine, Keck School of Medicine, University of Southern California, Los Angeles, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Patras L",
+        "firstName": "Laura",
+        "lastName": "Patras",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Department of Molecular Biology and Biotechnology, Center of Systems Biology, Biodiversity and Bioresources, Faculty of Biology and Geology, Babes-Bolyai University, Cluj-Napoca, Romania."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Matei I",
+        "firstName": "Irina",
+        "lastName": "Matei",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5712-8430"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lyden D",
+        "firstName": "David",
+        "lastName": "Lyden",
+        "initials": "D",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0193-4131"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Children's Cancer and Blood Foundation Laboratories, Departments of Pediatrics and Cell and Developmental Biology, Drukier Institute for Children's Health, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "Meyer Cancer Center, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Melnick A",
+        "firstName": "Ari",
+        "lastName": "Melnick",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8074-2287"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Banerjee N",
+        "firstName": "Neil",
+        "lastName": "Banerjee",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6825-917X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SpaceX, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mullane S",
+        "firstName": "Sean",
+        "lastName": "Mullane",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SpaceX, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kleinman AS",
+        "firstName": "Ashley S",
+        "lastName": "Kleinman",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Loesche M",
+        "firstName": "Michael",
+        "lastName": "Loesche",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SpaceX, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Menon AS",
+        "firstName": "Anil S",
+        "lastName": "Menon",
+        "initials": "AS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6886-3553"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "University of Texas, Department of Emergency Medicine, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Donoviel DB",
+        "firstName": "Dorit B",
+        "lastName": "Donoviel",
+        "initials": "DB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA."
+            },
+            {
+              "affiliation": "The Translational Research Institute for Space Health (TRISH), Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Urquieta E",
+        "firstName": "Emmanuel",
+        "lastName": "Urquieta",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA."
+            },
+            {
+              "affiliation": "The Translational Research Institute for Space Health (TRISH), Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mateus J",
+        "firstName": "Jaime",
+        "lastName": "Mateus",
+        "initials": "J",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "SpaceX, Hawthorne, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sargsyan AE",
+        "firstName": "Ashot E",
+        "lastName": "Sargsyan",
+        "initials": "AE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Science & Space, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shelhamer M",
+        "firstName": "Mark",
+        "lastName": "Shelhamer",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Otolaryngology - Head & Neck Surgery, The Johns Hopkins University School of Medicine, Baltimore, MD, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zenhausern F",
+        "firstName": "Frederic",
+        "lastName": "Zenhausern",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Applied Nanobioscience and Medicine, College of Medicine-Phoenix, University of Arizona, Phoenix, AZ, USA."
+            },
+            {
+              "affiliation": "Department of Basic Medical Sciences, College of Medicine Phoenix, University of Arizona, Phoenix, AZ, USA."
+            },
+            {
+              "affiliation": "The Translational Genomics Research Institute (TGen), Phoenix, AZ, USA."
+            },
+            {
+              "affiliation": "Department of Biomedical Engineering, University of Arizona, Tucson, AZ, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bershad EM",
+        "firstName": "Eric M",
+        "lastName": "Bershad",
+        "initials": "EM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Departments of Neurology and Neurosurgery, Baylor College of Medicine, Houston, TX, USA."
+            },
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Basner M",
+        "firstName": "Mathias",
+        "lastName": "Basner",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8453-0812"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department of Psychiatry, University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA. basner@pennmedicine.upenn.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1850-1642"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology, Biophysics and Medicine, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            },
+            {
+              "affiliation": "The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA. chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8226-5835"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0663-6216"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1850-1642"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2866-8294"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4030-4944"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5712-8430"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6693-9382"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6825-917X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6886-3553"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7372-0610"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7533-8802"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8074-2287"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8173-721X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8453-0812"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8600-0444"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8733-9925"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0045-1429"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0193-4131"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0542-8025"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3628-0123"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8027",
+    "volume": "632",
+    "journalIssueId": 3817110,
+    "dateOfPublication": "2024 Aug",
+    "monthOfPublication": 8,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-08-01",
+    "journal": {
+      "title": "Nature",
+      "medlineAbbreviation": "Nature",
+      "isoabbreviation": "Nature",
+      "nlmid": "0410462",
+      "essn": "1476-4687",
+      "issn": "0028-0836"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "1155-1164",
+  "abstractText": "Human spaceflight has historically been managed by government agencies, such as in the NASA Twins Study<sup>1</sup>, but new commercial spaceflight opportunities have opened spaceflight to a broader population. In 2021, the SpaceX Inspiration4 mission launched the first all-civilian crew to low Earth orbit, which included the youngest American astronaut (aged 29), new in-flight experimental technologies (handheld ultrasound imaging, smartwatch wearables and immune profiling), ocular alignment measurements and new protocols for in-depth, multi-omic molecular and cellular profiling. Here we report the primary findings from the 3-day spaceflight mission, which induced a broad range of physiological and stress responses, neurovestibular changes indexed by ocular misalignment, and altered neurocognitive functioning, some of which match those of long-term spaceflight<sup>2</sup>, but almost all of which did not differ from baseline (pre-flight) after return to Earth. Overall, these preliminary civilian spaceflight data suggest that short-duration missions do not pose a significant health risk, and moreover present a rich opportunity to measure the earliest phases of adaptation to spaceflight in the human body at anatomical, cellular, physiological and cognitive levels. Finally, these methods and results lay the foundation for an open, rapidly expanding biomedical database for astronauts<sup>3</sup>, which can inform countermeasure development for both private and government-sponsored space missions.",
+  "affiliation": "Unit for Experimental Psychiatry, Division of Sleep and Chronobiology, Department of Psychiatry, University of Pennsylvania Perelman School of Medicine, Philadelphia, PA, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "Z01 AT000001",
+        "agency": "Intramural NIH HHS",
+        "acronym": "ImNIH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U24 AI152172",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U54 AG089334",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 CA249054",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AI151059",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "U01 AI148307",
+        "agency": "NIAID NIH HHS",
+        "acronym": "AI",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Monitoring, Physiologic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cognition",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Adaptation, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Time Factors"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adult"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Astronauts"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Databases as Topic"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Stress, Physiological",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Multiomics"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41586-024-07648-x"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11357997"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11357997?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 24,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-08-29",
+  "dateOfCreation": "2024-06-11",
+  "firstIndexDate": "2024-06-13",
+  "fullTextReceivedDate": "2024-09-02",
+  "dateOfRevision": "2025-08-11",
+  "electronicPublicationDate": "2024-06-11",
+  "firstPublicationDate": "2024-06-11"
+}

@@ -1,0 +1,371 @@
+{
+  "id": "39408667",
+  "source": "MED",
+  "pmid": "39408667",
+  "pmcid": "PMC11477029",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11477029"
+    ]
+  },
+  "doi": "10.3390/ijms251910337",
+  "title": "Effect of Simulated Cosmic Radiation on Cytomegalovirus Reactivation and Lytic Replication.",
+  "authorString": "Mehta SK, Diak DM, Bustos-Lopez S, Nelman-Gonzalez M, Chen X, Plante I, Stray SJ, Tandon R, Crucian BE.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Mehta SK",
+        "firstName": "Satish K",
+        "lastName": "Mehta",
+        "initials": "SK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4198-3261"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "JES Tech, NASA, Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Diak DM",
+        "firstName": "Douglass M",
+        "lastName": "Diak",
+        "initials": "DM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Aegis Aerospace, Inc., Houston, TX 77598, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bustos-Lopez S",
+        "firstName": "Sara",
+        "lastName": "Bustos-Lopez",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Health and Human Performance, University of Houston, Houston, TX 77004, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nelman-Gonzalez M",
+        "firstName": "Mayra",
+        "lastName": "Nelman-Gonzalez",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX 77002, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chen X",
+        "firstName": "Xi",
+        "lastName": "Chen",
+        "initials": "X",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX 77002, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Plante I",
+        "firstName": "Ianik",
+        "lastName": "Plante",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0001-9189-3654"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Houston, TX 77002, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stray SJ",
+        "firstName": "Stephen J",
+        "lastName": "Stray",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell and Molecular Biology, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tandon R",
+        "firstName": "Ritesh",
+        "lastName": "Tandon",
+        "initials": "R",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Cell and Molecular Biology, University of Mississippi Medical Center, Jackson, MS 39216, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Crucian BE",
+        "firstName": "Brian E",
+        "lastName": "Crucian",
+        "initials": "BE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA, Johnson Space Center, Houston, TX 77058, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4198-3261"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0001-9189-3654"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "19",
+    "volume": "25",
+    "journalIssueId": 3840339,
+    "dateOfPublication": "2024 Sep",
+    "monthOfPublication": 9,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-09-01",
+    "journal": {
+      "title": "International journal of molecular sciences",
+      "medlineAbbreviation": "Int J Mol Sci",
+      "issn": "1422-0067",
+      "essn": "1422-0067",
+      "isoabbreviation": "Int J Mol Sci",
+      "nlmid": "101092791"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "10337",
+  "abstractText": "Human exploration of the solar system will expose crew members to galactic cosmic radiation (GCR), with a potential for adverse health effects. GCR particles (protons and ions) move at nearly the speed of light and easily penetrate space station walls, as well as the human body. Previously, we have shown reactivation of latent herpesviruses, including herpes simplex virus, Varicella zoster virus, Epstein-Barr virus, and cytomegalovirus (CMV), during stays at the International Space Station. Given the prevalence of latent CMV and the known propensity of space radiation to cause alterations in many cellular processes, we undertook this study to understand the role of GCR in reactivating latent CMV. Latently infected Kasumi cells with CMV were irradiated with <sup>137</sup>Cs gamma rays, 150 MeV protons, 600 MeV/n carbon ions, 600 MeV/n iron ions, proton ions, and simulated GCR. The CMV copy number increased significantly in the cells exposed to radiation as compared with the non-irradiated controls. Viral genome sequencing did not reveal significant nucleotide differences among the compared groups. However, transcriptome analysis showed the upregulation of transcription of the UL49 ORF, implicating it in the switch from latent to lytic replication. These findings support our hypothesis that GCR may be a strong contributor to the reactivation of CMV infection seen in ISS crew members.",
+  "affiliation": "JES Tech, NASA, Johnson Space Center, Houston, TX 77058, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1603",
+        "agency": "NASA",
+        "acronym": "NASA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Line"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cytomegalovirus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cytomegalovirus Infections",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "VI",
+              "qualifierName": "virology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cosmic Radiation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Virus Latency",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Virus Replication",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Virus Activation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genome, Viral"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gamma Rays"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Radiation",
+      "Cytomegalovirus",
+      "Spaceflight",
+      "Galactic Cosmic Radiation",
+      "Herpes Viral Reactivation"
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3390/ijms251910337"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11477029"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11477029?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-10-16",
+  "dateOfCreation": "2024-10-16",
+  "firstIndexDate": "2024-10-16",
+  "fullTextReceivedDate": "2024-10-30",
+  "dateOfRevision": "2024-10-19",
+  "electronicPublicationDate": "2024-09-26",
+  "firstPublicationDate": "2024-09-26"
+}

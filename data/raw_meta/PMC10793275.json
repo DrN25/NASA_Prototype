@@ -1,0 +1,276 @@
+{
+  "id": "38038463",
+  "source": "MED",
+  "pmid": "38038463",
+  "pmcid": "PMC10793275",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10793275"
+    ]
+  },
+  "doi": "10.1128/mra.00345-23",
+  "title": "Draft genome sequence of <i>Sphingomonas paucimobilis</i> strain Sph5, isolated from tap water filtration membrane.",
+  "authorString": "Koroli S, Buss K, Blain JM, Nakka GS, Hong M, McLean RJ, Plugge CM, Yang J.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Koroli S",
+        "firstName": "Sara",
+        "lastName": "Koroli",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University , Tempe, Arizona, USA."
+            },
+            {
+              "affiliation": "College of Medicine, University of Arizona , Phoenix, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Buss K",
+        "firstName": "Kristina",
+        "lastName": "Buss",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0000-4665-3881"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Bioinformatics Core Facility, Biosciences, Knowledge Enterprise, Arizona State University , Tempe, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blain JM",
+        "firstName": "Joy M",
+        "lastName": "Blain",
+        "initials": "JM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Genomics Core Facility, Biosciences, Knowledge Enterprise, Arizona State University , Tempe, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Nakka GS",
+        "firstName": "Gautam Sai",
+        "lastName": "Nakka",
+        "initials": "GS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University , Tempe, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hong M",
+        "firstName": "Mina",
+        "lastName": "Hong",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University , Tempe, Arizona, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McLean RJ",
+        "firstName": "Robert Jc",
+        "lastName": "McLean",
+        "initials": "RJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0610-6143"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, Texas State University , San Marcos, Texas, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Plugge CM",
+        "firstName": "Caroline M",
+        "lastName": "Plugge",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Wetsus, European Centre of Excellence for Sustainable Water Technology , Leeuwarden, the Netherlands."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yang J",
+        "firstName": "Jiseon",
+        "lastName": "Yang",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5393-7062"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University , Tempe, Arizona, USA."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0610-6143"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5393-7062"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0000-4665-3881"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "13",
+    "journalIssueId": 3698597,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "Microbiology resource announcements",
+      "medlineAbbreviation": "Microbiol Resour Announc",
+      "issn": "2576-098X",
+      "essn": "2576-098X",
+      "isoabbreviation": "Microbiol Resour Announc",
+      "nlmid": "101728794"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "e0034523",
+  "abstractText": "Sphingomonadaceae are common membrane colonizers and biofilm formers. As part of our studies on long-term genetic changes in drinking water biofilm species, we report the draft genome sequence of <i>Sphingomonas</i> strain Sph5, isolated from a tap water filtration membrane. The isolate was determined as <i>Sphingomonas paucimobilis</i> through whole genome sequencing and <i>de novo</i> assembly.",
+  "affiliation": "Biodesign Center for Fundamental and Applied Microbiomics, Biodesign Institute, Arizona State University , Tempe, Arizona, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "brief-report",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "80NSSC19K1597, HS5HWWK1AAU5",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1597",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1597, HS5HWWK1AAU5",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1597",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Water",
+      "Sphingomonas",
+      "Wgs",
+      "Draft Genome"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1128/mra.00345-23"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1128/MRA.00345-23"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10793275"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10793275?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 0,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-12-01",
+  "firstIndexDate": "2023-12-01",
+  "fullTextReceivedDate": "2024-01-19",
+  "dateOfRevision": "2024-01-19",
+  "electronicPublicationDate": "2023-12-01",
+  "firstPublicationDate": "2023-12-01"
+}

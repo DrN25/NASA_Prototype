@@ -1,0 +1,427 @@
+{
+  "id": "26862170",
+  "source": "MED",
+  "pmid": "26862170",
+  "pmcid": "PMC4776492",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4776492"
+    ]
+  },
+  "doi": "10.1073/pnas.1515741113",
+  "title": "REDUCED CHLOROPLAST COVERAGE genes from Arabidopsis thaliana help to establish the size of the chloroplast compartment.",
+  "authorString": "Larkin RM, Stefano G, Ruckle ME, Stavoe AK, Sinkler CA, Brandizzi F, Malmstrom CM, Osteryoung KW.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Larkin RM",
+        "firstName": "Robert M",
+        "lastName": "Larkin",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI 48824; Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824; Department of Biochemistry and Molecular Biology, Michigan State University, East Lansing, MI 48824 robertmorganlarkin@gmail.com."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stefano G",
+        "firstName": "Giovanni",
+        "lastName": "Stefano",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2744-0052"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ruckle ME",
+        "firstName": "Michael E",
+        "lastName": "Ruckle",
+        "initials": "ME",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824; Department of Biochemistry and Molecular Biology, Michigan State University, East Lansing, MI 48824."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stavoe AK",
+        "firstName": "Andrea K",
+        "lastName": "Stavoe",
+        "initials": "AK",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4073-4565"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sinkler CA",
+        "firstName": "Christopher A",
+        "lastName": "Sinkler",
+        "initials": "CA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Brandizzi F",
+        "firstName": "Federica",
+        "lastName": "Brandizzi",
+        "initials": "F",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0580-8888"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI 48824; Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Malmstrom CM",
+        "firstName": "Carolyn M",
+        "lastName": "Malmstrom",
+        "initials": "CM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Osteryoung KW",
+        "firstName": "Katherine W",
+        "lastName": "Osteryoung",
+        "initials": "KW",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI 48824;"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2744-0052"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4073-4565"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4665-3731"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0580-8888"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data",
+      "related_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "8",
+    "volume": "113",
+    "journalIssueId": 2377995,
+    "dateOfPublication": "2016 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2016,
+    "printPublicationDate": "2016-02-01",
+    "journal": {
+      "title": "Proceedings of the National Academy of Sciences of the United States of America",
+      "medlineAbbreviation": "Proc Natl Acad Sci U S A",
+      "issn": "0027-8424",
+      "essn": "1091-6490",
+      "isoabbreviation": "Proc Natl Acad Sci U S A",
+      "nlmid": "7505876"
+    }
+  },
+  "pubYear": "2016",
+  "pageInfo": "E1116-25",
+  "abstractText": "Eukaryotic cells require mechanisms to establish the proportion of cellular volume devoted to particular organelles. These mechanisms are poorly understood. From a screen for plastid-to-nucleus signaling mutants in Arabidopsis thaliana, we cloned a mutant allele of a gene that encodes a protein of unknown function that is homologous to two other Arabidopsis genes of unknown function and to FRIENDLY, which was previously shown to promote the normal distribution of mitochondria in Arabidopsis. In contrast to FRIENDLY, these three homologs of FRIENDLY are found only in photosynthetic organisms. Based on these data, we proposed that FRIENDLY expanded into a small gene family to help regulate the energy metabolism of cells that contain both mitochondria and chloroplasts. Indeed, we found that knocking out these genes caused a number of chloroplast phenotypes, including a reduction in the proportion of cellular volume devoted to chloroplasts to 50% of wild type. Thus, we refer to these genes as REDUCED CHLOROPLAST COVERAGE (REC). The size of the chloroplast compartment was reduced most in rec1 mutants. The REC1 protein accumulated in the cytosol and the nucleus. REC1 was excluded from the nucleus when plants were treated with amitrole, which inhibits cell expansion and chloroplast function. We conclude that REC1 is an extraplastidic protein that helps to establish the size of the chloroplast compartment, and that signals derived from cell expansion or chloroplasts may regulate REC1.",
+  "affiliation": "Department of Plant Biology, Michigan State University, East Lansing, MI 48824; Michigan State University-Department of Energy Plant Research Laboratory, Michigan State University, East Lansing, MI 48824; Department of Biochemistry and Molecular Biology, Michigan State University, East Lansing, MI 48824 robertmorganlarkin@gmail.com.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "DE-FG02-06ER15808",
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX12AN71G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB-1121943",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "MCB1243792",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "DE-FG02-91ER20021",
+        "agency": "U.S. Department of Energy",
+        "orderIn": 0
+      },
+      {
+        "grantId": "T32 GM007223",
+        "agency": "NIGMS NIH HHS",
+        "acronym": "GM",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOS 1021755",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      },
+      {
+        "grantId": "IOB 0517841",
+        "agency": "National Science Foundation",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Cell Nucleus",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Chloroplasts",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Arabidopsis Proteins",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Signal Transduction",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Genes, Chloroplast",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Chlorophyll",
+      "Chloroplast",
+      "Plastid Signaling",
+      "Chloroplast Coverage"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Arabidopsis Proteins",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1515741113"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4776492"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4776492?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1073/pnas.1515741113"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 38,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "Y",
+  "dbCrossReferenceList": {
+    "dbName": [
+      "INTERPRO",
+      "UNIPROT"
+    ]
+  },
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2016-07-08",
+  "dateOfCreation": "2016-02-11",
+  "firstIndexDate": "2016-02-11",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2025-01-05",
+  "electronicPublicationDate": "2016-02-09",
+  "firstPublicationDate": "2016-02-09"
+}

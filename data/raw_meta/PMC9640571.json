@@ -1,0 +1,284 @@
+{
+  "id": "36344513",
+  "source": "MED",
+  "pmid": "36344513",
+  "pmcid": "PMC9640571",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9640571"
+    ]
+  },
+  "doi": "10.1038/s41526-022-00241-4",
+  "title": "Microfluidics-integrated spaceflight hardware for measuring muscle strength of Caenorhabditis elegans on the International Space Station.",
+  "authorString": "Soni P, Anupom T, Lesanpezeshki L, Rahman M, Hewitt JE, Vellone M, Stodieck L, Blawzdziewicz J, Szewczyk NJ, Vanapalli SA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Soni P",
+        "firstName": "Purushottam",
+        "lastName": "Soni",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Anupom T",
+        "firstName": "Taslim",
+        "lastName": "Anupom",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Electrical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lesanpezeshki L",
+        "firstName": "Leila",
+        "lastName": "Lesanpezeshki",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rahman M",
+        "firstName": "Mizanur",
+        "lastName": "Rahman",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hewitt JE",
+        "firstName": "Jennifer E",
+        "lastName": "Hewitt",
+        "initials": "JE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vellone M",
+        "firstName": "Matthew",
+        "lastName": "Vellone",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Boulder, CO, 80303, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Stodieck L",
+        "firstName": "Louis",
+        "lastName": "Stodieck",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "BioServe Space Technologies, Boulder, CO, 80303, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blawzdziewicz J",
+        "firstName": "Jerzy",
+        "lastName": "Blawzdziewicz",
+        "initials": "J",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2446-3654"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Mechanical Engineering, Texas Tech University, Lubbock, TX, 79409, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Szewczyk NJ",
+        "firstName": "Nathaniel J",
+        "lastName": "Szewczyk",
+        "initials": "NJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4425-9746"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Ohio Musculoskeletal and Neurological Institute and Department of Biomedical Sciences, Ohio University, Athens, OH, 43147, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanapalli SA",
+        "firstName": "Siva A",
+        "lastName": "Vanapalli",
+        "initials": "SA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA. siva.vanapalli@ttu.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2446-3654"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4425-9746"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "8",
+    "journalIssueId": 3449572,
+    "dateOfPublication": "2022 Nov",
+    "monthOfPublication": 11,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-11-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "50",
+  "abstractText": "Caenorhabditis elegans is a low-cost genetic model that has been flown to the International Space Station to investigate the influence of microgravity on changes in the expression of genes involved in muscle maintenance. These studies showed that genes that encode muscle attachment complexes have decreased expression under microgravity. However, it remains to be answered whether the decreased expression leads to concomitant changes in animal muscle strength, specifically across multiple generations. We recently reported the NemaFlex microfluidic device for the measurement of muscle strength of C. elegans (Rahman et al., Lab Chip, 2018). In this study, we redesign our original NemaFlex device and integrate it with flow control hardware for spaceflight investigations considering mixed animal culture, constraints on astronaut time, crew safety, and on-orbit operations. The technical advances we have made include (i) a microfluidic device design that allows animals of a given size to be sorted from unsynchronized cultures and housed in individual chambers, (ii) a fluid handling protocol for injecting the suspension of animals into the microfluidic device that prevents channel clogging, introduction of bubbles, and crowding of animals in the chambers, and (iii) a custom-built worm-loading apparatus interfaced with the microfluidic device that allows easy manipulation of the worm suspension and prevents fluid leakage into the surrounding environment. Collectively, these technical advances enabled the development of new microfluidics-integrated hardware for spaceflight studies in C. elegans. Finally, we report Earth-based validation studies to test this new hardware, which has led to it being flown to the International Space Station.",
+  "affiliation": "Department of Chemical Engineering, Texas Tech University, Lubbock, TX, 79409, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "RCUK | Biotechnology and Biological Sciences Research Council",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNJ15GK01C",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AL16G",
+        "agency": "NASA | Ames Research Center",
+        "orderIn": 0
+      },
+      {
+        "grantId": "BB/N015894/1",
+        "agency": "Biotechnology and Biological Sciences Research Council",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-022-00241-4.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-022-00241-4"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9640571"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9640571?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 6,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-11-07",
+  "firstIndexDate": "2022-11-09",
+  "fullTextReceivedDate": "2022-11-18",
+  "dateOfRevision": "2022-11-16",
+  "electronicPublicationDate": "2022-11-07",
+  "firstPublicationDate": "2022-11-07"
+}

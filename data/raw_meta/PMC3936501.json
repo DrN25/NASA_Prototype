@@ -1,0 +1,380 @@
+{
+  "id": "23802883",
+  "source": "MED",
+  "pmid": "23802883",
+  "pmcid": "PMC3936501",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3936501"
+    ]
+  },
+  "doi": "10.1089/ars.2012.5134",
+  "title": "Functional consequences of radiation-induced oxidative stress in cultured neural stem cells and the brain exposed to charged particle irradiation.",
+  "authorString": "Tseng BP, Giedzinski E, Izadi A, Suarez T, Lan ML, Tran KK, Acharya MM, Nelson GA, Raber J, Parihar VK, Limoli CL.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Tseng BP",
+        "firstName": "Bertrand P",
+        "lastName": "Tseng",
+        "initials": "BP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "1 Department of Internal Medicine, Duke University Medical Center , Durham, North Carolina."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Giedzinski E",
+        "firstName": "Erich",
+        "lastName": "Giedzinski",
+        "initials": "E"
+      },
+      {
+        "fullName": "Izadi A",
+        "firstName": "Atefeh",
+        "lastName": "Izadi",
+        "initials": "A"
+      },
+      {
+        "fullName": "Suarez T",
+        "firstName": "Tatiana",
+        "lastName": "Suarez",
+        "initials": "T"
+      },
+      {
+        "fullName": "Lan ML",
+        "firstName": "Mary L",
+        "lastName": "Lan",
+        "initials": "ML"
+      },
+      {
+        "fullName": "Tran KK",
+        "firstName": "Katherine K",
+        "lastName": "Tran",
+        "initials": "KK"
+      },
+      {
+        "fullName": "Acharya MM",
+        "firstName": "Munjal M",
+        "lastName": "Acharya",
+        "initials": "MM"
+      },
+      {
+        "fullName": "Nelson GA",
+        "firstName": "Gregory A",
+        "lastName": "Nelson",
+        "initials": "GA"
+      },
+      {
+        "fullName": "Raber J",
+        "firstName": "Jacob",
+        "lastName": "Raber",
+        "initials": "J"
+      },
+      {
+        "fullName": "Parihar VK",
+        "firstName": "Vipan K",
+        "lastName": "Parihar",
+        "initials": "VK"
+      },
+      {
+        "fullName": "Limoli CL",
+        "firstName": "Charles L",
+        "lastName": "Limoli",
+        "initials": "CL"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "9",
+    "volume": "20",
+    "journalIssueId": 2133187,
+    "dateOfPublication": "2014 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-03-01",
+    "journal": {
+      "title": "Antioxidants & redox signaling",
+      "medlineAbbreviation": "Antioxid Redox Signal",
+      "isoabbreviation": "Antioxid Redox Signal",
+      "nlmid": "100888899",
+      "essn": "1557-7716",
+      "issn": "1523-0864"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "1410-1422",
+  "abstractText": "<h4>Aims</h4>Redox homeostasis is critical in regulating the fate and function of multipotent cells in the central nervous system (CNS). Here, we investigated whether low dose charged particle irradiation could elicit oxidative stress in neural stem and precursor cells and whether radiation-induced changes in redox metabolism would coincide with cognitive impairment.<h4>Results</h4>Low doses (<1 Gy) of charged particles caused an acute and persistent oxidative stress. Early after (<1 week) irradiation, increased levels of reactive oxygen and nitrogen species were generally dose responsive, but were less dependent on dose weeks to months thereafter. Exposure to ion fluences resulting in less than one ion traversal per cell was sufficient to elicit radiation-induced oxidative stress. Whole body irradiation triggered a compensatory response in the rodent brain that led to a significant increase in antioxidant capacity 2 weeks following exposure, before returning to background levels at week 4. Low dose irradiation was also found to significantly impair novel object recognition in mice 2 and 12 weeks following irradiation.<h4>Innovation</h4>Data provide evidence that acute exposure of neural stem cells and the CNS to very low doses and fluences of charged particles can elicit a persisting oxidative stress lasting weeks to months that is associated with impaired cognition.<h4>Conclusions</h4>Exposure to low doses of charged particles causes a persistent oxidative stress and cognitive impairment over protracted times. Data suggest that astronauts subjected to space radiation may develop a heightened risk for mission critical performance decrements in space, along with a risk of developing long-term neurocognitive sequelae.",
+  "affiliation": "1 Department of Internal Medicine, Duke University Medical Center , Durham, North Carolina.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "P30 CA062203",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Brain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cells, Cultured"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reactive Nitrogen Species",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Reactive Oxygen Species",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Antioxidants",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PD",
+              "qualifierName": "pharmacology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Maze Learning",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Dose-Response Relationship, Radiation"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Cell Survival",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Oxidative Stress",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Radiation, Ionizing"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Neural Stem Cells",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DE",
+              "qualifierName": "drug effects",
+              "majorTopic_YN": "N"
+            },
+            {
+              "abbreviation": "ME",
+              "qualifierName": "metabolism",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "RE",
+              "qualifierName": "radiation effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Antioxidants",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Reactive Oxygen Species",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Reactive Nitrogen Species",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ars.2012.5134"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3936501"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3936501?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1089/ars.2012.5134"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 92,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-10-28",
+  "dateOfCreation": "2013-06-28",
+  "firstIndexDate": "2013-06-29",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2022-03-11",
+  "electronicPublicationDate": "2013-08-12",
+  "firstPublicationDate": "2013-08-12"
+}

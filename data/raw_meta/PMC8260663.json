@@ -1,0 +1,329 @@
+{
+  "id": "34230490",
+  "source": "MED",
+  "pmid": "34230490",
+  "pmcid": "PMC8260663",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8260663"
+    ]
+  },
+  "doi": "10.1038/s41526-021-00152-w",
+  "title": "Overexpression of catalase in mitochondria mitigates changes in hippocampal cytokine expression following simulated microgravity and isolation.",
+  "authorString": "Rubinstein L, Schreurs AS, Torres SM, Steczina S, Lowe MG, Kiffer F, Allen AR, Ronca AE, Sowa MB, Globus RK, Tahimic CGT.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Rubinstein L",
+        "firstName": "Linda",
+        "lastName": "Rubinstein",
+        "initials": "L",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Universities Space Research Association, Columbia, MD, USA."
+            },
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "KBR, Houston, TX, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Torres SM",
+        "firstName": "Samantha M",
+        "lastName": "Torres",
+        "initials": "SM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Steczina S",
+        "firstName": "Sonette",
+        "lastName": "Steczina",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5415-828X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lowe MG",
+        "firstName": "Moniece G",
+        "lastName": "Lowe",
+        "initials": "MG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0230-8928"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Seattle, WA, 98154, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiffer F",
+        "firstName": "Frederico",
+        "lastName": "Kiffer",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, University of Arkansas for Medical Sciences, Little Rock, AR, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allen AR",
+        "firstName": "Antiño R",
+        "lastName": "Allen",
+        "initials": "AR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Division of Radiation Health, University of Arkansas for Medical Sciences, Little Rock, AR, USA."
+            },
+            {
+              "affiliation": "Department of Pharmaceutical Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, USA."
+            },
+            {
+              "affiliation": "Neurobiology and Developmental Sciences, University of Arkansas for Medical Sciences, Little Rock, AR, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Ronca AE",
+        "firstName": "April E",
+        "lastName": "Ronca",
+        "initials": "AE",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8821-1299"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            },
+            {
+              "affiliation": "Wake Forest Medical School, Winston-Salem, NC, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sowa MB",
+        "firstName": "Marianne B",
+        "lastName": "Sowa",
+        "initials": "MB",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Globus RK",
+        "firstName": "Ruth K",
+        "lastName": "Globus",
+        "initials": "RK",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, USA. c.tahimic@unf.edu."
+            },
+            {
+              "affiliation": "KBR, Houston, TX, USA. c.tahimic@unf.edu."
+            },
+            {
+              "affiliation": "Department of Biology, University of North Florida, Jacksonville, FL, USA. c.tahimic@unf.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8821-1299"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0230-8928"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5415-828X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "7",
+    "journalIssueId": 3199088,
+    "dateOfPublication": "2021 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2021,
+    "printPublicationDate": "2021-07-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605",
+      "essn": "2373-8065",
+      "issn": "2373-8065"
+    }
+  },
+  "pubYear": "2021",
+  "pageInfo": "24",
+  "abstractText": "Isolation on Earth can alter physiology and signaling of organs systems, including the central nervous system. Although not in complete solitude, astronauts operate in an isolated environment during spaceflight. In this study, we determined the effects of isolation and simulated microgravity solely or combined, on the inflammatory cytokine milieu of the hippocampus. Adult female wild-type mice underwent simulated microgravity by hindlimb unloading for 30 days in single or social (paired) housing. In hippocampus, simulated microgravity and isolation each regulate a discrete repertoire of cytokines associated with inflammation. Their combined effects are not additive. A model for mitochondrial reactive oxygen species (ROS) quenching via targeted overexpression of the human catalase gene to the mitochondria (MCAT mice), are protected from isolation- and/or simulated microgravity-induced changes in cytokine expression. These findings suggest a key role for mitochondrial ROS signaling in neuroinflammatory responses to spaceflight and prolonged bedrest, isolation, and confinement on Earth.",
+  "affiliation": "Universities Space Research Association, Columbia, MD, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "NASA Space Biology Postdoctoral Program",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-021-00152-w.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-021-00152-w"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8260663"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8260663?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 4,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2021-07-07",
+  "firstIndexDate": "2021-07-08",
+  "fullTextReceivedDate": "2021-07-26",
+  "dateOfRevision": "2023-02-04",
+  "electronicPublicationDate": "2021-07-06",
+  "firstPublicationDate": "2021-07-06"
+}

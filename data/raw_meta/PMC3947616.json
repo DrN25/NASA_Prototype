@@ -1,0 +1,348 @@
+{
+  "id": "24253789",
+  "source": "MED",
+  "pmid": "24253789",
+  "pmcid": "PMC3947616",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC3947616"
+    ]
+  },
+  "doi": "10.1097/brs.0000000000000114",
+  "title": "Altered disc compression in children with idiopathic low back pain: an upright magnetic resonance imaging backpack study.",
+  "authorString": "Shymon SJ, Yaszay B, Dwek JR, Proudfoot JA, Donohue M, Hargens AR.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Shymon SJ",
+        "firstName": "Stephen J",
+        "lastName": "Shymon",
+        "initials": "SJ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "*Department of Orthopaedic Surgery, University of California, San Diego, CA †Rady Children's Hospital and Health Center, Department of Orthopaedic Surgery, San Diego, CA ‡Department of Radiology, Rady Children's Hospital and Health Center, University of California, San Diego, CA §University of California, Clinical and Translational Research Institute, Biostatistics Core, San Diego, CA ¶University of California, Division of Biostatistics and Bioinformatics, San Diego, CA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Yaszay B",
+        "firstName": "Burt",
+        "lastName": "Yaszay",
+        "initials": "B"
+      },
+      {
+        "fullName": "Dwek JR",
+        "firstName": "Jerry R",
+        "lastName": "Dwek",
+        "initials": "JR"
+      },
+      {
+        "fullName": "Proudfoot JA",
+        "firstName": "James A",
+        "lastName": "Proudfoot",
+        "initials": "JA"
+      },
+      {
+        "fullName": "Donohue M",
+        "firstName": "Michael",
+        "lastName": "Donohue",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6026-2238"
+        }
+      },
+      {
+        "fullName": "Hargens AR",
+        "firstName": "Alan R",
+        "lastName": "Hargens",
+        "initials": "AR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-4722-1375"
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6026-2238"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-4722-1375"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "3",
+    "volume": "39",
+    "journalIssueId": 2120547,
+    "dateOfPublication": "2014 Feb",
+    "monthOfPublication": 2,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-02-01",
+    "journal": {
+      "title": "Spine",
+      "medlineAbbreviation": "Spine (Phila Pa 1976)",
+      "isoabbreviation": "Spine (Phila Pa 1976)",
+      "nlmid": "7610646",
+      "essn": "1528-1159",
+      "issn": "0362-2436"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "243-248",
+  "abstractText": "<h4>Study design</h4>This study is a repeated measures design to measure the lumbar spine's response to common backpack loads in children with idiopathic low back pain (ILBP) using upright magnetic resonance imaging (MRI).<h4>Objective</h4>The purpose of this study is to analyze the lumbar spine's response to backpack loads with upright MRI in children with ILBP to compare their results with previously published normal child data under the same conditions. We hypothesize that typical backpack loads will have a different effect on the lumbar spine of normal children and children with ILBP.<h4>Summary of background data</h4>Research in normal children shows that backpack loads compress the lumbar intervertebral discs (IVDs), increase lumbar coronal deformity, and increase pain.<h4>Methods</h4>Fifteen pediatric and adolescent patients with ILBP were selected. Patients were excluded if a spinal deformity, an underlying pathology, or known injury was identified. A 0.6-T upright MRI scanner imaged the subjects while in supine and standing positions wearing 0-kg, 4-kg, and 8-kg backpacks. IVD height, lumbar lordosis, lumbar coronal deformity, and pain score were recorded after each condition and compared using analysis of variances. We compared the above-mentioned variables between ILBP and normal subjects using generalized least squares models.<h4>Results</h4>The cohort's mean age was 13 ± 3 years. The 4-kg and 8-kg backpacks only compressed the L5-S1 IVD relative to upright with no load. Subjects experienced increasing pain with increasing load. Load had no effect on lumbar lordosis or lumbar coronal deformity. Compared with normal children, children with ILBP experience significantly less disc compression at T12-L1 to L4-L5, less lumbar lordosis, and more pain with increasing load.<h4>Conclusion</h4>In children with ILBP, increasing backpack load compresses only the L5-S1 IVD. Compared with normal children, children with ILBP experience less lumbar IVD compression, less lumbar lordosis, and more pain due to increasing load suggesting altered mechanisms for load tolerance in children with ILBP.<h4>Level of evidence</h4>3.",
+  "affiliation": "*Department of Orthopaedic Surgery, University of California, San Diego, CA †Rady Children's Hospital and Health Center, Department of Orthopaedic Surgery, San Diego, CA ‡Department of Radiology, Rady Children's Hospital and Health Center, University of California, San Diego, CA §University of California, Clinical and Translational Research Institute, Biostatistics Core, San Diego, CA ¶University of California, Division of Biostatistics and Bioinformatics, San Diego, CA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "UL1 RR031980",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL RR031980",
+        "agency": "NCRR NIH HHS",
+        "acronym": "RR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1TR000100",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      },
+      {
+        "grantId": "UL1 TR000100",
+        "agency": "NCATS NIH HHS",
+        "acronym": "TR",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Lumbar Vertebrae",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Low Back Pain",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            },
+            {
+              "abbreviation": "EP",
+              "qualifierName": "epidemiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Magnetic Resonance Imaging",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Radiography"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Posture",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Compressive Strength",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weight-Bearing",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Adolescent"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Child"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Intervertebral Disc",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "DG",
+              "qualifierName": "diagnostic imaging",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Biomechanical Phenomena",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "PH",
+              "qualifierName": "physiology",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1097/BRS.0000000000000114"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3947616"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC3947616?pdf=render"
+      },
+      {
+        "availability": "Free",
+        "availabilityCode": "F",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1097/brs.0000000000000114"
+      }
+    ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 12,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS542951",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-10-23",
+  "dateOfCreation": "2013-11-21",
+  "firstIndexDate": "2013-11-23",
+  "fullTextReceivedDate": "2020-10-15",
+  "dateOfRevision": "2021-10-21",
+  "firstPublicationDate": "2014-02-01"
+}

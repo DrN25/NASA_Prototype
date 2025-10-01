@@ -1,0 +1,187 @@
+{
+  "id": "25389428",
+  "source": "MED",
+  "pmid": "25389428",
+  "pmcid": "PMC4211383",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC4211383"
+    ]
+  },
+  "doi": "10.3389/fpls.2014.00563",
+  "title": "Light and gravity signals synergize in modulating plant development.",
+  "authorString": "Vandenbrink JP, Kiss JZ, Herranz R, Medina FJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vandenbrink JP",
+        "firstName": "Joshua P",
+        "lastName": "Vandenbrink",
+        "initials": "JP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Mississippi, University MS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of Mississippi, University MS, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raul",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas (CSIC), Madrid Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Medina FJ",
+        "firstName": "F Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0866-7710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas (CSIC), Madrid Spain."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0866-7710"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "volume": "5",
+    "journalIssueId": 2120434,
+    "dateOfPublication": "2014 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2014,
+    "printPublicationDate": "2014-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200",
+      "essn": "1664-462X",
+      "issn": "1664-462X"
+    }
+  },
+  "pubYear": "2014",
+  "pageInfo": "563",
+  "abstractText": "Tropisms are growth-mediated plant movements that help plants to respond to changes in environmental stimuli. The availability of water and light, as well as the presence of a constant gravity vector, are all environmental stimuli that plants sense and respond to via directed growth movements (tropisms). The plant response to gravity (gravitropism) and the response to unidirectional light (phototropism) have long been shown to be interconnected growth phenomena. Here, we discuss the similarities in these two processes, as well as the known molecular mechanisms behind the tropistic responses. We also highlight research done in a microgravity environment in order to decouple two tropisms through experiments carried out in the absence of a significant unilateral gravity vector. In addition, alteration of gravity, especially the microgravity environment, and light irradiation produce important effects on meristematic cells, the undifferentiated, highly proliferating, totipotent cells which sustain plant development. Microgravity produces the disruption of meristematic competence, i.e., the decoupling of cell proliferation and cell growth, affecting the regulation of the cell cycle and ribosome biogenesis. Light irradiation, especially red light, mediated by phytochromes, has an activating effect on these processes. Phytohormones, particularly auxin, also are key mediators in these alterations. Upcoming experiments on the International Space Station will clarify some of the mechanisms and molecular players of the plant responses to these environmental signals involved in tropisms and the cell cycle.",
+  "affiliation": "Department of Biology, University of Mississippi, University MS, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Space biology",
+      "Cell cycle",
+      "Gravitropism",
+      "Meristematic cells",
+      "Phototropism",
+      "auxin",
+      "Ribosome Biogenesis",
+      "Phytochromes"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2014.00563"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4211383"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC4211383?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 54,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2014-11-12",
+  "dateOfCreation": "2014-11-13",
+  "firstIndexDate": "2014-11-13",
+  "fullTextReceivedDate": "2020-07-10",
+  "dateOfRevision": "2024-05-09",
+  "electronicPublicationDate": "2014-10-28",
+  "firstPublicationDate": "2014-10-28"
+}

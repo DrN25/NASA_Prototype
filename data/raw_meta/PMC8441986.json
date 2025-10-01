@@ -1,0 +1,883 @@
+{
+  "id": "33242410",
+  "source": "MED",
+  "pmid": "33242410",
+  "pmcid": "PMC8441986",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC8441986"
+    ]
+  },
+  "doi": "10.1016/j.celrep.2020.108448",
+  "title": "Circulating miRNA Spaceflight Signature Reveals Targets for Countermeasure Development.",
+  "authorString": "Malkani S, Chin CR, Cekanaviciute E, Mortreux M, Okinula H, Tarbier M, Schreurs AS, Shirazi-Fard Y, Tahimic CGT, Rodriguez DN, Sexton BS, Butler D, Verma A, Bezdan D, Durmaz C, MacKay M, Melnick A, Meydan C, Li S, Garrett-Bakelman F, Fromm B, Afshinnekoo E, Langhorst BW, Dimalanta ET, Cheng-Campbell M, Blaber E, Schisler JC, Vanderburg C, Friedländer MR, McDonald JT, Costes SV, Rutkove S, Grabham P, Mason CE, Beheshti A.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Malkani S",
+        "firstName": "Sherina",
+        "lastName": "Malkani",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9041-5848"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chin CR",
+        "firstName": "Christopher R",
+        "lastName": "Chin",
+        "initials": "CR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-2140-3197"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cekanaviciute E",
+        "firstName": "Egle",
+        "lastName": "Cekanaviciute",
+        "initials": "E",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-3306-1806"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mortreux M",
+        "firstName": "Marie",
+        "lastName": "Mortreux",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8567-8184"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Okinula H",
+        "firstName": "Hazeem",
+        "lastName": "Okinula",
+        "initials": "H",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Radiological Research, Columbia University, New York, NY 10032, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tarbier M",
+        "firstName": "Marcel",
+        "lastName": "Tarbier",
+        "initials": "M",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0556-2531"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren Institute, Stockholm University, Stockholm, Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schreurs AS",
+        "firstName": "Ann-Sofie",
+        "lastName": "Schreurs",
+        "initials": "AS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Shirazi-Fard Y",
+        "firstName": "Yasaman",
+        "lastName": "Shirazi-Fard",
+        "initials": "Y",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6520-3824"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Tahimic CGT",
+        "firstName": "Candice G T",
+        "lastName": "Tahimic",
+        "initials": "CGT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5862-2652"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rodriguez DN",
+        "firstName": "Deyra N",
+        "lastName": "Rodriguez",
+        "initials": "DN",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "New England Biolabs, Ipswich, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Sexton BS",
+        "firstName": "Brittany S",
+        "lastName": "Sexton",
+        "initials": "BS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "New England Biolabs, Ipswich, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Butler D",
+        "firstName": "Daniel",
+        "lastName": "Butler",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Verma A",
+        "firstName": "Akanksha",
+        "lastName": "Verma",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Bezdan D",
+        "firstName": "Daniela",
+        "lastName": "Bezdan",
+        "initials": "D",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA; Institute of Medical Virology and Epidemiology of Viral Diseases, University Hospital, Tubingen, Germany."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Durmaz C",
+        "firstName": "Ceyda",
+        "lastName": "Durmaz",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "MacKay M",
+        "firstName": "Matthew",
+        "lastName": "MacKay",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Melnick A",
+        "firstName": "Ari",
+        "lastName": "Melnick",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Meydan C",
+        "firstName": "Cem",
+        "lastName": "Meydan",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0663-6216"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Li S",
+        "firstName": "Sheng",
+        "lastName": "Li",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "The Jackson Laboratories, Farmington, CT, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Garrett-Bakelman F",
+        "firstName": "Francine",
+        "lastName": "Garrett-Bakelman",
+        "initials": "F",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Medicine, Weill Cornell Medicine, New York, NY, USA; Department of Medicine, University of Virginia School of Medicine, Charlottesville, VA, USA; Department of Biochemistry and Molecular Genetics, University of Virginia School of Medicine, Charlottesville, VA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fromm B",
+        "firstName": "Bastian",
+        "lastName": "Fromm",
+        "initials": "B",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-0352-3037"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren Institute, Stockholm University, Stockholm, Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Afshinnekoo E",
+        "firstName": "Ebrahim",
+        "lastName": "Afshinnekoo",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Langhorst BW",
+        "firstName": "Brad W",
+        "lastName": "Langhorst",
+        "initials": "BW",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7390-1094"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "New England Biolabs, Ipswich, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Dimalanta ET",
+        "firstName": "Eileen T",
+        "lastName": "Dimalanta",
+        "initials": "ET",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "New England Biolabs, Ipswich, MA, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Cheng-Campbell M",
+        "firstName": "Margareth",
+        "lastName": "Cheng-Campbell",
+        "initials": "M",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Biotechnology & Interdisciplinary Studies, Rensselaer Polytechnic Institute, Troy, NY 12180, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Blaber E",
+        "firstName": "Elizabeth",
+        "lastName": "Blaber",
+        "initials": "E",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Biotechnology & Interdisciplinary Studies, Rensselaer Polytechnic Institute, Troy, NY 12180, USA; Universities Space Research Association, Space Biosciences Division, NASA Ames Research Center, Mountain View, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Schisler JC",
+        "firstName": "Jonathan C",
+        "lastName": "Schisler",
+        "initials": "JC",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7382-2783"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "McAllister Heart Institute, Department of Pharmacology, and Department of Pathology and Lab Medicine, The University of North Carolina at Chapel Hill, Chapel Hill, NC 27599, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vanderburg C",
+        "firstName": "Charles",
+        "lastName": "Vanderburg",
+        "initials": "C",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Friedländer MR",
+        "firstName": "Marc R",
+        "lastName": "Friedländer",
+        "initials": "MR",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6577-4363"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Science for Life Laboratory, Department of Molecular Biosciences, the Wenner-Gren Institute, Stockholm University, Stockholm, Sweden."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "McDonald JT",
+        "firstName": "J Tyson",
+        "lastName": "McDonald",
+        "initials": "JT",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4300-6827"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Radiation Medicine, Georgetown University School of Medicine, Washington DC 20007, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Costes SV",
+        "firstName": "Sylvain V",
+        "lastName": "Costes",
+        "initials": "SV",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Rutkove S",
+        "firstName": "Seward",
+        "lastName": "Rutkove",
+        "initials": "S",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Neurology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, MA 02215, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Grabham P",
+        "firstName": "Peter",
+        "lastName": "Grabham",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Radiological Research, Columbia University, New York, NY 10032, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mason CE",
+        "firstName": "Christopher E",
+        "lastName": "Mason",
+        "initials": "CE",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Physiology and Biophysics, Weill Cornell Medicine, New York, NY, USA; The HRH Prince Alwaleed Bin Talal Bin Abdulaziz Alsaud Institute for Computational Biomedicine, Weill Cornell Medicine, New York, NY, USA; The WorldQuant Initiative for Quantitative Prediction, Weill Cornell Medicine, New York, NY, USA; The Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY, USA. Electronic address: chm2042@med.cornell.edu."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Beheshti A",
+        "firstName": "Afshin",
+        "lastName": "Beheshti",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4643-531X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA; Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA. Electronic address: afshin.beheshti@nasa.gov."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5862-2652"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6577-4363"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7382-2783"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7390-1094"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8567-8184"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9041-5848"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0663-6216"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-2140-3197"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6520-3824"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0352-3037"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-0556-2531"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-3306-1806"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4300-6827"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4643-531X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "33",
+    "journalIssueId": 3064880,
+    "dateOfPublication": "2020 Dec",
+    "monthOfPublication": 12,
+    "yearOfPublication": 2020,
+    "printPublicationDate": "2020-12-01",
+    "journal": {
+      "title": "Cell reports",
+      "medlineAbbreviation": "Cell Rep",
+      "issn": "2211-1247",
+      "essn": "2211-1247",
+      "isoabbreviation": "Cell Rep",
+      "nlmid": "101573691"
+    }
+  },
+  "pubYear": "2020",
+  "pageInfo": "108448",
+  "abstractText": "We have identified and validated a spaceflight-associated microRNA (miRNA) signature that is shared by rodents and humans in response to simulated, short-duration and long-duration spaceflight. Previous studies have identified miRNAs that regulate rodent responses to spaceflight in low-Earth orbit, and we have confirmed the expression of these proposed spaceflight-associated miRNAs in rodents reacting to simulated spaceflight conditions. Moreover, astronaut samples from the NASA Twins Study confirmed these expression signatures in miRNA sequencing, single-cell RNA sequencing (scRNA-seq), and single-cell assay for transposase accessible chromatin (scATAC-seq) data. Additionally, a subset of these miRNAs (miR-125, miR-16, and let-7a) was found to regulate vascular damage caused by simulated deep space radiation. To demonstrate the physiological relevance of key spaceflight-associated miRNAs, we utilized antagomirs to inhibit their expression and successfully rescue simulated deep-space-radiation-mediated damage in human 3D vascular constructs.",
+  "affiliation": "Blue Marble Space Institute of Science, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "Research Support, Non-U.S. Gov't",
+      "research-article",
+      "Research Support, U.S. Gov't, Non-P.H.S.",
+      "Journal Article",
+      "Research Support, N.I.H., Extramural"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "agency": "National Institutes of Health",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 AG066710",
+        "agency": "NIA NIH HHS",
+        "acronym": "AG",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 MH117406",
+        "agency": "NIMH NIH HHS",
+        "acronym": "MH",
+        "orderIn": 0
+      },
+      {
+        "grantId": "R01 CA249054",
+        "agency": "NCI NIH HHS",
+        "acronym": "CA",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Animals"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice, Inbred BALB C"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Mice"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Rats"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "MicroRNAs",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression Profiling",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Sequence Analysis, RNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness Simulation",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "MT",
+              "qualifierName": "methods",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Gene Expression"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Weightlessness",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "AE",
+              "qualifierName": "adverse effects",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Space Flight"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Middle Aged"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Female"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Male"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Transcriptome",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Circulating MicroRNA",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "Y"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Microgravity",
+      "Space radiation",
+      "MicroRNA",
+      "Spaceflight",
+      "Antagomirs",
+      "Nasa",
+      "Scrna-seq",
+      "Mirna-seq",
+      "Scatac-seq",
+      "Twins Study"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "MicroRNAs",
+        "registryNumber": "0"
+      },
+      {
+        "name": "Circulating MicroRNA",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.celrep.2020.108448"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8441986"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC8441986?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 46,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "Y",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "Y",
+  "manuscriptId": "NIHMS1653539",
+  "hasTMAccessionNumbers": "Y",
+  "tmAccessionTypeList": {
+    "accessionType": [
+      "rrid"
+    ]
+  },
+  "dateOfCompletion": "2021-11-08",
+  "dateOfCreation": "2020-11-26",
+  "firstIndexDate": "2020-11-27",
+  "fullTextReceivedDate": "2021-09-17",
+  "dateOfRevision": "2024-04-04",
+  "electronicPublicationDate": "2020-11-25",
+  "firstPublicationDate": "2020-11-25"
+}

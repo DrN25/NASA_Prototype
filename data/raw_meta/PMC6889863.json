@@ -1,0 +1,264 @@
+{
+  "id": "31850027",
+  "source": "MED",
+  "pmid": "31850027",
+  "pmcid": "PMC6889863",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC6889863"
+    ]
+  },
+  "doi": "10.3389/fpls.2019.01529",
+  "title": "RNAseq Analysis of the Response of <i>Arabidopsis thaliana</i> to Fractional Gravity Under Blue-Light Stimulation During Spaceflight.",
+  "authorString": "Herranz R, Vandenbrink JP, Villacampa A, Manzano A, Poehlman WL, Feltus FA, Kiss JZ, Medina FJ.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Vandenbrink JP",
+        "firstName": "Joshua P",
+        "lastName": "Vandenbrink",
+        "initials": "JP",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Greensboro, Greensboro, NC, United States."
+            },
+            {
+              "affiliation": "School of Biological Sciences, Louisiana Tech University, Ruston, LA, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Villacampa A",
+        "firstName": "Alicia",
+        "lastName": "Villacampa",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7398-8545"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Manzano A",
+        "firstName": "Aránzazu",
+        "lastName": "Manzano",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0150-0803"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Poehlman WL",
+        "firstName": "William L",
+        "lastName": "Poehlman",
+        "initials": "WL",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics and Biochemistry, Clemson University, Clemson, SC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Feltus FA",
+        "firstName": "Frank Alex",
+        "lastName": "Feltus",
+        "initials": "FA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Genetics and Biochemistry, Clemson University, Clemson, SC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kiss JZ",
+        "firstName": "John Z",
+        "lastName": "Kiss",
+        "initials": "JZ",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Biology, University of North Carolina at Greensboro, Greensboro, NC, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Medina FJ",
+        "firstName": "Francisco Javier",
+        "lastName": "Medina",
+        "initials": "FJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0866-7710"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC), Madrid, Spain."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0150-0803"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0866-7710"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7398-8545"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "volume": "10",
+    "journalIssueId": 2777619,
+    "dateOfPublication": "2019 ",
+    "monthOfPublication": 0,
+    "yearOfPublication": 2019,
+    "printPublicationDate": "2019-01-01",
+    "journal": {
+      "title": "Frontiers in plant science",
+      "medlineAbbreviation": "Front Plant Sci",
+      "issn": "1664-462X",
+      "essn": "1664-462X",
+      "isoabbreviation": "Front Plant Sci",
+      "nlmid": "101568200"
+    }
+  },
+  "pubYear": "2019",
+  "pageInfo": "1529",
+  "abstractText": "<b>Introduction:</b> Traveling to nearby extraterrestrial objects having a reduced gravity level (partial gravity) compared to Earth's gravity is becoming a realistic objective for space agencies. The use of plants as part of life support systems will require a better understanding of the interactions among plant growth responses including tropisms, under partial gravity conditions. <b>Materials and Methods:</b> Here, we present results from our latest space experiments on the ISS, in which seeds of <i>Arabidopsis thaliana</i> were germinated, and seedlings grew for six days under different gravity levels, namely micro-<i>g</i>, several intermediate partial-<i>g</i> levels, and 1<i>g</i>, and were subjected to irradiation with blue light for the last 48 h. RNA was extracted from 20 samples for subsequent RNAseq analysis. Transcriptomic analysis was performed using the HISAT2-Stringtie-DESeq pipeline. Differentially expressed genes were further characterized for global responses using the GEDI tool, gene networks and for Gene Ontology (GO) enrichment. <b>Results:</b> Differential gene expression analysis revealed only one differentially expressed gene (AT4G21560, VPS28-1 a vacuolar protein) across all gravity conditions using FDR correction (q < 0.05). However, the same 14 genes appeared differentially expressed when comparing either micro-<i>g</i>, low-<i>g</i> level (< 0.1<i>g</i>) or the Moon <i>g</i>-level with 1<i>g</i> control conditions. Apart from these 14-shared genes, the number of differentially expressed genes was similar in microgravity and the Moon <i>g</i>-level and increased in the intermediate <i>g</i>-level (< 0.1<i>g</i>), but it was then progressively reduced as the difference with the Earth gravity became smaller. The GO groups were differentially affected at each <i>g</i>-level: light and photosynthesis GO under microgravity, genes belonged to general stress, chemical and hormone responses under low-<i>g</i>, and a response related to cell wall and membrane structure and function under the Moon <i>g</i>-level. <b>Discussion:</b> Transcriptional analyses of plants under blue light stimulation suggests that root blue-light phototropism may be enough to reduce the gravitational stress response caused by the lack of gravitropism in microgravity. Competition among tropisms induces an intense perturbation at the micro-<i>g</i> level, which shows an extensive stress response that is progressively attenuated. Our results show a major effect on cell wall/membrane remodeling (detected at the interval from the Moon to Mars gravity), which can be potentially related to graviresistance mechanisms.",
+  "affiliation": "Plant Microgravity Lab, Centro de Investigaciones Biológicas (CSIC), Madrid, Spain.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "AYA2012–33982, ESP2015–64323-R, BES-2016-077976, BES-2013-063933, LSRA2009-0932/ 1177, NNX12A065G, 80NSSC17K0546",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Arabidopsis",
+      "Microgravity",
+      "Stress response",
+      "Spaceflight",
+      "Rna-seq",
+      "Fractional Gravity"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.3389/fpls.2019.01529"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6889863"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC6889863?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 30,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2019-12-19",
+  "firstIndexDate": "2019-12-28",
+  "fullTextReceivedDate": "2020-07-12",
+  "dateOfRevision": "2020-10-01",
+  "electronicPublicationDate": "2019-11-26",
+  "firstPublicationDate": "2019-11-26"
+}

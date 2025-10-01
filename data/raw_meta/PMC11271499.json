@@ -1,0 +1,172 @@
+{
+  "id": "39030182",
+  "source": "MED",
+  "pmid": "39030182",
+  "pmcid": "PMC11271499",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC11271499"
+    ]
+  },
+  "doi": "10.1038/s41526-024-00419-y",
+  "title": "Spaceflight increases sarcoplasmic reticulum Ca<sup>2+</sup> leak and this cannot be counteracted with BuOE treatment.",
+  "authorString": "Braun JL, Fajardo VA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Braun JL",
+        "firstName": "Jessica L",
+        "lastName": "Braun",
+        "initials": "JL",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-9196-0757"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fajardo VA",
+        "firstName": "Val A",
+        "lastName": "Fajardo",
+        "initials": "VA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-4500-3347"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada. vfajardo@brocku.ca."
+            },
+            {
+              "affiliation": "Centre for Bone and Muscle Health, Brock University, St. Catharines, ON, Canada. vfajardo@brocku.ca."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0002-9196-0757"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-4500-3347"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "10",
+    "journalIssueId": 3796018,
+    "dateOfPublication": "2024 Jul",
+    "monthOfPublication": 7,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-07-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "78",
+  "abstractText": "Spending time in a microgravity environment is known to cause significant skeletal muscle atrophy and weakness via muscle unloading, which can be partly attributed to Ca<sup>2+</sup> dysregulation. The sarco(endo)plasmic reticulum Ca<sup>2+</sup> ATPase (SERCA) pump is responsible for bringing Ca<sup>2+</sup> from the cytosol into its storage site, the sarcoplasmic reticulum (SR), at the expense of ATP. We have recently demonstrated that, in the soleus of space-flown mice, the Ca<sup>2+</sup> uptake ability of the SERCA pump is severely impaired and this may be attributed to increases in reactive oxygen/nitrogen species (RONS), to which SERCA is highly susceptible. The purpose of this study was therefore to investigate whether treatment with the antioxidant, Manganese(III) meso-tetrakis(N-n-butoxyethylpyridinium-2-yl)porphyrin, MnTnBuOE-2-PyP<sup>5+</sup> (BuOE), could attenuate muscle atrophy and SERCA dysfunction. We received soleus muscles from the rodent research 18 mission which had male mice housed on the international space station for 35 days and treated with either saline or BuOE. Spaceflight significantly reduced the soleus:body mass ratio and significantly increased SERCA's ionophore ratio, a measure of SR Ca<sup>2+</sup> leak, and 4-HNE content (marker of RONS), none of which could be rescued by BuOE treatment. In conclusion, we find that spaceflight induces significant soleus muscle atrophy and SR Ca<sup>2+</sup> leak that cannot be counteracted with BuOE treatment. Future work should investigate alternative therapeutics that are specifically aimed at increasing SERCA activation or reducing Ca<sup>2+</sup> leak.",
+  "affiliation": "Department of Kinesiology, Brock University, St. Catharines, ON, Canada.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "doi",
+        "site": "Unpaywall",
+        "url": "https://doi.org/10.1038/s41526-024-00419-y"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-024-00419-y"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11271499"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC11271499?pdf=render"
+      }
+    ]
+  },
+  "commentCorrectionList": {
+    "commentCorrection": [
+      {
+        "id": "PPR794373",
+        "source": "PPR",
+        "type": "Preprint in",
+        "note": "CrossRef Pre-print loader",
+        "orderIn": 10002
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 0,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2024-07-19",
+  "firstIndexDate": "2024-07-21",
+  "fullTextReceivedDate": "2024-07-31",
+  "dateOfRevision": "2024-07-27",
+  "electronicPublicationDate": "2024-07-19",
+  "firstPublicationDate": "2024-07-19"
+}

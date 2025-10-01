@@ -1,0 +1,329 @@
+{
+  "id": "38365248",
+  "source": "MED",
+  "pmid": "38365248",
+  "pmcid": "PMC10848226",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10848226"
+    ]
+  },
+  "doi": "10.1093/ismejo/wrad024",
+  "title": "Biocontrol in built environments to reduce pathogen exposure and infection risk.",
+  "authorString": "Gottel NR, Hill MS, Neal MJ, Allard SM, Zengler K, Gilbert JA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Gottel NR",
+        "firstName": "Neil R",
+        "lastName": "Gottel",
+        "initials": "NR",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA 92037, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Hill MS",
+        "firstName": "Megan S",
+        "lastName": "Hill",
+        "initials": "MS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-6732-477X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA 92037, United States."
+            },
+            {
+              "affiliation": "Department of Pediatrics, School of Medicine, University of California San Diego, La Jolla, CA 92093, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Neal MJ",
+        "firstName": "Maxwell J",
+        "lastName": "Neal",
+        "initials": "MJ",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0009-0009-6284-3656"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Bioengineering, University of California San Diego, La Jolla, CA 92093, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Allard SM",
+        "firstName": "Sarah M",
+        "lastName": "Allard",
+        "initials": "SM",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7626-0472"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA 92037, United States."
+            },
+            {
+              "affiliation": "Department of Pediatrics, School of Medicine, University of California San Diego, La Jolla, CA 92093, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Zengler K",
+        "firstName": "Karsten",
+        "lastName": "Zengler",
+        "initials": "K",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-8062-3296"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Pediatrics, School of Medicine, University of California San Diego, La Jolla, CA 92093, United States."
+            },
+            {
+              "affiliation": "Department of Bioengineering, University of California San Diego, La Jolla, CA 92093, United States."
+            },
+            {
+              "affiliation": "Center for Microbiome Innovation, University of California San Diego, La Jolla, CA 92093, United States."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilbert JA",
+        "firstName": "Jack A",
+        "lastName": "Gilbert",
+        "initials": "JA",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7920-7001"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA 92037, United States."
+            },
+            {
+              "affiliation": "Department of Pediatrics, School of Medicine, University of California San Diego, La Jolla, CA 92093, United States."
+            },
+            {
+              "affiliation": "Center for Microbiome Innovation, University of California San Diego, La Jolla, CA 92093, United States."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-6732-477X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7626-0472"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7920-7001"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-8062-3296"
+      },
+      {
+        "type": "ORCID",
+        "value": "0009-0009-6284-3656"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "18",
+    "journalIssueId": 3702968,
+    "dateOfPublication": "2024 Jan",
+    "monthOfPublication": 1,
+    "yearOfPublication": 2024,
+    "printPublicationDate": "2024-01-01",
+    "journal": {
+      "title": "The ISME journal",
+      "medlineAbbreviation": "ISME J",
+      "isoabbreviation": "ISME J",
+      "nlmid": "101301086",
+      "essn": "1751-7370",
+      "issn": "1751-7362"
+    }
+  },
+  "pubYear": "2024",
+  "pageInfo": "wrad024",
+  "abstractText": "The microbiome of the built environment comprises bacterial, archaeal, fungal, and viral communities associated with human-made structures. Even though most of these microbes are benign, antibiotic-resistant pathogens can colonize and emerge indoors, creating infection risk through surface transmission or inhalation. Several studies have catalogued the microbial composition and ecology in different built environment types. These have informed in vitro studies that seek to replicate the physicochemical features that promote pathogenic survival and transmission, ultimately facilitating the development and validation of intervention techniques used to reduce pathogen accumulation. Such interventions include using Bacillus-based cleaning products on surfaces or integrating bacilli into printable materials. Though this work is in its infancy, early research suggests the potential to use microbial biocontrol to reduce hospital- and home-acquired multidrug-resistant infections. Although these techniques hold promise, there is an urgent need to better understand the microbial ecology of built environments and to determine how these biocontrol solutions alter species interactions. This review covers our current understanding of microbial ecology of the built environment and proposes strategies to translate that knowledge into effective biocontrol of antibiotic-resistant pathogens.",
+  "affiliation": "Center for Marine Biotechnology and Biomedicine, Scripps Institution of Oceanography, University of California San Diego, La Jolla, CA 92037, United States.",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+    "pubType": [
+      "review-article",
+      "Review",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "UCSD 2223669",
+        "agency": "NSF ENG-EPSRC EFRI ELiS",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1604",
+        "agency": "NASA ROSBIO",
+        "orderIn": 0
+      }
+    ]
+  },
+  "meshHeadingList": {
+    "meshHeading": [
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Humans"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Bacteria",
+        "meshQualifierList": {
+          "meshQualifier": [
+            {
+              "abbreviation": "GE",
+              "qualifierName": "genetics",
+              "majorTopic_YN": "N"
+            }
+          ]
+        }
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Bacillus"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Anti-Bacterial Agents"
+      },
+      {
+        "majorTopic_YN": "Y",
+        "descriptorName": "Microbiota"
+      },
+      {
+        "majorTopic_YN": "N",
+        "descriptorName": "Built Environment"
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Bacillus",
+      "Biocontrol",
+      "Antibiotic Resistance",
+      "Built Environment",
+      "Amr",
+      "Metabolic Modelling",
+      "Indoor Microbiome",
+      "Probiotic Cleaning"
+    ]
+  },
+  "chemicalList": {
+    "chemical": [
+      {
+        "name": "Anti-Bacterial Agents",
+        "registryNumber": "0"
+      }
+    ]
+  },
+  "subsetList": {
+    "subset": [
+      {
+        "code": "IM",
+        "name": "Index Medicus"
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://academic.oup.com/ismej/advance-article-pdf/doi/10.1093/ismejo/wrad024/55147171/wrad024.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1093/ismejo/wrad024"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10848226"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10848226?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "citedByCount": 7,
+  "hasData": "N",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2024-02-19",
+  "dateOfCreation": "2024-02-16",
+  "firstIndexDate": "2024-02-18",
+  "fullTextReceivedDate": "2024-02-09",
+  "dateOfRevision": "2024-02-19",
+  "firstPublicationDate": "2024-01-01"
+}

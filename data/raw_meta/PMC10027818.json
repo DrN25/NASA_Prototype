@@ -1,0 +1,622 @@
+{
+  "id": "36941263",
+  "source": "MED",
+  "pmid": "36941263",
+  "pmcid": "PMC10027818",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC10027818"
+    ]
+  },
+  "doi": "10.1038/s41526-023-00247-6",
+  "title": "Meta-analysis of the space flight and microgravity response of the Arabidopsis plant transcriptome.",
+  "authorString": "Barker R, Kruse CPS, Johnson C, Saravia-Butler A, Fogle H, Chang HS, Trane RM, Kinscherf N, Villacampa A, Manzano A, Herranz R, Davin LB, Lewis NG, Perera I, Wolverton C, Gupta P, Jaiswal P, Reinsch SS, Wyatt S, Gilroy S.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Barker R",
+        "firstName": "Richard",
+        "lastName": "Barker",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5681-9857"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kruse CPS",
+        "firstName": "Colin P S",
+        "lastName": "Kruse",
+        "initials": "CPS",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Los Alamos National Laboratory, Bioscience Division, Los Alamos, NM, 87545, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Johnson C",
+        "firstName": "Christina",
+        "lastName": "Johnson",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0870-8973"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "NASA John F. Kennedy Space Center, Titusville, FL, 32899, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Saravia-Butler A",
+        "firstName": "Amanda",
+        "lastName": "Saravia-Butler",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7505-2743"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Logyx, LLC, Mountain View, CA, 94043, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Fogle H",
+        "firstName": "Homer",
+        "lastName": "Fogle",
+        "initials": "H",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-5579-5432"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            },
+            {
+              "affiliation": "Bionetics, Yorktown, VA, 23693, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Chang HS",
+        "firstName": "Hyun-Seok",
+        "lastName": "Chang",
+        "initials": "HS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1151-5969"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Trane RM",
+        "firstName": "Ralph Møller",
+        "lastName": "Trane",
+        "initials": "RM",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Statistics, University of Wisconsin, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Kinscherf N",
+        "firstName": "Noah",
+        "lastName": "Kinscherf",
+        "initials": "N",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-8807-1089"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, 53706, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Villacampa A",
+        "firstName": "Alicia",
+        "lastName": "Villacampa",
+        "initials": "A",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-7398-8545"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Manzano A",
+        "firstName": "Aránzazu",
+        "lastName": "Manzano",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Herranz R",
+        "firstName": "Raúl",
+        "lastName": "Herranz",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-0246-9449"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Centro de Investigaciones Biológicas Margarita Salas (CSIC), 28040, Madrid, Spain."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Davin LB",
+        "firstName": "Laurence B",
+        "lastName": "Davin",
+        "initials": "LB",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-3248-6485"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, 99164-741, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Lewis NG",
+        "firstName": "Norman G",
+        "lastName": "Lewis",
+        "initials": "NG",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-5742-032X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institute of Biological Chemistry, Washington State University, Pullman, WA, 99164-741, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Perera I",
+        "firstName": "Imara",
+        "lastName": "Perera",
+        "initials": "I",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9421-1420"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Plant and Microbial Biology, North Carolina State University, Raleigh, NC, 27695, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wolverton C",
+        "firstName": "Chris",
+        "lastName": "Wolverton",
+        "initials": "C",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1177-707X"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Microbiology, Ohio Wesleyan University, Delaware, OH, 43015, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gupta P",
+        "firstName": "Parul",
+        "lastName": "Gupta",
+        "initials": "P",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Jaiswal P",
+        "firstName": "Pankaj",
+        "lastName": "Jaiswal",
+        "initials": "P",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-1005-8383"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany and Plant Pathology, Oregon State University, Corvallis, OR, 97331, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Reinsch SS",
+        "firstName": "Sigrid S",
+        "lastName": "Reinsch",
+        "initials": "SS",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0002-6484-7521"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA, 94035, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wyatt S",
+        "firstName": "Sarah",
+        "lastName": "Wyatt",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-7874-0509"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Environmental and Plant Biology, Ohio University, Athens, OH, 45701, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Gilroy S",
+        "firstName": "Simon",
+        "lastName": "Gilroy",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9597-6839"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, 53706, USA. sgilroy@wisc.edu."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5681-9857"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-5742-032X"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7505-2743"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-7874-0509"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-8807-1089"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9421-1420"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9597-6839"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0246-9449"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-0870-8973"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-1005-8383"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-3248-6485"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-5579-5432"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-6484-7521"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0002-7398-8545"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1151-5969"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1177-707X"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "1",
+    "volume": "9",
+    "journalIssueId": 3521775,
+    "dateOfPublication": "2023 Mar",
+    "monthOfPublication": 3,
+    "yearOfPublication": 2023,
+    "printPublicationDate": "2023-03-01",
+    "journal": {
+      "title": "NPJ microgravity",
+      "medlineAbbreviation": "NPJ Microgravity",
+      "issn": "2373-8065",
+      "essn": "2373-8065",
+      "isoabbreviation": "NPJ Microgravity",
+      "nlmid": "101703605"
+    }
+  },
+  "pubYear": "2023",
+  "pageInfo": "21",
+  "abstractText": "Spaceflight presents a multifaceted environment for plants, combining the effects on growth of many stressors and factors including altered gravity, the influence of experiment hardware, and increased radiation exposure. To help understand the plant response to this complex suite of factors this study compared transcriptomic analysis of 15 Arabidopsis thaliana spaceflight experiments deposited in the National Aeronautics and Space Administration's GeneLab data repository. These data were reanalyzed for genes showing significant differential expression in spaceflight versus ground controls using a single common computational pipeline for either the microarray or the RNA-seq datasets. Such a standardized approach to analysis should greatly increase the robustness of comparisons made between datasets. This analysis was coupled with extensive cross-referencing to a curated matrix of metadata associated with these experiments. Our study reveals that factors such as analysis type (i.e., microarray versus RNA-seq) or environmental and hardware conditions have important confounding effects on comparisons seeking to define plant reactions to spaceflight. The metadata matrix allows selection of studies with high similarity scores, i.e., that share multiple elements of experimental design, such as plant age or flight hardware. Comparisons between these studies then helps reduce the complexity in drawing conclusions arising from comparisons made between experiments with very different designs.",
+  "affiliation": "Department of Botany, University of Wisconsin, Madison, WI, 53706, USA.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "RTI2018-099309-B-I00",
+        "agency": "Ministry of Economy and Competitiveness | Agencia Estatal de Investigación (Spanish Agencia Estatal de Investigación)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112 4000131202/20/NL/PG/pt",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0132",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC18K0132",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "RTI2018-099309-B-I00",
+        "agency": "Ministry of Economy and Competitiveness | Agencia Estatal de Investigación",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1127112",
+        "agency": "NSF | Directorate for Biological Sciences (BIO)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1481",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC21K0577",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AG55G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AG56G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112",
+        "agency": "NSF | Directorate for Biological Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1127112",
+        "agency": "NSF | Directorate for Biological Sciences",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112",
+        "agency": "NSF | BIO | Division of Biological Infrastructure (DBI)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112 4000131202/20/NL/PG/pt",
+        "agency": "European Space Agency (ESA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0126",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112",
+        "agency": "NSF | BIO | Division of Biological Infrastructure",
+        "orderIn": 0
+      },
+      {
+        "grantId": "1340112",
+        "agency": "NSF | Directorate for Biological Sciences (BIO)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC21K0577",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AG55G",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "NNX15AG56G",
+        "agency": "National Aeronautics and Space Administration (NASA)",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K0126",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      },
+      {
+        "grantId": "80NSSC19K1481",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Unpaywall",
+        "url": "https://www.nature.com/articles/s41526-023-00247-6.pdf"
+      },
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1038/s41526-023-00247-6"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10027818"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC10027818?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 21,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2023-03-21",
+  "firstIndexDate": "2023-03-21",
+  "fullTextReceivedDate": "2023-03-23",
+  "dateOfRevision": "2023-03-23",
+  "electronicPublicationDate": "2023-03-20",
+  "firstPublicationDate": "2023-03-20"
+}

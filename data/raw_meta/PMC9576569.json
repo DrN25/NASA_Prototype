@@ -1,0 +1,272 @@
+{
+  "id": "36267920",
+  "source": "MED",
+  "pmid": "36267920",
+  "pmcid": "PMC9576569",
+  "fullTextIdList": {
+    "fullTextId": [
+      "PMC9576569"
+    ]
+  },
+  "doi": "10.1016/j.isci.2022.105213",
+  "title": "Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice.",
+  "authorString": "Vitry G, Finch R, Mcstay G, Behesti A, Déjean S, Larose T, Wotring V, da Silveira WA.",
+  "authorList": {
+    "author": [
+      {
+        "fullName": "Vitry G",
+        "firstName": "Geraldine",
+        "lastName": "Vitry",
+        "initials": "G",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Space University, 67400 Illkirch-Graffenstaden, France."
+            },
+            {
+              "affiliation": "Staffordshire University, Department of Biological Sciences, School of Health, Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, Stoke-on-Trent ST4 2DF, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Finch R",
+        "firstName": "Rebecca",
+        "lastName": "Finch",
+        "initials": "R",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1911-9645"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Staffordshire University, Department of Biological Sciences, School of Health, Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, Stoke-on-Trent ST4 2DF, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Mcstay G",
+        "firstName": "Gavin",
+        "lastName": "Mcstay",
+        "initials": "G",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0003-1363-8719"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Staffordshire University, Department of Biological Sciences, School of Health, Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, Stoke-on-Trent ST4 2DF, UK."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Behesti A",
+        "firstName": "Afshin",
+        "lastName": "Behesti",
+        "initials": "A",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "KBR, Space Biosciences Division, NASA Ames Research Center, Moffett Field, CA 94035, USA."
+            },
+            {
+              "affiliation": "Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Déjean S",
+        "firstName": "Sébastien",
+        "lastName": "Déjean",
+        "initials": "S",
+        "authorId": {
+          "type": "ORCID",
+          "value": "0000-0001-9610-5306"
+        },
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "Institut de Mathématiques de Toulouse, UMR5219, Université de Toulouse, CNRS, UPS, Cedex 9, 31062 Toulouse, France."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Larose T",
+        "firstName": "Tricia",
+        "lastName": "Larose",
+        "initials": "T",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Space University, 67400 Illkirch-Graffenstaden, France."
+            },
+            {
+              "affiliation": "Department of Community Medicine and Global Health, Institute of Health and Society, University of Oslo, Oslo, Norway."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "Wotring V",
+        "firstName": "Virginia",
+        "lastName": "Wotring",
+        "initials": "V",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Space University, 67400 Illkirch-Graffenstaden, France."
+            },
+            {
+              "affiliation": "Center for Space Medicine, Baylor College of Medicine, Houston, TX 77030, USA."
+            }
+          ]
+        }
+      },
+      {
+        "fullName": "da Silveira WA",
+        "firstName": "Willian Abraham",
+        "lastName": "da Silveira",
+        "initials": "WA",
+        "authorAffiliationDetailsList": {
+          "authorAffiliation": [
+            {
+              "affiliation": "International Space University, 67400 Illkirch-Graffenstaden, France."
+            },
+            {
+              "affiliation": "Staffordshire University, Department of Biological Sciences, School of Health, Science and Wellbeing, Staffordshire University, Science Centre, Leek Road, Stoke-on-Trent ST4 2DF, UK."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "authorIdList": {
+    "authorId": [
+      {
+        "type": "ORCID",
+        "value": "0000-0001-9610-5306"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1363-8719"
+      },
+      {
+        "type": "ORCID",
+        "value": "0000-0003-1911-9645"
+      }
+    ]
+  },
+  "dataLinksTagsList": {
+    "dataLinkstag": [
+      "altmetrics",
+      "supporting_data"
+    ]
+  },
+  "journalInfo": {
+    "issue": "10",
+    "volume": "25",
+    "journalIssueId": 3423548,
+    "dateOfPublication": "2022 Oct",
+    "monthOfPublication": 10,
+    "yearOfPublication": 2022,
+    "printPublicationDate": "2022-10-01",
+    "journal": {
+      "title": "iScience",
+      "medlineAbbreviation": "iScience",
+      "isoabbreviation": "iScience",
+      "nlmid": "101724038",
+      "essn": "2589-0042",
+      "issn": "2589-0042"
+    }
+  },
+  "pubYear": "2022",
+  "pageInfo": "105213",
+  "abstractText": "Human expansion in space is hampered by the physiological risks of spaceflight. The muscle and the liver are among the most affected tissues during spaceflight and their relationships in response to space exposure have never been studied. We compared the transcriptome response of liver and quadriceps from mice on NASA RR1 mission, after 37 days of exposure to spaceflight using GSEA, ORA, and sparse partial least square-differential analysis. We found that lipid metabolism is the most affected biological process between the two organs. A specific gene cluster expression pattern in the liver strongly correlated with glucose sparing and an energy-saving response affecting high energy demand process gene expression such as DNA repair, autophagy, and translation in the muscle. Our results show that impaired lipid metabolism gene expression in the liver and muscle atrophy gene expression are two paired events during spaceflight, for which dietary changes represent a possible countermeasure.",
+  "affiliation": "International Space University, 67400 Illkirch-Graffenstaden, France.",
+  "publicationStatus": "epublish",
+  "language": "eng",
+  "pubModel": "Electronic-eCollection",
+  "pubTypeList": {
+    "pubType": [
+      "research-article",
+      "Journal Article"
+    ]
+  },
+  "grantsList": {
+    "grant": [
+      {
+        "grantId": "4000131202/20/NL/PG/pt",
+        "agency": "European Space Agency",
+        "orderIn": 0
+      },
+      {
+        "grantId": "4000134990/21/UK/AL",
+        "agency": "National Aeronautics and Space Administration",
+        "orderIn": 0
+      }
+    ]
+  },
+  "keywordList": {
+    "keyword": [
+      "Omics",
+      "Space Medicine",
+      "Space Sciences",
+      "Astronautics"
+    ]
+  },
+  "fullTextUrlList": {
+    "fullTextUrl": [
+      {
+        "availability": "Subscription required",
+        "availabilityCode": "S",
+        "documentStyle": "doi",
+        "site": "DOI",
+        "url": "https://doi.org/10.1016/j.isci.2022.105213"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "html",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9576569"
+      },
+      {
+        "availability": "Open access",
+        "availabilityCode": "OA",
+        "documentStyle": "pdf",
+        "site": "Europe_PMC",
+        "url": "https://europepmc.org/articles/PMC9576569?pdf=render"
+      }
+    ]
+  },
+  "isOpenAccess": "Y",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "hasPDF": "Y",
+  "hasBook": "N",
+  "hasSuppl": "Y",
+  "citedByCount": 13,
+  "hasData": "Y",
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasLabsLinks": "Y",
+  "license": "cc by-nc-nd",
+  "hasEvaluations": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCreation": "2022-10-21",
+  "firstIndexDate": "2022-10-21",
+  "fullTextReceivedDate": "2022-10-20",
+  "dateOfRevision": "2022-10-22",
+  "electronicPublicationDate": "2022-09-24",
+  "firstPublicationDate": "2022-09-24"
+}
