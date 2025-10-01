@@ -1,69 +1,107 @@
 ## Ignore common OS files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
 
 ## Python environment and caches
 .venv/
 env/
 venv/
+ENV/
+env.bak/
+venv.bak/
 __pycache__/
+*.py[cod]
+*$py.class
 *.pyc
 
-## Logs (keep .log files tracked if you want to commit them — uncomment next line to ignore all logs)
-# logs/
-# *.log
+## Logs
+*.log
+logs/
 
 ## Editor directories
 .vscode/
 .idea/
+.spyderproject
+.spyproject
+.ropeproject
 
-## Build artefacts and language-specific
+## Build artefacts
 build/
 dist/
 *.egg-info/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+.installed.cfg
+*.egg
+MANIFEST
 
-## Java / compiled files (ignore compiled java artifacts)
-*.class
-*.jar
-*.war
-*.ear
+## Virtualenv / Poetry / Pipenv
+.Python
+.pdm-python
+.pdm-build/
+.pixi
+poetry.lock
+poetry.toml
+Pipfile.lock
+uv.lock
 
-## Node / frontend
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+## PyInstaller
+*.manifest
+*.spec
 
-## OS generated files
-ehthumbs.db
-Icon?
+## Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py.cover
+.hypothesis/
+.pytest_cache/
+cover/
 
-## Secrets and IDE files
-.env
-secrets/
+## Framework-specific
+db.sqlite3
+db.sqlite3-journal
+instance/
+.webassets-cache
+.scrapy
+docs/_build/
 
-## Database files
-*.sqlite
-*.db
+## Notebooks / Jupyter
+.ipynb_checkpoints
 
-## FAISS and heavy binary artifacts (OPTIONAL: track if you want, comment out to track)
-#*.faiss
-#*.npy
-#*.npz
-
-## Keep user data files (PDFs, txt, json, logs) tracked per request
-# The project intentionally keeps PDF/TXT/JSON/LOG files under version control
-# so DO NOT ignore these extensions. Example entries are intentionally omitted
-# to allow committing data/:
-#   *.pdf
-#   *.txt
-#   *.json
-#   *.log
+## Typing tools
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
 
 ## Cloudflared and local runtime
+cloudflared.exe
 .cloudflared/
 
-## Git LFS metadata (if you use LFS)
-.gitattributes
+## Misc tools
+.ruff_cache/
+.pypirc
+.cursorignore
+.cursorindexingignore
 
-# End of .gitignore
+## Secrets
+.env
+.envrc
+secrets/
